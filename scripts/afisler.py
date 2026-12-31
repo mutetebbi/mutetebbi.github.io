@@ -57,7 +57,9 @@ def find(title, year, director):
                 continue
             seen.add(hit["id"])
             released = (hit.get("release_date") or "")[:4]
-            if not released.isdigit() or abs(int(released) - year) > 2:
+            near = released.isdigit() and abs(int(released) - year) <= 2
+            # Gec gosterime giren filmlerde yil tutmayabilir: ad birebir ayniysa yonetmene bak.
+            if not near and norm(title) not in (norm(hit.get("title", "")), norm(hit.get("original_title", ""))):
                 continue
             film = get(f"/movie/{hit['id']}", append_to_response="credits")
             if director_ok(director, film.get("credits", {})):
