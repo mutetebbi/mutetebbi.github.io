@@ -1,0 +1,5728 @@
+{
+"10hC": {
+"c": [
+"US"
+],
+"d": [
+"Leo McCarey"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 41059,
+"k": "movie",
+"m": 92,
+"p": "/zPl6TfnIIJzdPXk9g6QPwFwTIt.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Make Way for Tomorrow",
+"va": 7.5,
+"vc": 237,
+"y": 1937
+},
+"114u": {
+"c": [
+"SE"
+],
+"d": [
+"Jan Troell"
+],
+"g": [
+"Drama",
+"History",
+"Western"
+],
+"id": 40732,
+"k": "movie",
+"m": 191,
+"p": "/7k8FjLqqfZIgsVzo8jT8v58mbma.jpg",
+"pc": [
+"SE"
+],
+"q": 0,
+"t": "The Emigrants",
+"va": 7.449,
+"vc": 136,
+"y": 1971
+},
+"12Qk": {
+"c": [
+"GB"
+],
+"d": [
+"Anthony Asquith"
+],
+"g": [
+"Drama"
+],
+"id": 39946,
+"k": "movie",
+"m": 90,
+"p": "/fRlXkYgQc6QfwYMAlv2neKhRswl.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Browning Version",
+"va": 7.658,
+"vc": 114,
+"y": 1951
+},
+"12mE": {
+"c": [
+"JP"
+],
+"d": [
+"Kaneto Shindō"
+],
+"g": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"id": 40149,
+"k": "movie",
+"m": 100,
+"p": "/43LZYSBRMZoi9QdYntkGXhLSMeI.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Kuroneko",
+"va": 7.378,
+"vc": 249,
+"y": 1968
+},
+"177k": {
+"c": [
+"GR"
+],
+"d": [
+"Theo Angelopoulos"
+],
+"g": [
+"Drama",
+"History"
+],
+"id": 37952,
+"k": "movie",
+"m": 169,
+"p": "/4lXTXN5i9rqO55uSQ6dqdAln5i9.jpg",
+"pc": [
+"GR",
+"FR",
+"DE",
+"IT"
+],
+"q": 0,
+"t": "The Weeping Meadow",
+"va": 7.5,
+"vc": 109,
+"y": 2004
+},
+"1ApC": {
+"c": [
+"GR"
+],
+"d": [
+"Theo Angelopoulos"
+],
+"g": [
+"Drama",
+"History",
+"War"
+],
+"id": 22549,
+"k": "movie",
+"m": 176,
+"p": "/AmRdjyd5nVBd06FzJT8xoTS43ct.jpg",
+"pc": [
+"GR",
+"FR",
+"IT",
+"DE",
+"GB",
+"AL"
+],
+"q": 0,
+"t": "Ulysses' Gaze",
+"va": 7.486,
+"vc": 138,
+"y": 1995
+},
+"1BT4": {
+"c": [
+"GB"
+],
+"d": [
+"Mike Leigh"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 21450,
+"k": "movie",
+"m": 131,
+"p": "/xMYP4uaNeyPmX4FQ2xxWk2eIN6K.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Naked",
+"va": 7.267,
+"vc": 742,
+"y": 1993
+},
+"1Bf4": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 21967,
+"k": "movie",
+"m": 128,
+"p": "/3f2dNFbDBjrGBo2iCW57TO4XeyR.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Late Autumn",
+"va": 7.709,
+"vc": 184,
+"y": 1960
+},
+"1CwU": {
+"c": [
+"SU"
+],
+"d": [
+"Vladimir Menshov"
+],
+"g": [
+"Drama",
+"Comedy",
+"Romance"
+],
+"id": 21028,
+"k": "movie",
+"m": 142,
+"p": "/r0VULHcfJ2njqOI0GuQHe4TNF5e.jpg",
+"pc": [
+"SU"
+],
+"q": 0,
+"t": "Moscow Does Not Believe in Tears",
+"va": 7.5,
+"vc": 318,
+"y": 1980
+},
+"1DKe": {
+"c": [
+"US"
+],
+"d": [
+"Otto Preminger"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 20301,
+"k": "movie",
+"m": 99,
+"p": "/A3uIBvjXZVIAsenyJyMvonarqQf.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Daisy Kenyon",
+"va": 6.627,
+"vc": 55,
+"y": 1947
+},
+"1DMO": {
+"c": [
+"US"
+],
+"d": [
+"Peter Yates"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 20283,
+"k": "movie",
+"m": 101,
+"p": "/k7b5GsVJK1hfdwoYqcczN9pBba6.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Breaking Away",
+"va": 7.154,
+"vc": 322,
+"y": 1979
+},
+"1Dbe": {
+"c": [
+"US"
+],
+"d": [
+"John Frankenheimer"
+],
+"g": [
+"Science Fiction",
+"Thriller",
+"Horror"
+],
+"id": 20620,
+"k": "movie",
+"m": 107,
+"p": "/5G3q3OvulFTnFdiouaZdD8wjtIc.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Seconds",
+"va": 7.4,
+"vc": 480,
+"y": 1966
+},
+"1DkK": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 20530,
+"k": "movie",
+"m": 108,
+"p": "/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Late Spring",
+"va": 8.011,
+"vc": 515,
+"y": 1949
+},
+"1EXI": {
+"c": [
+"GB"
+],
+"d": [
+"Emeric Pressburger",
+"Michael Powell"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 19542,
+"k": "movie",
+"m": 133,
+"p": "/vPvpBWFWDvEXuQBkoYgA6A89GVp.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Red Shoes",
+"va": 8.0,
+"vc": 812,
+"y": 1948
+},
+"1F58": {
+"c": [
+"AR"
+],
+"d": [
+"Juan José Campanella"
+],
+"g": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"id": 19460,
+"k": "movie",
+"m": 123,
+"p": "/zXInKuQ8FW18Ko8CtY9V30qhz1P.jpg",
+"pc": [
+"AR",
+"ES"
+],
+"q": 0,
+"t": "Son of the Bride",
+"va": 7.5,
+"vc": 252,
+"y": 2001
+},
+"1F7e": {
+"c": [
+"IT"
+],
+"d": [
+"Federico Fellini"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 19426,
+"k": "movie",
+"m": 110,
+"p": "/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg",
+"pc": [
+"IT",
+"FR"
+],
+"q": 0,
+"t": "Nights of Cabiria",
+"va": 7.959,
+"vc": 912,
+"y": 1957
+},
+"1FFg": {
+"c": [
+"GB"
+],
+"d": [
+"Jules Dassin"
+],
+"g": [
+"Drama",
+"Crime",
+"Thriller"
+],
+"id": 19119,
+"k": "movie",
+"m": 95,
+"p": "/2NBmzm8z5fd283eWeECkPrkwta8.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Night and the City",
+"va": 7.5,
+"vc": 306,
+"y": 1950
+},
+"1HuY": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 18148,
+"k": "movie",
+"m": 137,
+"p": "/g2YbTYKpY7N2yDSk7BfXZ18I5QV.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Tokyo Story",
+"va": 8.144,
+"vc": 1319,
+"y": 1953
+},
+"1IRY": {
+"c": [
+"IT"
+],
+"d": [
+"Gillo Pontecorvo"
+],
+"g": [
+"Drama",
+"War",
+"History"
+],
+"id": 17295,
+"k": "movie",
+"m": 122,
+"p": "/2p3AFtOHFvP6OeVMqlnL1zLKOqL.jpg",
+"pc": [
+"IT",
+"DZ"
+],
+"q": 0,
+"t": "The Battle of Algiers",
+"va": 7.916,
+"vc": 978,
+"y": 1966
+},
+"1JB8": {
+"c": [
+"US"
+],
+"d": [
+"Bob Fosse"
+],
+"g": [
+"Drama"
+],
+"id": 16858,
+"k": "movie",
+"m": 123,
+"p": "/culCEdj4srLljefgn4XKd6k3C5t.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "All That Jazz",
+"va": 7.5,
+"vc": 662,
+"y": 1979
+},
+"1JFa": {
+"c": [
+"JP"
+],
+"d": [
+"Yojiro Takita"
+],
+"g": [
+"Drama"
+],
+"id": 16804,
+"k": "movie",
+"m": 130,
+"p": "/3DEkQzL6YSknqbixNpRBq7BH3ru.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Departures",
+"va": 7.87,
+"vc": 998,
+"y": 2008
+},
+"1Jrs": {
+"c": [
+"US"
+],
+"d": [
+"John Huston"
+],
+"g": [
+"Crime",
+"Drama"
+],
+"id": 16958,
+"k": "movie",
+"m": 113,
+"p": "/8xsUnT0P2fJWQv9jGDhs3i9Zx2l.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Asphalt Jungle",
+"va": 7.504,
+"vc": 576,
+"y": 1950
+},
+"1KOM": {
+"c": [
+"GB"
+],
+"d": [
+"Tony Richardson"
+],
+"g": [
+"Drama"
+],
+"id": 16103,
+"k": "movie",
+"m": 104,
+"p": "/ePhZKUNyFGc8lzx0E0LiCcKs4y4.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Loneliness of the Long Distance Runner",
+"va": 7.2,
+"vc": 182,
+"y": 1962
+},
+"1Kce": {
+"c": [
+"GB"
+],
+"d": [
+"Michael Powell",
+"Emeric Pressburger"
+],
+"g": [
+"Drama"
+],
+"id": 16391,
+"k": "movie",
+"m": 100,
+"p": "/jSbFWWbkUq5N5ikewJHNATcWnxS.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Black Narcissus",
+"va": 7.469,
+"vc": 608,
+"y": 1947
+},
+"1Luy": {
+"c": [
+"TW"
+],
+"d": [
+"Edward Yang"
+],
+"g": [
+"Crime",
+"Drama",
+"Romance"
+],
+"id": 15804,
+"k": "movie",
+"m": 237,
+"p": "/3l8fOAwiN3N5n3hHnZ51eog7Zu2.jpg",
+"pc": [
+"TW"
+],
+"q": 0,
+"t": "A Brighter Summer Day",
+"va": 8.2,
+"vc": 437,
+"y": 1991
+},
+"1Mli": {
+"c": [
+"FR"
+],
+"d": [
+"Jean-Pierre Melville"
+],
+"g": [
+"Drama",
+"Thriller"
+],
+"id": 15383,
+"k": "movie",
+"m": 145,
+"p": "/aqNZWM9bspt8zaDvVRIRiWxRVJ7.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Army of Shadows",
+"va": 7.895,
+"vc": 808,
+"y": 1969
+},
+"1NRk": {
+"c": [
+"US"
+],
+"d": [
+"John Sturges"
+],
+"g": [
+"Western",
+"Drama",
+"Crime",
+"Mystery",
+"Thriller"
+],
+"id": 14554,
+"k": "movie",
+"m": 81,
+"p": "/8EnhHjU0DyCckmZRtn46s3WXeEf.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Bad Day at Black Rock",
+"va": 7.284,
+"vc": 457,
+"y": 1955
+},
+"1NTU": {
+"c": [
+"JP"
+],
+"d": [
+"Masaki Kobayashi"
+],
+"g": [
+"Action",
+"Drama",
+"History"
+],
+"id": 14537,
+"k": "movie",
+"m": 135,
+"p": "/5konZnIbcAxZjP616Cz5o9bKEfW.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Harakiri",
+"va": 8.478,
+"vc": 1380,
+"y": 1962
+},
+"1Pho": {
+"c": [
+"AU"
+],
+"d": [
+"Rob Sitch"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 13852,
+"k": "movie",
+"m": 85,
+"p": "/3QKTPz9gpIIt9Po091LfG0CASfk.jpg",
+"pc": [
+"AU"
+],
+"q": 0,
+"t": "The Castle",
+"va": 7.066,
+"vc": 251,
+"y": 1997
+},
+"1RSc": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"Crime",
+"Thriller",
+"Mystery"
+],
+"id": 12493,
+"k": "movie",
+"m": 142,
+"p": "/tgNjemQPG96uIezpiUiXFcer5ga.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "High and Low",
+"va": 8.388,
+"vc": 1282,
+"y": 1963
+},
+"1RWS": {
+"c": [
+"GB"
+],
+"d": [
+"Mike Leigh"
+],
+"g": [
+"Drama"
+],
+"id": 12454,
+"k": "movie",
+"m": 128,
+"p": "/5VRYeJ8DI3GkVzO7MUlug8v2BZO.jpg",
+"pc": [
+"GB",
+"FR"
+],
+"q": 0,
+"t": "All or Nothing",
+"va": 7.093,
+"vc": 183,
+"y": 2002
+},
+"1Rio": {
+"c": [
+"SE"
+],
+"d": [
+"Ingmar Bergman"
+],
+"g": [
+"Drama"
+],
+"id": 12761,
+"k": "movie",
+"m": 93,
+"p": "/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg",
+"pc": [
+"DE",
+"GB",
+"SE"
+],
+"q": 0,
+"t": "Autumn Sonata",
+"va": 7.965,
+"vc": 763,
+"y": 1978
+},
+"1RlC": {
+"c": [
+"FR"
+],
+"d": [
+"Yves Robert"
+],
+"g": [
+"Adventure",
+"Drama"
+],
+"id": 12716,
+"k": "movie",
+"m": 105,
+"p": "/4zwgcaKqIJ5GB6kCPpyMLZuNyoi.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "My Father's Glory",
+"va": 7.336,
+"vc": 356,
+"y": 1990
+},
+"1Rls": {
+"c": [
+"FR"
+],
+"d": [
+"Yves Robert"
+],
+"g": [
+"Adventure",
+"Comedy",
+"Drama",
+"Romance"
+],
+"id": 12717,
+"k": "movie",
+"m": 99,
+"p": "/hw8Ec4jFuxSNCMUZiUpBKOMl65G.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "My Mother's Castle",
+"va": 7.2,
+"vc": 320,
+"y": 1990
+},
+"1SGG": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Action",
+"Drama",
+"History",
+"War"
+],
+"id": 11953,
+"k": "movie",
+"m": 180,
+"p": "/fJgqj9s8HNZz9zwX6femVJn8HEB.jpg",
+"pc": [
+"JP",
+"US"
+],
+"q": 0,
+"t": "Kagemusha",
+"va": 7.8,
+"vc": 791,
+"y": 1980
+},
+"1SPe": {
+"c": [
+"GB"
+],
+"d": [
+"Robert Hamer"
+],
+"g": [
+"Comedy",
+"Crime"
+],
+"id": 11898,
+"k": "movie",
+"m": 104,
+"p": "/eBvpyRjD3DcCsWgdV6Y9oqPS7dO.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Kind Hearts and Coronets",
+"va": 7.605,
+"vc": 648,
+"y": 1949
+},
+"1SRY": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"Thriller",
+"Action"
+],
+"id": 11878,
+"k": "movie",
+"m": 110,
+"p": "/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Yojimbo",
+"va": 8.078,
+"vc": 1835,
+"y": 1961
+},
+"1SYU": {
+"c": [
+"DK"
+],
+"d": [
+"Gabriel Axel"
+],
+"g": [
+"Drama",
+"History",
+"Comedy"
+],
+"id": 11832,
+"k": "movie",
+"m": 104,
+"p": "/3ibptSbnAHd0SUBnOKapNZQBpCl.jpg",
+"pc": [
+"DK"
+],
+"q": 0,
+"t": "Babette's Feast",
+"va": 7.2,
+"vc": 470,
+"y": 1987
+},
+"1Svo": {
+"c": [
+"FR"
+],
+"d": [
+"Éric Rohmer"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 12116,
+"k": "movie",
+"m": 97,
+"p": "/zRvqHfzdFST7zQkVaOe4yNsanHw.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Love in the Afternoon",
+"va": 7.3,
+"vc": 231,
+"y": 1972
+},
+"1TaQ": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"Action",
+"Comedy"
+],
+"id": 11712,
+"k": "movie",
+"m": 96,
+"p": "/zW47oIH3bc3ggmmmzTvKqM4Fqjk.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Sanjuro",
+"va": 7.936,
+"vc": 784,
+"y": 1962
+},
+"1Tje": {
+"c": [
+"IT"
+],
+"d": [
+"Marco Tullio Giordana"
+],
+"g": [
+"Drama",
+"History",
+"Romance"
+],
+"id": 11659,
+"k": "movie",
+"m": 367,
+"p": "/ltmcFRvTeAgBgMLUGa15KzDSQqs.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "The Best of Youth",
+"va": 8.036,
+"vc": 632,
+"y": 2003
+},
+"1Tjy": {
+"c": [
+"FR"
+],
+"d": [
+"Jean-Pierre Melville"
+],
+"g": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"id": 11657,
+"k": "movie",
+"m": 140,
+"p": "/w56La43IJnGpLepgqfGCAZsbQPp.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Le Cercle Rouge",
+"va": 7.6,
+"vc": 791,
+"y": 1970
+},
+"1Tlu": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Action",
+"Drama",
+"History"
+],
+"id": 11645,
+"k": "movie",
+"m": 160,
+"p": "/dGgiXMWDcS5aJTBEFu7bmaQPNox.jpg",
+"pc": [
+"JP",
+"FR"
+],
+"q": 0,
+"t": "Ran",
+"va": 8.041,
+"vc": 2024,
+"y": 1985
+},
+"1Tpc": {
+"c": [
+"US"
+],
+"d": [
+"Mervyn LeRoy"
+],
+"g": [
+"Drama",
+"History",
+"Romance"
+],
+"id": 11620,
+"k": "movie",
+"m": 174,
+"p": "/dqF1dattMNiwGjPSphu2VSi558Q.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Quo Vadis",
+"va": 7.113,
+"vc": 488,
+"y": 1951
+},
+"1UhS": {
+"c": [
+"JP"
+],
+"d": [
+"Masayuki Suō"
+],
+"g": [
+"Music",
+"Comedy",
+"Drama",
+"Romance"
+],
+"id": 11239,
+"k": "movie",
+"m": 136,
+"p": "/a3HQNANsAZ3zhKpHeWdznwBmJPF.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Shall We Dance?",
+"va": 7.477,
+"vc": 196,
+"y": 1996
+},
+"1Uiw": {
+"c": [
+"GB"
+],
+"d": [
+"Bill Forsyth"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 11235,
+"k": "movie",
+"m": 111,
+"p": "/jqxD0H9a1rg5bXftsm6gsNOjt4n.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Local Hero",
+"va": 6.825,
+"vc": 439,
+"y": 1983
+},
+"1Usc": {
+"c": [
+"DK"
+],
+"d": [
+"Bille August"
+],
+"g": [
+"Drama"
+],
+"id": 11174,
+"k": "movie",
+"m": 157,
+"p": "/oSsu4khg459yTR1sw4qjEC4LO5J.jpg",
+"pc": [
+"DK",
+"SE"
+],
+"q": 0,
+"t": "Pelle the Conqueror",
+"va": 7.275,
+"vc": 178,
+"y": 1987
+},
+"1UuC": {
+"c": [
+"GB"
+],
+"d": [
+"Mike Leigh"
+],
+"g": [
+"Drama"
+],
+"id": 11159,
+"k": "movie",
+"m": 142,
+"p": "/zQBuRQ3hrLhkEsXcxteUxuxLrvs.jpg",
+"pc": [
+"GB",
+"FR"
+],
+"q": 0,
+"t": "Secrets & Lies",
+"va": 7.586,
+"vc": 770,
+"y": 1996
+},
+"1Vhk": {
+"c": [
+"DE"
+],
+"d": [
+"Wim Wenders"
+],
+"g": [
+"Drama"
+],
+"id": 10834,
+"k": "movie",
+"m": 177,
+"p": "/wKSQ0pTOXYzDWaEXvJEXlhgj2PY.jpg",
+"pc": [
+"DE"
+],
+"q": 0,
+"t": "Kings of the Road",
+"va": 7.4,
+"vc": 155,
+"y": 1976
+},
+"1WJE": {
+"c": [
+"US"
+],
+"d": [
+"Robert Aldrich"
+],
+"g": [
+"Horror",
+"Thriller"
+],
+"id": 10242,
+"k": "movie",
+"m": 134,
+"p": "/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "What Ever Happened to Baby Jane?",
+"va": 7.882,
+"vc": 1241,
+"y": 1962
+},
+"1WKM": {
+"c": [
+"AT"
+],
+"d": [
+"Michael Haneke"
+],
+"g": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"id": 10234,
+"k": "movie",
+"m": 109,
+"p": "/48uCNgdyYIoN4ayWjTpLaqSDcWI.jpg",
+"pc": [
+"AT"
+],
+"q": 0,
+"t": "Funny Games",
+"va": 7.313,
+"vc": 2269,
+"y": 1997
+},
+"1WLK": {
+"c": [
+"FR"
+],
+"d": [
+"Jacques Tati"
+],
+"g": [
+"Comedy"
+],
+"id": 10227,
+"k": "movie",
+"m": 115,
+"p": "/kQOrS0DLUXYsqPMedM2G6NJcJBq.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "PlayTime",
+"va": 7.7,
+"vc": 727,
+"y": 1967
+},
+"1WxS": {
+"c": [
+"US"
+],
+"d": [
+"Hal Ashby"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 10322,
+"k": "movie",
+"m": 130,
+"p": "/6auMTgXElSKJIBp5Cl3cqiWd5bK.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Being There",
+"va": 7.592,
+"vc": 1203,
+"y": 1979
+},
+"1Y9o": {
+"c": [
+"SE"
+],
+"d": [
+"Jan Troell"
+],
+"g": [
+"Drama"
+],
+"id": 9646,
+"k": "movie",
+"m": 169,
+"p": "/laIqb67aApgE78cPzFQrUSmJI4F.jpg",
+"pc": [
+"SE"
+],
+"q": 0,
+"t": "Here Is Your Life",
+"va": 7.1,
+"vc": 31,
+"y": 1966
+},
+"1ZTM": {
+"c": [
+"US"
+],
+"d": [
+"Terrence Malick"
+],
+"g": [
+"Drama",
+"History",
+"War"
+],
+"id": 8741,
+"k": "movie",
+"m": 171,
+"p": "/seMydAaoxQP6F0xbE1jOcTmn5Jr.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Thin Red Line",
+"va": 7.447,
+"vc": 3548,
+"y": 1998
+},
+"1Zdc": {
+"c": [
+"US"
+],
+"d": [
+"Richard Linklater"
+],
+"g": [
+"Animation",
+"Drama",
+"Fantasy"
+],
+"id": 9081,
+"k": "movie",
+"m": 101,
+"p": "/2MRM4PL6H7yraAkwyUEe2EqoQH3.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Waking Life",
+"va": 7.469,
+"vc": 1013,
+"y": 2001
+},
+"1Zu8": {
+"c": [
+"US"
+],
+"d": [
+"Terrence Malick"
+],
+"g": [
+"Drama",
+"Fantasy"
+],
+"id": 8967,
+"k": "movie",
+"m": 139,
+"p": "/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Tree of Life",
+"va": 6.713,
+"vc": 3506,
+"y": 2011
+},
+"1ag0": {
+"c": [
+"JP"
+],
+"d": [
+"Shinobu Yaguchi"
+],
+"g": [
+"Comedy",
+"Drama",
+"Music"
+],
+"id": 36592,
+"k": "movie",
+"m": 105,
+"p": "/tPjo84lvmXtZ9se7C4L1giBpykg.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Swing Girls",
+"va": 7.9,
+"vc": 198,
+"y": 2004
+},
+"1cG0": {
+"c": [
+"BE"
+],
+"d": [
+"Jean-Pierre Dardenne",
+"Luc Dardenne"
+],
+"g": [
+"Drama"
+],
+"id": 35172,
+"k": "movie",
+"m": 103,
+"p": "/mbAG0JOVgcOIH8LVVynw87ONgej.jpg",
+"pc": [
+"BE",
+"FR"
+],
+"q": 0,
+"t": "The Son",
+"va": 7.5,
+"vc": 184,
+"y": 2002
+},
+"1ec2": {
+"c": [
+"DK"
+],
+"d": [
+"Carl Theodor Dreyer"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 34181,
+"k": "movie",
+"m": 119,
+"p": "/kHjqxHcJlwd5fL8G6pDuLfOCaPW.jpg",
+"pc": [
+"DK"
+],
+"q": 0,
+"t": "Gertrud",
+"va": 7.235,
+"vc": 183,
+"y": 1964
+},
+"1efK": {
+"c": [
+"US"
+],
+"d": [
+"Douglas Sirk"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 34148,
+"k": "movie",
+"m": 125,
+"p": "/xt3cUn7lsjpaGuB279A4v8zAYRn.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Imitation of Life",
+"va": 7.421,
+"vc": 335,
+"y": 1959
+},
+"1f4e": {
+"c": [
+"US"
+],
+"d": [
+"John Cassavetes"
+],
+"g": [
+"Drama"
+],
+"id": 33665,
+"k": "movie",
+"m": 144,
+"p": "/5i1331f4Q2sNHUp9X3BOwWPS2Gg.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Opening Night",
+"va": 7.576,
+"vc": 278,
+"y": 1977
+},
+"1gAU": {
+"c": [
+"AT",
+"DE"
+],
+"d": [
+"Michael Haneke"
+],
+"g": [
+"Drama"
+],
+"id": 32764,
+"k": "movie",
+"m": 100,
+"p": "/bcITctg9JiW32EnNz9vYmDlvaKx.jpg",
+"pc": [
+"AT",
+"DE"
+],
+"q": 0,
+"t": "71 Fragments of a Chronology of Chance",
+"va": 7.0,
+"vc": 220,
+"y": 1995
+},
+"1h3M": {
+"c": [
+"US"
+],
+"d": [
+"Vincente Minnelli"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 32499,
+"k": "movie",
+"m": 118,
+"p": "/ajAXzTiPkL7JxeCRw5lQBqrKNGx.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Bad and the Beautiful",
+"va": 7.297,
+"vc": 320,
+"y": 1952
+},
+"1hKQ": {
+"c": [
+"US"
+],
+"d": [
+"Robert Aldrich"
+],
+"g": [
+"Drama",
+"War"
+],
+"id": 32087,
+"k": "movie",
+"m": 107,
+"p": "/7r2MrvqqpvUfaIjxlQx0wx5o3Qe.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Attack",
+"va": 6.8,
+"vc": 151,
+"y": 1956
+},
+"1i42": {
+"c": [
+"US"
+],
+"d": [
+"Robert Aldrich"
+],
+"g": [
+"Adventure",
+"Drama",
+"Action",
+"Thriller"
+],
+"id": 31943,
+"k": "movie",
+"m": 118,
+"p": "/r4i03RQmF50o6T4tP5mhWgPZAGg.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Emperor of the North",
+"va": 6.9,
+"vc": 154,
+"y": 1973
+},
+"1iLA": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"id": 31589,
+"k": "movie",
+"m": 150,
+"p": "/z0LhZ121uaqa31RUeu1mOnaFb5w.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "The Bad Sleep Well",
+"va": 7.729,
+"vc": 314,
+"y": 1960
+},
+"1iRI": {
+"c": [
+"IT"
+],
+"d": [
+"Ermanno Olmi"
+],
+"g": [
+"Drama"
+],
+"id": 31542,
+"k": "movie",
+"m": 187,
+"p": "/ld4l2XWuECX6c6lWd2BWv1olg2N.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "The Tree of Wooden Clogs",
+"va": 7.638,
+"vc": 247,
+"y": 1978
+},
+"1jLc": {
+"c": [
+"SU"
+],
+"d": [
+"Eldar Ryazanov"
+],
+"g": [
+"Comedy",
+"Romance"
+],
+"id": 31139,
+"k": "movie",
+"m": 159,
+"p": "/21TgZRiA5gDlyCwQEyYqZcqwMgN.jpg",
+"pc": [
+"SU"
+],
+"q": 0,
+"t": "Office Romance",
+"va": 7.805,
+"vc": 295,
+"y": 1977
+},
+"1k1a": {
+"c": [
+"RO"
+],
+"d": [
+"Cristi Puiu"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 31032,
+"k": "movie",
+"m": 154,
+"p": "/c3B7GwMYgNi15VMdcKZawgt6mf5.jpg",
+"pc": [
+"RO"
+],
+"q": 0,
+"t": "The Death of Mr. Lazarescu",
+"va": 7.354,
+"vc": 212,
+"y": 2005
+},
+"1k2s": {
+"c": [
+"ES"
+],
+"d": [
+"José Luis Cuerda"
+],
+"g": [
+"Drama"
+],
+"id": 31023,
+"k": "movie",
+"m": 96,
+"p": "/iSyRibFKtZL0tvjh6tCxTb6o74s.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "Butterfly",
+"va": 7.4,
+"vc": 258,
+"y": 1999
+},
+"1l0s": {
+"c": [
+"US"
+],
+"d": [
+"Charlie Chaplin"
+],
+"g": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"id": 30588,
+"k": "movie",
+"m": 124,
+"p": "/mUPXIinTQsBdLlDaWiSl7GwQXVs.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Monsieur Verdoux",
+"va": 7.698,
+"vc": 501,
+"y": 1947
+},
+"1ltu": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Crime",
+"Drama",
+"Thriller",
+"Mystery"
+],
+"id": 30368,
+"k": "movie",
+"m": 122,
+"p": "/riBzUgeYawBDi2q9PjARjHrQM7Z.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Stray Dog",
+"va": 7.582,
+"vc": 395,
+"y": 1949
+},
+"1m9g": {
+"c": [
+"KR"
+],
+"d": [
+"Bong Joon Ho"
+],
+"g": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"id": 30018,
+"k": "movie",
+"m": 129,
+"p": "/8oBnSkZE6GDVugAbLPO6uJd4GcS.jpg",
+"pc": [
+"KR"
+],
+"q": 0,
+"t": "Mother",
+"va": 7.709,
+"vc": 1814,
+"y": 2009
+},
+"1mSg": {
+"c": [
+"GB"
+],
+"d": [
+"Lynne Ramsay"
+],
+"g": [
+"Drama"
+],
+"id": 29698,
+"k": "movie",
+"m": 94,
+"p": "/dvrN33jql75Bd0I0i75oSJ9pXzX.jpg",
+"pc": [
+"GB",
+"FR"
+],
+"q": 0,
+"t": "Ratcatcher",
+"va": 7.1,
+"vc": 261,
+"y": 1999
+},
+"1myg": {
+"c": [
+"US"
+],
+"d": [
+"John Cassavetes"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 29845,
+"k": "movie",
+"m": 155,
+"p": "/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "A Woman Under the Influence",
+"va": 7.73,
+"vc": 605,
+"y": 1974
+},
+"1ofg": {
+"c": [
+"FR"
+],
+"d": [
+"Henri-Georges Clouzot"
+],
+"g": [
+"Mystery",
+"Drama",
+"Thriller"
+],
+"id": 29084,
+"k": "movie",
+"m": 92,
+"p": "/6Oh4hCD2nni5JJpGGIhD3CutfNI.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Le Corbeau",
+"va": 7.556,
+"vc": 341,
+"y": 1943
+},
+"1osa": {
+"c": [
+"US"
+],
+"d": [
+"Charlie Chaplin"
+],
+"g": [
+"Romance",
+"Drama",
+"Comedy"
+],
+"id": 28971,
+"k": "movie",
+"m": 137,
+"p": "/wNWQS4cPTVtyOPzMZ9HSjmOLZ97.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Limelight",
+"va": 7.9,
+"vc": 637,
+"y": 1952
+},
+"1pS4": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 28268,
+"k": "movie",
+"m": 91,
+"p": "/dD3Do5OQj23RJd4thYyUW2AqsCc.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "I Was Born, But...",
+"va": 7.54,
+"vc": 162,
+"y": 1932
+},
+"1pZa": {
+"c": [
+"FI"
+],
+"d": [
+"Aki Kaurismäki"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 28212,
+"k": "movie",
+"m": 103,
+"p": "/wBd8ZCQY3uW1dDLIzXwAmHsvB5B.jpg",
+"pc": [
+"FR",
+"FI",
+"DE",
+"SE"
+],
+"q": 0,
+"t": "La Vie de Bohème",
+"va": 7.525,
+"vc": 163,
+"y": 1992
+},
+"1qNE": {
+"c": [
+"SU"
+],
+"d": [
+"Georgiy Daneliya"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 27861,
+"k": "movie",
+"m": 92,
+"p": "/61reasUU2uxRFQhxfKdvVHHMOsl.jpg",
+"pc": [
+"SU"
+],
+"q": 0,
+"t": "Mimino",
+"va": 7.5,
+"vc": 141,
+"y": 1977
+},
+"1rPc": {
+"c": [
+"US"
+],
+"d": [
+"Charles Burnett"
+],
+"g": [
+"Drama"
+],
+"id": 27432,
+"k": "movie",
+"m": 80,
+"p": "/z1CqJKI6gmdAMprD1NOYSCHVXEv.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Killer of Sheep",
+"va": 6.631,
+"vc": 157,
+"y": 1978
+},
+"1tRY": {
+"c": [
+"IT"
+],
+"d": [
+"Elio Petri"
+],
+"g": [
+"Drama",
+"Thriller"
+],
+"id": 26451,
+"k": "movie",
+"m": 111,
+"p": "/vPTZwlq1IC4o1DCsEZEl2uGljzm.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Investigation of a Citizen Above Suspicion",
+"va": 8.2,
+"vc": 930,
+"y": 1970
+},
+"1tww": {
+"c": [
+"US"
+],
+"d": [
+"Bob Rafelson"
+],
+"g": [
+"Drama"
+],
+"id": 26617,
+"k": "movie",
+"m": 98,
+"p": "/sUEzamvvoTIhPIVhfZw3pUEo6bY.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Five Easy Pieces",
+"va": 7.06,
+"vc": 641,
+"y": 1970
+},
+"1uB8": {
+"c": [
+"US"
+],
+"d": [
+"Nicholas Ray"
+],
+"g": [
+"Drama"
+],
+"id": 26036,
+"k": "movie",
+"m": 95,
+"p": "/aU0OyH8vUDqNI4npNktblqmceLr.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Bigger Than Life",
+"va": 7.19,
+"vc": 192,
+"y": 1956
+},
+"1vCw": {
+"c": [
+"TW"
+],
+"d": [
+"Edward Yang"
+],
+"g": [
+"Drama"
+],
+"id": 25538,
+"k": "movie",
+"m": 174,
+"p": "/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg",
+"pc": [
+"TW",
+"JP"
+],
+"q": 0,
+"t": "Yi Yi",
+"va": 8.0,
+"vc": 753,
+"y": 2000
+},
+"1vQy": {
+"c": [
+"US"
+],
+"d": [
+"George Cukor"
+],
+"g": [
+"Comedy",
+"Romance"
+],
+"id": 25431,
+"k": "movie",
+"m": 101,
+"p": "/k9gT6d2sDT9Jd4dvzHowTt3l6Zg.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Adam's Rib",
+"va": 7.1,
+"vc": 359,
+"y": 1949
+},
+"1wWM": {
+"c": [
+"US"
+],
+"d": [
+"Frank Capra"
+],
+"g": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"id": 24807,
+"k": "movie",
+"m": 115,
+"p": "/20p5Cxib8wX0AyGl5i1uwPm6UwC.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Mr. Deeds Goes to Town",
+"va": 7.5,
+"vc": 427,
+"y": 1936
+},
+"1weg": {
+"c": [
+"US"
+],
+"d": [
+"Peter Bogdanovich"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 25188,
+"k": "movie",
+"m": 119,
+"p": "/7NYePZc0lZrRomtmQsjOJMePTEb.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Last Picture Show",
+"va": 7.611,
+"vc": 839,
+"y": 1971
+},
+"1wwk": {
+"c": [
+"GB"
+],
+"d": [
+"Michael Powell",
+"Emeric Pressburger"
+],
+"g": [
+"War",
+"Drama",
+"Romance"
+],
+"id": 25037,
+"k": "movie",
+"m": 163,
+"p": "/kgyd5uyndsXiLYKlVgH0sm7Jfkv.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Life and Death of Colonel Blimp",
+"va": 7.494,
+"vc": 284,
+"y": 1943
+},
+"1x0O": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 24774,
+"k": "movie",
+"m": 166,
+"p": "/4a6zhVb9a9KEnxNevKrJLfuGhm4.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "The Idiot",
+"va": 6.968,
+"vc": 141,
+"y": 1951
+},
+"1x4Q": {
+"c": [
+"US"
+],
+"d": [
+"Martin Ritt"
+],
+"g": [
+"Drama",
+"Western"
+],
+"id": 24748,
+"k": "movie",
+"m": 112,
+"p": "/54HnZLY03BN9jc1yVCrzZaWxMGG.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Hud",
+"va": 7.258,
+"vc": 382,
+"y": 1963
+},
+"1xLq": {
+"c": [
+"IT"
+],
+"d": [
+"Mario Monicelli"
+],
+"g": [
+"Comedy",
+"Crime"
+],
+"id": 24382,
+"k": "movie",
+"m": 106,
+"p": "/f5OxD8Nl0pR3DcYHtYhHRfpsmjl.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Big Deal on Madonna Street",
+"va": 8.1,
+"vc": 824,
+"y": 1958
+},
+"1xPi": {
+"c": [
+"US"
+],
+"d": [
+"John Cassavetes"
+],
+"g": [
+"Romance",
+"Drama",
+"Comedy"
+],
+"id": 24349,
+"k": "movie",
+"m": 115,
+"p": "/pufOqUEeEzbUma3WfnLS0AHiMl5.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Minnie and Moskowitz",
+"va": 6.606,
+"vc": 113,
+"y": 1971
+},
+"1y3Y": {
+"c": [
+"US"
+],
+"d": [
+"Sidney Lumet"
+],
+"g": [
+"Drama"
+],
+"id": 24226,
+"k": "movie",
+"m": 129,
+"p": "/iYEuFP1bpj5yOenKliiRFcNO3VE.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Verdict",
+"va": 7.457,
+"vc": 800,
+"y": 1982
+},
+"1z7C": {
+"c": [
+"US"
+],
+"d": [
+"John Frankenheimer"
+],
+"g": [
+"Drama",
+"Thriller"
+],
+"id": 23518,
+"k": "movie",
+"m": 118,
+"p": "/fgMwyNl7uZeUrnIAqlX7htSQ2O2.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Seven Days in May",
+"va": 7.4,
+"vc": 244,
+"y": 1964
+},
+"20Z2": {
+"c": [
+"US"
+],
+"d": [
+"Paul Thomas Anderson"
+],
+"g": [
+"Drama"
+],
+"id": 7345,
+"k": "movie",
+"m": 158,
+"p": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "There Will Be Blood",
+"va": 8.061,
+"vc": 8059,
+"y": 2007
+},
+"20bG": {
+"c": [
+"IT"
+],
+"d": [
+"Luchino Visconti"
+],
+"g": [
+"Drama",
+"Romance",
+"Crime"
+],
+"id": 8422,
+"k": "movie",
+"m": 178,
+"p": "/pngL8AraChIDOiWnKF2o3S9kJzJ.jpg",
+"pc": [
+"IT",
+"FR"
+],
+"q": 0,
+"t": "Rocco and His Brothers",
+"va": 8.0,
+"vc": 699,
+"y": 1960
+},
+"20xs": {
+"c": [
+"GB"
+],
+"d": [
+"Ken Loach"
+],
+"g": [
+"Drama"
+],
+"id": 8129,
+"k": "movie",
+"m": 105,
+"p": "/chcyaEl8sXXfB1PGpIKJBi5w2ZL.jpg",
+"pc": [
+"GB",
+"DE",
+"ES",
+"FR",
+"IT"
+],
+"q": 0,
+"t": "My Name Is Joe",
+"va": 7.2,
+"vc": 223,
+"y": 1998
+},
+"226e": {
+"c": [
+"US"
+],
+"d": [
+"Brian De Palma"
+],
+"g": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"id": 6075,
+"k": "movie",
+"m": 144,
+"p": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Carlito's Way",
+"va": 7.826,
+"vc": 3720,
+"y": 1993
+},
+"22ZI": {
+"c": [
+"FR"
+],
+"d": [
+"Jean-Pierre Melville"
+],
+"g": [
+"Crime",
+"Thriller",
+"Drama"
+],
+"id": 5511,
+"k": "movie",
+"m": 105,
+"p": "/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Le Samouraï",
+"va": 7.782,
+"vc": 1374,
+"y": 1967
+},
+"230w": {
+"c": [
+"GB"
+],
+"d": [
+"Alexander Mackendrick"
+],
+"g": [
+"Comedy",
+"Crime"
+],
+"id": 5506,
+"k": "movie",
+"m": 91,
+"p": "/9LJ6ZV59Q92LAJAbmb7xm9dUBGU.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Ladykillers",
+"va": 7.27,
+"vc": 600,
+"y": 1955
+},
+"23gY": {
+"c": [
+"FR"
+],
+"d": [
+"Nicolas Philibert"
+],
+"g": [
+"Documentary"
+],
+"id": 5168,
+"k": "movie",
+"m": 104,
+"p": "/mqB5QPNCmbF8DgsZqmyGQAGktUE.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "To Be and to Have",
+"va": 7.3,
+"vc": 155,
+"y": 2002
+},
+"24GI": {
+"c": [
+"ES"
+],
+"d": [
+"Pedro Almodóvar"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 4203,
+"k": "movie",
+"m": 88,
+"p": "/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "Women on the Verge of a Nervous Breakdown",
+"va": 7.4,
+"vc": 1070,
+"y": 1988
+},
+"24Qe": {
+"c": [
+"FR"
+],
+"d": [
+"Alain Resnais"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 4024,
+"k": "movie",
+"m": 95,
+"p": "/ueMxX6LzFUyZYGEnK4SZlN7JgNp.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Last Year at Marienbad",
+"va": 7.421,
+"vc": 574,
+"y": 1961
+},
+"24eu": {
+"c": [
+"IT",
+"ES"
+],
+"d": [
+"Luis García Berlanga"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 4498,
+"k": "movie",
+"m": 91,
+"p": "/z7U7XZWeRmsxqMtVahHHYQYIxlY.jpg",
+"pc": [
+"ES",
+"IT"
+],
+"q": 0,
+"t": "The Executioner",
+"va": 7.581,
+"vc": 209,
+"y": 1963
+},
+"24xc": {
+"c": [
+"JP"
+],
+"d": [
+"Takeshi Kitano"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 4291,
+"k": "movie",
+"m": 121,
+"p": "/eZAyAK53oLO5PPHjQsoamGaVWxO.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Kikujiro",
+"va": 7.5,
+"vc": 651,
+"y": 1999
+},
+"251c": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama"
+],
+"id": 3782,
+"k": "movie",
+"m": 143,
+"p": "/dgNTS4EQDDVfkzJI5msKuHu2Ei3.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Ikiru",
+"va": 8.3,
+"vc": 1470,
+"y": 1952
+},
+"251m": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama"
+],
+"id": 3780,
+"k": "movie",
+"m": 185,
+"p": "/iYNH3Re0JSypoYaWvZtERUnNaJL.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Red Beard",
+"va": 8.171,
+"vc": 448,
+"y": 1965
+},
+"251w": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"History"
+],
+"id": 3777,
+"k": "movie",
+"m": 108,
+"p": "/zaZFMNxJST0TtPd68yF7fNt1he8.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Throne of Blood",
+"va": 7.928,
+"vc": 1069,
+"y": 1957
+},
+"2520": {
+"c": [
+"JP"
+],
+"d": [
+"Kaneto Shindō"
+],
+"g": [
+"Drama"
+],
+"id": 3764,
+"k": "movie",
+"m": 97,
+"p": "/rHpQyPBuFyofx5D5UC95ec2sFgV.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "The Naked Island",
+"va": 8.0,
+"vc": 159,
+"y": 1960
+},
+"25Lu": {
+"c": [
+"US"
+],
+"d": [
+"Howard Hawks"
+],
+"g": [
+"Western",
+"Drama",
+"Adventure"
+],
+"id": 3089,
+"k": "movie",
+"m": 133,
+"p": "/jyNTsAzrIWB441OtvfbgKtx1kFS.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Red River",
+"va": 7.4,
+"vc": 635,
+"y": 1948
+},
+"25Xg": {
+"c": [
+"US"
+],
+"d": [
+"Orson Welles"
+],
+"g": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"id": 3009,
+"k": "movie",
+"m": 119,
+"p": "/4qDUe5HqB8pXNplSBlsoyVjNP3r.jpg",
+"pc": [
+"FR",
+"DE",
+"IT"
+],
+"q": 0,
+"t": "The Trial",
+"va": 7.4,
+"vc": 608,
+"y": 1962
+},
+"25lm": {
+"c": [
+"US"
+],
+"d": [
+"John Frankenheimer"
+],
+"g": [
+"War",
+"Thriller"
+],
+"id": 3482,
+"k": "movie",
+"m": 133,
+"p": "/bzgPLB7efMohled42PIn6CcOTnO.jpg",
+"pc": [
+"FR",
+"IT",
+"US"
+],
+"q": 0,
+"t": "The Train",
+"va": 7.585,
+"vc": 419,
+"y": 1964
+},
+"25uS": {
+"c": [
+"US"
+],
+"d": [
+"Michael Curtiz"
+],
+"g": [
+"Crime",
+"Drama"
+],
+"id": 3309,
+"k": "movie",
+"m": 111,
+"p": "/3bqF5bJPjeITNeC8ydbUOQZfuqP.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Mildred Pierce",
+"va": 7.619,
+"vc": 481,
+"y": 1945
+},
+"26AM": {
+"c": [
+"FR"
+],
+"d": [
+"Louis Malle"
+],
+"g": [
+"Drama"
+],
+"id": 2593,
+"k": "movie",
+"m": 108,
+"p": "/c6u8pG1nZvy9scdTW4C3tuyTXdM.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "The Fire Within",
+"va": 7.594,
+"vc": 261,
+"y": 1963
+},
+"26E0": {
+"c": [
+"JP"
+],
+"d": [
+"Hirokazu Kore-eda"
+],
+"g": [
+"Drama"
+],
+"id": 2517,
+"k": "movie",
+"m": 141,
+"p": "/kDUUdWrbBBVqzSmm27pHFJcTvCU.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Nobody Knows",
+"va": 8.0,
+"vc": 728,
+"y": 2004
+},
+"26o2": {
+"c": [
+"IT"
+],
+"d": [
+"Roberto Rossellini"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 2748,
+"k": "movie",
+"m": 85,
+"p": "/d470qCzer5cTLRdeN0iTCQCJiOc.jpg",
+"pc": [
+"IT",
+"FR"
+],
+"q": 0,
+"t": "Journey to Italy",
+"va": 7.2,
+"vc": 358,
+"y": 1954
+},
+"27Ds": {
+"c": [
+"MX"
+],
+"d": [
+"Carlos Reygadas"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 2012,
+"k": "movie",
+"m": 136,
+"p": "/cxYo82e0JT5u7an0VRF9J8h6V5B.jpg",
+"pc": [
+"MX",
+"DE",
+"FR",
+"NL"
+],
+"q": 0,
+"t": "Silent Light",
+"va": 6.865,
+"vc": 133,
+"y": 2007
+},
+"27Hk": {
+"c": [
+"AT",
+"CH"
+],
+"d": [
+"Michael Haneke"
+],
+"g": [
+"Crime",
+"Drama"
+],
+"id": 1987,
+"k": "movie",
+"m": 110,
+"p": "/gCjViGVeChg4TAJqPEbeVHrTpGB.jpg",
+"pc": [
+"AT",
+"CH"
+],
+"q": 0,
+"t": "Benny's Video",
+"va": 6.9,
+"vc": 423,
+"y": 1992
+},
+"27NW": {
+"c": [
+"GB"
+],
+"d": [
+"Otto Preminger"
+],
+"g": [
+"Mystery",
+"Thriller"
+],
+"id": 1942,
+"k": "movie",
+"m": 107,
+"p": "/zsZ2PAMMyBhkn5OSC8Qnror2KCA.jpg",
+"pc": [
+"GB",
+"US"
+],
+"q": 0,
+"t": "Bunny Lake Is Missing",
+"va": 7.2,
+"vc": 234,
+"y": 1965
+},
+"28AE": {
+"c": [
+"DE"
+],
+"d": [
+"Bernhard Wicki"
+],
+"g": [
+"Drama",
+"History",
+"War"
+],
+"id": 1566,
+"k": "movie",
+"m": 103,
+"p": "/jCg5NqSdUFB1S6iJu3jyXwHOE8d.jpg",
+"pc": [
+"DE"
+],
+"q": 0,
+"t": "The Bridge",
+"va": 7.6,
+"vc": 214,
+"y": 1959
+},
+"295M": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Drama",
+"Action",
+"Adventure"
+],
+"id": 1059,
+"k": "movie",
+"m": 139,
+"p": "/uQHej0cFJHwSuaENizIZpYtsuNa.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "The Hidden Fortress",
+"va": 7.985,
+"vc": 773,
+"y": 1958
+},
+"296K": {
+"c": [
+"IT"
+],
+"d": [
+"Luchino Visconti"
+],
+"g": [
+"Drama"
+],
+"id": 1040,
+"k": "movie",
+"m": 186,
+"p": "/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "The Leopard",
+"va": 7.718,
+"vc": 1004,
+"y": 1963
+},
+"298c": {
+"c": [
+"US",
+"GB"
+],
+"d": [
+"Joseph L. Mankiewicz"
+],
+"g": [
+"Thriller",
+"Mystery",
+"Crime"
+],
+"id": 993,
+"k": "movie",
+"m": 138,
+"p": "/jAREYLUnYGwPjbQr0vs1s38QLkH.jpg",
+"pc": [
+"GB",
+"US"
+],
+"q": 0,
+"t": "Sleuth",
+"va": 7.661,
+"vc": 787,
+"y": 1972
+},
+"299Y": {
+"c": [
+"US"
+],
+"d": [
+"John Frankenheimer"
+],
+"g": [
+"Thriller",
+"Drama"
+],
+"id": 982,
+"k": "movie",
+"m": 127,
+"p": "/fE0Yjnxnv9JPs11elXha4BEwKTR.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Manchurian Candidate",
+"va": 7.5,
+"vc": 885,
+"y": 1962
+},
+"299k": {
+"c": [
+"FR",
+"ES",
+"CH"
+],
+"d": [
+"Orson Welles"
+],
+"g": [
+"Comedy",
+"Drama",
+"History",
+"War"
+],
+"id": 986,
+"k": "movie",
+"m": 115,
+"p": "/5Fjxyz3u2Zdco4WeuC3wQ6O5tYQ.jpg",
+"pc": [
+"ES",
+"CH"
+],
+"q": 0,
+"t": "Chimes at Midnight",
+"va": 7.235,
+"vc": 264,
+"y": 1965
+},
+"29Cm": {
+"c": [
+"XC"
+],
+"d": [
+"Jiří Menzel"
+],
+"g": [
+"Comedy",
+"Drama",
+"War"
+],
+"id": 789,
+"k": "movie",
+"m": 93,
+"p": "/oKiOhsSRWO6fRqxtvda8WuCiXBm.jpg",
+"pc": [
+"XC"
+],
+"q": 0,
+"t": "Closely Watched Trains",
+"va": 7.237,
+"vc": 293,
+"y": 1966
+},
+"29Es": {
+"c": [
+"FR"
+],
+"d": [
+"Jean Renoir"
+],
+"g": [
+"Drama",
+"Comedy",
+"Romance"
+],
+"id": 776,
+"k": "movie",
+"m": 110,
+"p": "/8JOzt7uFZyshcuzCBmYU6CDJL4D.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "The Rules of the Game",
+"va": 7.482,
+"vc": 701,
+"y": 1939
+},
+"29FA": {
+"c": [
+"US"
+],
+"d": [
+"Martin Scorsese"
+],
+"g": [
+"Drama",
+"Crime"
+],
+"id": 769,
+"k": "movie",
+"m": 145,
+"p": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "GoodFellas",
+"va": 8.451,
+"vc": 15274,
+"y": 1990
+},
+"29LI": {
+"c": [
+"US"
+],
+"d": [
+"Joseph L. Mankiewicz"
+],
+"g": [
+"Drama"
+],
+"id": 705,
+"k": "movie",
+"m": 139,
+"p": "/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "All About Eve",
+"va": 8.073,
+"vc": 1832,
+"y": 1950
+},
+"29Oi": {
+"c": [
+"GR"
+],
+"d": [
+"Theo Angelopoulos"
+],
+"g": [
+"Drama",
+"War",
+"History"
+],
+"id": 689,
+"k": "movie",
+"m": 223,
+"p": "/3SQKTdfFNoYtwyFCfUm1WQ4dNEe.jpg",
+"pc": [
+"GR"
+],
+"q": 0,
+"t": "The Travelling Players",
+"va": 7.206,
+"vc": 107,
+"y": 1975
+},
+"29Ts": {
+"c": [
+"DE"
+],
+"d": [
+"Wim Wenders"
+],
+"g": [
+"Drama"
+],
+"id": 655,
+"k": "movie",
+"m": 145,
+"p": "/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg",
+"pc": [
+"GB",
+"DE",
+"FR"
+],
+"q": 0,
+"t": "Paris, Texas",
+"va": 8.1,
+"vc": 2434,
+"y": 1984
+},
+"29Xa": {
+"c": [
+"US"
+],
+"d": [
+"Billy Wilder"
+],
+"g": [
+"Comedy",
+"Drama",
+"War"
+],
+"id": 632,
+"k": "movie",
+"m": 120,
+"p": "/lfve9FDKjT7JPbWI9NCs5340F79.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Stalag 17",
+"va": 7.66,
+"vc": 714,
+"y": 1953
+},
+"29eu": {
+"c": [
+"IT"
+],
+"d": [
+"Sergio Leone"
+],
+"g": [
+"Western"
+],
+"id": 938,
+"k": "movie",
+"m": 132,
+"p": "/ooqASvA7qxlTVKL3KwOzBwy57Dh.jpg",
+"pc": [
+"DE",
+"IT",
+"ES"
+],
+"q": 0,
+"t": "For a Few Dollars More",
+"va": 8.0,
+"vc": 4783,
+"y": 1965
+},
+"29f8": {
+"c": [
+"FR"
+],
+"d": [
+"Jules Dassin"
+],
+"g": [
+"Crime",
+"Thriller",
+"Drama"
+],
+"id": 934,
+"k": "movie",
+"m": 118,
+"p": "/heVdAFNZUxXVmO6jiJcEHCvI5lK.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Rififi",
+"va": 7.79,
+"vc": 683,
+"y": 1955
+},
+"29gA": {
+"c": [
+"US"
+],
+"d": [
+"Spike Lee"
+],
+"g": [
+"Drama"
+],
+"id": 925,
+"k": "movie",
+"m": 120,
+"p": "/63rmSDPahrH7C1gEFYzRuIBAN9W.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Do the Right Thing",
+"va": 7.777,
+"vc": 2179,
+"y": 1989
+},
+"29ki": {
+"c": [
+"US"
+],
+"d": [
+"Charlie Chaplin"
+],
+"g": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"id": 901,
+"k": "movie",
+"m": 87,
+"p": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "City Lights",
+"va": 8.245,
+"vc": 2636,
+"y": 1931
+},
+"29ks": {
+"c": [
+"US"
+],
+"d": [
+"Howard Hawks"
+],
+"g": [
+"Comedy",
+"Romance"
+],
+"id": 900,
+"k": "movie",
+"m": 102,
+"p": "/vTNNOtemaYmtx3k2NpsLMRJKEwZ.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Bringing Up Baby",
+"va": 7.498,
+"vc": 1169,
+"y": 1938
+},
+"29wo": {
+"c": [
+"GB"
+],
+"d": [
+"David Lean"
+],
+"g": [
+"Drama",
+"History",
+"War"
+],
+"id": 826,
+"k": "movie",
+"m": 162,
+"p": "/7paXMt2e3Tr5dLmEZOGgFEn2Vo7.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "The Bridge on the River Kwai",
+"va": 7.824,
+"vc": 2582,
+"y": 1957
+},
+"2CbE": {
+"c": [
+"ES"
+],
+"d": [
+"Mario Camus"
+],
+"g": [
+"Drama"
+],
+"id": 75877,
+"k": "movie",
+"m": 107,
+"p": "/qbUhhlZ0gSGTp4WARxt2mm8J9Ze.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "The Holy Innocents",
+"va": 7.793,
+"vc": 138,
+"y": 1984
+},
+"2FJE": {
+"c": [
+"US"
+],
+"d": [
+"Ernst Lubitsch"
+],
+"g": [
+"Comedy",
+"Romance"
+],
+"id": 77210,
+"k": "movie",
+"m": 91,
+"p": "/h0T4FHsY51IccSGqGfaoYsd7hyx.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Design for Living",
+"va": 7.2,
+"vc": 225,
+"y": 1933
+},
+"2FLU": {
+"c": [
+"JP"
+],
+"d": [
+"Mikio Naruse"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 77285,
+"k": "movie",
+"m": 123,
+"p": "/6nMSSTPvNG9vfyHqIXafWg6RHgU.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Floating Clouds",
+"va": 7.7,
+"vc": 112,
+"y": 1955
+},
+"2Oke": {
+"c": [
+"IT"
+],
+"d": [
+"Valerio Zurlini"
+],
+"g": [
+"Drama"
+],
+"id": 80557,
+"k": "movie",
+"m": 108,
+"p": "/hXSBKcxowauPtMlpvjqNM15NbCt.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Family Diary",
+"va": 6.973,
+"vc": 56,
+"y": 1962
+},
+"2WEc": {
+"c": [
+"IR"
+],
+"d": [
+"Abbas Kiarostami"
+],
+"g": [
+"Drama"
+],
+"id": 83761,
+"k": "movie",
+"m": 95,
+"p": "/gACM5Mdj4EDXppy5WcVt1DINGnp.jpg",
+"pc": [
+"IR"
+],
+"q": 0,
+"t": "And Life Goes On",
+"va": 7.7,
+"vc": 196,
+"y": 1992
+},
+"2a38": {
+"c": [
+"US"
+],
+"d": [
+"Francis Ford Coppola"
+],
+"g": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"id": 592,
+"k": "movie",
+"m": 115,
+"p": "/dHqVBwcv1SGymOpUueRoKzcmdes.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Conversation",
+"va": 7.487,
+"vc": 2205,
+"y": 1974
+},
+"2a9K": {
+"c": [
+"JP"
+],
+"d": [
+"Akira Kurosawa"
+],
+"g": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"id": 548,
+"k": "movie",
+"m": 88,
+"p": "/vL7Xw04nFMHwnvXRFCmYYAzMUvY.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Rashomon",
+"va": 8.0,
+"vc": 2745,
+"y": 1950
+},
+"2aCM": {
+"c": [
+"DK"
+],
+"d": [
+"Thomas Vinterberg"
+],
+"g": [
+"Drama"
+],
+"id": 309,
+"k": "movie",
+"m": 101,
+"p": "/2LRzNq41yrY8EjCnD1S8sCCPvKk.jpg",
+"pc": [
+"DK",
+"SE"
+],
+"q": 0,
+"t": "The Celebration",
+"va": 7.7,
+"vc": 1372,
+"y": 1998
+},
+"2aH8": {
+"c": [
+"US"
+],
+"d": [
+"Miloš Forman"
+],
+"g": [
+"Drama",
+"History",
+"Music"
+],
+"id": 279,
+"k": "movie",
+"m": 160,
+"p": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Amadeus",
+"va": 8.03,
+"vc": 5120,
+"y": 1984
+},
+"2aQ0": {
+"c": [
+"PL"
+],
+"d": [
+"Andrzej Wajda"
+],
+"g": [
+"Drama"
+],
+"id": 224,
+"k": "movie",
+"m": 153,
+"p": "/dQWfBHQmdQbcUAeyr0VS1j19uto.jpg",
+"pc": [
+"PL"
+],
+"q": 0,
+"t": "Man of Marble",
+"va": 7.1,
+"vc": 98,
+"y": 1977
+},
+"2ape": {
+"c": [
+"IT"
+],
+"d": [
+"Sergio Leone"
+],
+"g": [
+"Western"
+],
+"id": 429,
+"k": "movie",
+"m": 161,
+"p": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+"pc": [
+"US",
+"IT",
+"ES",
+"DE"
+],
+"q": 0,
+"t": "The Good, the Bad and the Ugly",
+"va": 8.469,
+"vc": 10328,
+"y": 1966
+},
+"2apy": {
+"c": [
+"FR"
+],
+"d": [
+"Jacques Tati"
+],
+"g": [
+"Comedy"
+],
+"id": 427,
+"k": "movie",
+"m": 118,
+"p": "/wH6RyPiXFy8INLbViVkchLVOmBc.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Mon Oncle",
+"va": 7.44,
+"vc": 654,
+"y": 1958
+},
+"2asi": {
+"c": [
+"IT"
+],
+"d": [
+"Federico Fellini"
+],
+"g": [
+"Drama"
+],
+"id": 405,
+"k": "movie",
+"m": 115,
+"p": "/rwjbT0zlsUDMztaCcWjlWuxaEL1.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "La Strada",
+"va": 7.901,
+"vc": 1232,
+"y": 1954
+},
+"2auo": {
+"c": [
+"IT"
+],
+"d": [
+"Sergio Leone"
+],
+"g": [
+"Western"
+],
+"id": 391,
+"k": "movie",
+"m": 99,
+"p": "/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
+"pc": [
+"DE",
+"IT",
+"ES"
+],
+"q": 0,
+"t": "A Fistful of Dollars",
+"va": 7.8,
+"vc": 5058,
+"y": 1964
+},
+"2av2": {
+"c": [
+"DE"
+],
+"d": [
+"Wolfgang Petersen"
+],
+"g": [
+"Drama",
+"History",
+"War"
+],
+"id": 387,
+"k": "movie",
+"m": 150,
+"p": "/hNfAYNCMRthp9iruF5Q6S1z4bVA.jpg",
+"pc": [
+"DE"
+],
+"q": 0,
+"t": "Das Boot",
+"va": 8.087,
+"vc": 2772,
+"y": 1981
+},
+"2az4": {
+"c": [
+"IT"
+],
+"d": [
+"Sergio Leone"
+],
+"g": [
+"Drama",
+"Western"
+],
+"id": 335,
+"k": "movie",
+"m": 166,
+"p": "/qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+"pc": [
+"IT",
+"US"
+],
+"q": 0,
+"t": "Once Upon a Time in the West",
+"va": 8.257,
+"vc": 5213,
+"y": 1968
+},
+"2aze": {
+"c": [
+"US"
+],
+"d": [
+"Paul Thomas Anderson"
+],
+"g": [
+"Drama"
+],
+"id": 334,
+"k": "movie",
+"m": 189,
+"p": "/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Magnolia",
+"va": 7.72,
+"vc": 4329,
+"y": 1999
+},
+"2b4G": {
+"c": [
+"PL"
+],
+"d": [
+"Krzysztof Kieślowski"
+],
+"g": [
+"Drama"
+],
+"id": 127,
+"k": "movie",
+"m": 114,
+"p": "/rMnXNxBKF8TnYn9NSE2nPTFn5Fq.jpg",
+"pc": [
+"PL"
+],
+"q": 0,
+"t": "Blind Chance",
+"va": 7.4,
+"vc": 265,
+"y": 1987
+},
+"2cmw": {
+"c": [
+"FR"
+],
+"d": [
+"Jacques Becker"
+],
+"g": [
+"Drama",
+"Crime",
+"Romance"
+],
+"id": 68822,
+"k": "movie",
+"m": 99,
+"p": "/c7VHPq0FxlvDiwMCvb8VOxeg8ub.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Casque d'Or",
+"va": 7.3,
+"vc": 213,
+"y": 1952
+},
+"2lkO": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 28273,
+"k": "movie",
+"m": 103,
+"p": "/iM9tdNrjcci5hk5TW59LLIDTl7T.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "The End of Summer",
+"va": 7.5,
+"vc": 119,
+"y": 1961
+},
+"2lkk": {
+"c": [
+"JP",
+"RU"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Comedy",
+"Family",
+"Drama"
+],
+"id": 28276,
+"k": "movie",
+"m": 94,
+"p": "/2j8XKswxHwKVluOk3DIBNU3Vl38.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Good Morning",
+"va": 7.7,
+"vc": 343,
+"y": 1959
+},
+"2loc": {
+"c": [
+"JP"
+],
+"d": [
+"Masaki Kobayashi"
+],
+"g": [
+"Drama"
+],
+"id": 27031,
+"k": "movie",
+"m": 121,
+"p": "/bKySGFUTgsZyn5i7s5htMVy4Xd2.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Samurai Rebellion",
+"va": 8.3,
+"vc": 291,
+"y": 1967
+},
+"2lom": {
+"c": [
+"FR"
+],
+"d": [
+"Max Ophüls"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 27030,
+"k": "movie",
+"m": 105,
+"p": "/xAgA99X8BjkCUX91ukgiK10Z6La.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "The Earrings of Madame de...",
+"va": 7.502,
+"vc": 274,
+"y": 1953
+},
+"2lyc": {
+"c": [
+"US"
+],
+"d": [
+"Elia Kazan"
+],
+"g": [
+"Drama"
+],
+"id": 21849,
+"k": "movie",
+"m": 125,
+"p": "/bjPvs6MY6Rv0DIiJ9rgx2TMEkAk.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "A Face in the Crowd",
+"va": 7.632,
+"vc": 295,
+"y": 1957
+},
+"2nwC": {
+"c": [
+"SE"
+],
+"d": [
+"Jan Troell"
+],
+"g": [
+"Drama",
+"Adventure"
+],
+"id": 72785,
+"k": "movie",
+"m": 140,
+"p": "/azCz5nVSHUuHt3HQ99cZSNf2heA.jpg",
+"pc": [
+"DE",
+"NO",
+"SE"
+],
+"q": 0,
+"t": "The Flight of the Eagle",
+"va": 7.0,
+"vc": 31,
+"y": 1982
+},
+"2taM": {
+"c": [
+"PH"
+],
+"d": [
+"Lino Brocka"
+],
+"g": [
+"Drama",
+"Mystery"
+],
+"id": 70580,
+"k": "movie",
+"m": 127,
+"p": "/iFM8bcQnyBPlzd0JItgWNn6TjT2.jpg",
+"pc": [
+"PH"
+],
+"q": 0,
+"t": "Manila in the Claws of Light",
+"va": 7.367,
+"vc": 83,
+"y": 1975
+},
+"34Q6": {
+"c": [
+"FR"
+],
+"d": [
+"Michael Haneke"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 86837,
+"k": "movie",
+"m": 127,
+"p": "/19hyCudualHxCD0GrEngqsi0wBF.jpg",
+"pc": [
+"FR",
+"DE",
+"AT"
+],
+"q": 0,
+"t": "Amour",
+"va": 7.753,
+"vc": 1874,
+"y": 2012
+},
+"38oU": {
+"c": [
+"SU"
+],
+"d": [
+"Sergei Bondarchuk"
+],
+"g": [
+"Drama",
+"War"
+],
+"id": 88564,
+"k": "movie",
+"m": 103,
+"p": "/10WCdk4KSQcQmG4iW87NOor9jvD.jpg",
+"pc": [
+"SU"
+],
+"q": 0,
+"t": "Fate of a Man",
+"va": 7.563,
+"vc": 104,
+"y": 1959
+},
+"3FLM": {
+"c": [
+"CN"
+],
+"d": [
+"Huo Jianqi"
+],
+"g": [
+"Drama"
+],
+"id": 108954,
+"k": "movie",
+"m": 93,
+"p": "/hnsgCd6YtM0R3tpbsVLy5J1oKZd.jpg",
+"pc": [
+"CN"
+],
+"q": 0,
+"t": "Postmen in the Mountains",
+"va": 7.712,
+"vc": 66,
+"y": 1999
+},
+"3HHi": {
+"c": [
+"GB"
+],
+"d": [
+"Bill Douglas"
+],
+"g": [
+"Drama"
+],
+"id": 110090,
+"k": "movie",
+"m": 72,
+"p": "/u4WC5lVVryBkIpFvgXZzgHDXGEn.jpg",
+"pc": [
+"GB",
+"EG"
+],
+"q": 0,
+"t": "My Way Home",
+"va": 7.2,
+"vc": 39,
+"y": 1978
+},
+"3HNg": {
+"c": [
+"GB"
+],
+"d": [
+"Bill Douglas"
+],
+"g": [
+"Drama"
+],
+"id": 110115,
+"k": "movie",
+"m": 55,
+"p": "/pA5SJMDZnGMk1MlB6tkTnkaSKj0.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "My Ain Folk",
+"va": 7.244,
+"vc": 39,
+"y": 1973
+},
+"3NZi": {
+"c": [
+"IT"
+],
+"d": [
+"Vittorio De Sica"
+],
+"g": [
+"Drama"
+],
+"id": 113936,
+"k": "movie",
+"m": 97,
+"p": "/xiBsp3DTOSJLoLuUPBmfw5iHiXW.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "The Roof",
+"va": 7.3,
+"vc": 55,
+"y": 1956
+},
+"3OPy": {
+"c": [
+"GB"
+],
+"d": [
+"Bill Douglas"
+],
+"g": [
+"Drama"
+],
+"id": 114444,
+"k": "movie",
+"m": 47,
+"p": "/nQ57rkuYVkQ31aDpmjVTw7erh6w.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "My Childhood",
+"va": 7.156,
+"vc": 61,
+"y": 1972
+},
+"3isM": {
+"c": [
+"ES"
+],
+"d": [
+"Víctor Erice"
+],
+"g": [
+"Documentary"
+],
+"id": 94706,
+"k": "movie",
+"m": 138,
+"p": "/wH3VuGHcf0jTzeRGLZlPfqTIHS1.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "Dream of Light",
+"va": 7.237,
+"vc": 57,
+"y": 1992
+},
+"3wOs": {
+"c": [
+"RO"
+],
+"d": [
+"Cristian Mungiu"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 103740,
+"k": "movie",
+"m": 150,
+"p": "/zV2v5jFXlN2We3GS2IkGQ6e2Bmm.jpg",
+"pc": [
+"RO",
+"FR",
+"BE"
+],
+"q": 0,
+"t": "Beyond the Hills",
+"va": 7.1,
+"vc": 227,
+"y": 2012
+},
+"3ypa": {
+"c": [
+"ES"
+],
+"d": [
+"Juan Antonio Bardem"
+],
+"g": [
+"Drama"
+],
+"id": 104607,
+"k": "movie",
+"m": 98,
+"p": "/ngp7v632ATVqJGmnN3xttfAO2n8.jpg",
+"pc": [
+"ES",
+"FR"
+],
+"q": 0,
+"t": "Main Street",
+"va": 6.293,
+"vc": 147,
+"y": 1956
+},
+"47t2": {
+"c": [
+"JP"
+],
+"d": [
+"Kōhei Oguri"
+],
+"g": [
+"Drama"
+],
+"id": 125257,
+"k": "movie",
+"m": 105,
+"p": "/kphzFilVevDJjZgZM0mDEnH3vj9.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Muddy River",
+"va": 7.3,
+"vc": 34,
+"y": 1981
+},
+"5c6": {
+"c": [
+"FR",
+"CH"
+],
+"d": [
+"Leos Carax"
+],
+"g": [
+"Drama",
+"Romance",
+"Crime"
+],
+"id": 64131,
+"k": "movie",
+"m": 119,
+"p": "/yjUmAFx8Z3E0K1IUpQSyUilL5P9.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Mauvais Sang",
+"va": 7.1,
+"vc": 303,
+"y": 1986
+},
+"6Z4": {
+"c": [
+"US"
+],
+"d": [
+"Clint Eastwood"
+],
+"g": [
+"Western"
+],
+"id": 33,
+"k": "movie",
+"m": 130,
+"p": "/54roTwbX9fltg85zjsmrooXAs12.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Unforgiven",
+"va": 7.914,
+"vc": 5331,
+"y": 1992
+},
+"6mO4": {
+"c": [
+"IR"
+],
+"d": [
+"Sohrab Shahid-Saless"
+],
+"g": [
+"Drama"
+],
+"id": 213592,
+"k": "movie",
+"m": 90,
+"p": "/iEXQDugjJzEUYyrf4RMYz2mxbxj.jpg",
+"pc": [
+"IR"
+],
+"q": 0,
+"t": "Still Life",
+"va": 7.0,
+"vc": 30,
+"y": 1974
+},
+"ATh8": {
+"c": [
+"JP"
+],
+"d": [
+"Wim Wenders"
+],
+"g": [
+"Drama"
+],
+"id": 976893,
+"k": "movie",
+"m": 124,
+"p": "/tvUHVSTJV9ITON3oyHaWp7oaAc8.jpg",
+"pc": [
+"DE",
+"JP"
+],
+"q": 0,
+"t": "Perfect Days",
+"va": 7.831,
+"vc": 2264,
+"y": 2023
+},
+"AoC": {
+"c": [
+"ES"
+],
+"d": [
+"Carlos Saura"
+],
+"g": [
+"Drama"
+],
+"id": 51857,
+"k": "movie",
+"m": 105,
+"p": "/dzgMW3wK3WJITovR9BZBnGRUlI7.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "Cria!",
+"va": 7.493,
+"vc": 302,
+"y": 1976
+},
+"BGhm": {
+"c": [
+"AR",
+"ES"
+],
+"d": [
+"Víctor Erice"
+],
+"g": [
+"Drama",
+"Mystery"
+],
+"id": 997294,
+"k": "movie",
+"m": 169,
+"p": "/czUKm6JUutIg55EcRJ7CRAAzFMU.jpg",
+"pc": [
+"AR",
+"ES"
+],
+"q": 0,
+"t": "Close Your Eyes",
+"va": 7.0,
+"vc": 133,
+"y": 2023
+},
+"BINY": {
+"c": [
+"DE"
+],
+"d": [
+"İlker Çatak"
+],
+"g": [
+"Drama"
+],
+"id": 998022,
+"k": "movie",
+"m": 98,
+"p": "/kWXA6PfQ0PpZpoCXoeBFRciRrUw.jpg",
+"pc": [
+"DE"
+],
+"q": 0,
+"t": "The Teachers' Lounge",
+"va": 7.232,
+"vc": 800,
+"y": 2023
+},
+"By4": {
+"c": [
+"AR"
+],
+"d": [
+"Carlos Sorin"
+],
+"g": [
+"Comedy",
+"Drama"
+],
+"id": 51378,
+"k": "movie",
+"m": 92,
+"p": "/dD27iIMNImAnGlSs7OroS0lvV95.jpg",
+"pc": [
+"AR",
+"ES"
+],
+"q": 0,
+"t": "Intimate Stories",
+"va": 7.278,
+"vc": 72,
+"y": 2002
+},
+"CUU": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 50759,
+"k": "movie",
+"m": 113,
+"p": "/e1AjN8MNVLuOoDkMEM2TKmcYEHO.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "An Autumn Afternoon",
+"va": 7.872,
+"vc": 348,
+"y": 1962
+},
+"E4G": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 50247,
+"k": "movie",
+"m": 125,
+"p": "/qVJsIMOYT7pNEldMttuATep6mtB.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Early Summer",
+"va": 7.9,
+"vc": 226,
+"y": 1951
+},
+"Hwo": {
+"c": [
+"FR"
+],
+"d": [
+"Éric Rohmer"
+],
+"g": [
+"Romance",
+"Comedy",
+"Drama"
+],
+"id": 48831,
+"k": "movie",
+"m": 110,
+"p": "/9usKgth3ROn4LwPQ7tTvxKnpBGL.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "My Night at Maud's",
+"va": 7.6,
+"vc": 380,
+"y": 1969
+},
+"IiEg": {
+"c": [
+"DE",
+"HU"
+],
+"d": [
+"Ildikó Enyedi"
+],
+"g": [
+"Drama"
+],
+"id": 1168719,
+"k": "movie",
+"m": 147,
+"p": "/mZjkRpTFfcdsTmtIAzKVM87I94R.jpg",
+"pc": [
+"FR",
+"DE",
+"HU",
+"CN",
+"BE"
+],
+"q": 0,
+"t": "Silent Friend",
+"va": 7.24,
+"vc": 75,
+"y": 2026
+},
+"JAs": {
+"c": [
+"KR"
+],
+"d": [
+"Lee Chang-dong"
+],
+"g": [
+"Drama"
+],
+"id": 47909,
+"k": "movie",
+"m": 139,
+"p": "/dcefUQ0AIgRvkh9DS76tvetzxc2.jpg",
+"pc": [
+"KR"
+],
+"q": 0,
+"t": "Poetry",
+"va": 7.6,
+"vc": 379,
+"y": 2010
+},
+"JS2": {
+"c": [
+"GR",
+"GB"
+],
+"d": [
+"Theo Angelopoulos"
+],
+"g": [
+"Drama"
+],
+"id": 47792,
+"k": "movie",
+"m": 139,
+"p": "/nAcvV1WnZ7xk5gvvSOt2eyhGdjz.jpg",
+"pc": [
+"GR",
+"DE",
+"IT",
+"GB"
+],
+"q": 0,
+"t": "Voyage to Cythera",
+"va": 7.1,
+"vc": 63,
+"y": 1984
+},
+"Jiy": {
+"c": [
+"DK"
+],
+"d": [
+"Carl Theodor Dreyer"
+],
+"g": [
+"Drama"
+],
+"id": 48035,
+"k": "movie",
+"m": 125,
+"p": "/c9Oef9uQEuadZlnvv8hphRmTIgx.jpg",
+"pc": [
+"DK"
+],
+"q": 0,
+"t": "Ordet",
+"va": 7.9,
+"vc": 441,
+"y": 1955
+},
+"K5A": {
+"c": [
+"US",
+"IT",
+"MA"
+],
+"d": [
+"Orson Welles"
+],
+"g": [
+"Drama"
+],
+"id": 47697,
+"k": "movie",
+"m": 93,
+"p": "/61A7EJqfMsrQO0YWsUWq8gbgbu0.jpg",
+"pc": [
+"IT",
+"US"
+],
+"q": 0,
+"t": "Othello",
+"va": 7.4,
+"vc": 229,
+"y": 1951
+},
+"KKe": {
+"c": [
+"GR"
+],
+"d": [
+"Theo Angelopoulos"
+],
+"g": [
+"Drama"
+],
+"id": 47432,
+"k": "movie",
+"m": 142,
+"p": "/xRO8mgYDV8DBrI92bSEcmTm3d5Z.jpg",
+"pc": [
+"GR",
+"FR",
+"CH",
+"IT"
+],
+"q": 0,
+"t": "The Suspended Step of the Stork",
+"va": 6.953,
+"vc": 64,
+"y": 1991
+},
+"LZu": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 46918,
+"k": "movie",
+"m": 115,
+"p": "/nLepKtb48XSnPQNsuS4svbtNBY7.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Floating Weeds",
+"va": 7.5,
+"vc": 217,
+"y": 1959
+},
+"MkM": {
+"c": [
+"IR"
+],
+"d": [
+"Jafar Panahi"
+],
+"g": [
+"Drama",
+"Family"
+],
+"id": 46785,
+"k": "movie",
+"m": 85,
+"p": "/bamJR4MwtQDMdWkjVAPojfwOjY4.jpg",
+"pc": [
+"IR"
+],
+"q": 0,
+"t": "The White Balloon",
+"va": 7.511,
+"vc": 137,
+"y": 1995
+},
+"Nr0": {
+"c": [
+"FR"
+],
+"d": [
+"Marcel Carné"
+],
+"g": [
+"Romance",
+"Drama",
+"Crime"
+],
+"id": 46326,
+"k": "movie",
+"m": 93,
+"p": "/2S8O2V50TZlXV8uabOvGUJ1i5CZ.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Port of Shadows",
+"va": 7.4,
+"vc": 330,
+"y": 1938
+},
+"Oc6": {
+"c": [
+"TW"
+],
+"d": [
+"Hou Hsiao-hsien"
+],
+"g": [
+"Drama"
+],
+"id": 45999,
+"k": "movie",
+"m": 136,
+"p": "/7yFSUy939rX5CncqieINpajnM3q.jpg",
+"pc": [
+"TW"
+],
+"q": 0,
+"t": "The Time to Live and the Time to Die",
+"va": 7.2,
+"vc": 116,
+"y": 1985
+},
+"Pc2": {
+"c": [
+"US"
+],
+"d": [
+"Joseph L. Mankiewicz"
+],
+"g": [
+"Romance",
+"Drama",
+"Mystery"
+],
+"id": 45578,
+"k": "movie",
+"m": 103,
+"p": "/bSfwTLt2K8IeEeppsiDq7svikbV.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "A Letter to Three Wives",
+"va": 7.216,
+"vc": 192,
+"y": 1949
+},
+"Slw": {
+"c": [
+"TN"
+],
+"d": [
+"Moufida Tlatli"
+],
+"g": [
+"Drama"
+],
+"id": 44284,
+"k": "movie",
+"m": 124,
+"p": "/c8QQRaI3k3LNUqYKmlKldhLpgYK.jpg",
+"pc": [
+"FR",
+"NL",
+"TN",
+"GB"
+],
+"q": 0,
+"t": "The Silences of the Palace",
+"va": 6.852,
+"vc": 27,
+"y": 1994
+},
+"TEa": {
+"c": [
+"IR"
+],
+"d": [
+"Asghar Farhadi"
+],
+"g": [
+"Drama"
+],
+"id": 43766,
+"k": "movie",
+"m": 102,
+"p": "/7PHP13zg4Ym5kzTwts6WM2xovxn.jpg",
+"pc": [
+"IR"
+],
+"q": 0,
+"t": "Fireworks Wednesday",
+"va": 7.385,
+"vc": 165,
+"y": 2006
+},
+"UD8": {
+"c": [
+"IT"
+],
+"d": [
+"Vittorio De Sica"
+],
+"g": [
+"Comedy",
+"Fantasy",
+"Drama"
+],
+"id": 43379,
+"k": "movie",
+"m": 97,
+"p": "/9l47FSwRvu0IETKjDVpZ2INbqvI.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Miracle in Milan",
+"va": 7.273,
+"vc": 277,
+"y": 1951
+},
+"UDC": {
+"c": [
+"FR"
+],
+"d": [
+"Robert Bresson"
+],
+"g": [
+"Drama"
+],
+"id": 43376,
+"k": "movie",
+"m": 115,
+"p": "/mft7ZJqHxUyFaLL3ZYXX1MN2Gro.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "Diary of a Country Priest",
+"va": 7.483,
+"vc": 298,
+"y": 1951
+},
+"UEg": {
+"c": [
+"IT"
+],
+"d": [
+"Luchino Visconti"
+],
+"g": [
+"Drama"
+],
+"id": 43372,
+"k": "movie",
+"m": 115,
+"p": "/Ao5l92i1QPYq3Na98cffLInFsGB.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Bellissima",
+"va": 7.756,
+"vc": 268,
+"y": 1952
+},
+"UoM": {
+"c": [
+"IT"
+],
+"d": [
+"Vittorio De Sica"
+],
+"g": [
+"Drama"
+],
+"id": 43469,
+"k": "movie",
+"m": 91,
+"p": "/qhhbo7rzJ1U8y1jW5cpR2j5GhvR.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Shoeshine",
+"va": 7.78,
+"vc": 288,
+"y": 1946
+},
+"Uq4": {
+"c": [
+"GB"
+],
+"d": [
+"Carol Reed"
+],
+"g": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"id": 43461,
+"k": "movie",
+"m": 116,
+"p": "/n5rcNybAq4odchshfpSexiDBsKY.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Odd Man Out",
+"va": 7.3,
+"vc": 241,
+"y": 1947
+},
+"UsE": {
+"c": [
+"IT"
+],
+"d": [
+"Luchino Visconti"
+],
+"g": [
+"Drama"
+],
+"id": 43445,
+"k": "movie",
+"m": 160,
+"p": "/cVK1GmzkLkVutFT9fFt6V6CripQ.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "La Terra Trema",
+"va": 7.768,
+"vc": 183,
+"y": 1949
+},
+"V0G": {
+"c": [
+"FR",
+"IT"
+],
+"d": [
+"Luchino Visconti"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 43231,
+"k": "movie",
+"m": 101,
+"p": "/sAFR7LbXnPSjZGpG1ihSAN7vrfR.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "White Nights",
+"va": 7.5,
+"vc": 279,
+"y": 1957
+},
+"WMm": {
+"c": [
+"SE"
+],
+"d": [
+"Jan Troell"
+],
+"g": [
+"Drama",
+"Western",
+"History"
+],
+"id": 42488,
+"k": "movie",
+"m": 202,
+"p": "/eC9SDdBwCa0FGckc76q1MBxlks9.jpg",
+"pc": [
+"SE"
+],
+"q": 0,
+"t": "The New Land",
+"va": 7.587,
+"vc": 115,
+"y": 1972
+},
+"XIg": {
+"c": [
+"FR"
+],
+"d": [
+"Robert Bresson"
+],
+"g": [
+"Crime",
+"Drama"
+],
+"id": 42112,
+"k": "movie",
+"m": 85,
+"p": "/tqt9D4TH702ZXEUKWa3e6UdFAvY.jpg",
+"pc": [
+"FR",
+"CH"
+],
+"q": 0,
+"t": "L'Argent",
+"va": 6.945,
+"vc": 310,
+"y": 1983
+},
+"XzS": {
+"c": [
+"PL"
+],
+"d": [
+"Krzysztof Kieślowski"
+],
+"g": [
+"Drama"
+],
+"id": 42164,
+"k": "movie",
+"m": 112,
+"p": "/l4n9LXUanIKdlKTCfRqrhwQbtVe.jpg",
+"pc": [
+"PL"
+],
+"q": 0,
+"t": "Camera Buff",
+"va": 7.5,
+"vc": 207,
+"y": 1979
+},
+"Yuu": {
+"c": [
+"FR"
+],
+"d": [
+"Alain Corneau"
+],
+"g": [
+"Drama",
+"History",
+"Music",
+"Romance"
+],
+"id": 41804,
+"k": "movie",
+"m": 115,
+"p": "/mTXJgweEbR3LVMQPqNLtycxsbOJ.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "All the Mornings of the World",
+"va": 7.1,
+"vc": 201,
+"y": 1991
+},
+"ZtM": {
+"c": [
+"DK"
+],
+"d": [
+"Carl Theodor Dreyer"
+],
+"g": [
+"Drama",
+"History"
+],
+"id": 41391,
+"k": "movie",
+"m": 97,
+"p": "/hC4BQB8afyagjZYCagRwqihERCZ.jpg",
+"pc": [
+"DK"
+],
+"q": 0,
+"t": "Day of Wrath",
+"va": 7.942,
+"vc": 267,
+"y": 1943
+},
+"abBm": {
+"c": [
+"JP"
+],
+"d": [
+"Hirokazu Kore-eda"
+],
+"g": [
+"Drama"
+],
+"id": 315846,
+"k": "movie",
+"m": 127,
+"p": "/x9A0AtEg5EEYbDGfP8NqH3C9w8M.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Our Little Sister",
+"va": 7.59,
+"vc": 614,
+"y": 2015
+},
+"e4uc": {
+"c": [
+"US"
+],
+"d": [
+"Paul Thomas Anderson"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 400617,
+"k": "movie",
+"m": 130,
+"p": "/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Phantom Thread",
+"va": 7.313,
+"vc": 3980,
+"y": 2017
+},
+"fAfK": {
+"c": [
+"ES"
+],
+"d": [
+"Carla Simón"
+],
+"g": [
+"Drama"
+],
+"id": 438634,
+"k": "movie",
+"m": 98,
+"p": "/krdSl7IpDb9c31CXrzA5yfP1oYM.jpg",
+"pc": [
+"ES"
+],
+"q": 0,
+"t": "Summer 1993",
+"va": 7.1,
+"vc": 245,
+"y": 2017
+},
+"fEoc": {
+"c": [
+"PL"
+],
+"d": [
+"Paweł Pawlikowski"
+],
+"g": [
+"Romance",
+"Music",
+"Drama"
+],
+"id": 440298,
+"k": "movie",
+"m": 88,
+"p": "/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg",
+"pc": [
+"PL",
+"GB",
+"FR"
+],
+"q": 0,
+"t": "Cold War",
+"va": 7.426,
+"vc": 1673,
+"y": 2018
+},
+"h0w": {
+"c": [
+"US"
+],
+"d": [
+"Robert Benton"
+],
+"g": [
+"Drama"
+],
+"id": 12102,
+"k": "movie",
+"m": 105,
+"p": "/3CUP5V5SWfHSK4qvkZF7lMNyugY.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "Kramer vs. Kramer",
+"va": 7.573,
+"vc": 2639,
+"y": 1979
+},
+"hiVs": {
+"c": [
+"IT"
+],
+"d": [
+"Alice Rohrwacher"
+],
+"g": [
+"Drama",
+"Fantasy"
+],
+"id": 481432,
+"k": "movie",
+"m": 128,
+"p": "/j4x1O6G0cbchHQwNsEZ0DntOJMJ.jpg",
+"pc": [
+"FR",
+"DE",
+"IT",
+"CH"
+],
+"q": 0,
+"t": "Happy as Lazzaro",
+"va": 7.375,
+"vc": 811,
+"y": 2018
+},
+"kwK": {
+"c": [
+"IT"
+],
+"d": [
+"Francesco Rosi"
+],
+"g": [
+"Drama"
+],
+"id": 58383,
+"k": "movie",
+"m": 101,
+"p": "/zR9uj0dtm5osrrpM7zwO5ndAtbh.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "Hands Over the City",
+"va": 7.374,
+"vc": 167,
+"y": 1963
+},
+"lOg": {
+"c": [
+"BR"
+],
+"d": [
+"Walter Salles",
+"Daniela Thomas"
+],
+"g": [
+"Drama",
+"Thriller",
+"Romance"
+],
+"id": 57811,
+"k": "movie",
+"m": 110,
+"p": "/6DhzYI5pbVMuFGbBJEC2YiXV4xH.jpg",
+"pc": [
+"BR",
+"PT"
+],
+"q": 0,
+"t": "Foreign Land",
+"va": 7.3,
+"vc": 67,
+"y": 1996
+},
+"lqe": {
+"c": [
+"IT"
+],
+"d": [
+"Pietro Germi"
+],
+"g": [
+"Drama"
+],
+"id": 57969,
+"k": "movie",
+"m": 115,
+"p": "/3i8AlnmKymmeOLhysuiNFGhlFjn.jpg",
+"pc": [
+"IT"
+],
+"q": 0,
+"t": "The Railroad Man",
+"va": 7.8,
+"vc": 74,
+"y": 1956
+},
+"ltly": {
+"c": [
+"EE"
+],
+"d": [
+"Tanel Toom"
+],
+"g": [
+"Drama",
+"History"
+],
+"id": 583841,
+"k": "movie",
+"m": 165,
+"p": "/l8HlPxCzyGz5sNXSNi6GbSKOgC9.jpg",
+"pc": [
+"EE"
+],
+"q": 0,
+"t": "Truth and Justice",
+"va": 7.642,
+"vc": 95,
+"y": 2019
+},
+"nRw": {
+"c": [
+"GB"
+],
+"d": [
+"Ken Loach"
+],
+"g": [
+"Drama"
+],
+"id": 56942,
+"k": "movie",
+"m": 108,
+"p": "/v98xRe6kJu6NEHwktzTZIqDZe8t.jpg",
+"pc": [
+"GB"
+],
+"q": 0,
+"t": "Family Life",
+"va": 7.3,
+"vc": 71,
+"y": 1971
+},
+"oRVQ": {
+"c": [
+"IR"
+],
+"d": [
+"Mohammad Rasoulof"
+],
+"g": [
+"Drama"
+],
+"id": 667935,
+"k": "movie",
+"m": 151,
+"p": "/AmMUP11ZWRqR08DmyigNmbG8Sit.jpg",
+"pc": [
+"DE",
+"IR",
+"CZ"
+],
+"q": 0,
+"t": "There Is No Evil",
+"va": 7.447,
+"vc": 179,
+"y": 2020
+},
+"oyws": {
+"c": [
+"NO"
+],
+"d": [
+"Joachim Trier"
+],
+"g": [
+"Drama",
+"Romance",
+"Comedy"
+],
+"id": 660120,
+"k": "movie",
+"m": 128,
+"p": "/1NxGNQchGBTHXJ6RShLY1IlZqWn.jpg",
+"pc": [
+"NO",
+"SE",
+"DK",
+"FR"
+],
+"q": 0,
+"t": "The Worst Person in the World",
+"va": 7.437,
+"vc": 2115,
+"y": 2021
+},
+"qRa": {
+"c": [
+"FR"
+],
+"d": [
+"Robert Bresson"
+],
+"g": [
+"Drama",
+"Romance"
+],
+"id": 55847,
+"k": "movie",
+"m": 82,
+"p": "/cVzvJsn2TUEXxRszs2IVFF36hSA.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "Four Nights of a Dreamer",
+"va": 7.056,
+"vc": 125,
+"y": 1972
+},
+"qSM": {
+"c": [
+"FR"
+],
+"d": [
+"Robert Bresson"
+],
+"g": [
+"Romance",
+"Drama"
+],
+"id": 55836,
+"k": "movie",
+"m": 85,
+"p": "/4YWHhIEQwqOaXuZ8IFe9NaZwrEt.jpg",
+"pc": [
+"FR"
+],
+"q": 0,
+"t": "A Gentle Woman",
+"va": 6.792,
+"vc": 96,
+"y": 1969
+},
+"qUI": {
+"c": [
+"IT"
+],
+"d": [
+"Mario Monicelli"
+],
+"g": [
+"Comedy",
+"War",
+"Drama"
+],
+"id": 55823,
+"k": "movie",
+"m": 137,
+"p": "/aDvKsUb5y7GMNMz2HHNtuGww5t8.jpg",
+"pc": [
+"FR",
+"IT"
+],
+"q": 0,
+"t": "The Great War",
+"va": 8.069,
+"vc": 385,
+"y": 1959
+},
+"qp9e": {
+"c": [
+"KR"
+],
+"d": [
+"Park Chan-wook"
+],
+"g": [
+"Thriller",
+"Mystery",
+"Romance"
+],
+"id": 705996,
+"k": "movie",
+"m": 139,
+"p": "/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg",
+"pc": [
+"KR"
+],
+"q": 0,
+"t": "Decision to Leave",
+"va": 7.314,
+"vc": 1728,
+"y": 2022
+},
+"sq6": {
+"c": [
+"JP"
+],
+"d": [
+"Yasujirō Ozu"
+],
+"g": [
+"Drama"
+],
+"id": 55192,
+"k": "movie",
+"m": 141,
+"p": "/o0jpAoS01fMQDccZGS97piaNnSS.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Tokyo Twilight",
+"va": 7.7,
+"vc": 167,
+"y": 1957
+},
+"sv94": {
+"c": [
+"JP"
+],
+"d": [
+"Ryusuke Hamaguchi"
+],
+"g": [
+"Drama"
+],
+"id": 758866,
+"k": "movie",
+"m": 179,
+"p": "/znXps7wPyYq8UDCfeyO2vfEIeRS.jpg",
+"pc": [
+"JP"
+],
+"q": 0,
+"t": "Drive My Car",
+"va": 7.444,
+"vc": 1650,
+"y": 2021
+},
+"vHza": {
+"c": [
+"US"
+],
+"d": [
+"Alexander Payne"
+],
+"g": [
+"Drama",
+"Comedy"
+],
+"id": 840430,
+"k": "movie",
+"m": 133,
+"p": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+"pc": [
+"US"
+],
+"q": 0,
+"t": "The Holdovers",
+"va": 7.655,
+"vc": 2940,
+"y": 2023
+},
+"xxLO": {
+"c": [
+"CN"
+],
+"d": [
+"Wang Ping"
+],
+"g": [
+"Drama"
+],
+"id": 888250,
+"k": "movie",
+"m": 0,
+"p": "/je32ZgmVybmnEOwiBRzUZbJGTjp.jpg",
+"pc": [
+"CN"
+],
+"q": 0,
+"t": "A Pretty Little Fishing Village",
+"va": 0,
+"vc": 0,
+"y": 2017
+}
+}
