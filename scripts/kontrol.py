@@ -34,7 +34,7 @@ def cumleler(path):
 
 
 def bol(text):
-    return [x.strip() for x in re.split(r'(?:(?<=[.!?…])|(?<=[.!?…]["”]))\s+(?=["“]?[A-ZÇĞİÖŞÜ0-9])', text) if x.strip()]
+    return [x.strip() for x in re.split(r'(?<!\b[A-ZÇĞİÖŞÜ]\.)(?:(?<=[.!?…])|(?<=[.!?…]["”]))\s+(?=["“]?[A-ZÇĞİÖŞÜ0-9])', text) if x.strip()]
 
 
 def ozet(path):

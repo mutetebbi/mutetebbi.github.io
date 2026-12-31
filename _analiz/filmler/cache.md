@@ -1,11 +1,11 @@
 film: 2amY | Caché | 2005
+duzen: yeni
 ad: Saklı
 tema: gerçek ve kurgu, bastırılan geçmiş, kolektif suç, medya, öteki
 etiket: özgün senaryo
-replik:  | Benden güçlüsün. | Majid
-neden: Ötekinin duyduğu korkuyu gösterir. Georges kendini tehdit altında sanır, oysa güç baştan beri ondadır.
 soru: Kurgu ile gerçeği ayırt edebiliyor muyuz? Bastırdığımız gerçeklerle nasıl yüzleşiyoruz?
-ozet: Siyaset ve medya bazı gerçekleri saklar, bireyler de bilerek ya da bilmeyerek buna katkı verir. Sorgulamayı ve yüzleşmeyi ahlaki bir tavır haline getirmezsek bu oyunun sürmesine yardım etmiş oluruz.
+ozet: Televizyonda kitap programı sunan Georges ile eşi Anne'a, evlerini dışarıdan gösteren video kasetler gelir. Kaseti kimin gönderdiğini arayan Georges, çocukluğundan kalma bir sırra yaklaşır. Film, bir insanın ve bir ülkenin sakladıklarıyla nasıl yaşadığını sorar.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Caché_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-cache-2005
 bitis: Gerçeklik, siz ona inanmayı bıraktığınızda orada durmaya devam eden şeydir. | Philip K. Dick
 hazirlik: Bu analiz mutetebbi'nin kendi film notlarından, Claude yardımıyla hazırlandı.
 
@@ -50,11 +50,20 @@ hazirlik: Bu analiz mutetebbi'nin kendi film notlarından, Claude yardımıyla h
 - Okul önünde iki oğul konuşur. Kasetleri birlikte mi hazırladılar? Unutan büyükanne, saklayan baba ve yüzleşmeye zorlayan çocuklar üç kuşağın üç tavrıdır.
 ### Modernizm eleştirisi
 - Film Adorno'ya yakın durur: Aydınlanma, kendi değerlerini kendi eliyle tahrip etmiştir.
-## Hatırla
-- Kurgu ile gerçeğin ayırt edilemezliği
-- Seine katliamı ve hasıraltı edilen gerçekler
-- Medya manipülasyonu
-- Toplumsal belleğin suçluluğu bastırması
-- İnkâr ya da kabul: yüzleşme biçimimiz
+- Siyaset ve medya bazı gerçekleri saklar, bireyler de bilerek ya da bilmeyerek buna katkı verir. Sorgulamayı ve yüzleşmeyi ahlaki bir tavır haline getirmezsek bu oyunun sürmesine yardım etmiş oluruz.
 ## Haneke filmleri, izleme sırasıyla
 > The Seventh Continent, Benny's Video, 71 Fragments of a Chronology of Chance, Funny Games, The Piano Teacher, Caché, The White Ribbon, Amour, Happy End.
+## Hatırla
+- Yönetmen: Michael Haneke, Avusturya, 2005
+- Oyuncular: Daniel Auteuil (Georges), Juliette Binoche (Anne), Maurice Bénichou (Majid), Walid Afkir (Majid'in oğlu), Lester Makedonsky (Pierrot), Annie Girardot (Georges'un annesi)
+- Görüntü: Christian Berger, yüksek çözünürlüklü video
+- Müzik: Film müziği yok
+- Başlık: Saklı olan, hasıraltı edilen gerçekler
+- Gerçek olay: 17 Ekim 1961, Paris, Seine katliamı
+- Ana tema: Toplumsal belleğin suçluluğu bastırması
+- Biçim: Kurgu ile gerçeğin ayırt edilemezliği
+- Eleştiri: Medya manipülasyonu
+- Unutulmaz sahneler: Kaset olduğu sonradan anlaşılan açılış, Majid'in evi, okul önündeki son plan
+- Karşıtlık: İnkâr ya da kabul, yüzleşme biçimimiz
+- Son: Majid'in oğlu ile Pierrot konuşur, sözleri duyulmaz, kaseti gönderen açıklanmaz
+- Yeri: Cannes'da en iyi yönetmen ödülü

@@ -1,43 +1,47 @@
 film: 2b7q | Three Colours: Red | 1994
+duzen: yeni
 ad: Üç Renk: Kırmızı
 tema: dostluk, yalnızlık, kader, vicdan, gözetim
 etiket: özgün senaryo
-replik:  | Neyin doğru olduğuna karar vermek artık bana kibir gibi geliyor. | Emekli yargıç
-neden: Yıllarca hüküm vermiş bir adam yargının kendisinden kuşku duyar. Film de kimseyi yargılamadan bakar.
 soru: Yanımızdan geçen yabancılara ne borçluyuz?
-ozet: İnsanlardan vazgeçmiş bir adamın, genç bir kadının iyiliğiyle yeniden pencereden dışarı bakması.
+ozet: Cenevre'de yaşayan öğrenci ve model Valentine, arabasıyla bir köpeğe çarpar. Köpeğin sahibi, komşularının telefonlarını dinleyen emekli bir yargıçtır. Aralarında doğan yakınlık, insanın bir yabancıya karşı neyle yükümlü olduğunu sordurur.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Red ; Red: A Fraternity of Strangers, Criterion | https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection
 
 ## Yönetmen ve bağlam
-- Üçlemenin son halkası ve Kieślowski'nin son filmi. Kardeşlik düşüncesini iki yabancının beklenmedik yakınlığında arar.
-- Kieślowski bu filmden sonra yönetmenliği bıraktığını açıklar ve iki yıl geçmeden ölür.
-- Irène Jacob, The Double Life of Véronique'te de onun oyuncusudur. İki filmde de görünmeyen bağlar vardır.
-- Jean-Louis Trintignant yargıcı alaycı ve yorgun oynar. Yumuşaması küçük bakışlarla olur.
+> Kırmızı, Üç Renk üçlemesinin son halkasıdır ve kardeşliğe karşılık gelir. Senaryoyu Kieślowski ile avukat Krzysztof Piesiewicz yazar. Roger Ebert filmi "karşı aşk filmi" diye adlandırır. Hikâyenin merkezinde bir çift yerine, genç bir kadın ile yaşlı bir adam arasındaki ruh yakınlığı durur.
+> Kieślowski üçlemenin yazması en zor filminin bu olduğunu söyler. 1994'te bunun son filmi olacağını açıklar, iki yıl geçmeden de ölür. Birbirini tanımayan insanların arasındaki bağlar, sinemaya bıraktığı son konu olur.
 ## Anlatım
-- Piotr Sobociński'nin kamerası telefon kablolarının içinden, odalar ve sokaklar arasından kayar. Kırmızı, her karede sessiz bir bağ gibi belirir.
-- Çakmak, afiş, kitap gibi ayrıntılar geri döner. İlk bakışta tesadüf olan, sonra bir düzen gibi görünür.
-- Valentine ile Auguste aynı kareden defalarca geçer ve birbirini görmez. Seyirci, onların bilmediğini bilir.
+> Film, telefon hatlarının içinden Manş Denizi'nin altına dalan hızlı bir kamera hareketiyle açılır. Yolun ucunda meşgul sesi vardır. İnsanları bağlayan teknik kusursuz çalışır, bağın kendisi kurulamaz.
+> Piotr Sobociński'nin görüntülerinde ışık ile gölgenin karşıtlığı öne çıkar. Mavi bilerek dışarıda bırakılır, kırmızı nesneler ise çoğalır. Aynı yerlere bazen aynı noktadan yeniden bakılır. Bu tekrar, sıradan bir köşede bir düzen gizli olduğu duygusunu verir.
 ## Film analizi
-### Telefon hatları
-- Film denizin altından geçen kablolarla açılır ve hat meşguldür. İletişim çoktur, yakınlık azdır.
-- Valentine'in uzaktaki sevgilisi yalnızca kıskanç bir sestir.
-### Köpek ve kapı
-- Valentine yaralı bir köpeği evine götürür ve hayata küsmüş bir yargıçla tanışır. Sorumluluk, bir yabancının kapısında başlar.
-- Yargıç köpeği umursamaz görünür. Valentine onun kayıtsızlığına öfkelenir ama gitmez.
-### Dinleyen adam
-- Yargıç komşularının telefonunu dinler. Gerçeği bilmenin kimseyi iyileştirmediğini de bilir.
-- Valentine komşuları uyarmaya gider ve küçük kızı görünce susar. Doğruyu söylemek de yıkabilir.
-- Yargıç sonunda kendini ihbar eder. Birinin gözünde daha iyi biri olmak istemiştir.
-### İkinci şans
-- Genç hukukçu Auguste, yargıcın gençliğini yeniden yaşar gibidir. Hayat ikinci bir şans verebilir mi?
-- Yere düşen kitabın açılan sayfası, iki kuşakta da sınav sorusu olur. Kader, küçük bir tekrarın içindedir.
-### Tiyatrodaki konuşma
-- Boş salonda yargıç hayatının kaybını anlatır. Bir itiraf, ancak dinleyen biri olunca mümkündür.
-### Feribot
-- Feribot kazasından üçlemenin kahramanları sağ çıkar. Tesadüf ile lütuf birbirine karışır.
-- Valentine'in kurtulduğu andaki yüzü, reklam afişindeki yüzün aynısıdır. Bir görüntü, gerçekleşmek için beklemiştir.
-- Yargıç kırık camdan dışarı bakar ve gözünden yaş iner. Üçleme, bir insanın başkası için kaygılanmasıyla kapanır.
+### Sorumluluk bir kapıda başlar
+> Valentine, Rita adlı hamile köpeğe çarpar ve sahibini bulur. Emekli yargıç Joseph Kern ilgisiz davranır. Valentine köpeği veterinere götürür. Yargıcın duyarsızlığı ile onun telaşı arasında filmin sorusu belirir: Bizim olmayan bir yaraya neden bakalım?
+> Yargıç bu iyiliğe de kuşkuyla yaklaşır. Criterion'daki denemeye göre bu kuşku bir soru açar: Ahlaklı görünen davranış, insanın kendi gözünde küçülme korkusundan doğuyor olabilir mi? Film bu soruyu cevapsız bırakır ve Valentine'in ne yapacağına bakar.
+### Bilmek kimseyi kurtarmaz
+> Yargıç komşularının telefonlarını dinler. Valentine, bir erkekle gizli ilişkisi olan evli komşunun evine gider. Orada, kızının konuşmayı paralel telefondan dinlediğini görür ve yargıcı ele vermeden çıkar.
+> Doğruyu söylemek ona kolay bir görev gibi görünmüştür. Karşısında bir aile bulunca gerçeğin de yıkabileceğini anlar. Yargıç ise gerçekleri toplamış, ama onlarla yapacak bir şey bulamamıştır.
+### Acınmak yargıcı uyandırır
+> Valentine yargıca acıdığını söyler ve gider. O gece yargıç komşularına ve polise mektup yazıp kendini ihbar eder. Sonradan bunu, Valentine'in geri gelip gelmeyeceğini görmek için yaptığını anlatır. Başkalarını yargılamış bir adam, bu kez sanık olmayı seçer.
+> Onu harekete geçiren ne yasadır ne de ceza. Birinin gözünde daha iyi biri olma isteğidir. Kardeşlik burada bir ülkü olmaktan çıkar, bir insanın bir başkasına mahcup olabilmesine dönüşür.
+### Bir hayat başka bir hayatta tekrarlanır
+> Auguste genç bir hukuk öğrencisidir. Sınavdaki başarısını yere düşüp açılan bir kitaba bağlar. Yargıcın gençliğinde de bir kitap böyle açılmıştır. İkisi de sevdikleri kadını başka bir erkekle bulur.
+> Criterion'daki deneme filmin kardeşliğini alışılmış bir dostluktan çok bu benzerlikte görür. Seyirci bu benzerliği adım adım fark eder. Hayat ikinci kez aynı yola girmişse, sonunun başka olup olamayacağını merak ederiz.
+### Defile gecesinde geçmiş söze dökülür
+> Valentine yargıcı defilesine çağırır. Yargıç ona sevdiği kadını, onun ardından Manş'ı geçişini ve kadının ölümünü anlatır. Komşularının sırlarını izinsiz dinleyen adam, bu kez kendi sırrını isteyerek verir. Dinlemek de böylece başka bir anlam kazanır: Çalınan sözün yerini emanet edilen söz alır.
+### Felaketin içinden bir yüz çıkar
+> Valentine ile Auguste'ün bulunduğu feribot fırtınada batar. Kurtulan yedi kişinin arasında ikisi de vardır. Mavi'den Julie ile Olivier, Beyaz'dan Karol ile Dominique de oradadır. Yargıç haberi televizyonda izler ve rahatlar. Kimseyi umursamayan adam, artık biri için kaygılanabilmektedir.
+> Valentine'in haberde donan yüzü, sakız reklamı için verdiği pozu andırır. Bir oyun olarak verilen poz, gerçek bir anın yüzü olmuştur. Film bunun kader mi rastlantı mı olduğunu söylemez. Batan feribottan yalnızca yedi kişi kurtulmuştur, sevinç de bu yüzden tam olamaz. Geriye, yabancıların hayatlarının sandığımızdan daha çok birbirine değdiği düşüncesi kalır.
 ## Hatırla
-- Yabancıya duyulan sorumluluk
-- Yargının kibri
-- Tekrar eden hayatlar
-- Tesadüf mü, lütuf mu
+- Yönetmen: Krzysztof Kieślowski, Polonya, 1994
+- Oyuncular: Jean-Louis Trintignant (yargıç Joseph Kern)
+- Görüntü: Piotr Sobociński, kırmızı nesneler, dışarıda bırakılan mavi
+- Müzik: Zbigniew Preisner, "Bolero"
+- Başlık: Üçlemenin kırmızısı, kardeşlik
+- Mekân: Cenevre
+- Ana tema: Yabancılar arasındaki bağ
+- Unutulmaz sahneler: Telefon hatlarının içinden açılış, yargıcın evi, defile gecesi, feribot haberi
+- Simgeler: Telefon = yakınlık sanılan uzaklık, düşen kitap = tekrar eden kader
+- Karşıtlık: Yargıç dinler ve karışmaz, Valentine karışır
+- Üçleme bağı: Geri dönüşüm kutusuna şişe atmaya çalışan yaşlı biri üç filmde de görünür
+- Son: Feribot batar, üçlemenin kişileri kurtulur
+- Yeri: Kieślowski'nin son filmi, üç dalda Oscar adaylığı
