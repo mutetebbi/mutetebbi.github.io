@@ -12,6 +12,8 @@ import re
 import sys
 import unicodedata
 
+from kontrol import onayli
+
 e = html.escape
 ESIK = 4.5
 ZORUNLU = ("film", "tema", "etiket", "soru", "ozet")
@@ -111,6 +113,20 @@ def oku(path, puan, bilgi, tema, etiket):
     d["govde"] = "".join(out) + ("</ul>" if liste else "")
     if d.get("duzen") == "yeni" and re.search(r"<li>[^:<]*</li>", d["govde"].partition("<h3>Hatırla</h3>")[2]):
         err.append("Hatırla maddeleri 'anahtar: bilgi' biçiminde olmalı")
+    if d.get("duzen") == "yeni" and not err:
+        kart = re.search(r"<li>Yönetmen: (.*?)</li>", d["govde"])
+        if not kart:
+            err.append("Hatırla kartı 'Yönetmen' satırıyla başlamalı")
+        else:
+            kunye = html.unescape(kart[1])
+            for who in bilgi[d["s"]]["d"][:2]:
+                if norm(who).split()[-1] not in norm(kunye):
+                    err.append(f"yönetmen TMDB kaydıyla uyuşmuyor: {who}")
+            yil = re.search(r"(?:19|20)\d\d", kunye)
+            if not yil or abs(int(yil[0]) - puan[d["s"]][1]) > 1:
+                err.append(f"yapım yılı uyuşmuyor, beklenen {puan[d['s']][1]}")
+        if not d.get("kaynakca"):
+            err.append("kaynakca alanı eksik")
     err += [f"eksik bölüm: {b}" for b in BOLUMLER if f"<h3>{b}</h3>" not in d["govde"]]
     return d, err
 
@@ -131,6 +147,8 @@ def main():
     an, hata = {}, []
     for path in sorted(glob.glob("_analiz/filmler/*.md")):
         d, err = oku(path, puan, bilgi, tema, etiket)
+        if d and not err and d.get("duzen") == "yeni" and not onayli(path):
+            err = ["kontrol onayı yok ya da metin onaydan sonra değişmiş (_analiz/KONTROL.md)"]
         hata += [f"{path}: {x}" for x in err]
         if d and not err:
             if puan[d["s"]][2] >= ESIK:

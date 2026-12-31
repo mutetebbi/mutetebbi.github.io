@@ -1,58 +1,60 @@
-# Film analizi: yazım ve yayımlama kuralları
+# Film analizi: yazım kuralları
 
-Her film `_analiz/filmler/<kisa-ad>.md` dosyasıdır. `python3 scripts/analiz.py` bu dosyalardan `analiz.html` sayfasını üretir. `analiz.html` elle değiştirilmez.
+Her film `_analiz/filmler/<kısa-ad>.md` dosyasıdır. `python3 scripts/analiz.py` bu dosyalardan `analiz.html` sayfasını üretir, sayfa elle değiştirilmez. `python3 scripts/analiz.py --bekleyen`, 4,5 ve 5 yıldız almış ama analizi olmayan filmleri yazar. Satırın ilk parçası `film:` alanına girecek anahtardır.
 
-## Hangi filmler
-
-`python3 scripts/analiz.py --bekleyen` komutu, 4,5 ve 5 yıldız almış ama analizi olmayan filmleri yazar. Satırın ilk parçası `film:` alanına girecek anahtardır.
+**En önemli kural: hata olmayacak.** Kaynakta görmediğin hiçbir olguyu yazma. Emin değilsen o cümleyi çıkar. Kısa ve doğru, uzun ve şüpheliden iyidir. Yazan ajan kendi metnini onaylayamaz, her analiz `_analiz/KONTROL.md` kontrolünden geçer.
 
 ## Dosya biçimi
 
-`_analiz/filmler/rebecca.md` ve `_analiz/filmler/paths-of-glory.md` örnek alınır. Üstte alanlar, sonra bir boş satır, sonra bölümler gelir.
+Örnek: `_analiz/filmler/the-seventh-seal.md`. Üstte alanlar, bir boş satır, sonra bölümler.
 
 ```
 film: anahtar | Filmin adı | yıl
+duzen: yeni
 ad: Türkçe adı (bilinmiyorsa satır yazılmaz)
-tema: 4-6 tema kelimesi, virgülle. En az biri temalar.json içindeki kelimelerden olmalı
-etiket: yalnızca temalar.json içindeki etiketler (5 yıldız kendiliğinden eklenir)
+tema: 4-6 kelime, virgülle. En az biri temalar.json içindeki kelimelerden
+etiket: yalnızca temalar.json içindeki etiketler ("5 yıldız" yazılmaz, kendiliğinden eklenir)
 kaynak: uyarlamaysa kaynak eser ve yazarı, değilse satır yazılmaz
 replik: özgün cümle | Türkçe çevirisi | söyleyen
-neden: bu repliğin filmin mesajıyla ilişkisi, 1-2 cümle
-soru: filmin izleyiciye sorduğu soru, 1-2 cümle
-ozet: filmin ne söylediği, 1-2 cümle
+neden: repliğin filmin mesajıyla ilişkisi, 1-2 cümle
+soru: filmin izleyiciye sorduğu tek soru
+ozet: 2-3 cümlelik giriş. Filmin sonunu ve sürprizlerini açık etmez
+kaynakca: Kaynağın adı | https://adres ; Kaynağın adı | https://adres
 
 ## Yönetmen ve bağlam
-- 3-4 madde
+> 2-3 paragraf
 ## Anlatım
-- 3 madde: kamera, kurgu, ses, renk, oyunculuk
+> 2 paragraf: görüntü, kurgu, ses, oyunculuk
 ## Film analizi
 ### 4-6 alt başlık
-- her birinde 2-4 madde
+> her birinde 1-3 paragraf
 ## Hatırla
-- 4 kısa madde
+- Anahtar: kısa bilgi
 ```
+
+- Paragraflar `> ` ile başlar ve tek satırdır. Gövde 400-650 kelimedir. Kaynağı az filmde daha kısa olabilir.
+- Alt başlık bir düşünce söyler: "Satranç bir mühlettir" gibi. "Okul", "Final" gibi tek kelimelik etiket olmaz.
+- Paragraf bir sahneden yola çıkar, anlamını söyler ve filmin sorusuna bağlar. Paragraflar birbirini izleyen tek bir düşünce kurar.
+
+## Hatırla kartı
+
+Filmle ilgili bilinmesi gereken bilgiler, anahtar sözcüklerle. 10-13 satır, cümle değil. İlk satır `Yönetmen: ad, ülke, yıl`. Sonra filme uyanlar: Oyuncular (rolleriyle), Görüntü, Müzik, Başlık (adın anlamı), Kaynak eser, Dönem, Gerçek olay, Arka plan, Çıkış noktası, Ana tema, Unutulmaz sahneler, Simgeler, Karşıtlık, Son, Yeri. Bilgi büyük harfle başlar, sonunda nokta olmaz.
 
 ## Dil
 
-- Türkçe, sade ve anlaşılır, üçüncü kişi. Bir maddede en çok iki kısa cümle. Sayı, ödül listesi ve övgü sıfatı yığılmaz.
-- Olay özeti değil çözümleme yazılır: sahne, sahnenin anlamı, filmin geneliyle bağı. Filmin sonu anlatılabilir.
-- Başka yazılardan cümle alınmaz, düşünceler yeniden kurulur.
+- Türkçe, sade, üçüncü kişi, kısa cümleler. Sayı, ödül listesi ve övgü sıfatı yığılmaz.
+- "X değil, Y" kalıbı bir metinde en çok bir kez kullanılır. Uzun tire ve üç nokta kullanılmaz.
+- Olay özeti yazılmaz, çözümleme yazılır. Başka yazılardan cümle alınmaz ya da çevrilmez.
+- Eleştirmenin ya da yönetmenin görüşü adıyla verilir ve yalnızca o yazı gerçekten okunduysa.
 
-## Doğruluk
+## Kaynaklar
 
-- Yönetmen, yıl, kaynak eser, oyuncu ve karakter adları en az bir güvenilir kaynaktan denetlenir.
-- Yalnızca kaynaklarda geçen ya da kesin bilinen sahneler yazılır. Sahne, olay ve son uydurulmaz. Yeni bir filmde kaynak azsa metin kısa tutulur: alt başlık sayısı 3'e, madde sayısı 1-2'ye inebilir.
-- Eleştirmene ya da yönetmene ait bir görüş kullanılırsa kime ait olduğu maddede söylenir.
+- Her film için en az iki kaynak okunur: biri olay örgüsünü ve yapımı ayrıntılı veren (çoğu film için Vikipedi), biri nitelikli bir eleştiri ya da yönetmen söyleşisi.
+- Arama sonucundaki parça okunmuş kaynak sayılmaz. `kaynakca` alanına yalnızca açılıp okunan sayfalar girer.
+- IMDb ve Letterboxd sayfaları açılmaz.
 
 ## Replik
 
 - Filmin mesajını taşıyan ya da filmle özdeşleşmiş tek kısa cümle, en çok 14 kelime.
-- Sözcükleri bağımsız bir kaynakta (Wikiquote, Vikipedi, söyleşi, eleştiri) aynen doğrulanır. IMDb'nin replik sayfaları otomatik okumaya kapalıdır, denenmez.
-- İngilizce filmde özgün cümle ve çevirisi, başka dildeki filmde yalnızca Türkçe çeviri yazılır (`replik:  | çeviri | söyleyen`).
-- Doğrulanamazsa `replik` ve `neden` satırları hiç yazılmaz. Boş bırakmak, yanlış replikten iyidir.
-
-## Yayımlamadan önce
-
-1. `python3 scripts/analiz.py` hatasız bitmeli. Bitmezse yazdığı hata düzeltilir.
-2. `git diff --stat` yalnızca `_analiz/filmler/`, `analiz.html` ve `veri/analizler.json` göstermeli.
-3. Kayıt mesajı: `Film analizi: <film adı>`.
+- İngilizce filmde özgün cümle ve çevirisi, başka dildeki filmde yalnızca Türkçe çeviri (`replik:  | çeviri | söyleyen`).
+- Sözcükleri ve söyleyeni bir kaynakta doğrulanamıyorsa `replik` ve `neden` satırları hiç yazılmaz.
