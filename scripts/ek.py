@@ -45,22 +45,41 @@ def popular():
 
 
 def suggest(rated, info, watch):
-    """4 ve ustu verilen filmlerin TMDB onerilerinden, izlenmemis ve listede olmayanlar."""
+    """Izlenmemis ve listede olmayan adaylar: sevilen yonetmenlerin filmleri ve yuksek puanli filmler."""
     seen = {info[f[4]]["id"] for f in rated if f[4] in info} | {x["id"] for x in watch.values()}
-    loved = [(info[f[4]]["id"], f[0], f[2]) for f in rated if f[2] >= 4 and info.get(f[4], {}).get("k") == "movie"]
-    score, why = collections.Counter(), collections.defaultdict(list)
+    by = collections.defaultdict(list)
+    for f in rated:
+        for name in info.get(f[4], {}).get("d", [])[:1]:
+            by[name].append((f[2], info[f[4]]["id"]))
+    pool_ids = set()
+    loved = [(n, v) for n, v in by.items() if (len(v) > 1 and sum(r for r, _ in v) / len(v) >= 3.8) or max(v)[0] >= 4.5]
+
+    def filmography(item):
+        name, films = item
+        crew = get(f"/movie/{max(films)[1]}/credits").get("crew", [])
+        person = next((c["id"] for c in crew if c.get("job") == "Director" and c["name"] == name), None)
+        if not person:
+            return []
+        return [c["id"] for c in get(f"/person/{person}/movie_credits").get("crew", [])
+                if c.get("job") == "Director" and c.get("vote_count", 0) >= 40]
+
+    def acclaimed(job):
+        start, end, page = job
+        return [h["id"] for h in get(
+            "/discover/movie", sort_by="vote_average.desc", page=page, include_adult="false",
+            **{"vote_count.gte": 150, "primary_release_date.gte": f"{start}-01-01", "primary_release_date.lte": f"{end}-12-31"},
+        ).get("results", [])]
+
+    eras = [(1920, 1949), (1950, 1959), (1960, 1969), (1970, 1979), (1980, 1989), (1990, 1999), (2000, 2009), (2010, 2019), (2020, 2029)]
     with ThreadPoolExecutor(8) as pool:
-        pages = pool.map(lambda x: (x, get(f"/movie/{x[0]}/recommendations").get("results", [])), loved)
-        for (_, name, rating), hits in pages:
-            for h in hits:
-                if h["id"] in seen or h.get("vote_count", 0) < 100:
-                    continue
-                score[h["id"]] += 2 if rating >= 4.5 else 1
-                why[h["id"]].append([rating, name])
-        top = [i for i, _ in score.most_common(260)]
-        details = list(pool.map(lambda i: detail("movie", i)[0], top))
-    save("veri/oneri.json", [{**d, "s": score[d["id"]], "w": sorted(why[d["id"]], reverse=True)[:3]} for d in details])
-    print("oneri:", len(details))
+        for ids in pool.map(filmography, loved):
+            pool_ids.update(ids)
+        for ids in pool.map(acclaimed, [(a, b, p) for a, b in eras for p in range(1, 6)]):
+            pool_ids.update(ids)
+        details = list(pool.map(lambda i: detail("movie", i)[0], sorted(pool_ids - seen)))
+    details = [d for d in details if d["m"] >= 60]
+    save("veri/oneri.json", details)
+    print("oneri:", len(loved), "yonetmen,", len(details), "aday")
 
 
 def history(info, watch):
