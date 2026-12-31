@@ -11,7 +11,7 @@ from afisler import KEY, director_ok, get, norm
 OUT = "veri/tmdb.json"
 
 
-def candidates(title, year, kind):
+def candidates(title, year, kind, loose=False):
     seen, date = set(), "release_date" if kind == "movie" else "first_air_date"
     exact = {"primary_release_year": year} if kind == "movie" else {"first_air_date_year": year}
     for params in (exact, {}):
@@ -23,7 +23,7 @@ def candidates(title, year, kind):
             gap = abs(int(released) - year)
             names = {norm(hit.get(k) or "") for k in ("title", "original_title", "name", "original_name")}
             same = norm(title) in names
-            if gap > (2 if same else 1):
+            if gap > (2 if same else 1) and not (loose and same):
                 continue
             yield (0 if same else 1, gap, -hit.get("vote_count", 0)), hit["id"]
 
@@ -47,7 +47,7 @@ def look(film):
     title, year, _, _, slug, director = film
     best = None
     for kind in ("movie", "tv"):
-        ranked = sorted(candidates(title, year, kind))
+        ranked = sorted(candidates(title, year, kind, bool(director)))
         for score, film_id in ranked[:5]:
             info, credits = detail(kind, film_id)
             if director and kind == "movie":
