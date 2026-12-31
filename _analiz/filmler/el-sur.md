@@ -35,7 +35,7 @@ kaynakca: Wikipedia | https://en.wikipedia.org/wiki/El_Sur_(film) ; Mar Diestro-
 > Son planda kameranın karşısında durur, sesi sonunda güneyi göreceğini söyler. Film oraya varmaz. Babanın dönemediği yola kızı çıkacaktır. Bütün cevapları bulup bulmayacağını bilmeyiz, ama artık onu bir sihirbaz olarak sevmesi gerekmez.
 ## Hatırla
 - Yönetmen: Víctor Erice, İspanya, 1983
-- Oyuncular: Icíar Bollaín (Estrella'nın genç kızlığı), Rafaela Aparicio (Milagros), Aurore Clément (Irene Ríos)
+- Oyuncular: Omero Antonutti (Agustín), Sonsoles Aranguren (Estrella, 8 yaş), Icíar Bollaín (Estrella, 15 yaş), Lola Cardona (Julia), Rafaela Aparicio (Milagros), Aurore Clément (Irene Ríos)
 - Görüntü: José Luis Alcaine, karanlıktan çıkan ışık
 - Müzik: Enrique Granados
 - Başlık: Babanın terk ettiği güney İspanya

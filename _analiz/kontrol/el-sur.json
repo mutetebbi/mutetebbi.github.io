@@ -1,5 +1,5 @@
 {
-"dosya": "e59df0d3c13d9ad380497ccf26944ebd43945539e0cb557431c15a0de2fe164a",
+"dosya": "2fde321bdc7d9612261174083048e4b7b99ab2dd8edf3e664e77d06eb9c4eab5",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -298,8 +298,8 @@
 },
 "68": {
 "tur": "olgu",
-"kaynak": "https://adrianmartinfilmcritic.com/reviews/s/sur.html",
-"kanit": "Bollaín genç kız Estrella, Rafaela Aparicio Milagros; BFI Aurore Clément'i Irene Ríos olarak verir"
+"kaynak": "https://en.wikipedia.org/wiki/El_Sur_(film)",
+"kanit": "Oyuncu listesi: Antonutti Agustín, Aranguren 8 yaşındaki, Bollaín 15 yaşındaki Estrella, Cardona eşi Julia, Aparicio Milagros, Clément Irene Ríos"
 },
 "69": {
 "tur": "olgu",
@@ -364,6 +364,6 @@
 "Erice filmi tamamlanmamış drama der -> üçte biri çekilememiştir",
 "Querejeta para bulunamadığını söyler -> parasal nedenlerle keser",
 "replik ve neden silindi (filmin son cümlesi)",
-"üç oyuncu adı çıkarıldı (web çağrısı yetmedi, adıyla doğrulanamadı)"
+"Oyuncular satırına Antonutti, Aranguren ve Cardona eklendi (Vikipedi oyuncu listesi)"
 ]
 }

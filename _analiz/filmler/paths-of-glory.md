@@ -1,43 +1,54 @@
 film: 29b6 | Paths of Glory | 1957
+duzen: yeni
 ad: Zafer Yolları
 tema: savaş, iktidar, adaletsizlik, sınıf, vicdan
 etiket: edebiyat uyarlaması, gerçek olay, savaş, mahkeme filmi, siyah beyaz
-kaynak: Humphrey Cobb'un aynı adlı romanı, Fransız ordusundaki gerçek idamlardan
-replik: There are times when I am ashamed to be a member of the human race. | İnsan ırkının bir üyesi olmaktan utandığım anlar var. | Albay Dax
-neden: Dax bu sözü düşmana değil kendi ordusunun mahkemesine söyler. Utancın kaynağı, adaletin adaletsizlik için kullanılmasıdır.
+kaynak: Humphrey Cobb'un aynı adlı romanı (1935)
+replik: One way to maintain discipline is to shoot a man now and then. | Disiplini korumanın bir yolu, arada bir adam vurmaktır. | General Broulard
+neden: İdam burada bir suçun karşılığı olmaktan çıkar, bir yönetim aracına dönüşür. Filmin karşı çıktığı mantık bu sakin cümlededir.
 soru: Emre uymak, insanı sorumluluktan kurtarır mı?
-ozet: Savaşta en büyük tehlikenin karşı siperden değil, arkadaki şatodan geldiğini söyleyen bir film.
+ozet: 1916'da bir Fransız alayına, alınması neredeyse imkânsız bir tepeye saldırma emri verilir. Saldırı başarısız olunca generaller suçu askerlerde arar. Albay Dax, mahkemeye çıkarılan üç adamı savunmayı üstlenir.
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957 ; Wikipedia | https://en.wikipedia.org/wiki/Paths_of_Glory
 
 ## Yönetmen ve bağlam
-- Stanley Kubrick, Birinci Dünya Savaşı'nda geçen bu filmde düşmanı hiç göstermez. Asıl çatışma aynı ordunun içindedir.
-- Filmin gösterimi Fransa'da uzun yıllar yapılmaz. Ordunun itibarı hassas bir konudur.
-- Kirk Douglas'ın desteği filmin çekilebilmesini sağlar. İkili Spartacus'te yeniden çalışır.
-- Son sahnede şarkı söyleyen Christiane, sonradan Kubrick'in eşi olur.
+> Film, Humphrey Cobb'un romanına dayanır. Romanın arkasında da gerçek bir olay vardır: 1915'te Souain'de dört Fransız askeri idam edilir, adları ancak 1934'te temize çıkar. Başlık Thomas Gray'in bir şiirinden gelir. Şiire göre zafer yolları yalnızca mezara çıkar.
+> Kirk Douglas'ın şirketi yapıma ortak olur. Kubrick ile senarist Jim Thompson bir ara mutlu bir son yazar, Douglas ilk senaryoya dönülmesini ister. Filmin sertliği biraz da bu kavgadan çıkar.
+> Fransız ordusunu gösterme biçimi yüzünden film Fransa'da çekilemez, çekim Bavyera'da yapılır. Film Fransa'da 1970'lere kadar gösterilmez. Hikâyenin yıllar sonra bile rahatsız etmesi, onun yalnızca eski bir savaşı anlatmadığını gösterir.
 ## Anlatım
-- Siperde geriye doğru kayan kamera askerlerin yüzlerinden geçer. Şatodaki geniş ve parlak salonlar ise satranç tahtası gibidir.
-- Savaş alanı düzdür, çamurlu ve engellerle doludur. Saldırı görkemli değil, sonuçsuz bir sürünmedir.
-- Siperler dar ve karanlık, şato geniş ve aydınlıktır. Sınıf farkı ışıkla çizilir.
+> Georg Krause'nin siyah beyaz görüntüsü haber filmlerini andırır ve her şeyi keskin gösterir. Kamera siperlerde ve saldırıda uzun uzun yürür. Ebert bu uzun çekimlerin siper savaşının kalıcılığını ve saldırının yıkımını duyurduğunu yazar.
+> Subayların dünyası geniş planlarla, siperler yakın ve dar çekimlerle verilir. Gerald Fried'in müziği daha çok askerî davullardan oluşur. Trampet sesi filmin başında da sonunda da duyulur.
 ## Film analizi
-### Tepe
-- Saldırı emri bir generalin terfisi içindir. Askerlerin kaybı önceden yüzdelerle hesaplanır.
-- General Mireau siperde askerlere aynı neşeli soruyu sorar. Şoktaki askeri ise utanç kaynağı sayıp uzaklaştırır.
-- Kendi askerlerinin üzerine topçu ateşi emretmesi, düşmanın kim olduğunu belirsizleştirir.
-### Üç kişi
-- Başarısızlığın bedeli üç kişiye ödetilir. Seçilme biçimleri, suçla ilgileri olmadığını gösterir.
-- Biri kurayla, biri kişisel hesapla, biri istenmeyen adam sayıldığı için seçilir.
-### Mahkeme
-- Mahkeme bir törendir. Kayıt tutulmaz, savunma dinlenmez, sonuç baştan bellidir.
-- Mermer zeminde sanıklar bir oyun taşı gibi durur. Mekân, kararı önceden verir.
-### İdam sabahı
-- Yaralı asker sedyede bağlanıp ayıltılır. Düzen, kendi törenini eksik bırakmaz.
-- İçlerinden birini kişisel hesapla seçen subay, idamı yönetmek zorunda kalır ve af diler.
-### Teklif
-- General Broulard, Dax'ın öfkesini terfi isteği sanır. Vicdan, bu dilde karşılığı olmayan bir sözcüktür.
-### Şarkı
-- Son sahnede esir bir Alman kızı şarkı söyler ve askerler ağlar. Düşman, ilk kez bir insan yüzü olarak görünür.
-- Dax askerlere birkaç dakika daha verir. Cepheye dönüş emri kapıda beklemektedir.
+### Bir terfi, sekiz bin hayat
+> General Mireau saldırıyı önce reddeder. Sekiz bin askerin hayatı yanında kendi hırsının ne değeri olduğunu sorar. Broulard bir terfiden söz edince başarabileceklerine inanıverir.
+> Mireau bilerek yalan söylemez, kendini de kandırır. Kötülük burada canavarca bir yüzle gelmez, kendine iyi bir gerekçe bulur. Yarıdan fazla kayıp baştan göze alınır ve bu insanlar bir orana dönüşür.
+### Düşman arkadadır
+> İlk dalga iki siper arasındaki boş arazide durur, arkadakiler saldırmayı reddeder. Mireau kendi askerlerinin üstüne top ateşi emreder. Batarya komutanı yazılı emir olmadan bunu yapmaz.
+> Bu küçük itiraz filmin sorusuna verilmiş ilk cevaptır. Bir subay kâğıtta imza ister ve o toplar ateşlenmez. Sorumluluk bazen büyük bir isyandan önce, basit bir yazılı emir isteğinde başlar.
+### Suç, seçilen kişiye göre biçilir
+> Her bölükten bir asker seçilir. Subay Roget, kendi suçunu bilen Paris'i seçer. Roget bir keşifte yanlışlıkla kendi askerini öldürmüş, raporunda bunu gizlemiştir. Ferol istenmeyen adam sayıldığı için gönderilir. İki kez madalya almış Arnaud ise kurada çıkar.
+> Üç neden de korkaklıkla ilgili değildir. Gerçek suçlu seçen kişidir, kahraman ölüme gider. Broulard'ın disiplin dediği şey, böyle bir rastlantıya dayanır.
+### Mahkeme sonucu bekler
+> Yazılı bir iddianame yoktur, tutanak tutulmaz, sanıkların lehine kanıt kabul edilmez. Ebert bu mahkemenin mantığını şöyle özetler: Saldırıdan sağ dönenler, sağ oldukları için korkaktır.
+> Bu mantığın çıkışı yoktur. Masum olduğunu göstermenin tek yolu ölmüş olmaktır. Sivil hayatta avukat olan Dax hukukun dilini iyi bilir, ama karşısında o dili kullanan boş bir tören bulur.
+### Rakamların arkasında bir insan vardır
+> İdamı bekleyenlerden biri bir hamamböceğini gösterir ve ertesi sabah kendisinin ölmüş, böceğin sağ olacağını söyler. Generallerin hesaplarında kaybolan şey burada geri gelir. Ölüm bir oran olmaktan çıkar, tek bir kişinin sabahı olur.
+### Vicdan, hırs sanılır
+> Dax, topçu emrini Broulard'a bir balo sırasında bildirir. Broulard idamı durdurmaz, bu bilgiyi ancak idamdan sonra Mireau'ya karşı kullanır. Ardından Mireau'nun yerini Dax'a önerir, çünkü bütün çabasını bir terfi oyunu sanmıştır.
+> Dax'ın öfkesi buna patlar. Broulard başka türlü bir insan düşünemez. Bu, filmin en karanlık anıdır, çünkü iktidar vicdanı cezalandırmaz bile. Onu tanımaz.
+### Şarkı bir şeyi değiştirmez
+> Son sahnede askerler korkmuş bir Alman kıza sataşır. Kız "Sadık Süvari" şarkısını söylemeye başlayınca susarlar, bazıları ezgiye mırıldanarak katılır. Düşman burada bir ses ve bir yüz olur.
+> Ebert bu sahnenin seyirciyi rahatlatmadığını, kederi artırdığını söyler. Üstelik cepheye dönüş emri gelmiştir. Dax askerlerin biraz daha kalmasına izin verir. Elinden gelen bu kadardır ve film bu küçüklüğü gizlemez.
 ## Hatırla
-- Terfi için ölüm
-- Tören gibi adalet
-- Vicdanı anlamayan iktidar
-- Düşmanın sesiyle ağlamak
+- Yönetmen: Stanley Kubrick, ABD, 1957
+- Oyuncular: Kirk Douglas (Albay Dax), Adolphe Menjou (Broulard), George Macready (Mireau), Ralph Meeker (Paris), Joe Turkel (Arnaud), Timothy Carey (Ferol)
+- Görüntü: Georg Krause, haber filmi havasında siyah beyaz
+- Müzik: Gerald Fried, askerî davullar
+- Kaynak eser: Humphrey Cobb'un romanı, 1935
+- Başlık: Thomas Gray'in şiirinden, zafer yolları mezara çıkar
+- Gerçek olay: Souain olayı, 1915, idam edilen dört askerin itibarı 1934'te geri verilir
+- Dönem: Birinci Dünya Savaşı, Fransa, 1916
+- Ana tema: Kendi askerini harcayan iktidar
+- Unutulmaz sahneler: Siperde yürüyen kamera, mahkeme, idam, Alman kızın şarkısı
+- Karşıtlık: Subayların malikânesi, siperin darlığı
+- Son: Üç asker idam edilir, alay cepheye çağrılır
+- Yeri: Fransa'da 1970'lere, İsviçre'de 1970'e kadar gösterilmez

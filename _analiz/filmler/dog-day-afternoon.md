@@ -1,41 +1,50 @@
 film: 29bg | Dog Day Afternoon | 1975
+duzen: yeni
 ad: Köpeklerin Günü
 tema: umutsuzluk, medya, öfke, aşk, kimlik
-etiket: gerçek olay, tek mekân
-kaynak: 1972'deki Brooklyn banka soygunu ve üzerine yazılan dergi yazısı
-replik: Attica! Attica! | Attica! Attica! | Sonny, kalabalığa
-neden: Sonny'yi soyguncu olmaktan çıkarıp halkın öfkesine bağlar. Polisin kontrolsüz gücüne karşı ortak bir hafızayı çağırır.
+etiket: gerçek olay
+kaynak: P. F. Kluge ve Thomas Moore'un Life dergisindeki "The Boys in the Bank" yazısı
+replik: Attica! Attica! | Attica! Attica! | Sonny
+neden: Sonny tek bir adla kendi kuşatmasını bir hapishane isyanına bağlar. Kalabalık da soyguncunun yerinde polise kafa tutan birini görür.
 soru: Kalabalık bir insanı mı destekler, izlediği hikâyeyi mi?
-ozet: Herkesin baktığı, kimsenin gerçekten görmediği çaresiz bir adam.
+ozet: Sonny ve Sal sıcak bir ağustos günü Brooklyn'de bir banka soymaya kalkar. İş ters gider, çalışanlar rehin alınır, sokak polis ve kamerayla dolar. Çaresiz bir adam birkaç saat içinde televizyon yıldızına dönüşür.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Dog_Day_Afternoon ; Roger Ebert | https://www.rogerebert.com/reviews/dog-day-afternoon-1975 ; Wikiquote | https://en.wikiquote.org/wiki/Dog_Day_Afternoon
 
 ## Yönetmen ve bağlam
-- Sidney Lumet New York'un sokak gerçekliğini iyi bilir. Film, 1972'de yaşanmış bir banka soygununa dayanır.
-- Lumet 12 Angry Men'den beri kapalı mekânda baskı altındaki insanları anlatır.
-- Bir yıl sonra Network'te televizyonun öfkeyi nasıl sattığını doğrudan ele alacaktır.
-- Al Pacino ile John Cazale, The Godfather'daki kardeşliğin yorgun bir benzerini kurar.
+> Film yaşanmış bir olaya dayanır. John Wojtowicz ile Salvatore Naturile, 22 Ağustos 1972'de Brooklyn'de bir banka şubesini soymaya kalkar. Kuşatma on dört saatten uzun sürer. Life dergisi olayı bir ay sonra yazar, Frank Pierson da senaryoyu Wojtowicz'in çevresinde kurar.
+> Sidney Lumet adın sıcak, sıkıcı bir günü duyurmasını ister. Olay da sıradan bir günün içinden çıkar. Yorumcular filmi Vietnam ve Watergate sonrasının havasına bağlar. Polise, bankaya ve kuruma güvenmeyen bir sokak, soyguncuya kulak vermeye hazırdır.
 ## Anlatım
-- Müzik neredeyse hiç kullanılmaz. Doğaçlamaya açık oyunculuk ve el kamerası olayı canlı yayın gibi hissettirir.
-- Açılışta New York'un sıcak ve bezgin bir günü belgesel gibi gösterilir. Sonra banka kapısı kapanır.
-- Sıcaklık giderek hissedilir. Ter, uykusuzluk ve bozulan klima gerilimin parçasıdır.
+> Lumet filme özgün bir müzik yazdırmaz. Seyirciyi olayın gerçekliğine inandırmak isterken fona müzik koymayı doğru bulmaz. Elton John'un "Amoreena" şarkısı kaçış arabasının radyosundan duyulur. Lumet uzaktan, uzun odaklı merceklerle çeker ve filmin haber filmi gibi görünmesini ister.
+> Oyuncular Pierson'ın senaryosu içinde doğaçlama yapabilir. Konuşmalar bu yüzden yazılmış bir sahneden çok o anda çıkan bir tartışma gibi duyulur. Ebert, Sonny'nin açıklanmadığını ve çözümlenmediğini, yalnızca gösterildiğini yazar. Film seyirciye bir tanı koydurmaz, bir insanla vakit geçirtir.
 ## Film analizi
-### Beceriksiz soygun
-- Kasada para yoktur, plan ilk dakikada çöker. Sonny kötü bir suçlu, düşünceli bir insandır.
-- Rehinelerle yemek ve tuvalet sırası konuşulur. Banka, garip bir ev haline gelir.
-### Sokaktaki sahne
-- Slogan, polisin kanlı biçimde bastırdığı Attica hapishane isyanını hatırlatır. Sonny bir anda halkın sesi olur.
-- Televizyon soygunu gösteriye çevirir. Pizza dağıtıcısı bile yıldızdır.
-- Sonny kapıya çıktıkça oyuncuya dönüşür. Televizyona çalışıp çalışmadığı sorulunca, soruyu soran kanala geri çevirir.
-### Neden
-- Soygunun nedeni ortaya çıkınca kalabalığın desteği değişir.
-- Leon'la telefon konuşması, bağıran kalabalığın ortasında fısıltıyla yapılır. Filmin en mahrem anıdır.
-- Vasiyetini yazdırırken iki ailesini de düşünür. Kimseye yetememenin acısı ortaya çıkar.
-### Sal
-- Hangi ülkeye gitmek istediği sorulunca Wyoming der. Güldürür, sonra çaresizliğini gösterir.
-### Havaalanı
-- Rehinelerle kurulan yakınlık, suçlu ile kurban arasındaki sınırı bulanıklaştırır.
-- Rehineler kurtulunca Sonny'ye bakmadan uzaklaşır. Gün boyunca kurulan yakınlık bir anda silinir.
+### Kasa boşalmıştır, plan da
+> Üçüncü soyguncu Stevie cesaretini yitirip kaçar. Günlük para çoktan alınmıştır, kasada 1.100 dolar kalmıştır. Sonny seyahat çeklerinin kaydını yakınca duman dışarıda kuşku uyandırır, banka polisle çevrilir. Suç, daha başında bir beceriksizlik hikâyesine döner.
+> Rehin almak planda yoktur, panikle olur. Sonny astımlı güvenlik görevlisini iyi niyet göstermek için bırakır. Sal ise gerekirse öldürmeye hazır olduğunu söyler. Bankanın içinde iki çaresizlik yan yanadır, biri pazarlık eder, öteki silaha güvenir.
+### Attica, kalabalığa bir taraf verir
+> Dedektif Moretti, Sonny'yi pazarlık için dışarı çıkarır. Sonny üzerine gelen polislere "Attica!" diye bağırır, herkese o hapishane isyanını hatırlatır. Sokak coşar. Tek bir ad, bir banka soygununu polis gücüne karşı ortak bir öfkeye bağlar.
+> Ebert onu hayranlarının önündeki bir rock yıldızına benzetir. Sonny'nin kazandığı şey güçtür, ama ödünç alınmış bir güçtür. Kalabalık onu tanımadan sever.
+### Kamera herkese bir rol dağıtır
+> Pizzayı getiren genç kameralara el sallar ve yıldız olduğunu haykırır. Rehineler televizyonda olduklarını bilerek saçlarını tarar. Tehlike sürerken herkes görünüşünü düzeltir.
+> Bir sunucu Sonny'ye neden çalışmak yerine çaldığını sorar. Sonny sendikasız iş bulmanın zorluğundan ve banka veznedarlarının maaşından söz eder, sonra sunucunun haftada ne kazandığını sorar. İçeride ölmekte olduklarını söyler, sonra yayın kesilir. Televizyon çaresizliği gösterir, ama çaresizliğin nedenini dinlemez.
+### Kalabalığın sevgisi koşulludur
+> Paranın, sevgilisi Leon'un cinsiyet geçiş ameliyatı için gerektiği ortaya çıkar. Ebert, Sonny'nin biseksüelliği duyulunca kalabalığın ona sırt çevirdiğini, kısa süre sonra da eşcinsel hakları savunucularının onu desteklemeye geldiğini yazar. Sonny aynı adamdır, değişen yalnızca hakkında anlatılan hikâyedir.
+### Telefonda gösteri durur
+> İntihar girişiminden sonra hastaneye yatırılan Leon, Sonny ile telefonda konuşur. Pacino ile Sarandon bu konuşmayı doğaçlamayla kurar. Sonny birlikte kaçmayı önerir, Leon istemez. Sonny polise Leon'un soygunla ilgisi olmadığını söyler. Kendisi için bir çıkış bulamaz, sevdiği için bulmaya çalışır.
+> Annesi sokakta onu teslim olmaya çağırır, sözünü geçiremez. Sonny bir rehineye vasiyetini yazdırır, hayat sigortasını Leon'a ve eşi Angie'ye bırakır. Para bulmak için bankaya giren adamın bırakabileceği tek para, kendi ölümünden gelecektir.
+### Gidilecek bir ülke yoktur
+> Sonny, Sal'e nereye gitmek istediğini sorar. Sal "Wyoming" der, Sonny oranın bir ülke olmadığını söyler. John Cazale'in doğaçladığı bu cevap önce güldürür. Ardından Sal'in dünyasının ne kadar dar olduğu anlaşılır.
+> Havaalanında FBI görevlisi Murphy, Sal'i başından vurur. Sonny tutuklanır, rehineler kurtulur. Kapanış, Sonny'nin yirmi yıl hapis cezası aldığını, Leon'un New York'ta kadın olarak yaşadığını bildirir. Kameraların önünde geçen gün biter, hayatlar kimsenin izlemediği yerde sürer.
 ## Hatırla
-- Seyirlik çaresizlik
-- Kalabalığın değişen sevgisi
-- Söylenemeyen neden
-- Yakınlığın bir anda bitişi
+- Yönetmen: Sidney Lumet, ABD, 1975
+- Oyuncular: Al Pacino (Sonny), John Cazale (Sal), Chris Sarandon (Leon), Charles Durning (Moretti), Penelope Allen (Sylvia), James Broderick (Sheldon)
+- Senaryo: Frank Pierson
+- Görüntü: Victor J. Kemper, uzun odaklı mercekler, haber filmi havası
+- Kurgu: Dede Allen
+- Müzik: Özgün müzik yok, radyoda Elton John'dan "Amoreena"
+- Başlık: Yazın sıcak ve sıkıcı bir günü
+- Gerçek olay: 22 Ağustos 1972, Brooklyn'de banka soygunu ve rehine krizi
+- Arka plan: Attica hapishane isyanı, Vietnam ve Watergate sonrası güvensizlik
+- Ana tema: Çaresizliğin gösteriye dönüşmesi
+- Unutulmaz sahneler: Attica haykırışı, Leon'la telefon, vasiyet, Wyoming cevabı
+- Son: Sal vurulur, Sonny tutuklanır
+- Yeri: Özgün senaryo Oscar'ı

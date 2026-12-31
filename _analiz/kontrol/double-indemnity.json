@@ -1,0 +1,357 @@
+{
+"dosya": "5e597680cbeb82874e3b07a9d0d277cb9b6465645b9c8410dcc798fe3f649aba",
+"cumleler": {
+"1": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Cain'in aynı adlı novellasından"
+},
+"2": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Neff kayıtta aynı cümleyi aynı sözcüklerle söyler"
+},
+"3": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Cümle baştaki kayıtlı itirafta geçer"
+},
+"4": {
+"tur": "yorum"
+},
+"5": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Kurşun yarasıyla gece geç vakit bürosuna gelir, diktafona itiraf kaydeder"
+},
+"6": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "İkili kocayı öldürüp çifte tazminatı almayı planlar"
+},
+"7": {
+"tur": "yorum"
+},
+"8": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Novella Ruth Snyder cinayetine dayanır"
+},
+"9": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Snyder ve sevgilisi Judd Gray 1927'de kocayı öldürür, önce çifte tazminatlı poliçe alınmıştır"
+},
+"10": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Breen'in mektubu hikâyeyi kabul edilemez bulur"
+},
+"11": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Yapım kuralları suçlunun perdede bedel ödemesini ister"
+},
+"12": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Wilder ile Chandler birlikte yazar, dört ay geçinemezler"
+},
+"13": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Keyes bilgisiz bir iş arkadaşından Neff'in akıl hocası ve rakibine çevrilir"
+},
+"14": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Hafif komedilerde iyi adam rollerine alışkındır, Wilder'a hayatının hatasını yaptığını söyler"
+},
+"15": {
+"tur": "yorum"
+},
+"16": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Seitz'in görüntüsü Alman dışavurumculuğuna bağlanır"
+},
+"17": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Parlak Güney Kaliforniya dış mekânları kasvetli iç mekânlarla karşıtlık kurar"
+},
+"18": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Jaluzi ışığı hapishane parmaklığını çağrıştırmak için kullanılır"
+},
+"19": {
+"tur": "yorum"
+},
+"20": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Yaralı Neff'in itirafıyla başlar, hikâyeyi o anlatır"
+},
+"21": {
+"tur": "yorum"
+},
+"22": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "İtiraf Keyes'e yazılmış bir büro notu gibi kaydedilir"
+},
+"23": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Wilder huzursuz bir yaylı figürü önerir, Rózsa beğenir"
+},
+"24": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Süresi geçmiş araba sigortasını yeniletmek için gelir"
+},
+"25": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Merdivenin tepesinde havluyla görünür, halhalda adı yazılıdır"
+},
+"26": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Hız sınırı ve polis memuru üstüne çift anlamlı şakalaşma"
+},
+"27": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "İlk ziyarette kaza sigortasını sorar"
+},
+"28": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Yüz bulamayınca ayrılır, sonra da onu düşünmeyi sürdürür"
+},
+"29": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944",
+"kanit": "Üçüncü buluşmada kocayı öldürmekte anlaşırlar"
+},
+"30": {
+"tur": "yorum"
+},
+"31": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944",
+"kanit": "Aşk ve para bahanedir, ikisi kendi kişisel tarzlarıyla sarhoştur"
+},
+"32": {
+"tur": "yorum"
+},
+"33": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Araba sigortasının kopyası diye araya konan poliçeyi imzalar"
+},
+"34": {
+"tur": "yorum"
+},
+"35": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Çifte tazminat maddesini işletmek için tren kazası süsü verilir"
+},
+"36": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Neff arka koltukta saklanır, Phyllis sürerken Dietrichson'ı boğar"
+},
+"37": {
+"tur": "yorum"
+},
+"38": {
+"tur": "yorum"
+},
+"39": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Alçıyla trende Dietrichson kılığına girer"
+},
+"40": {
+"tur": "yorum"
+},
+"41": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Wilder, Phyllis'in arabayı çalıştırmakta zorlandığı sahneyi yeniden çeker"
+},
+"42": {
+"tur": "yorum"
+},
+"43": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944",
+"kanit": "Kendi ayak seslerini duyamadığını, bunun ölü bir adamın yürüyüşü olduğunu söyler"
+},
+"44": {
+"tur": "yorum"
+},
+"45": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Jerry's Market'te gizlice buluşurlar"
+},
+"46": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Cinayeti markette planlar ve konuşurlar"
+},
+"47": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Tramvay benzetmesi Keyes'indir, yolculuk mezarlıkta biter; Neff bunu aktarır"
+},
+"48": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Tramvaydan inip işten sıyrılmak ister, suçu Zachetti'ye yıkmayı tasarlar"
+},
+"49": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Phyllis Neff'i omzundan vurur, bir daha ateş edemez"
+},
+"50": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "İkinci kurşunu sıkamadığı ana kadar onu sevmediğini söyler"
+},
+"51": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Neff inanmadığını söyler, kucaklaşırken onu iki kez vurur"
+},
+"52": {
+"tur": "yorum"
+},
+"53": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Zachetti'ye seslenir, onu Lola'yı aramaya köşedeki dükkâna gönderir"
+},
+"54": {
+"tur": "yorum"
+},
+"55": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub.html",
+"kanit": "Küçük adamı ona hangi taleplerin sahte olduğunu söyler"
+},
+"56": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Keyes'in kaydında Neff'i on bir yıldır tanıdığı ve ona koşulsuz kefil olduğu duyulur"
+},
+"57": {
+"tur": "yorum"
+},
+"58": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Aradığın adam fazla yakındı, masanın tam karşısında der"
+},
+"59": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Keyes bundan da yakın olduğunu söyler"
+},
+"60": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Keyes Neff'in sigarasını yakar, film boyunca süren puro yakma tersine döner"
+},
+"61": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944",
+"kanit": "Keyes için baba figürü ya da daha fazlası der"
+},
+"62": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "İdam sahnesi çekilir, Wilder hikâyenin iki adam arasında olduğunu söyleyip büroda bitirir"
+},
+"63": {
+"tur": "yorum"
+},
+"64": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Billy Wilder'ın 1944 tarihli Amerikan filmi"
+},
+"65": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Oyuncu listesindeki roller aynı: Heather Lola, Powers Dietrichson, Barr Zachetti"
+},
+"66": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Senaryo Wilder ve Chandler"
+},
+"67": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Seitz'in ışığı, kasvetli iç mekânlar ve jaluzi çizgileri"
+},
+"68": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Müzik Miklós Rózsa"
+},
+"69": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "İstatistikçe ender ölümlerde ödemeyi ikiye katlayan madde"
+},
+"70": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Cain'in novellası"
+},
+"71": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Ruth Snyder'ın 1927'de kocasını öldürmesi"
+},
+"72": {
+"tur": "yorum"
+},
+"73": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Araba, market ve kapanıştaki büro sahnesi anlatılır; merdiven ve kibrit Filmsite'ta"
+},
+"74": {
+"tur": "yorum"
+},
+"75": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/doub4.html",
+"kanit": "Phyllis ölür, Neff kapıda yığılır, Keyes yanındadır ve ambulans ister"
+},
+"76": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Double_Indemnity",
+"kanit": "Kara filmin kurucu örneği sayılır, yedi Oscar adaylığı"
+}
+},
+"degisen": [
+"MacMurray rolü almanın hata olacağını düşünür -> Wilder'a hayatının hatasını yaptığını söyler (kaynak)",
+"Keyes uyarlamada büyür -> değişir (kaynak)",
+"Kaza sigortası \"ardından\" sorulur -> ilk görüşmede sorulur (sıra doğrulanamadı)",
+"Neff cinayet düşündüğünü anlar -> evden ayrılır ama onu düşünmeyi bırakamaz, üçüncü buluşmada birlikte karar verirler",
+"Şapkasını indirir, yüzünü saklar -> silindi (kaynakta görülmedi)",
+"Araba olay yerinden ayrılırken çalışmaz -> Phyllis arabayı bir türlü çalıştıramaz",
+"Tramvay sözü son durağa kadar -> Keyes'in sözü, yolculuk mezarlıkta biter",
+"Karşısındaki masada oturduğunu -> fazla yakında, masanın tam karşısında"
+]
+}

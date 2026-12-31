@@ -1,40 +1,47 @@
 film: 1bsG | Walkabout | 1971
-ad: 
+duzen: yeni
 tema: uygarlık, doğa, iletişimsizlik, büyüme, sömürgecilik
 etiket: edebiyat uyarlaması, yol filmi
-kaynak: James Vance Marshall'ın aynı adlı romanı
-replik: He can't understand. He doesn't know what a ladder is. | Anlayamaz. Merdivenin ne olduğunu bilmiyor. | Genç kız
-neden: İki dünya arasındaki uçurumu tek nesneyle anlatır. Kız, kendi bilgisini evrensel sanır.
-soru: Anlamadığımız birine teşekkür etmeyi bile neden unuturuz?
-ozet: Üç gencin aynı yolda yürüyüp birbirine ulaşamaması.
+kaynak: James Vance Marshall'ın "Walkabout" adlı romanı
+soru: Aynı yolda yürüyen iki insan neden birbirine ulaşamaz?
+ozet: Avustralya çölünde yalnız kalan bir genç kız ile küçük kardeşi, tek başına yolculuk eden bir Aborjin gençle karşılaşır. Üçü birlikte yürür. Yol onları birbirine yaklaştırır, ama aynı dili kurmaları kolay olmaz.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Walkabout_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-walkabout-1971 ; Norman N. Holland, A Sharper Focus | https://www.asharperfocus.com/Walkabout.html
 
 ## Yönetmen ve bağlam
-- Görüntü yönetmenliğinden gelen Nicolas Roeg, Avustralya çölünü hem gerçek hem düşsel bir mekân olarak çeker.
-- Roeg görüntüyü de kendisi çeker. Hikâyeden çok karşılaşmaların yarattığı duyguyu izler.
-- "Walkabout", genç bir Aborjinin doğada tek başına yaşamayı öğrendiği yolculuğun adıdır.
-- David Gulpilil'in ilk filmidir. Yıllar içinde Avustralya sinemasının en önemli yüzlerinden olur.
+> Nicolas Roeg görüntü yönetmenliğinden gelir ve bu geçmiş filmin güçlü görsel düzeninde kendini gösterir. Edward Bond'un senaryosu James Vance Marshall'ın 1959 tarihli romanına gevşek biçimde dayanır. Bond önce on dört sayfalık el yazısı notlar verir. Roeg çekimde çok şeyi doğaçlamaya ve rastlantıya bırakır.
+> Romanda çocuklar bir uçak kazasıyla çölde kalır. Filmde ise onları oraya babaları götürür. Bu değişiklik tehlikenin kaynağını da değiştirir. Çöle gelmeden önce bozulan bir şey vardır.
 ## Anlatım
-- Çarpıcı kurgu, av sahnesiyle kasap tezgâhını, doğa ile şehri yan yana getirir. Radyo sesi çölde anlamsızlaşır.
-- Böcekler, sürüngenler ve gökyüzü insanla eşit önemde çekilir. İnsan, manzaranın sahibi değildir.
-- Zaman ileri geri sıçrar. Bazı görüntüler bir anı mı, bir istek mi, belli olmaz.
+> Roeg'in kamerası kertenkelelere, akreplere, yılanlara ve kuşlara duygusallığa kapılmadan bakar. İnsan bu dünyanın merkezi gibi görünmez, canlılardan biridir. Müziği John Barry besteler.
+> Aborjin gencin kanguru avı, bir kasap dükkânının görüntüleriyle iç içe kurgulanır. Çöl ile şehir böylece yan yana gelir. Ebert filmde zamanın belirsiz kaldığını söyler ve bazı anların hayal olup olmadığını sorar. Seyirci de çocuklar gibi yönünü kendisi bulmak zorundadır.
 ## Film analizi
-### Şehirden gelen şiddet
-- Babanın şiddeti açıklanmaz. Tehlike çölden değil, şehirden gelmiştir.
-- Tuğla duvar ile çöl yan yana gösterilir. İki yerin de kuralları ve acımasızlığı vardır.
-### Dil
-- Küçük çocuk işaretlerle anlaşır, genç kız ise kendi dilinde ısrar eder.
-- Kız, suyu İngilizce sorar ve anlaşılmayınca sinirlenir. Çocuk içme hareketi yapar, sorun çözülür.
-### Av ve kasap
-- Gencin avı ile şehirdeki et tezgâhı art arda gelir. Hangisi daha vahşidir?
-- Beyaz avcıların arabadan ateş etmesi, onun ölçülü avını anlamsızlaştırır.
-### Dans
-- Aborjin gencin dansı bir çağrıdır. Karşılık bulamaması ölümcül olur.
-- Kız korkar ve kapıyı kapatır. Bir reddetme değil, okuyamadığı bir dildir.
-### Mutfaktaki hatıra
-- Final, yitirilen bir cenneti hatırlar. Ama bu anı da güzelleştirilmiştir.
-- Yıllar sonra şehirde, kocası terfisinden söz ederken aklı o gölettedir. Kaybettiğini ancak artık dönemeyince anlar.
+### Tehlike çölden önce gelir
+> Film Sydney'de, tuğla ve beton arasında başlar. Baba, okul formalı iki çocuğunu piknik diye çöle götürür. Orada onlara ateş eder. Küçük kardeş bunu oyun sanır, kız ise olanı anlar. Baba sonra arabayı yakar ve kendini öldürür.
+> Kız babasının ölümünü kardeşinden saklar. Piknikten kalan yiyeceği alıp yürümeye başlar. Filmin ilk susuşu budur. Bir şeyi söylememek kardeşini korur, ama kızı onunla yalnız bırakır.
+### Su istemek için sözcük gerekmez
+> Buldukları su birikintisi ertesi sabah kurur. Karşılarına çıkan Aborjin genç İngilizce bilmez, kız buna sinirlenir. Küçük çocuk susadığını hareketlerle anlatır. Genç de kuru yatağın altından su çekmeyi gösterir.
+> Çocuk, karşısındakinin ne bildiğini sormadan ona kendi ihtiyacını gösterir. Kız ise önce kendi dilinin anlaşılmasını bekler. İki erkek çocuk birbirinin dilinden birkaç sözcük öğrenir, kız bu çabaya katılmaz. Aradaki mesafe bilgisizlikten çok alışkanlıktan doğar.
+### Avlanmak ile öldürmek aynı şey sayılmaz
+> Genç, kanguru etini iki kardeşle paylaşır. Kasap dükkânı görüntüleri, şehrin de etle yaşadığını hatırlatır. Fark, birinin öldürdüğünü görmesi, ötekinin onu tezgâhta bulmasıdır.
+> Daha sonra genç bir manda avlarken iki beyaz avcı kamyonla gelir ve birkaç mandayı vurur. Norman N. Holland gencin bu kıyım karşısında umutsuzluğa kapıldığını yazar. Genç sonra çiftliğin önünden kimseyle konuşmadan geçer. Silah, onun avla kurduğu ilişkiyi hükümsüz kılar.
+### Dans bir sorudur, cevabı gelmez
+> Genç bedenini boyar ve kızın önünde kur yapma dansına başlar. Bütün gün dans eder, gece olunca da gücü tükenene dek sürdürür. Kız ondan saklanır. Kardeşine ertesi gün ayrılacaklarını söyler.
+> Ebert, kızın onu daha çok bir merak konusu ve bir kolaylık olarak gördüğünü yazar. Genç de bildiği tek dille konuşur. İkisi de kendi dünyasının kurallarına bağlıdır. Dans kızın ne duyduğunu bilmeden sürer, kız da karşılık vermeden saklanır.
+### Kız ölüme de bir yabancı gibi bakar
+> Sabah iki kardeş okul formalarını giyer. Küçük çocuk ablasını gencin ağaçta asılı duran bedenine götürür. Kız çok az duygu gösterir ve ölünün göğsündeki karıncaları siler.
+> Forma, onun geri dönmek istediği düzenin işaretidir. Karıncaları silen el ise geç kalmış bir yakınlıktır. Film bu ölümü dansın hemen ardına koyar, aradaki bağı kurmak seyirciye kalır.
+### Cennet ancak yitince görünür
+> Yıllar sonra kız büyümüştür, evinde akşam yemeği hazırlar. Eve gelen kocası ona sarılıp iş yerindeki dedikoduları anlatır. Kızın aklında ise üçünün çıplak yüzdüğü bir gölet vardır. Bunu hatırlıyor mu, hayal mi ediyor, belli olmaz.
+> Finalde Housman'ın "A Shropshire Lad" kitabından bir şiir okunur. Ebert filmin asıl konusunu iletişimin gizemi olarak görür. İki insan ihtiyaçlarını ve düşlerini anlatacak bir yol bulamadığı için hayatlar yıkılır. Gölet güzeldir, ama kız onu ancak dönemeyeceği bir yerden görebilir.
 ## Hatırla
-- İki uygarlığın sağırlığı
-- Çocuğun kolayca kurduğu dil
-- Okunamayan çağrı
-- Güzelleştirilen anı
+- Yönetmen: Nicolas Roeg, Birleşik Krallık, Avustralya ve ABD ortak yapımı, 1971
+- Oyuncular: Jenny Agutter (genç kız), Luc Roeg (küçük kardeş), David Gulpilil (Aborjin genç), John Meillon (baba)
+- Senaryo: Edward Bond
+- Müzik: John Barry
+- Başlık: Aborjin gencin yetişkinliğe geçerken doğada tek başına geçirdiği yaklaşık altı ay
+- Kaynak eser: James Vance Marshall, "Walkabout", 1959
+- Ana tema: İletişimin kurulamaması
+- Unutulmaz sahneler: Çölde yanan araba, kuru yataktan su çekme, dans, gölette yüzme
+- Simgeler: Okul forması = geride bırakılamayan düzen, gölet = yitirilen masumiyet
+- Karşıtlık: Küçük çocuk işaretle anlaşır, ablası anlaşılmayı bekler
+- Son: Genç ölür, büyüyen kız göleti hatırlar ya da hayal eder
+- Yeri: 1971 Cannes Film Festivali yarışma filmi

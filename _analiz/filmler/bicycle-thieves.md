@@ -1,42 +1,54 @@
 film: 23hW | Bicycle Thieves | 1948
+duzen: yeni
 ad: Bisiklet Hırsızları
 tema: yoksulluk, baba, onur, işsizlik, çocukluk
 etiket: edebiyat uyarlaması, siyah beyaz
-kaynak: Luigi Bartolini'nin aynı adlı romanı
-replik:  | Ölümden başka her şeyin çaresi var. | Antonio
-neden: Antonio bunu umutla söyler. Oysa gün bitmeden, çaresi olmayan başka bir şeyi, onurunu yitirecektir.
+kaynak: Luigi Bartolini'nin aynı adlı romanı (1946), çok serbest bir uyarlama
+replik:  | Yaşarsın ve acı çekersin. | Antonio, oğlu Bruno'ya
+neden: Antonio bu sözün hemen ardından derdi boş verir ve oğluna pizza yemeyi önerir. Film de acı ile küçük bir sevinci hep böyle yan yana tutar.
 soru: Dürüst kalmak, yalnızca karnı tok olanların hakkı mıdır?
-ozet: Bir bisikletin peşinde geçen bir günde, bir oğlun babasını ilk kez insan olarak görmesi.
+ozet: Savaş sonrası Roma'da işsiz bir baba afiş asma işi bulur ve bisikletini rehinden kurtarır. Bisiklet daha ilk iş gününde çalınır. Antonio ile küçük oğlu Bruno'nun arayışı, bir kentin yoksul bir insana ne kadar yer açtığını gösterir.
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949 ; Norman N. Holland, A Sharper Focus | https://asharperfocus.com/bicycle.html ; Wikipedia | https://en.wikipedia.org/wiki/Bicycle_Thieves ; Wikipedia (İtalyanca) | https://it.wikipedia.org/wiki/Ladri_di_biciclette
 
 ## Yönetmen ve bağlam
-- Vittorio De Sica ve senarist Cesare Zavattini, İtalyan yeni gerçekçiliğinin temel yapıtlarından birini kurar.
-- Yapımcılar tanınmış bir yıldız ister, De Sica kabul etmez. Antonio'yu fabrika işçisi Lamberto Maggiorani oynar.
-- Zavattini sıradan bir insanın sıradan bir gününün sinema için yeterli olduğunu savunur.
-- De Sica, Umberto D.'de aynı bakışı yalnız bir ihtiyara çevirir.
+> Vittorio De Sica bu filmi büyük bir stüdyonun desteği olmadan yapar. Stüdyo dekoru kurmaz, filmi bütünüyle gerçek mekânlarda çeker. Senaryoda, komünist parti üyesi olan yazar Cesare Zavattini ile çalışır.
+> Bartolini'nin romanında kahraman orta sınıftan bir aydındır. De Sica onun yerine işsiz bir babayı koyar. Yazar bu yüzden filmi eleştirir, ama film anlamını burada bulur. Bisikletini yitiren kişi artık ekmeğini de yitirir.
+> Film İtalya'da düşmanca karşılanır. Yurt dışında ise beğeniyle karşılanır.
 ## Anlatım
-- Gerçek sokaklar ve profesyonel olmayan oyuncular kullanılır. Kamera, kalabalığın içinde bir baba ile oğlunu kaybetmemeye çalışır.
-- Bruno'nun babasının adımlarına yetişmeye çalışması, ilişkilerini söze gerek kalmadan anlatır.
-- Müzik duyguyu yükseltir ama kamera ölçülüdür. Acı, kalabalığın sıradan akışında kaybolur.
+> Başroldeki Lamberto Maggiorani fabrika işçisidir. Bruno'yu oynayan Enzo Staiola'yı ise De Sica, babasının çiçek satmasına yardım ederken görür. Antonio'nun hırsızlığından hemen önce gösterişli arabalar az kalsın Bruno'yu ezer. Kent, çocuğu fark etmeden akıp gider.
+> Bu yalınlık hazırlıksızlık sayılmaz. Hırsızlık sahnesi altı kamerayla çekilir. Norman Holland, Antonio'nun sahneden sahneye hep kalabalıkların karşısında kaldığını söyler.
 ## Film analizi
-### İş ve bisiklet
-- Bisiklet bir eşya değildir. İş, ekmek ve bir babanın saygınlığı ona bağlıdır.
-- Maria çeyizlik çarşafları rehin verir. Depodaki binlerce çarşaf, herkesin aynı durumda olduğunu gösterir.
-- Bisiklet, Rita Hayworth afişi yapıştırılırken çalınır. Parlak bir düş dünyası, yoksul bir sokağın duvarındadır.
-### Kapalı kapılar
-- Polis, sendika, kilise ve falcı sırayla denenir. Hiçbiri bu kadar küçük bir kayıpla ilgilenmez.
-- Kilisede yoksullara çorba karşılığı dua ettirilir. Yardım bile bir düzene bağlıdır.
-### Lokanta
-- Baba ile oğul bir öğün için dertlerini unutur. Yan masadaki zengin çocuk Bruno'ya bakar.
-- Antonio kazanacağı parayı hesaplamaya başlayınca sevinç söner. Yoksul insan için hayal bile bir hesaptır.
-### Hırsızın sokağı
-- Hırsız da yoksuldur. Antonio onu bulduğunda karşısında bir düşman değil, kendi benzerini görür.
-- Mahalle hırsızı korur, genç adam sara nöbeti geçirir. Haklı olmak hiçbir işe yaramaz.
-### Son hırsızlık
-- Antonio sonunda kendisi çalmaya kalkar. Yoksulluk, dürüst bir insanı da aynı yere getirir.
-- Yüzlerce bisiklet stadın önünde durur. Herkesin bisikleti var gibidir, onunki yoktur.
-- Bruno babasının tokatlandığını görür. Sonra elini tutar. Bu el, affetmekten çok birlikte kalmaktır.
+### Bir bisiklet, evin çarşaflarına mal olur
+> Maria, çeyizinden kalan çarşafları yataktan söker. Karı koca bunları rehin bırakıp bisikleti geri alır. Rehincinin görevlisi bohçayı koymak için merdivene çıkar, raflar başkalarının çarşaflarıyla doludur.
+> Bu tek görüntü, bir ailenin derdini bütün kentin derdine çevirir. Bisikletin markası "Fides"tir, Latincede inanç ve güven demektir. Aile, güvenini bu iki tekerleğe bağlar.
+### Düş, duvarda asılı kalır
+> Antonio ilk iş gününde duvara Rita Hayworth'un bir film afişini yapıştırır. Bisiklet tam o sırada çalınır. Ebert bu görüntüde yıldızların dünyası ile sokağın gündelik hayatı arasındaki alaycı karşıtlığı görür.
+> Antonio başkalarına düş satan bir işte çalışmaktadır. Kendi küçük düşü ise arkasından çekilip götürülür.
+### Herkes vardır, yardım eden azdır
+> Polis şikâyeti yazar ve yapabileceği pek bir şey olmadığını söyler. Bir arkadaşı çöpçülerden yardım toplar ve pazarda hep birlikte ararlar, ama buldukları kadronun numarası tutmaz. Yoksullara yardım dağıtılan kilisede de Antonio'nun peşinde olduğu yaşlı adam elinden kaçar.
+> Holland'a göre kilise kalabalığa yardım eder, tek bir insana edemez. Filmin acısı da burada büyür. Karşısında tek bir kötü olsaydı Antonio onunla dövüşebilirdi. Oysa her kapıda başka bir ilgisizlik bekler.
+> Umudu tükenince falcı kadına gider. Daha önce oraya karısı gitmişti, şimdi sıra ondadır. Çaresizlik insana her kapıyı çaldırır.
+### Bir tabak makarna, bir sınıf sınırı
+> Baba ile oğul lokantaya oturur, Bruno biraz şarap içer. Yakınlarında bir aile makarna yer, süslü tatlısını yiyen varlıklı bir çocuk Bruno'ya bakar. Antonio böyle yemek için ayda en az bir milyon liret gerektiğini söyler.
+> Ebert filmde zenginliğin milyonerlerle gösterilmediğini, makarna alabilmek olarak göründüğünü yazar. Sınır bu kadar yakındır. Birkaç adım ötedeki masa, başka bir ülke gibidir.
+### Haklı olmak yetmez
+> Antonio hırsızı sonunda bulur. Mahalleli gencin çevresini sarar, genç fenalaşır ve suç Antonio'nun üstüne kalır. Polis evi arar, bir şey bulamaz. Tanık yoktur, komşular da genci koruyacaktır.
+> Antonio bisikletini kimin çaldığından emindir, ama bu hiçbir işe yaramaz. Son hırsızlığın yolu burada açılır.
+### Hırsızların çoğulu
+> Stadın önünde yüzlerce bisiklet durur. Antonio Bruno'yu tramvayla yakındaki bir durağa yollar ve sahipsiz görünen bir bisikleti alır. Hemen yakalanır. Bruno tramvayı kaçırmıştır, babasının bisikletten çekilip alındığını görür.
+> İtalyanca adda "hırsızlar" çoğuldur ve son sahne bunun nedenini gösterir. Bisikletin sahibi, ağlayan Bruno'yu fark edip Antonio'yu bıraktırır. Antonio'ya en büyük iyiliği, onun soyduğu adam yapar.
+> Baba gözyaşını tutmaya çalışır, oğul elini tutar. İkisi kalabalığa karışır. Bu son plan Chaplin filmlerine bir selamdır. Bisiklet de onur da geri gelmez, geriye bir el kalır.
 ## Hatırla
-- Bir eşyaya bağlı onur
-- İlgisiz kurumlar
-- Hırsıza dönüşen kurban
-- Tutulan el
+- Yönetmen: Vittorio De Sica, İtalya, 1948
+- Oyuncular: Lamberto Maggiorani (Antonio), Enzo Staiola (Bruno), Lianella Carell (Maria), Vittorio Antonucci (hırsız)
+- Senaryo: Cesare Zavattini ve De Sica'nın da olduğu bir yazar grubu
+- Görüntü: Carlo Montuori, gerçek mekânlar
+- Müzik: Alessandro Cicognini
+- Akım: İtalyan yeni gerçekçiliği
+- Kaynak eser: Luigi Bartolini'nin romanı, 1946
+- Başlık: Özgün adda iki sözcük de çoğul, "bisiklet hırsızları"
+- Dönem: Savaş sonrası Roma, işsizlik
+- Unutulmaz sahneler: Rehin bırakılan çarşaflar, Rita Hayworth afişi, lokanta, stadın önü
+- Simgeler: Bisiklet = iş ve güven, "Fides" markası = inanç
+- Son: Antonio çalar, yakalanır, bağışlanır, Bruno elini tutar
+- Yeri: Onur Oscar'ı, 1952 Sight & Sound anketinde birinci

@@ -3,9 +3,11 @@ duzen: yeni
 ad: Üç Renk: Kırmızı
 tema: dostluk, yalnızlık, kader, vicdan, gözetim
 etiket: özgün senaryo
+replik:  | Neyin gerçek olup olmadığına karar vermek artık bana alçakgönüllülük eksikliği gibi geliyor. | Yargıç Joseph Kern
+neden: Ömrünü hüküm vererek geçirmiş bir adam, hüküm verme hakkından kuşku duyar. Yargının geri çekildiği yerde kardeşliğe yer açılır.
 soru: Yanımızdan geçen yabancılara ne borçluyuz?
 ozet: Cenevre'de yaşayan öğrenci ve model Valentine, arabasıyla bir köpeğe çarpar. Köpeğin sahibi, komşularının telefonlarını dinleyen emekli bir yargıçtır. Aralarında doğan yakınlık, insanın bir yabancıya karşı neyle yükümlü olduğunu sordurur.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Red ; Red: A Fraternity of Strangers, Criterion | https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Red ; Red: A Fraternity of Strangers, Criterion | https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection ; Three Colours trilogy, Wikipedia | https://en.wikipedia.org/wiki/Three_Colours_trilogy ; Three Colours: Red, the m0vie blog | https://them0vieblog.com/2011/12/01/non-review-review-three-colours-red/
 
 ## Yönetmen ve bağlam
 > Kırmızı, Üç Renk üçlemesinin son halkasıdır ve kardeşliğe karşılık gelir. Senaryoyu Kieślowski ile avukat Krzysztof Piesiewicz yazar. Roger Ebert filmi "karşı aşk filmi" diye adlandırır. Hikâyenin merkezinde bir çift yerine, genç bir kadın ile yaşlı bir adam arasındaki ruh yakınlığı durur.
@@ -33,10 +35,10 @@ kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Red ; Red: A 
 > Valentine'in haberde donan yüzü, sakız reklamı için verdiği pozu andırır. Bir oyun olarak verilen poz, gerçek bir anın yüzü olmuştur. Film bunun kader mi rastlantı mı olduğunu söylemez. Batan feribottan yalnızca yedi kişi kurtulmuştur, sevinç de bu yüzden tam olamaz. Geriye, yabancıların hayatlarının sandığımızdan daha çok birbirine değdiği düşüncesi kalır.
 ## Hatırla
 - Yönetmen: Krzysztof Kieślowski, Polonya, 1994
-- Oyuncular: Jean-Louis Trintignant (yargıç Joseph Kern)
+- Oyuncular: Irène Jacob (Valentine), Jean-Louis Trintignant (yargıç Joseph Kern), Jean-Pierre Lorit (Auguste), Frédérique Feder (Karin)
 - Görüntü: Piotr Sobociński, kırmızı nesneler, dışarıda bırakılan mavi
 - Müzik: Zbigniew Preisner, "Bolero"
-- Başlık: Üçlemenin kırmızısı, kardeşlik
+- Başlık: Fransız bayrağının kırmızısı, kardeşlik
 - Mekân: Cenevre
 - Ana tema: Yabancılar arasındaki bağ
 - Unutulmaz sahneler: Telefon hatlarının içinden açılış, yargıcın evi, defile gecesi, feribot haberi
