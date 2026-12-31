@@ -38,7 +38,16 @@ kaynakca: Ingmar Bergman Vakfı | https://www.ingmarbergman.se/en/node/2338 ; Ga
 > Ertesi sabah Jof, tepede Ölüm'ün peşinde dans edenleri görür. Bergman bu planı fırtına öncesinde beliren bir bulutun altında birkaç dakikada çeker. Oyuncular gittiği için onların yerine ekipten kişiler ve birkaç turist geçer.
 > Mia, kocasına düşleri yüzünden takılır. Film de hüküm vermez, öte dünyayı bir hayalcinin anlattığı kadarıyla bırakır. Gary Giddins'e göre filmin asıl bakışı bu soytarınındır. Büyük soruyu soranlar tepenin ardında kaybolur, süt ve çileği paylaşanlar yola devam eder.
 ## Hatırla
-- Ölümden kazanılan zaman
-- Cevap arayan şövalye, yardım eden silahtar
-- Kilisenin dışına çıkan kutsal
-- Tek bir anlamlı iş
+- Yönetmen: Ingmar Bergman, İsveç, 1957
+- Oyuncular: Max von Sydow (Block), Gunnar Björnstrand (Jöns), Bengt Ekerot (Ölüm), Nils Poppe (Jof), Bibi Andersson (Mia)
+- Görüntü: Gunnar Fischer, sert siyah beyaz
+- Başlık: Vahiy Kitabı, yedinci mühür, gökte sessizlik
+- Dönem: Veba, Haçlı Seferi dönüşü
+- Arka plan: Nükleer savaş korkusu, Bergman'ın ölüm korkusu
+- Çıkış noktası: "Ahşap Üzerine Resim" oyunu, Täby kilisesindeki resim
+- Ana tema: Tanrı'nın sessizliği
+- Unutulmaz sahneler: Sahilde satranç, çilek ve süt, ölüm dansı
+- Simgeler: Satranç = kazanılan zaman, süt ve çilek = kilisesiz komünyon, Jof ile Mia = Yusuf ile Meryem
+- Karşıtlık: Block arar, Jöns yardım eder
+- Son: Block aileyi kurtarır, Ölüm ötekileri alır
+- Yeri: Cannes Jüri Özel Ödülü, Bergman'ın dünyaya açılışı
