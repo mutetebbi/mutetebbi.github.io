@@ -15,7 +15,7 @@ import unicodedata
 e = html.escape
 ESIK = 4.5
 ZORUNLU = ("film", "tema", "etiket", "soru", "ozet")
-ALANLAR = ZORUNLU + ("ad", "kaynak", "replik", "neden", "bitis", "hazirlik")
+ALANLAR = ZORUNLU + ("ad", "kaynak", "replik", "neden", "bitis", "hazirlik", "duzen", "kaynakca", "puan")
 BOLUMLER = ("Anlatım", "Film analizi", "Hatırla")
 
 
@@ -182,6 +182,18 @@ def main():
             out += "<p>İzleme listesinde: " + ", ".join(a(k, n) for _, n, k in wait) + ".</p>"
         return out + "</div>"
 
+    def metin(s, d, end, src):
+        soru = f'<div class="sq"><h3>Filmin sorduğu</h3><p>{e(d["soru"])}</p></div>'
+        alt = f'<p class="src">{src} <a href="{e(link[s])}">Letterboxd sayfası</a></p></div>'
+        if d.get("duzen") != "yeni":
+            return replik(d) + f'<div class="ft">{d["govde"]}{soru}<h3>Özet</h3><p>{e(d["ozet"])}</p>{end}{alt}'
+        # yeni duzen: once ozet ve soru, sonu acik eden bolumler uyaridan sonra
+        kay = [x.split(" | ") for x in d.get("kaynakca", "").split(" ; ") if x]
+        kaynak = '<p class="src">Yararlanılan kaynaklar: ' + ", ".join(f'<a href="{e(u.strip())}">{e(t.strip())}</a>' for t, u in kay) + ".</p>" if kay else ""
+        puan_ = f'<div class="np"><h3>Neden {puan[s][2]:g} yıldız?</h3><p>{e(d["puan"])}</p></div>'.replace("4.5", "4,5") if d.get("puan") else ""
+        return (f'<div class="ft gi"><p>{e(d["ozet"])}</p>{soru}</div>' + replik(d) + puan_
+                + f'<div class="ft uz"><p class="sp"><b>Buradan sonrası filmin sonunu açık eder.</b></p>{d["govde"]}{end}{kaynak}{alt}')
+
     def makale(i, s):
         d, p, n = an[s], order[i - 1], order[(i + 1) % len(order)]
         ad = e(puan[s][0]) + (f' <span lang="tr">({e(d["ad"])})</span>' if d.get("ad") and d["ad"] != puan[s][0] else "")
@@ -193,9 +205,7 @@ def main():
         return (f'<article class="fa" id="{ids[s]}" tabindex="-1"><header class="fh">{img(s)}<div><h2>{ad}</h2><p>{e(sub(s))}</p>'
                 + '<ul class="kw" aria-label="Tema kelimeleri">' + items(f'<button type="button" data-k="{e(k)}">{e(k)}</button>' for k in d["tema"])
                 + '</ul><ul class="kw et" aria-label="Etiketler">' + items(f'<button type="button" data-e="{etiket.index(t)}">{e(t)}</button>' for t in d["etiket"]) + "</ul>"
-                + (f'<p class="ks">Kaynak: {e(d["kaynak"])}</p>' if d.get("kaynak") else "") + "</div></header>" + replik(d)
-                + f'<div class="ft">{d["govde"]}<div class="sq"><h3>Filmin sorduğu</h3><p>{e(d["soru"])}</p></div><h3>Özet</h3><p>{e(d["ozet"])}</p>{end}'
-                + f'<p class="src">{src} <a href="{e(link[s])}">Letterboxd sayfası</a></p></div>' + yonetmen(s)
+                + (f'<p class="ks">Kaynak: {e(d["kaynak"])}</p>' if d.get("kaynak") else "") + "</div></header>" + metin(s, d, end, src) + yonetmen(s)
                 + '<div class="rl"><h3>Benzer temalı filmler</h3><div>' + "".join(card(x) for x in benzer(s))
                 + f'</div></div><nav class="pn2" aria-label="Diğer analizler"><a href="#{ids[p]}">Önceki: {e(puan[p][0])}</a><a href="#liste">Tüm filmler</a><a href="#{ids[n]}">Sonraki: {e(puan[n][0])}</a></nav></article>')
 
