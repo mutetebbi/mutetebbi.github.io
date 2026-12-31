@@ -1,6 +1,7 @@
 """veri/puanlar.json'daki filmler icin TMDB'den tur, ulke, sure, yonetmen ve genel puan toplar."""
 import json
 import os
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -59,12 +60,10 @@ def look(film):
     return slug, best
 
 
-def main():
-    if not KEY:
-        sys.exit("TMDB_API_KEY bulunamadi.")
-    films = json.load(open("veri/puanlar.json", encoding="utf-8"))
+def collect(films, out):
     try:
-        known = json.load(open(OUT, encoding="utf-8"))
+        with open(out, encoding="utf-8") as f:
+            known = json.load(f)
     except FileNotFoundError:
         known = {}
     todo = [f for f in films if f[4] not in known]
@@ -72,10 +71,20 @@ def main():
         for slug, info in pool.map(look, todo):
             if info:
                 known[slug] = info
-    with open(OUT, "w", encoding="utf-8") as f:
+    with open(out, "w", encoding="utf-8") as f:
         json.dump(known, f, ensure_ascii=False, indent=0, sort_keys=True)
     missing = [f"{f[0]} ({f[1]})" for f in films if f[4] not in known]
-    print(f"{len(known)}/{len(films)} yapim bulundu. Bulunamayan: " + "; ".join(missing))
+    print(f"{out}: {len(films) - len(missing)}/{len(films)} yapim. Bulunamayan: " + "; ".join(missing))
+
+
+def main():
+    if not KEY:
+        sys.exit("TMDB_API_KEY bulunamadi.")
+    with open("veri/puanlar.json", encoding="utf-8") as f:
+        collect(json.load(f), OUT)
+    with open("index.html", encoding="utf-8") as f:
+        watch = json.loads(re.search(r"const F=(\[.*?\]),DM=", f.read(), re.S)[1])
+    collect([[x[0], x[1], None, 0, x[10], x[2]] for x in watch], "veri/liste.json")
 
 
 if __name__ == "__main__":
