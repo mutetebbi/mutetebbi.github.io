@@ -1,0 +1,82 @@
+"""veri/puanlar.json'daki filmler icin TMDB'den tur, ulke, sure, yonetmen ve genel puan toplar."""
+import json
+import os
+import sys
+from concurrent.futures import ThreadPoolExecutor
+
+sys.path.insert(0, os.path.dirname(__file__))
+from afisler import KEY, director_ok, get, norm
+
+OUT = "veri/tmdb.json"
+
+
+def candidates(title, year, kind):
+    seen, date = set(), "release_date" if kind == "movie" else "first_air_date"
+    exact = {"primary_release_year": year} if kind == "movie" else {"first_air_date_year": year}
+    for params in (exact, {}):
+        for hit in get(f"/search/{kind}", query=title, include_adult="false", **params).get("results", [])[:10]:
+            released = (hit.get(date) or "")[:4]
+            if hit["id"] in seen or not released.isdigit():
+                continue
+            seen.add(hit["id"])
+            gap = abs(int(released) - year)
+            names = {norm(hit.get(k) or "") for k in ("title", "original_title", "name", "original_name")}
+            same = norm(title) in names
+            if gap > (2 if same else 1):
+                continue
+            yield (0 if same else 1, gap, -hit.get("vote_count", 0)), hit["id"]
+
+
+def detail(kind, film_id):
+    d = get(f"/{kind}/{film_id}", append_to_response="credits")
+    crew = [c["name"] for c in d.get("credits", {}).get("crew", []) if c.get("job") == "Director"]
+    runtime = d.get("runtime") or 0
+    return {
+        "id": film_id, "k": kind, "t": d.get("title") or d.get("name"),
+        "y": int((d.get("release_date") or d.get("first_air_date") or "0")[:4] or 0),
+        "g": [g["name"] for g in d.get("genres", [])],
+        "c": d.get("origin_country") or [c["iso_3166_1"] for c in d.get("production_countries", [])],
+        "pc": [c["iso_3166_1"] for c in d.get("production_countries", [])],
+        "m": runtime, "d": crew or [c["name"] for c in d.get("created_by", [])],
+        "va": d.get("vote_average") or 0, "vc": d.get("vote_count") or 0, "p": d.get("poster_path") or "",
+    }, d.get("credits", {})
+
+
+def look(film):
+    title, year, _, _, slug, director = film
+    best = None
+    for kind in ("movie", "tv"):
+        ranked = sorted(candidates(title, year, kind))
+        for score, film_id in ranked[:5]:
+            info, credits = detail(kind, film_id)
+            if director and kind == "movie":
+                if director_ok(director, credits):
+                    return slug, {**info, "q": 0}
+            elif score[0] == 0:
+                return slug, {**info, "q": score[1]}
+            if best is None:
+                best = {**info, "q": 9}
+    return slug, best
+
+
+def main():
+    if not KEY:
+        sys.exit("TMDB_API_KEY bulunamadi.")
+    films = json.load(open("veri/puanlar.json", encoding="utf-8"))
+    try:
+        known = json.load(open(OUT, encoding="utf-8"))
+    except FileNotFoundError:
+        known = {}
+    todo = [f for f in films if f[4] not in known]
+    with ThreadPoolExecutor(8) as pool:
+        for slug, info in pool.map(look, todo):
+            if info:
+                known[slug] = info
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(known, f, ensure_ascii=False, indent=0, sort_keys=True)
+    missing = [f"{f[0]} ({f[1]})" for f in films if f[4] not in known]
+    print(f"{len(known)}/{len(films)} yapim bulundu. Bulunamayan: " + "; ".join(missing))
+
+
+if __name__ == "__main__":
+    main()
