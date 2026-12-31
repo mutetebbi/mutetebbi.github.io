@@ -1,0 +1,103 @@
+{
+"adlar": [
+"Watchlist",
+"mrt_wl_01",
+"mrt_wl_02"
+],
+"listeler": {
+"mrt_wl_02": {
+"toplam": 67,
+"ilk": [
+[
+"My Childhood",
+"my-childhood"
+],
+[
+"My Ain Folk",
+"my-ain-folk"
+],
+[
+"My Way Home",
+"my-way-home-1978"
+],
+[
+"Cria!",
+"cria"
+],
+[
+"Muddy River",
+"muddy-river"
+],
+[
+"My Father's Glory",
+"my-fathers-glory"
+],
+[
+"My Mother's Castle",
+"my-mothers-castle"
+],
+[
+"The White Balloon",
+"the-white-balloon"
+],
+[
+"Ratcatcher",
+"ratcatcher"
+],
+[
+"Kikujiro",
+"kikujiro"
+]
+],
+"gorunmeyen": 0
+},
+"mrt_wl_01": {
+"toplam": 147,
+"ilk": [
+[
+"City Lights",
+"city-lights"
+],
+[
+"Monsieur Verdoux",
+"monsieur-verdoux"
+],
+[
+"Limelight",
+"limelight"
+],
+[
+"Dream of Light",
+"dream-of-light"
+],
+[
+"Close Your Eyes",
+"close-your-eyes-2023"
+],
+[
+"Shoeshine",
+"shoeshine"
+],
+[
+"Miracle in Milan",
+"miracle-in-milan"
+],
+[
+"The Roof",
+"the-roof"
+],
+[
+"Journey to Italy",
+"journey-to-italy"
+],
+[
+"Stray Dog",
+"stray-dog"
+]
+],
+"gorunmeyen": 0
+}
+},
+"belirsiz": [],
+"ortak": {}
+}
