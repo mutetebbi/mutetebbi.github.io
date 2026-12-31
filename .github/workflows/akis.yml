@@ -1,0 +1,38 @@
+name: Son izlenenleri güncelle
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"
+  push:
+    branches: [main]
+    paths: [scripts/akis.py, .github/workflows/akis.yml]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: akis
+
+jobs:
+  akis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Letterboxd akışını oku
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python3 scripts/akis.py
+      - name: Değişiklik varsa kaydet ve siteyi yenile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add son.json
+          if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Son izlenenleri güncelle"
+          git pull --rebase origin main
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages kendiliğinden yenilenecek."
