@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [veri/puanlar.json, scripts/zengin.py, .github/workflows/zengin.yml]
+    paths: [veri/puanlar.json, veri/duzelt.json, scripts/zengin.py, scripts/adlar.py, .github/workflows/zengin.yml]
 
 permissions:
   contents: write
@@ -20,7 +20,9 @@ jobs:
       - name: TMDB'den bilgileri topla
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: python3 scripts/zengin.py
+        run: |
+          python3 scripts/zengin.py
+          python3 scripts/adlar.py
       - name: Değişiklik varsa kaydet
         run: |
           git add veri

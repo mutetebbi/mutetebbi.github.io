@@ -9,6 +9,21 @@ sys.path.insert(0, os.path.dirname(__file__))
 from afisler import KEY, director_ok, get, norm
 
 OUT = "veri/tmdb.json"
+DUZELT = "veri/duzelt.json"  # elle dogrulanmis eslesmeler: anahtar -> [tur, TMDB numarasi, istege bagli ulkeler]
+AD = {
+    "Andrei Zvyagintsev": "Andrey Zvyagintsev",
+    "Grigoriy Chukhray": "Grigori Chukhray",
+    "Fatih Akin": "Fatih Akın",
+    "Inan Temelkuran": "İnan Temelkuran",
+    "Ipek Sorak": "İpek Sorak",
+    "Orhan Eskikoy": "Orhan Eskiköy",
+    "Ozgur Dogan": "Özgür Doğan",
+    "Sedat Yilmaz": "Sedat Yılmaz",
+    "Tufan Tastan": "Tufan Taştan",
+    "Tunç Sahin": "Tunç Şahin",
+    "Çagla Zencirci": "Çağla Zencirci",
+    "Michael Onder": "Michael Önder"
+}  # TMDB yazimi -> sitedeki tek yazim
 
 
 def candidates(title, year, kind, loose=False):
@@ -38,7 +53,7 @@ def detail(kind, film_id):
         "g": [g["name"] for g in d.get("genres", [])],
         "c": d.get("origin_country") or [c["iso_3166_1"] for c in d.get("production_countries", [])],
         "pc": [c["iso_3166_1"] for c in d.get("production_countries", [])],
-        "m": runtime, "d": crew or [c["name"] for c in d.get("created_by", [])],
+        "m": runtime, "d": [AD.get(n, n) for n in crew or [c["name"] for c in d.get("created_by", [])]],
         "va": d.get("vote_average") or 0, "vc": d.get("vote_count") or 0, "p": d.get("poster_path") or "",
     }, d.get("credits", {})
 
@@ -66,7 +81,13 @@ def collect(films, out):
             known = json.load(f)
     except FileNotFoundError:
         known = {}
-    todo = [f for f in films if f[4] not in known]
+    with open(DUZELT, encoding="utf-8") as f:
+        fix = json.load(f)
+    todo = [f for f in films if f[4] not in known and f[4] not in fix]
+    for f in films:
+        want = fix.get(f[4])
+        if want and ([known.get(f[4], {}).get(k) for k in ("k", "id")] != want[:2] or known[f[4]]["q"]):
+            known[f[4]] = {**detail(*want[:2])[0], **({"c": want[2]} if len(want) > 2 else {}), "q": 0}
     with ThreadPoolExecutor(8) as pool:
         for slug, info in pool.map(look, todo):
             if info:
