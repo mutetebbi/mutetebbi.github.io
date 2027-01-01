@@ -14,8 +14,8 @@ ULKE = {"US": "ABD", "TR": "Türkiye", "FR": "Fransa", "GB": "Britanya", "DE": "
         "SI": "Slovenya", "DZ": "Cezayir", "TW": "Tayvan", "EG": "Mısır", "EE": "Estonya", "JO": "Ürdün", "CM": "Kamerun", "VE": "Venezuela", "MW": "Malavi", "CR": "Kosta Rika", "ID": "Endonezya",
         "LV": "Letonya", "LT": "Litvanya", "MA": "Fas", "MT": "Malta", "VN": "Vietnam", "PS": "Filistin", "SY": "Suriye", "IQ": "Irak", "AF": "Afganistan", "AZ": "Azerbaycan", "PE": "Peru",
         "BO": "Bolivya", "CY": "Kıbrıs", "AL": "Arnavutluk", "XK": "Kosova", "SN": "Senegal", "ML": "Mali", "NG": "Nijerya", "KE": "Kenya", "PH": "Filipinler", "MN": "Moğolistan", "SA": "Suudi Arabistan", "XG": "Doğu Almanya", "PK": "Pakistan", "BD": "Bangladeş", "LK": "Sri Lanka", "NI": "Nikaragua", "EC": "Ekvador", "PY": "Paraguay", "DO": "Dominik Cumhuriyeti", "SD": "Sudan", "ET": "Etiyopya", "UZ": "Özbekistan", "KG": "Kırgızistan", "MD": "Moldova", "MY": "Malezya", "NP": "Nepal", "BT": "Butan"}
-# Letterboxd kaydi ile izlenen yapim ayni olmayabilir: kesinlesene kadar yalnizca ad, yil ve puan gosterilir.
-BELIRSIZ = {"g9rm", "xMgQ"}
+# Letterboxd'da adas bir kayda puan verilmis diziler (site sahibi dogruladi): yil ve baglanti dizinin kendisinden.
+ADAS = {"g9rm": (2011, "https://www.themoviedb.org/tv/42009"), "xMgQ": (2020, "https://www.themoviedb.org/tv/100897")}
 AD_DUZELT = {"Üç maymun": "Üç Maymun"}
 SIRA = {c: i for i, c in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}
 
@@ -25,18 +25,19 @@ def main():
     adlar, analiz = load("veri/adlar.json", {}), {(a, y): i for a, y, i in load("veri/analizler.json", [])}
     rows, ulke, donem, eksik = [], collections.Counter(), set(), set()
     for k, x in puan.items():
-        t = {} if k in BELIRSIZ else bilgi.get(k, {})
+        t = bilgi.get(k, {})
+        yil, adres = ADAS.get(k, (x[1], link[k]))
         c = list(dict.fromkeys("RU" if u == "SU" else u for u in t.get("c", [])))
         eksik |= {u for u in c if u not in ULKE}
         c = [u for u in c if u in ULKE]
         ulke.update(c)
-        donem.add(x[1] // 10 * 10)
+        donem.add(yil // 10 * 10)
         o, tr, dil = (adlar.get(k) or ["", "", ""])[:3] if t else ("", "", "")
         o, tr = AD_DUZELT.get(o, o), AD_DUZELT.get(tr, tr)
         yerli = o if "TR" in c and (dil == "tr" or c == ["TR"]) and norm(o) and norm(o) != norm(x[0]) else ""
         oteki = " ".join(dict.fromkeys(a for a in (o, tr) if a and a not in (x[0], yerli)))
         yon = ", ".join(t.get("d", [])[:3]) if t.get("k") != "tv" else "Dizi"
-        rows.append([x[0], x[1], x[2], link[k], yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki])
+        rows.append([x[0], yil, x[2], adres, yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki])
     if eksik:
         print("UYARI, adı bilinmeyen ülke kodu:", ", ".join(sorted(eksik)))
     rows.sort(key=lambda r: (-r[2], r[0]))
