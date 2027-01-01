@@ -33,6 +33,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           python3 scripts/adlar.py || true
+          python3 scripts/konu.py || true
           python3 scripts/arsiv.py
       - name: İstatistikleri ve yıl bölümünü yenile
         if: ${{ !cancelled() }}

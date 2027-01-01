@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [veri/puanlar.json, veri/duzelt.json, scripts/zengin.py, scripts/adlar.py, .github/workflows/zengin.yml]
+    paths: [veri/puanlar.json, veri/duzelt.json, scripts/zengin.py, scripts/adlar.py, scripts/konu.py, .github/workflows/zengin.yml]
 
 permissions:
   contents: write
@@ -23,6 +23,7 @@ jobs:
         run: |
           python3 scripts/zengin.py
           python3 scripts/adlar.py
+          OZET=1 python3 scripts/konu.py
       - name: Değişiklik varsa kaydet
         run: |
           git add veri
