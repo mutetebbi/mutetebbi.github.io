@@ -1,15 +1,15 @@
 {
-"dosya": "aa6d039daab6143e07b96ad8d9909f39d539bcff1ab2e617787ec5046041d202",
+"dosya": "1ee031ca0a4fdf5a7c8f3b79313eac07e2bb2335ab5baaefccb9691351f5b8a3",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Santa barda \"Vau signar l'acomiadament dels vostres fills\" diyor"
+"kanit": "Santa barda imzalayanlara çocuklarının işten çıkarılmasını imzaladıklarını söyler"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Santa imzalayanlara söz konusu olanın çocuklarının işi olduğunu söylüyor"
+"kanit": "Santa söz konusu olanın çocukların işi olduğunu söyler"
 },
 "3": {
 "tur": "yorum"
@@ -17,178 +17,192 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Hikâye Galiçya'nın Vigo kentindeki tersane kapandıktan sonra işsiz kalan adamları anlatıyor"
+"kanit": "Vigo'daki tersane kapandıktan sonra işsiz kalan adamlar"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/mondays-in-the-sun-2003",
-"kanit": "Arkadaşlar çoğu gün, tersaneden çıkarılan Rico'nun açtığı barda buluşuyor"
+"kanit": "Arkadaşlar çoğu gün Rico'nun barında buluşur"
 },
 "6": {
 "tur": "yorum"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Senaryo León de Aranoa ile Ignacio del Moral'ın"
+"kaynak": "https://en.wikipedia.org/wiki/Fernando_León_de_Aranoa",
+"kanit": "26 Mayıs 1968 Madrid; çocukken ressam olmak ister; öykü ve televizyon senaryosu yazar"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Makale filmin esinini Vigo'ya bağlıyor"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "Çalışma ve işsizlik karakterlerini belirler; göç, aile ve güvencesizlik konuları"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Sanayi dönüşümünde şirketler çok sayıda işçiyi çıkarmış"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "Barrio işçi sınıfından üç genci, Princesas güvencesiz iki seks işçisini anlatır"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Yönetmen dernekler, psikologlar ve sosyologlarla çalıştıklarını anlatıyor"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "İki film birbirinin aynadaki karşılığıdır: biri işten çıkarılan işçiler, öteki işveren Julio"
 },
 "11": {
-"tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Başlık Fransa'daki işsizlerin eylemlerine bağlanıyor"
+"tur": "yorum"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Ad Fransız işsizlerin protesto günlerinden alınmış"
+"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
+"kanit": "Makaleye göre film normalde orta ya da yakın plan kullanır"
 },
 "13": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Arkadaşlar bu feribota hep birlikte biner"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Rehber filmde mizaha ve umuda yer olduğunu belirtir"
 },
 "15": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Ad, Fransız işsizlerin protesto günlerinden alınır"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Makaleye göre film normalde orta ya da yakın plan kullanıyor"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "İşçiler ücretlerini, özsaygılarını ve umutlarını geri verecek işi bekler"
 },
 "17": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Görüşmelerde adaylar oğlunun yaşına yakındır, Lino sırada bekler; saçını yaşını saklamak için boyadığı film rehberinde"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Rehber feribotta teknenin yanından çekilen görüntüleri soru konusu yapıyor"
+"kaynak": "https://www.rogerebert.com/reviews/mondays-in-the-sun-2003",
+"kanit": "Karısı çalışırken kendisinin çalışmaması José'yi hırçınlaştırır"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Arkadaşların hep birlikte bindiği feribot; işsizlikleri sürüyor"
+"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
+"kanit": "Avukat lambanın değerinden düşük tutarı ödemesini önerir, Santa reddeder; Vikipedi sorunun para değil borcun anlamı olduğunu yazar"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Rehber filmde mizaha ve umuda yer olduğunu belirtiyor"
+"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
+"kanit": "Hukuk sözcükleri ve yargıcın otoritesi incelenir, Santa mırıldanıp küfreder"
 },
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Mahkemede borcu ödemeyi kabul eder, dönüşte onarılmış lambayı yeniden kırar"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Bir gösteride tersanedeki sokak lambasını kırdığı için davası var; makale gösteriyi işten çıkarmalarla ilişkilendiriyor"
+"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
+"kanit": "Filmin esini Vigo'ya, sanayi dönüşümündeki toplu işten çıkarmalara bağlanır"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Avukat lambanın değerinden düşük olan tutarı ödemesini öneriyor"
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Santa imzalayanlara çocuklarının işten çıkarılmasını imzaladıklarını söyler"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Santa ödemeyi reddediyor; Vikipedi nedenin para değil borcun anlamı olduğunu yazıyor"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "Sendika birliğini yitirme tehlikesi ve sınıf dayanışması gereği vurgulanır"
 },
 "25": {
 "tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Makale hukuk sözcüklerinin çokluğunu ve yargıcın otoritesini inceliyor"
+"kaynak": "https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390",
+"kanit": "Santa korkan bir çocuğa ağustos böceği ile karınca masalını anlatır; rehber onu çocuğa bakarken okuduğunu yazar"
 },
 "26": {
-"tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Santa mırıldanıyor ve küfrediyor"
+"tur": "yorum"
 },
 "27": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Mahkemede borcu ödemeyi kabul ediyor"
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Santa orada her şeyin buranın tersi olduğunu söyler"
 },
 "28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Dönüşte avukatına arabayı durdurtup onarılmış lambayı yeniden kırıyor"
+"kanit": "Karısı onu bırakmıştır, tatilde olduğunu söyler; Santa evi susuz ve perişan hâlde görür"
 },
 "29": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Amador pencereden atlayarak ölür"
 },
 "30": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Ana çantasını hazırlar, sonra kalır, José gitmek istediğini hiç öğrenmez"
 },
 "31": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Çocuğa bakarken ağustos böceği ile karıncayı okuyor"
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Külleri dökmek için açılırlar, kabı ötekinin getirdiğini sanırlar, kap geride kalır"
 },
 "32": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Hep bindikleri feribotun kabinine girip tekneyi kendileri çalıştırırlar"
 },
 "33": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Sabah iskeledeki kalabalık onları uzaktan izler; mutlu son olmadığı REJLSS makalesinde"
 },
 "34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Ana balık fabrikasında gece vardiyasında, bacaklarında eklem hastalığı var"
+"kanit": "Fernando León de Aranoa'nın 2002 tarihli İspanyol filmi"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/mondays-in-the-sun-2003",
-"kanit": "Karısı çalışırken kendisinin çalışmaması José'yi hırçınlaştırıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Oyuncu listesi altı oyuncuyu bu rollerle verir"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/mondays-in-the-sun-2003",
-"kanit": "Kredi görüşmesindeki sorular José'yi öfkelendiriyor; rehber de aynı sahneyi anıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Senaryo León de Aranoa ve Ignacio del Moral"
 },
 "37": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Görüntü yönetmeni Alfredo Mayo"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Yaşını saklamak için saçını boyuyor, bilgisayar öğrenmek istiyor"
+"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
+"kanit": "Müzik Lucio Godoy"
 },
 "39": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Görüşmelerde adaylar oğlunun yaşına yakın"
+"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
+"kanit": "Ad Fransız işsizlerin protesto günlerinden"
 },
 "40": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
+"kanit": "Vigo ve sanayi dönüşümündeki toplu işten çıkarmalar"
 },
 "41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Karısının tatilde olduğunu ve döneceğini söylüyor"
+"tur": "yorum"
 },
 "42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Santa içkili bir geceden sonra onu eve çıkarıyor, su akmıyor ve ev perişan"
+"kanit": "Lamba, Amador'un evi ve feribottaki gece olay örgüsündedir, masal film rehberinde"
 },
 "43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Karısı onu bırakmış"
+"tur": "yorum"
 },
 "44": {
 "tur": "yorum"
@@ -196,137 +210,17 @@
 "45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Pencereden atlayarak intihar ediyor"
+"kanit": "Kap unutulur, sabah güneşinde sohbet ederler"
 },
 "46": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Onurlu bir cenaze yapılıyor, çiçek düzenlemesi çalıntı"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Gitmek için toplanmış olan Ana, José özür dileyip ağlayınca kalıyor"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "José, Ana'nın gitmeye niyetlendiğini öğrenmiyor"
-},
-"49": {
-"tur": "yorum"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Külleri dökmek için hep birlikte bindikleri feribotu çalıştırıyorlar"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Yolun ortasında her biri kabı ötekinin getirdiğini sandığını anlıyor"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Kap yanlarında değil, gülüyorlar"
-},
-"53": {
-"tur": "yorum"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Bütün gece dışarıda kalıyorlar, sabah iskeleden bir kalabalık izliyor"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Santa orada her şeyin buranın tersi olduğunu söylüyor; Avustralya düşü Vikipedi'de de var"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Film feribot yolun ortasındayken bitiyor, Avustralya yalnızca düş olarak geçiyor"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Jenerik akarken sabah güneşinde sohbet ediyorlar"
-},
-"58": {
-"tur": "yorum"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Fernando León de Aranoa'nın 2002 tarihli İspanyol filmi"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Oyuncu listesi altı oyuncuyu bu rollerle veriyor"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Senaryo ortakları León de Aranoa ve del Moral"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Görüntü yönetmeni Alfredo Mayo, Vikipedi'de Alfredo F. Mayo"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Müzik Lucio Godoy"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf",
-"kanit": "Ad Fransız işsizlerin protesto günlerinden"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf",
-"kanit": "Vigo ve sanayi dönüşümündeki toplu işten çıkarmalar"
-},
-"66": {
-"tur": "yorum"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Lamba, Amador'un evi ve feribottaki gece burada; masal sahnesi film rehberinde"
-},
-"68": {
-"tur": "yorum"
-},
-"69": {
-"tur": "yorum"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "Kap unutuluyor, sabah güneşinde konuşuyorlar"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Mondays_in_the_Sun",
-"kanit": "San Sebastián'da Altın İstiridye, Goya'da en iyi film ve en iyi yönetmen"
+"kanit": "San Sebastián'da Altın İstiridye, Goya'da en iyi film ve yönetmen"
 }
 },
 "degisen": [
-"İşçileri sokakta kalır -> işsiz kalır (yanlış anlaşılabilir)",
-"Yönetmenin eylemleri okuması -> ad işsizlerin eylem günlerinden gelir (okuduğu doğrulanamadı)",
-"Vigo tersanelerindeki kapanmalar -> Vigo ve sanayi dönüşümündeki işten çıkarmalar (makalenin söylediği kadarı)",
-"Açılıştaki feribot görüntüleri -> rehberin dikkat çektiği feribot görüntüleri (açılış olduğu doğrulanamadı)",
-"Santa sözle karşılık veremez -> bu dile uymaz",
-"Masalın olay özeti çıkarıldı (kaynakta yok)",
-"Lino'nun yansımasını görüp vazgeçmesi -> oğluna yakın yaşta adaylar (sahne kaynakta bulunamadı)",
-"José kucağına yatıp özür dileyince -> ağlayıp özür dileyince; Ana ona hiç söylemez -> José hiç öğrenmez",
-"Boğazın ortasında -> yolun ortasında; her gün aynı masada -> hep aynı barda",
-"Kaynakçaya Roger Ebert'in eleştirisi eklendi"
+"Küçük bir para istenir, ama ödemek direnişin suç olduğunu kabul etmek demektir. -> Avukatı, lambanın değerinden az olan parayı ödemesini önerir. Ama ödemek, direnişin suç olduğunu kabul etmek demektir. ('küçük para' yerine kaynağın söylediği)",
+"Görüşmelerde oğluyla yaşıt sayılacak adayların yanında bekler. -> İş görüşmelerinde oğluna yakın yaştaki adaylarla birlikte sıra bekler. (anlatım, kaynak 'oğlunun yaşına yakın' der)",
+"Sonunda öder, ardından onarılan lambayı yeniden kırar. Borç kapanır, itiraz sürer. -> Sonunda mahkemede ödemeyi kabul eder, ardından onarılan lambayı yeniden kırar. Borcu kabul eder, itirazı sürer. (kaynak ödediğini değil, ödemeyi kabul ettiğini söyler)"
 ]
 }

@@ -8,32 +8,45 @@ replik:  | Ateş insandır. Ateş öfkelenince tayga günlerce yanar. | Dersu
 neden: Dersu doğayı saygı gösterilecek bir komşu sayar. Filmin uygarlığa yönelttiği eleştiri bu bakıştan doğar.
 soru: İlerleme dediğimiz şey, hangi bilgiyi unutturuyor?
 ozet: Yüzbaşı Arsenyev, Rusya'nın Uzak Doğusu'nda ölçüm yaparken avcı Dersu ile karşılaşır ve onunla birlikte yol alır. Aralarında, dünyaya bambaşka bakan iki insanın dostluğu kurulur. Film, ormanı ev bilen bir adamın değişen dünyada nereye sığacağını sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Dersu_Uzala_(1975_film) ; Steven Reid, Reids on Film | https://reidsonfilm.substack.com/p/dersu-is-built-different ; Educar la mirada, Murcia Üniversitesi | https://um.es/educarlamirada/?p=14441 ; Matthew Cooper, VoegelinView | https://voegelinview.com/dersu-uzala-man-is-small-before-the-face-of-nature/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Dersu_Uzala_(1975_film) ; Steven Reid, Reids on Film | https://reidsonfilm.substack.com/p/dersu-is-built-different ; Educar la mirada, Murcia Üniversitesi | https://um.es/educarlamirada/?p=14441 ; Matthew Cooper, VoegelinView | https://voegelinview.com/dersu-uzala-man-is-small-before-the-face-of-nature/ ; Wikipedia, Kurosawa | https://en.wikipedia.org/wiki/Akira_Kurosawa ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kurosawa/
 
-## Yönetmen ve bağlam
-> Akira Kurosawa, bu hikâyeye yıllar önce de el atar. "Budala"dan sonra olayları Hokkaido'ya taşıyan bir senaryo hazırlatır, ama sonuçtan memnun kalmaz ve bırakır. Anlatılan yerin başka bir yerle değiştirilemeyeceği böylece ortaya çıkar.
-> Aralık 1971'de Kurosawa intihara kalkışır. Stüdyolar ona para vermemektedir, kendi yeteneğinden de kuşku duyar. Sovyetler Birliği'nden gelen ortak yapım önerisi yeni bir yol açar, Mosfilm sanatsal denetimi ona bırakır. Steven Reid, yönetmenin kendini geçmişe ait hissetmiş olabileceğini düşünür. Yaşlanan avcının hikâyesi bu yüzden kişisel bir ağırlık taşır.
+## Yönetmen: Akira Kurosawa
+- 1910'da Tokyo'da doğar, babası samuray soyundandır. Önce ressam olmak ister. Filmlerinin yazımından kurgusuna kadar her aşamasında çalışır.
+- 1923 depreminden sonra ağabeyi ona ölülere bakmasını, gözünü kaçırmamasını söyler. Filmlerinin acı gerçeklerle yüzleşmesi bu deneyime bağlanır.
+- Usta ile çırak ilişkisine, haksızlığı gidermek için öne çıkan kahramana ve tarihte yinelenen şiddete sık döner.
+- Sert hava koşulları filmlerinde insan tutkusunun simgesidir.
+- Japonya'da para bulamadığı bir dönemde, 1971'de canına kıymaya kalkışır. Sinemaya Sovyetler Birliği'nde çektiği Dersu Uzala ile döner. Yaşlanan avcının hikâyesi bu dönemin izini taşıyor olabilir.
 ## Anlatım
-> Film 70 mm olarak, Sibirya'da ve Rusya'nın Uzak Doğusu'nda çekilir. Murcia Üniversitesi'nin sitesindeki inceleme, ön plana giren dallara dikkat çeker. Kurosawa'nın arka planlarında rüzgârın, karın ve dumanın yerini de hatırlatır. Doğa kadrajın içinde yaşar.
-> Aynı incelemeye göre ritim yavaştır, ama tek bir planın içinde çok şey olur. Dersu ile Arsenyev çoğu kez askerlerden ayrı bir yerde gösterilir. Dostluk, söze dökülmeden önce kadrajda kurulur.
+- Film 70 mm olarak Sibirya'da ve Rusya'nın Uzak Doğusu'nda çekilir. Doğa bir fon olarak kalmaz, hikâyeyi yönlendirir.
+- Ön plana dallar girer, arkada rüzgâr, kar ve duman hareket eder. Doğa hikâyenin bir kişisi gibi canlıdır.
+- Ritim yavaştır, ama tek bir planın içinde çok şey olur. İzleyici de Dersu gibi dikkatle bakmayı öğrenir.
+- Dersu ile Arsenyev çoğu kez askerlerden ayrı durur. Dostluk, söze dökülmeden önce görüntüde kurulur.
 ## Film analizi
-### Hikâye bir mezar arayışıyla açılır
-> 1910'da Arsenyev, üç yıl önce gömdüğü dostunun mezarını arar. Orman, bölge imara açıldığı için kesilmektedir. Kesilen ağaçların arasında bir adam, geçmişinin yerini bulmaya çalışır.
-> Film Dersu'nun ölümünü baştan bildirir, nasıl öldüğünü saklar. Reid, Arsenyev'in ölçümlerle getirdiği uygarlığın Dersu'nun yaşama biçimini bitirdiğini yazar. Arsenyev hem bu değişimin görevlisidir hem de kaybın yasını tutar.
-### Dersu için doğada nesne yoktur
-> Dersu ateşi, suyu ve rüzgârı güçlü insanlar sayar. Ateşin öfkelenebileceğini söyler. Bu sözler ilk anda saf gelebilir, ama bir davranış kuralı taşır. Komşuya saygı gösterilir, öfkesi hesaba katılır.
-> Dersu ailesini çiçek hastalığında yitirmiştir. Yalnız bir adamdır, ama dünyası ıssız sayılmaz. Çevresindeki her şeyle konuşabilen biri için orman, kalabalık bir evdir.
-### İyilik, hiç görmeyeceğin biri içindir
-> Dersu terk edilmiş bir kulübeyi onarır ve sonradan gelecek yolcular için erzak bırakır. O yolcuların kim olduğunu bilmez, teşekkür de alamayacaktır. Arsenyev'in işi toprağı ölçmektir. Dersu aynı toprağı başkalarıyla paylaşılan bir yer olarak görür.
-### Buz üstünde rütbe işe yaramaz
-> Hanka Gölü'nde iki adam kar fırtınasına yakalanır. Dersu otlardan bir barınak kurar ve gece boyunca Arsenyev'e bakar. Arsenyev bir yerde, insanın ölçüsünün doğanın enginliği yanında küçük kaldığını söyler. Onu yaşatan şey, küçük olduğunu zaten bilen birinin emeğidir.
-> Beş yıl sonraki gezide sal akıntıya doğru sürüklenir. Dersu, Arsenyev'i kıyıya yüzmesi için saldan iter, kendisi akıntının içinde tutunup kalır. Arsenyev ile adamları bir ağaç devirir ve Dersu kıyıya ulaşır. Kurtaran ile kurtarılan bu kez yer değiştirir.
-### Kaplana sıkılan kurşun, ormanla bağı zedeler
-> Dersu, kafilenin peşindeki bir kaplana ateş eder. Ormanın ruhu Kanga'nın kendisini cezalandıracağına, üstüne başka bir kaplan göndereceğine inanır. Komşuya ateş edilmiştir, komşuluk da bozulmuştur.
-> Gözleri de zayıflar, avlanmak güvenilir bir iş olmaktan çıkar. Murcia Üniversitesi'ndeki inceleme, geyik avını Dersu'nun taygada artık yaşayamayacağını anladığı an olarak görür. Yaşlılık onu bildiği tek yerde yabancı kılar.
-### Dostun armağanı da koruyamaz
-> Arsenyev onu Habarovsk'taki evine alır. Ev sıcak bir niyetle açılmıştır, ama Dersu orada kendini kapatılmış hisseder. Suyun ve odunun parayla satılmasına anlam veremez. Kulübeye karşılıksız erzak bırakan biri için bu, başka bir dünyanın kuralıdır. Dersu dağlara dönmek ister. Arsenyev ona güçlü bir tüfek verir.
-> Sonra Arsenyev bir cesedi tanıması için çağrılır, ölen Dersu'dur. Bir görevli onun tüfeği yüzünden öldürülmüş olabileceğini söyler. İyi niyetle verilen armağan, belki de katili çekmiştir. Arsenyev kendi bastonunu mezarın başına diker. Filmin başında aradığı yer burasıdır. Geriye bir insanın bilgisi, onu özleyen birinin belleğinde kalır.
+### Canlı bir dünya
+- Dersu ateşi, suyu ve rüzgârı güçlü insanlar sayar, hayvanlara da insan der. Onun gözünde doğa, kendi iradesi olan komşulardan oluşur.
+- Bu inanç bir ahlak da kurar. Komşu sayılan şey hoyratça kullanılmaz, öfkesi hesaba katılır.
+- Ailesini çiçek hastalığında yitirmiştir. Ormanla konuşan biri için yalnızlık, şehirlinin bildiğinden başka bir şeydir.
+### Ölçmek ve tanımak
+- Arsenyev toprağı ölçer, Dersu onu içinde yaşayarak tanır. Film iki bilgiyi karşılaştırır: Biri dünyayı haritaya çevirir, öteki onunla birlikte yaşar.
+- Arsenyev Rus ordusunun subayı, Dersu bölgenin yerli halkından bir Nanay'dır. Arsenyev'in haritaları, yerleşimcilerin bu toprağı okuyup değiştirmesinin yolunu açar. Filmin başında orman, imar için kesilmektedir.
+- Arsenyev bu yüzden çelişkili bir konumdadır. Dostunu sever, ama işi onun yaşama biçimini bitiren uygarlığı ormana taşır.
+### Tanımadığın biri için
+- Dersu boş bir kulübeyi onarır, oraya ileride gelecek yolcular için erzak bırakır. Teşekkür edecek kimse yoktur.
+- Uygarlık çoğu kez kurum ve yasayla anlatılır. Film en uygar davranışı, ormanda tek başına yaşayan bir avcıda bulur.
+### Doğa karşısında insan
+- Hanka Gölü'nde fırtına çıkar. Dersu'nun otlardan kurduğu barınak Arsenyev'i yaşatır. Burada rütbe işe yaramaz, doğayı tanımak hayat kurtarır.
+- Arsenyev, insanın doğanın enginliği yanında ne kadar küçük kaldığını söyler. Film bu küçüklüğü aşağılanma saymaz, birbirine muhtaç olmanın nedeni olarak görür.
+- Yıllar sonra sal sürüklenirken Dersu önce Arsenyev'i kurtarır, sonra Arsenyev ile adamları bir ağaç devirir ve Dersu kıyıya ulaşır. Dostluk, hayatını ötekinin eline bırakabilmektir.
+### Kaplan ve yaşlılık
+- Dersu bir kaplana ateş eder ve orman ruhunun onu cezalandıracağına inanır. Komşuluk bozulmuştur, orman artık ona güven vermez.
+- Gözleri de zayıflar, avlanamaz olur. Kaplan korkusu, yaşlılığın ve ölümün yüzü olarak da okunabilir.
+### Satılan su
+- Arsenyev onu Habarovsk'taki evine alır. Dersu orada kapatılmış hisseder, suyun ve odunun parayla satılmasını anlayamaz.
+- Ormanda herkese açık olan şey şehirde mala dönüşmüştür. Modern hayat insanı korur, ama onu doğadan ve paylaşmadan koparır.
+### Son sahneler
+- Dersu dağlara dönerken Arsenyev ona yeni ve güçlü bir tüfek verir. Dersu'nun bu tüfek yüzünden öldürüldüğü düşünülür. Dostun iyi niyeti bile onu kendi dünyasının şiddetinden koruyamaz.
+- Arsenyev bastonunu mezara diker. Filmin başında, kesilen ormanda aradığı mezar budur. İlerleme, Dersu'nun yaşadığı yeri de gömüldüğü yeri de siler.
+- Geriye Arsenyev'in hatırladıkları kalır. Film, yok olan bir bilginin ardından tutulmuş bir yastır: Doğaya sahip olduğunu düşünen insan, onunla yaşamayı unutur.
 ## Hatırla
 - Yönetmen: Akira Kurosawa, Sovyetler Birliği ve Japonya, 1975
 - Oyuncular: Maksim Munzuk (Dersu Uzala), Yuri Solomin (Arsenyev)

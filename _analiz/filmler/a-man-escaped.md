@@ -8,30 +8,42 @@ replik:  | Rüzgâr dilediği yere eser. | Filmin alt başlığı, Yuhanna İnci
 neden: Kaçışta insan emeğinin yanında, insanın yönetemediği bir şeyin de payı olduğunu düşündürür. Rüzgâr bu görünmez payın adıdır.
 soru: Kurtuluşu getiren insanın çabası mıdır, lütuf mu?
 ozet: 1943'te Lyon'da direnişçi Fontaine, Montluc hapishanesine kapatılır. Bir kaşıkla, çarşaflarla ve yatak teliyle kaçış hazırlığına başlar. Film onun ellerini, duyduğu sesleri ve başkalarına güvenmeyi öğrenmesini izler.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Man_Escaped ; Tony Pipolo, Criterion | https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Man_Escaped ; Tony Pipolo, Criterion | https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956 ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/bresson/
 
-## Yönetmen ve bağlam
-> Robert Bresson savaşta Almanların elinde esir kalır. Film, direnişçi André Devigny'nin 1943'te Lyon'daki Montluc'tan kaçışına dayanır. Devigny anılarını yayımlamıştır, filmde Bresson'a danışmanlık da yapar. Kahramanın adı ise Fontaine olur.
-> Bresson'un düşündüğü ilk başlık "Aide-toi", yani "Kendine yardım et"tir. Bu, göğün kendine yardım edene yardım ettiğini söyleyen sözün bir parçasıdır. Alt başlık ise Yuhanna İncili'nden gelir ve rüzgârın dilediği yere estiğini söyler. Biri emeği, öteki insanın elinde olmayanı anlatır. Film bu iki başlığın arasında durur.
+## Yönetmen: Robert Bresson
+- 1901 doğumlu, Fransız. Önce ressam olmak ister. Savaşta yaklaşık bir yıl esir kalır. Kırk yılda on üç uzun film yapar.
+- Tiyatroya benzeyen sinemaya karşıdır. Oyuncu olmayan kişilerle çalışır, onlara "model" der ve düz bir sesle konuşmalarını ister.
+- İnsanı bütünüyle göstermek yerine elini, ayağını, dokunduğu kapı kolunu gösterir. Kadrajın dışında kalanı seyirci sesten tamamlar.
+- Özgür irade ile kader arasındaki gerilime döner. Bunda Katolikliğin, özellikle kurtuluşun önceden belirlendiğini düşünen Jansenizmin izi vardır.
+- Hapishane onun sinemasında hem gerçek bir yer hem ruhun durumudur. Bu film, açıkça mutlu biten tek filmidir.
 ## Anlatım
-> Bresson profesyonel olmayan oyuncularla çalışır. Fontaine'i oynayan François Leterrier o sırada Sorbonne'da felsefe öğrencisidir. Roger Ebert, yönetmenin oyuncularına "model" dediğini hatırlatır. Onlardan rol yapmaları değil, bedensel bir işi yerine getirmeleri beklenir.
-> Dış ses de düz bir tonla konuşur, yalnızca olanı söyler. Öldürmeler gösterilmez, sesle duyulur. Seyirci, Fontaine gibi kulak kesilmeyi öğrenir.
+- Filmin adı sonucu baştan söyler. Merak "kaçacak mı?" sorusundan "nasıl?" sorusuna kayar, dikkat her küçük harekete yönelir.
+- Dış ses düz bir tonla yalnızca olanı bildirir. Duyguyu seyirci, ellerin yaptığı işten çıkarır.
+- Öldürmeler kadrajın dışında kalır, yalnızca sesi duyulur. Seyirci de Fontaine gibi kulak kesilmeyi öğrenir.
 ## Film analizi
-### Kaçış daha arabada başlar
-> Fontaine hapishaneye götürülürken bir eliyle kapı kolunu yoklar ve fırsat kollar. Arabadan atlar, yakalanır, kelepçelenir, dövülür. İlk deneme birkaç anda biter.
-> Bu başarısızlık filmin yöntemini kurar. Fontaine hızla kazanamaz, o hâlde yavaşlamayı öğrenecektir. Özgürlük, koşarak varılan bir yer olmaktan çıkar, her gün yapılan bir işe dönüşür.
-### Kaşık sabırla keskiye döner
-> Hücre kapısı kalın tahtalardan yapılmıştır, tahtaları daha yumuşak bir ağaç birleştirir. Fontaine bir kaşığı biler ve bu ek yerlerini oymaya başlar. İş haftalar sürer. Her talaşı yok eder, açtığı izleri gizler.
-> İpi de yatak örtülerinden ve karyolanın telinden yapar. Aynı hareket sabırla yinelendiği için el emeği duaya yaklaşır. Umut burada bir duygu olarak anlatılmaz, eldeki malzemeyle yapılır.
-### Duvarın arkasında biri vardır
-> Gözetimsiz dolaşmasına izin verilen Terry onun mektuplarını taşır ve kelepçelerini açacağı çengelli iğneyi ona ulaştırır. Fontaine yan hücrenin duvarına vurur. Tony Pipolo bu vuruşların yaşlı Blanchet'nin intihar girişimini böldüğünü yazar. Blanchet sonra ip yapılması için battaniyesini verir.
-> Orsini ise planı fazla karmaşık bulur, koşarak kaçmayı dener ve yakalanır. İdamını beklerken Fontaine'e, hücresindeki lambanın parçalarından kanca yapmasını söyler. Birinin yenilgisi, ötekinin bilgisi olur. Hücreler insanları ayırır, kaçış onları yeniden birbirine bağlar.
-### Güven, kanıtı olmadan verilir
-> Fontaine idam kararını öğrendikten kısa süre sonra hücresine François Jost adlı genç bir asker konur. Jost firardan hüküm giydiğini söyler. Fontaine onun muhbir olabileceğinden kuşkulanır. Fontaine'in önünde iki yol vardır: Onu yanına almak ya da öldürmek.
-> Güvenmeyi seçer. Ebert, bir insana duyulan bu inancın filmin söylediği şeyin merkezinde durduğunu düşünür. Kapıyı kaşık açmıştır, ama bu kararı verecek bir alet yoktur. Emek burada biter, inanç başlar.
-### Rüzgâr iki adamı birlikte götürür
-> İki adam geceleyin çatıya çıkar, geçen trenlerin gürültüsü adımlarını örter. Avluda Fontaine bir nöbetçiyi öldürür. Özgürlüğün yolunda bir ölüm de vardır. İç ve dış duvar arasına ip gerildiğinde Fontaine'in cesareti kırılır, saatlerce yerinden kalkamaz. Bunca hazırlık son adımı onun yerine atamaz.
-> Sonunda geçer, Jost'la birlikte sokağa iner ve Mozart'ın Kyrie'si duyulur. Pipolo gerçeğin başka olduğunu hatırlatır. Devigny yeniden yakalanmış, ihanetinden kuşkulandığı hücre arkadaşını da bırakmıştır. Bresson'un finalinde ise iki adam yan yana yürür. Yönetmen, hapishanenin üzerinde görünmez bir elin mucizesini göstermek istediğini söyler. Film o eli göstermez. Çalışan elleri gösterir, gerisini müziğe bırakır.
+### Çaba ve lütuf
+- İnsanı kendi emeği mi kurtarır, onu aşan bir güç mü? Film iki cevabı da açık tutar.
+- Bresson'un düşündüğü ilk ad "Kendine yardım et"tir. Alt başlık ise Yuhanna İncili'nden gelir: Rüzgâr dilediği yere eser. İlki emeği, ikincisi insanın elinde olmayanı anlatır.
+- Fontaine'in yaptığı her iş gereklidir, ama tek başına yetmez. Bir çengelli iğne, bir mahkûmun öğüdü, hücreye konan bir yabancı onun hesabında yoktur.
+### Özgürlük bir iştir
+- Fontaine önce arabadan atlar ve hemen yakalanır. Bir anlık cesaret yetmeyince özgürlük her gün yapılan bir işe dönüşür.
+- Bir kaşığı biler, haftalarca kapının ek yerlerini oyar. Çarşaflardan ve karyola telinden ip yapar. Hapishanenin eşyasını hapishaneye karşı kullanır.
+- Tutsaklık insanı bekleyen birine indirger. Çalışmak Fontaine'e zamanını ve karar verme gücünü geri verir.
+### Duvarın arkasındaki insan
+- Hücre insanları ayırmak için kurulmuştur. Duvara vurmak, bu yalnızlığa karşı bir direniştir.
+- Vuruşlar yaşlı Blanchet'nin canına kıyma girişimini yarıda keser. Blanchet sonra ip için battaniyesini verir. Umut bir hücreden ötekine geçer.
+- Orsini'nin kaçışı başarısız olur. İdamını beklerken Fontaine'e kanca yapması gerektiğini söyler. Tek kişilik görünen kaçışta başkalarının emeği ve yenilgisi de vardır.
+### İşgal altında güven
+- İşgal, insanları birbirinden kuşkulanarak yaşamaya zorlar. Yan yana duran iki mahkûm bile birbirinden emin olamaz.
+- İdam kararından sonra hücreye Jost adlı genç bir asker konur. Muhbir olabilir. Fontaine onu ya yanına alacak ya öldürecektir.
+- Her aleti sabırla hazırlayan adam, bu kez elinde kanıt olmadan karar verir. Güvenmek bu yüzden inanca benzer.
+### Özgürlüğün bedeli
+- Kaçış sırasında Fontaine bir nöbetçiyi öldürür. Film bu ölümü bir zafer anına çevirmez.
+- Direniş haklıdır, yine de özgürlüğe giden yolda bir insan ölmüştür. Bu ağırlık açıklanmadan bırakılır.
+### Son sahneler
+- İki duvar arasına gerilen ipin önünde Fontaine saatlerce bekler. Bunca hazırlık son adımı onun yerine atamaz.
+- Gerçek olayda Devigny yeniden yakalanır, ihanetinden kuşkulandığı hücre arkadaşını da bırakır. Filmde iki adam yan yana yürür. Böylece kaçışın sonu, güvenin de karşılığı olur.
+- Mozart'ın Kyrie'si, yani "Rab, merhamet et" duası duyulur. Bresson, hapishanenin üzerindeki görünmez bir eli anlatmak istemiştir. Perdede ise çalışan eller vardır. Film, insanın payına düşeni yapması gerektiğini, sonucun ise yalnızca ona ait olmadığını düşündürür.
 ## Hatırla
 - Yönetmen: Robert Bresson, Fransa, 1956
 - Oyuncular: François Leterrier (Fontaine), Charles Le Clainche (Jost), Maurice Beerblock (Blanchet), Jacques Ertaud (Orsini), Roger Treherne (Terry)

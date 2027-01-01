@@ -8,33 +8,42 @@ replik:  | Sıradan. | Küçük kız, son sahnede
 neden: Bütün film bir katilin yüzünü arar. Küçük kızın verdiği tarif, o yüzün herkese ait olabileceğini söyler.
 soru: Gerçeğe ulaşamadığımızda, ona benzeyen bir şeye razı olur muyuz?
 ozet: 1986'da Güney Kore'nin bir kasabasında kadınlar öldürülmeye başlar. Zorla itiraf alan yerel dedektif Park ile Seul'den gelen, belgelere güvenen Seo aynı katili arar. Film, bir suçlunun olduğu kadar onu arayan bir dönemin de portresidir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Memories_of_Murder ; Farrukh Anique, Gwangju News | https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/ ; Criterion | https://www.criterion.com/current/posts/7361-memories-of-murder-in-the-killing-jar ; Seongyong Cho, RogerEbert.com | https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Memories_of_Murder ; Farrukh Anique, Gwangju News | https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/ ; Criterion | https://www.criterion.com/current/posts/7361-memories-of-murder-in-the-killing-jar ; Seongyong Cho, RogerEbert.com | https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac ; Wikipedia, Bong | https://en.wikipedia.org/wiki/Bong_Joon-ho ; Sight and Sound, Bong Joon Ho ile söyleşi | https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough ; Walker Art Center, Bong Joon Ho's Darwinian Gaze | https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/
 
-## Yönetmen ve bağlam
-> Bong Joon Ho'nun ikinci uzun filmidir. Senaryoyu Shim Sung-bo ile yazar, Kim Kwang-lim'in 1996 tarihli oyunundan yola çıkar. Arkasında 1986 ile 1991 arasında Hwaseong çevresinde işlenen gerçek cinayetler vardır.
-> Film çekildiğinde katil bilinmez. 2019'da DNA incelemesi, başka bir cinayetten hapis yatan Lee Choon-jae'ye ulaşır ve o da suçlarını itiraf eder. Filmi hapiste izlediğini, izlerken hiçbir şey hissetmediğini söyler. Gerçek son, filmin sorusunu kapatmaz, daha da ağırlaştırır.
+## Yönetmen: Bong Joon Ho
+- 1969 doğumlu, Güney Koreli. Üniversitede sosyoloji okur ve demokrasi isteyen öğrencilerin gösterilerine katılır. Filmlerinde toplumsal meseleler ağır basar.
+- Suç ya da canavar filmi gibi türlerden yola çıkar, sonra beklentiyi bozar. Güldürü ile dehşet aynı sahnede yer değiştirir.
+- Sınıf farkına ve görmezden gelinenlere döner: yoksullar, yaşlılar, engelliler. Polis ve devlet gibi kurumlar bu insanlara çoğu kez güven vermez.
+- Filmlerinde gömülü duran bir şey yüzeye çıkar ve düzenli görünen hayatı sarsar.
+- Cinayet Günlüğü ikinci uzun filmidir. Bong, katilden çok o yılların ruhunu düşündüğünü söyler.
 ## Anlatım
-> Komedi ile dehşet yan yana yürür. Olay yerinde çocuklar koşuşur, yolda bulunan bir delil birkaç dakika bile dayanmaz. Seyirci önce güler, sonra neye güldüğünü anlar.
-> Bong korkuyu, güzel manzarayla ürkütücü görüntüyü çarpıştırarak anlatmak istediğini söyler. Kim Hyung-koo'nun görüntüsünde kır manzarası suçu saklayan yerdir. Yağmur ve radyodan istenen bir şarkı da cinayetin habercisi olur. Seyirci dedektifler gibi işaret aramaya başlar.
+- Olay yerinde çocuklar koşuşur, bulunan iz birkaç dakika içinde yok olur. Önce güleriz, sonra bu beceriksizliğin can aldığını anlarız.
+- Güzel kır manzarası ile ürkütücü cesetler yan yana gelir. Korku, suçun böyle sakin bir yerde saklanabilmesinden doğar.
+- Yağmur, kırmızı giysi ve radyodaki şarkı cinayetin habercisi olur. Seyirci de dedektifler gibi işaret aramaya başlar.
+- Film polisiye kalıbını kullanır, ama çözümü vermez. Merak, katilden onu bulamayan topluma kayar.
 ## Film analizi
-### İtiraf, delilden kolay üretilir
-> Park ile ortağı Cho, zihinsel engelli Baek'e zorla itiraf ettirir ve delil uydurur. Sonra bir madenci de itirafa zorlanır, ama anlattıkları suça uymaz.
-> İtiraf burada gerçeği ortaya çıkarmaz, soruşturmanın boşluğunu doldurur. Polis bir suçlu bulamayınca bir suçlu yapar. Filmin sorusu daha başta belirir: Gerçeğe benzeyen bir cevap yetecek midir?
-### Yöntem, gerçeğe varmaya yetmez
-> Seul'den gelen Seo, Baek'in suçlu olamayacağını görür. Katilin yağmurlu geceleri ve kırmızı giyen kadınları seçtiğini bulur. Memur Kwon da her cinayet gecesi radyodan aynı şarkının istendiğini fark eder.
-> Akıl sonunda sahneye girmiş gibidir. Ama her ipucu bir sonraki cinayeti yalnızca açıklar, önleyemez. Düzeni görmek, onu durdurmak anlamına gelmez.
-### Devlet başka yerdedir
-> Dedektiflerin takviyeye ihtiyacı vardır. Adam bulunamaz, çünkü polis Suwon'daki bir gösteriyi bastırmakla uğraşır. Bir sivil savunma tatbikatında ışıklar söndürülür, radyoda o şarkı duyulur.
-> Ülkeyi askerî bir yönetim idare eder. Devlet kendini halktan korurken kadınlar karanlıkta korunmasız kalır. Katili saklayan gece, biraz da bu düzenin gecesidir.
-### Şiddet, tanığı elden kaçırır
-> Dedektifler Baek'in cinayetlerden birini gördüğünü geç anlar. Babasının lokantasında kavga çıkar. Baek korkuyla kaçar ve trenin altında kalır.
-> Zorla konuşturdukları Baek, gerçeği gören kişidir. Cho'nun kavgada aldığı yara tetanos yapar ve bacağı kesilir. Tıkandığı her yerde çizmesine başvuran adam, bacağını yitirir. Film cezayı bir öğüt gibi vermez, ama şiddetin izini uygulayanda da bırakır.
-### İki dedektif yer değiştirir
-> Seo, şarkıyı isteyen Hyeon-gyu'yu izlerken uyuyakalır. Ardından bir öğrenci kız öldürülür. Belgelere güvenen adam şüpheliyi döver, silah zoruyla itiraf bekler.
-> Kore'de yapılamadığı için Amerika'dan beklenen DNA incelemesinin sonucu gelir ve kesin bir şey söylemez. Seo yine de ateş etmek ister, onu Park durdurur. Bir zamanlar suçlu uyduran Park, bu kez emin olmadan birini suçlu saymaz. Belirsizliğe katlanmak, filmin en zor erdemi olur.
-### Aranan yüz, sıradan bir yüzdür
-> Yıllar sonra Park polisliği bırakmış, satıcı olmuştur. İlk cesedin bulunduğu yere uğrar. Küçük bir kız, orada başka bir adam gördüğünü söyler. Park adamın nasıl biri olduğunu sorar, kız sıradan olduğunu anlatır.
-> Park kameraya döner. Gwangju News'teki yazıya göre Bong, serbest dolaşan katilin filmi izleyeceğini düşünmüş ve onu gözünü kaçırmayan bir bakışla karşılaştırmak istemiştir. Bakış aynı anda salondaki herkese değer. Yıllarca suçluyu arayan adam artık kime baktığını bilemez.
+### Uydurulan gerçek
+- Park ile Cho, zihinsel engelli Baek'e zorla itiraf ettirir ve delil uydurur. Polis suçluyu bulamayınca bir suçlu üretir.
+- Bu yöntem dönemin yönetimini andırır. Güç, gerçeği aramaz, kendi istediği cevabı söyletir.
+### Devletin önceliği
+- 1980'lerde Güney Kore'yi askerî yönetim idare eder. Dedektifler takviye ister, ama polis bir gösteriyi bastırmaya gitmiştir.
+- Savunma tatbikatında ışıklar söner, kapılar kapanır. Devletin düşmana karşı kurduğu karanlık, katili saklar.
+- Devlet kendi güvenliğini korurken kadınları korumaz. Cinayetler bir kişinin işidir, ama onları mümkün kılan bir düzen vardır.
+### Kimin sözü duyulur
+- Baek aslında bir cinayetin tanığıdır. Dedektifler onu suçlu rolüne zorladıkları için tanıklığını geç fark eder.
+- Toplumun önemsemediği bir insan, gerçeğe en yakın kişidir. Onu dinlemeyen soruşturma, kendi cevabını da susturur.
+### Şiddetin geri dönüşü
+- Cho her çıkmazda çizmesine başvurur. Lokantadaki kavgadan sonra Baek kaçar ve trenin altında kalır, Cho'nun yarası bacağına mal olur.
+- Devletin şiddeti onu uygulayanın bedenine döner. Ceza bir adalet getirmez, tanık da gerçek de yitirilmiştir.
+### Aklın çöküşü
+- Seo belgelerin yalan söylemediğine inanır ve sonunda şüpheliye silah çeker. Amerika'dan gelen DNA sonucu kesin bir şey söylemez.
+- Park ise bir zamanlar suçlu uydururken şimdi emin olmadığı kişinin vurulmasını engeller. İki adam yer değiştirir.
+- Belge de zor da aynı yerde tıkanır. Film, cevap bulamayan öfkenin aklı nasıl şiddete çevirdiğini gösterir.
+### Son sahneler
+- 2003'te Park artık satıcıdır ve ilk cinayetin yerine döner. Küçük bir kız, orada gördüğü adamı "sıradan" diye tarif eder.
+- Bir canavar yüzü arayan toplum, suçlunun kendisine benzediğini öğrenir. Kötülük, bakınca tanınacak bir şey değildir.
+- Park kameraya bakar. Bu bakış filmi izleyebilecek katile yöneliktir, aynı zamanda salondaki herkese döner. Katil 2019'da belirlenir, ama dönemin sorumluluğu açık bir soru olarak kalır.
+- Film bir başarısızlığın hafızasıdır: Gerçeğe ulaşamayan bir toplum, en azından neden ulaşamadığıyla yüzleşmelidir.
 ## Hatırla
 - Yönetmen: Bong Joon Ho, Güney Kore, 2003
 - Oyuncular: Song Kang-ho (Park Doo-man), Kim Sang-kyung (Seo Tae-yoon), Kim Roi-ha (Cho Yong-koo), Park Hae-il (Park Hyeon-gyu), Park No-shik (Baek Kwang-ho), Go Seo-hee (Kwon Kwi-ok)

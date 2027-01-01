@@ -7,33 +7,44 @@ replik:  | Çünkü sen vardın. | Agnes, kardeşi Nora'ya
 neden: Nora, aynı çocukluğun Agnes'i neden yaralamadığını sorar. Cevap, babanın bıraktığı boşluğu bir kardeşin doldurduğunu söyler.
 soru: Sanat, söylenemeyen bir özrün yerini tutabilir mi?
 ozet: Yönetmen Gustav Borg, eski eşinin ölümünden sonra Oslo'daki aile evine döner. Oyuncu kızı Nora'ya yeni filminin başrolünü önerir, Nora senaryoyu okumayı bile reddeder. Film, konuşamayan bir baba ile kızlarının ortak bir dil bulup bulamayacağını sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sentimental_Value ; Molly Haskell, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value ; Karl Ove Knausgård, Criterion | https://www.criterion.com/current/posts/9170-sentimental-value-between-trauma-and-the-sublime
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sentimental_Value ; Molly Haskell, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value ; Karl Ove Knausgård, Criterion | https://www.criterion.com/current/posts/9170-sentimental-value-between-trauma-and-the-sublime ; Wikipedia, Trier | https://en.wikipedia.org/wiki/Joachim_Trier ; Euronews, Trier söyleşisi | https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value
 
-## Yönetmen ve bağlam
-> Joachim Trier senaryoyu Eskil Vogt'la birlikte yazar. Hikâyenin merkezinde, kuşaklardır aynı ailenin olan bir Oslo evi durur. Gustav Borg, evliliği bitince İsveç'e gitmiş bir yönetmendir. Eski eşi Sissel ölünce geri döner ve kızlarının karşısına on beş yıl sonra çekeceği ilk filmle çıkar.
-> Bu filmin arkasında işgal yılları vardır. Gustav'ın annesi Karin direnişe katılmış, Nazi işgali sırasında işkence görmüştür. Karin, Gustav yedi yaşındayken bu evde canına kıyar. Karl Ove Knausgård, Trier'in dedesi Erik Løchen'in de Karin gibi Grini kampında tutulduğunu yazar. Yönetmenin kendi aile geçmişi de filme böyle karışır.
+## Yönetmen: Joachim Trier
+- 1974'te Kopenhag'da doğar, Oslo'da büyür. Gençliğinde kaykay şampiyonudur ve kendi kaykay videolarını çeker. Dedesi Erik Løchen de yönetmendir.
+- Filmlerinde aşk, hırs, bellek ve kimlik sorularına döner. Tonu hüzünlüdür.
+- Oslo üçlemesi Reprise ile başlar, Oslo, August 31st ile sürer, The Worst Person in the World ile biter. İlkinde yazar olmak isteyen iki genci, ikincisinde bağımlılıktan kurtulmaya çalışan bir adamı anlatır.
+- Sinemayı bir bellek biçimi sayar. Filmde geçmiş ile bugünün konuşabileceğini düşünür.
+- Manevi Değer'de bakışı bir kişiden üç kuşağa genişler. Ailede sessizce devredilen acıyı izler.
 ## Anlatım
-> Kasper Tuxen filmi ağırlıkla 35 mm çeker, 1920'lere ve 1930'lara dönen sahnelerde 16 mm kullanır. Eleştirmen Molly Haskell, görüntünün gümüşsü gecelerden oyun ve çekim sahnelerinin canlı renklerine geçtiğini belirtir. Geçmişin, evin ve sahnenin dokusu ayrıdır, ama hepsi aynı aileye aittir.
-> Müzikte orkestra ile Amerikan pop şarkıları yer değiştirir. Hüzün ile oyunbazlık da böyle yan yana durur. Haskell, Renate Reinsve'nin en dipteki anlarda bile ışıldadığını yazar. Agnes ise ilk bakışta edilgen görünür. Haskell, ailenin iyileşmesinde onun kabullenişine önemli bir pay verir.
+- Film ağırlıkla 35 mm çekilir, 1920'lerin ve 1930'ların sahnelerinde 16 mm kullanılır. Geçmişin dokusu farklıdır, ama aynı evin içindedir.
+- Ev, yirminci yüzyılı yaşamış bir kişi gibi gösterilir. Duvarlarında zamanın izleri vardır.
+- Orkestra müziği ile Amerikan pop şarkıları yer değiştirir. Hüzün ile oyun yan yana durur.
+- Sessizlikler, iki insanın birbirine ulaşamadığı anları görünür kılar.
 ## Film analizi
-### Çocuk, acıyı duvarda görür
-> Nora'nın çocukken bir yazı ödevi vardır: Dünyayı bir nesnenin gözünden anlatmak. O, yaşadıkları evi seçer. Evde bir çatlak fark eder, Haskell bunu içten gelen bir çürümenin işareti sayar. Çocuk, ailede konuşulmayanı duvar üzerinden anlatır.
-> Karin'in ölümü de bu evin içindedir. Trier, travmanın dilin dışında, görmediğimiz aktarımlarda yaşadığını söyler. Ev bu yüzden iki şeyi birden miras bırakır: bir çatı ve bir suskunluk.
-### Nora başkası olarak nefes alır
-> Nora tiyatro oyuncusudur, ama sahneye çıkmaktan ağır bir korku duyar. Oyun gecesi kuliste dağılır. Evli sevgilisi Jakob'dan ya kendisiyle sevişmesini ya da ona tokat atmasını ister. Jakob tokat atar, Nora sahneye çıkar.
-> Knausgård onu kuliste, yarı kendisi yarı karakteri olarak tarif eder. Rol, Nora için bir sığınaktır. Babasının önerdiği rol ise bu sığınağı tehdit eder, çünkü oynayacağı acı kendi evinden gelir.
-### Gustav özrünü bir senaryoya saklar
-> Gustav, Nora'dan senaryoyu okumasını ve başrolü oynamasını ister. Aynı konuşmada kızının mesleğini küçümser, onu tiyatroda izlemeyeceğini de söyler. Nora metni okumadan reddeder. Uzatılan elin değerini, uzatılış biçimi siler.
-> Gustav torunu Erik'e de Agnes'ten izin almadan rol verir. Agnes, kendisine çocukken bir filmde rol vermesinin babalıktaki eksiğini kapatmadığını söyler. Gustav yakınlığı rol dağıtarak kurmaya çalışır.
-### Yabancı, rolün sahibini tanır
-> Rol, Gustav'ın Deauville'deki festivalde tanıştığı Amerikalı yıldız Rachel Kemp'e gider. Haskell'e göre Gustav oyuncularını ve ekibini ailesi yapmış, kendi ailesini neredeyse terk etmiştir. Rachel'a açılan yer, Nora'nın evde bulamadığı yeri hatırlatır.
-> Rachel role girmeye çalıştıkça onun kendisine ait olmadığını anlar. Doğru kişinin Nora olduğuna inanır ve filmden çekilir. Aileyi en açık gören, dışarıdan gelen kişi olur.
-### Yara aynıdır, onu taşıyan yalnız kalmamıştır
-> Tarihçi olan Agnes, Ulusal Arşiv'de büyükannesinin işkenceyi anlattığı ifadeyi bulur. Senaryoyu da okur ve orada Nora'nın intihar girişimine çok benzeyen bir sahneyle karşılaşır. Babaları, kızlarının karanlığını sandıklarından daha iyi sezmiştir.
-> Agnes metni okuması için Nora'ya ısrar eder. Nora, onun aynı çocukluktan nasıl zarar görmeden çıktığını merak eder. Agnes'in cevabı Nora'nın kendisidir. Nora kendini kırılmış biri olarak görürken, kardeşi onda kendisini koruyan kişiyi görür.
-### Ev satılır, sahne kurulur
-> Gustav filmi çekebilmek için evi satar. Çekim, evin stüdyoda kurulan kopyasında yapılır. Nora anneyi, Erik onun oğlunu oynar. Sahne tek bir uzun planda çekilir.
-> Son çekim bitince Nora ile babası birbirini anlayan bir bakışla karşılaşır. Film barışmayı bu bakışa bırakır. Geçmiş düzelmez, ama ailenin en eski acısı ilk kez birlikte kurulan bir sahneye dönüşür. Sanat burada özrün yerini almaz, ona bir yer açar.
+### Ev ve bellek
+- Ev, ailenin belleğidir. İçinde büyüyenlere hem bir çatı hem bir suskunluk bırakır.
+- Nora çocukken bir yazı ödevinde dünyayı bu evin gözünden anlatır. Kendi adına söyleyemediğini eve söyletir.
+- Evdeki çatlak, içten içe büyüyen yaranın simgesidir.
+### Kuşaktan kuşağa acı
+- Gustav'ın annesi Karin, Nazi işgalinde işkence görür. Karin, Gustav yedi yaşındayken bu evde canına kıyar. Savaş biter, ama evin içinde sürer.
+- Bu acı konuşulmadan aktarılır ve Gustav ile kızları arasındaki uzaklığa dönüşür.
+- Agnes, büyükannesinin işkenceyi anlattığı ifadeyi Ulusal Arşiv'de bulur. Ailenin suskunluğu ülkenin belleğine bağlanır.
+### Baba ve yönetmen
+- Gustav oyuncularını ve ekibini ailesi yapmış, kendi ailesini neredeyse bırakmıştır. Yakınlığı ancak rol vererek kurabilir.
+- Nora'ya başrolü önerirken onun tiyatrosunu küçümser. Yaklaşmaya çalışırken onu kırar.
+- Torunu Erik'e, Agnes'ten izin almadan rol verir. Sanat bir sevgi dili olduğu gibi, insanları kullanmanın yolu da olabilir.
+### Rol ve sığınak
+- Nora sahneye çıkmaktan korkar, yine de oyuncudur. Kendi adına taşıyamadığı duyguyu bir rolün içinde taşır.
+- Bu yönüyle babasına benzer. İkisi de kurmacanın içinde konuşur, evde susar.
+- Amerikalı yıldız Rachel, rolle boğuştukça onun Nora'ya ait olduğunu anlar ve çekilir. Aileyi en açık gören, dışarıdan gelen kişidir.
+### Kardeşlik
+- Nora, aynı çocukluğun Agnes'i neden yaralamadığını merak eder. Cevap Nora'nın kendisidir. Agnes çocukken yalnız kalmamıştır.
+- Nora kendini kırılmış biri olarak görür, kardeşi onda kendisini koruyan insanı görür.
+- Gustav'ın senaryosunda Nora'nın intihar girişimine çok benzeyen bir sahne vardır. Bundan haberi olmayan baba, kızının karanlığını sezmiş gibidir.
+### Son sahneler
+- Ev satılır, filmin sahnesi stüdyoda kurulan kopyasında çekilir. Yaşanmış yer elden çıkar, geriye anlatılabilen bir ev kalır.
+- Nora anneyi, Erik onun oğlunu oynar. Ailenin eski acısı ilk kez birlikte yapılan bir işe dönüşür.
+- Çekim bitince Nora ile babası birbirini anlayan bir bakışla karşılaşır. Film geçmişin onarıldığını söylemez. Sanatın, konuşamayan insanlara birbirini görebilecekleri bir yer açtığını söyler.
 ## Hatırla
 - Yönetmen: Joachim Trier, Norveç, 2025
 - Oyuncular: Renate Reinsve (Nora), Stellan Skarsgård (Gustav), Inga Ibsdotter Lilleaas (Agnes), Elle Fanning (Rachel Kemp), Anders Danielsen Lie (Jakob)

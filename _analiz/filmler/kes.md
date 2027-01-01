@@ -6,33 +6,46 @@ etiket: edebiyat uyarlaması, çocuk gözünden
 kaynak: Barry Hines'ın "A Kestrel for a Knave" adlı romanı
 soru: Bir çocuğun yeteneğini görmeyen kurumların suçu nasıl ölçülür?
 ozet: Billy Casper, Güney Yorkshire'da yoksul bir maden kasabasında büyüyen on beş yaşında bir çocuktur. Okulu bitmek üzeredir ve ondan madene girmesi beklenir. Bir çiftlikteki yuvadan aldığı kerkenezi eğitmeye başlayınca, kimsenin onda aramadığı bir yetenek ortaya çıkar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Kes_(film) ; David Buckingham, Growing Up Modern | https://davidbuckingham.net/growing-up-modern/what-can-a-poor-boy-do/kes/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Kes_(film) ; David Buckingham, Growing Up Modern | https://davidbuckingham.net/growing-up-modern/what-can-a-poor-boy-do/kes/ ; Graham Fuller, Criterion | https://www.criterion.com/current/posts/1822-kes-winged-hope ; Senses of Cinema, Ken Loach | https://www.sensesofcinema.com/2003/great-directors/loach/
 
-## Yönetmen ve bağlam
-> Ken Loach filmi Barry Hines'ın romanından uyarlar. Senaryoyu Hines ve yapımcı Tony Garnett ile birlikte yazar. O yıllarda İngiltere'de on bir yaş sınavı çocukları ayrı okullara böler, kazanamayanlar "secondary modern" denen okullara gider. Loach filmin bu sınavda başarısız sayılan bütün çocuklara adanması gerektiğini söyler.
-> Film için para aranırken daha umutlu bir son istenir, örneğin Billy'nin hayvanat bahçesinde iş bulması. Garnett bunun, tek tek kişileri değil düzeni hedef alan filme ihanet olacağını düşünür. Film, sorunu tek bir çocuğun şansıyla çözmeyi reddeder.
+## Yönetmen: Ken Loach
+- 1936 doğumlu, İngiliz. İşçi bir ailede büyür. Oxford'da hukuk okurken tiyatroya yönelir, sonra televizyonda yetişir.
+- Kurmacayı belgeselin yöntemleriyle çeker. Gerçek mekânları, çoğu zaman profesyonel olmayan oyuncuları ve yöresel ağızları kullanır.
+- İşçi sınıfını, basit bir isteği olan tek bir insan üzerinden anlatır. Siyaset nutukla gelmez, yaşanan olaydan çıkar.
+- Kurumların insana ne yaptığına bakar. Onun filmlerinde yoksulu çoğu kez onu korumakla görevli olanlar yüzüstü bırakır.
+- Kes'te bu bakışı okula çevirir ve bütün bir düzeni bir çocuğun hayatından okur.
 ## Anlatım
-> Belgesel kameramanlığından gelen Chris Menges doğal ışıkla çalışır ve olanları gözleyen bir kamera kurar. Kuşun eğitildiği sahnelerde ise Billy'nin bakışına geçer. John Cameron'ın müziğinde flüt çoğu zaman kerkenezin yanındadır.
-> Oyuncuların çoğu profesyonel değildir, David Bradley de daha önce hiç oynamamıştır. Yorkshire ağzı korunur, bazı gösterimler için kimi sahneler yumuşatılarak yeniden seslendirilir. Bu insanların nasıl konuştuğu, filmin anlattığı şeyin bir parçasıdır.
+- Kamera doğal ışıkta, araya mesafe koyarak bakar. İzleyiciyi acımaya zorlamaz, tanık yapar.
+- Kuşun eğitildiği sahnelerde dünyayı Billy'nin gözünden görürüz. Kuş uçarken sık sık flüt duyulur. Kasabanın içinde başka bir dünya açılır.
+- Oyuncular Yorkshire ağzıyla konuşur. Bazı gösterimler için bu ağız yumuşatılmıştır. Sınıf farkı burada kulakla da duyulur.
+- Futbol maçına televizyon yayını gibi müzik ve skor yazısı eklenir. Sahne güldürür, ardından gelen aşağılanma daha ağır gelir.
 ## Film analizi
-### Gelecek, çocuğa sorulmadan hazırdır
-> Billy aynı yatağı paylaştığı ağabeyi Jud gibi madene girmeyi reddeder. Ne yapacağını bilmez, yalnızca ne yapmayacağını bilir. Madende çalışan Jud küskün ve kincidir. Annesi Billy'den umudu kesmiştir.
-> Billy meslek görüşmesine de gider. Öğretmeni Farthing'e iş konusunda pek seçeneği olmadığını söyler. Seçim gibi sunulan şey, önceden verilmiş bir kararın duyurusudur.
-### Bilgiye giden yol da kapalıdır
-> Billy kerkenezi eğitmek için kütüphaneye gider. Bir yetişkinin onayı istenince eski kitaplar satan bir dükkândan şahincilik kitabını çalar. Süt arabasından süt de aşırır.
-> Bu iki hırsızlık aynı yoksulluktan doğar, ama kitabın çalınması okulun göremediği bir şeyi gösterir. Öğrenmek istemediği sanılan çocuk, öğrenmek için suç işler.
-### Okul eğitmez, hizaya sokar
-> Beden eğitimi öğretmeni Sugden futbol maçında kendini önemser. Sahne güldürür, ardından Billy soyunma odasında aşağılanır. Gülünç olan ile acımasız olan aynı kişidir.
-> Müdür okul toplantısında sert bir konuşma yapar, yeni kuşaktan yakınır. Okulda sopa cezası da vardır. Loach numara yapmanın sahneyi sahte kılacağını düşünür ve çocuklara gerçekten vurulur. Çocukların yüzündeki acı gerçektir. Bu tercih, filmin eleştirdiği şiddete ne kadar yaklaştığını da sordurur.
-### Biri dinleyince çocuk değişir
-> Billy sınıfta hazırlıksız konuşur ve kerkenezini nasıl eğittiğini anlatır. Sınıf dikkatle dinler. Farthing onu över.
-> Farthing kuşun uçuşunu da hayranlıkla izler. David Buckingham burada Billy'nin öğretmenine öğretmenlik yaptığını söyler. Yetenek hep oradadır. Eksik olan, ona bakacak bir gözdür. Yine de Buckingham'a göre bu kaçış kişiseldir, okulun değişeceğine dair pek umut vermez.
-### Yoksullukta küçük hata büyük ceza alır
-> Jud iki ata oynaması için Billy'ye para bırakır. Billy atların kazanmasının zor olduğunu duyunca parayla balık ve patates alır. Atlar kazanır. Jud kuşu salar, kuş ona pençeleriyle saldırınca da öldürür.
-> Yitirilen para, filmin en pahalı parasıdır. Jud'un öfkesi kendisini ezen düzene ulaşamaz, evdeki en güçsüze iner.
-### Gömmek, değer vermenin son yoludur
-> Billy kuşu çöpten çıkarır, annesine ve Jud'a gösterir. Tartışmanın ardından onu uçurduğu tarlaya bakan yamaca gömer. Çöpe atılan şeye Billy bir mezar kazar.
-> Film ona yeni bir kapı açmaz. Ama son hareketi, başından beri okuldan ve evden beklediği şeydir: Bir canlının değerini bilmek.
+### Önceden yazılmış gelecek
+- On bir yaş sınavı çocukları erkenden ayırır. Kazanamayanlar ayrı okullara gider. Loach'a göre film, bu sınavda başarısız sayılan bütün çocuklara adanmalıdır.
+- Billy'nin iş görüşmesi bir seçim gibi sunulur. Oysa karar çoktan verilmiştir: düşük ücretli bir iş, belki maden.
+- Billy ne istediğini bilmez, ama madene inmeyeceğini bilir. Elinde kalan özgürlük, hayır diyebilmektir.
+### Görülmeyen yetenek
+- Annesi ona umutsuz vaka der. Aynı çocuk şahinciliğin terimlerini bir kitaptan hızla öğrenir.
+- Kütüphane bir yetişkinin onayını isteyince kitabı bir kitapçıdan çalar. Öğrenmek istemediği sanılan çocuk, öğrenebilmek için suç işler.
+- Film soruyu tersine çevirir: Asıl başarısız olan, bu çocuğu tanıyamayan okuldur.
+### İtaat eğitimi
+- Okul bilgiden önce boyun eğmeyi öğretir. Müdür gençlerin ahlakından yakınır, sonra küçük ya da uydurma suçlar için sopaya sarılır. Dövülenlerden biri bütünüyle suçsuzdur.
+- Beden eğitimi öğretmeni Sugden maçta kendini ünlü bir futbolcu sanır, soyunma odasında Billy'yi aşağılar. Küçük iktidar, gücünü en zayıfın üzerinde dener.
+- Çekimde çocuklara gerçekten vurulmuştur. Şiddeti eleştiren filmin ona ne kadar yaklaşabileceği, açık kalan bir ahlak sorusudur.
+### Dinlenen çocuk
+- Billy sınıfta kuşunu anlatır ve herkes onu dinler. Bilgi bu kez öğrenciden gelir.
+- Öğretmeni Farthing tarlaya geldiğinde Billy ona susmasını söyler. Roller değişmiştir, orada sözü geçen Billy'dir.
+- Yine de iyi bir öğretmen kötü bir düzeni onarmaya yetmez. Farthing'in ilgisi bir çocuğa iyi gelir, okulu değiştirmez.
+### Kuş ve maden
+- Kerkenez, Billy'nin boyun eğmeyen yanıdır. Onu eğitirken, evinde ve okulunda kendisine pek gösterilmeyen sabrı gösterir.
+- Kuş yukarıyı, maden aşağıyı gösterir. Billy bir yamaçta çizgi roman okurken maden tesisi onu küçücük bırakır.
+### Ezilenin öfkesi
+- Ağabeyi Jud madenden nefret eder. Kendisini ezen düzene ulaşamaz, öfkesini evdeki en güçsüzden çıkarır.
+- Billy bahis parasını yemeğe harcar, atlar kazanır. Jud kuşu öldürür. Yoksullukta küçük bir hatanın bedeli büyük olur.
+### Son sahneler
+- Billy kuşu çöpten çıkarır ve uçurduğu tarlaya bakan yamaca gömer. Atılan bir şeye değerini geri verir.
+- Filme para aranırken daha umutlu bir son istenir, örneğin Billy'nin hayvanat bahçesinde iş bulması. Filmin yapımcısı bunu filme ihanet sayar, çünkü asıl konu tek tek kişiler olmaktan çok düzendir.
+- Billy'nin kuşa gösterdiği özeni evi ve okulu ondan esirger. Film soruyu topluma bırakır: Kaç çocuğun yeteneği fark edilmeden gömülüyor?
 ## Hatırla
 - Yönetmen: Ken Loach, İngiltere, 1969
 - Oyuncular: David Bradley (Billy), Freddie Fletcher (Jud), Lynne Perrie (Bayan Casper), Colin Welland (Farthing), Brian Glover (Sugden), Bob Bowes (Gryce)

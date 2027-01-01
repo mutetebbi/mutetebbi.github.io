@@ -8,33 +8,46 @@ replik: We all go a little mad sometimes. | Hepimiz bazen biraz deliririz. | Nor
 neden: Norman bunu annesinden söz ederken söyler ve delilikle olağan hayat arasındaki sınırı siler. Marion da kendi suçunu düşünerek ona hak verir.
 soru: Bir suçu izlerken neden suçlunun yakalanmasından korkarız?
 ozet: Marion Crane, sevgilisiyle evlenebilmek için çalıştığı yerin parasını alıp kaçar. Yolu Norman Bates'in işlettiği bir motele düşer. Film, seyircinin kime güvendiğini ve kimin yanında durduğunu adım adım değiştirir.
-kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-psycho-1960 ; Wikipedia | https://en.wikipedia.org/wiki/Psycho_(1960_film) ; Wikiquote | https://en.wikiquote.org/wiki/Psycho_(1960_film)
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-psycho-1960 ; Wikipedia | https://en.wikipedia.org/wiki/Psycho_(1960_film) ; Wikiquote | https://en.wikiquote.org/wiki/Psycho_(1960_film) ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; Ken Mogg, Senses of Cinema | https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/
 
-## Yönetmen ve bağlam
-> Hitchcock filmi kendi şirketi üzerinden finanse eder ve alışılmış yönetmen ücreti yerine filmden pay alır. Yaklaşık 800 bin dolarlık küçük bir bütçeyle, televizyon dizisinin ekibiyle çalışır. Ebert'e göre filmin ucuz bir istismar filmi gibi görünmesini bilerek ister.
-> Joseph Stefano'nun senaryosu Robert Bloch'un romanına dayanır. Roman da gerçek bir katilden, Ed Gein'den uzak bir esin taşır. Hitchcock film başladıktan sonra salona kimsenin alınmamasını şart koşar. Seyirci tuzağa baştan girmelidir.
+## Yönetmen: Alfred Hitchcock
+- 1899'da Londra'da doğar. Katolik bir ailede büyür, Cizvit okulunda okur ve korku duygusunu orada geliştirdiğini söyler.
+- Sinemaya sessiz film döneminde başlar, Almanya'da çalışır ve dışavurumculuktan etkilenir. Hikâyeyi sözden önce görüntüyle kurar. İlk Amerikan filmini 1940'ta yapar.
+- Suçluluk, gizlice bakmak, çift kişilik, sorunlu anne oğul ilişkisi ve haksız yere suçlanan insan sık döndüğü konulardır. Polise ve otoriteye güvenmez.
+- İzleyicinin dışarıda durup yargılamasına izin vermez. Onu bakışın, bazen de suçun ortağı yapar.
+- Sapık'ta bu ortaklık çok ileri gider. Önce bir hırsızın, sonra bir cinayeti gizleyenin yanında dururuz.
 ## Anlatım
-> Siyah beyaz hem maliyeti düşürür hem kanın etkisini azaltır. Marion birkaç yerde aynada yansır. Uzun bölümler konuşmasız geçer, seyirci kişilerin yüzünü okumaya zorlanır.
-> Bernard Herrmann müziği yalnızca yaylılar için yazar. Hitchcock filmin etkisinin üçte birini bu müziğe bağlar. Duş sahnesinde bıçağın ete girdiği görülmez. Yaraları kurgunun ve yaylıların ardından seyirci tamamlar.
+- Uzun bölümler konuşmasız geçer. İzleyici kişilerin yüzünü okur ve onların kaygısını üstlenir.
+- Müzikte yalnızca yaylılar vardır. Duşta bıçağın ete girdiği görülmez, yarayı ses ve kurgu düşündürür. Şiddetin bir bölümünü izleyici kafasında tamamlar.
+- Kahraman sandığımız kadın beklenmedik bir anda ölür. Tutunacak birini ararken Norman'ı buluruz.
+- Marion birkaç yerde aynada yansır. Bölünme, Norman'dan önce sıradan bir insanda görünür.
 ## Film analizi
-### Çalınan para seyirciyi oyalar
-> Marion ile Sam gizlice buluşur, Sam'in borçları evlenmelerini geciktirir. Marion 40 bin doları alır ve yola çıkar. Bir polis onu sorgular, Marion araba değiştirirken de yolun karşısından onu izler. Biz de onunla birlikte yakalanmaktan korkarız.
-> Hırsızlık filmin konusu gibi durur. Oysa bu korku, seyirciyi bir suçluyla aynı tarafta durmaya alıştırır. Asıl sınav daha sonra gelir.
-### Herkes kendi tuzağında yaşar
-> Norman, Marion'u doldurulmuş kuşların durduğu odada ağırlar. İnsanların kendi tuzaklarına kıstırıldığını, kendisinin ise tuzağında doğduğunu söyler. Marion annesinin bir kuruma yatırılabileceğini söyleyince huzursuzlanır ve onun kuşlar kadar zararsız olduğunu savunur.
-> Marion bu konuşmada kendini tanır. İnsanın tuzağa bazen bilerek girdiğini söyler ve parayı geri vermeye karar verir. Onun için dönüş yolu hâlâ açıktır, Norman için kapanmıştır.
-### Bakan göz, bakılan göze döner
-> Norman duvardaki delikten Marion'u gözetler. Ebert, Truffaut'nun açılış sahnesini sonraki röntgencilikle ilişkilendirdiğini aktarır. Seyirci Marion'a Norman'dan önce bakmıştır.
-> Marion duşta öldürülür. Su ve kan giderden akar, ardından onun kıpırdamayan gözü görünür. Kararını vermiş olması onu kurtarmaz. Suç ile ceza arasındaki tanıdık bağ kopar, geriye sadece bakmış olmanın rahatsızlığı kalır.
-### Araba durunca taraf değiştiririz
-> Norman cinayet yerini titizlikle temizler, arabayı bataklığa iter. Araba batarken bir an durur. Ebert'e göre seyirci o anda arabanın batmasını Norman kadar ister.
-> Kahramanımız ölmüştür ve biz bir başkasına tutunuruz. Hitchcock suçu savunmaz, yalnızca bizi suçu gizleyenin yanına oturtur. Merhamet ile suç ortaklığı bu sessiz dakikalarda birbirine karışır.
-### Anne ölmüştür, buyruğu yaşar
-> Lila mahzende annenin mumyalaşmış bedenini bulur. Elbise ve peruk giymiş Norman ona saldırır, Sam onu durdurur. Norman annesini on yıl önce öldürmüş, sonra onun sesiyle konuşarak onu yaşatmıştır.
-> Norman'ın "Bir erkek çocuğun en iyi dostu annesidir" sözü artık başka duyulur. Norman suçunu taşıyamadığı için öldürdüğü kişiye dönüşür. Suçluluk burada pişmanlık getirmez, benliği böler.
-### Açıklama, korkuyu kapatmaya yetmez
-> Psikiyatr, annenin Norman'ın bütününü ele geçirdiğini anlatır. Ebert bu sahneyi yersiz bulur ve neredeyse parodi sayar. Yine de fazlalığı bir işe yarar: Her şey açıklandığı hâlde seyirci rahatlamaz.
-> Battaniyeye sarılmış Norman'ı görür, annenin sesini duyarız. Ses, herkesin onun için "bir sineği bile incitmez" diyeceğini söyler. Kötülüğü tanımlayan sözler bitmiştir, masumiyet taklidi ise sürer.
+### Para ve mutluluk
+- Marion sıradan bir çalışandır. Sam'in borçları evlenmelerini geciktirir, sevgi paraya takılır.
+- Çaldığı 40 bin dolar, zengin bir petrolcünün kızına düğün hediyesi olarak alacağı evin parasıdır. Birinin satın alabildiği mutluluk, ötekini suça iter.
+- Marion ölünce paranın hiçbir anlamı kalmaz. Hikâyeyi başlatan şey, hikâyenin en önemsiz parçası olur.
+### Taraf tutmak
+- Polis Marion'u yolda sorgular, araba değiştirirken de uzaktan izler. Onun suçlu olduğunu biliriz, yine de yakalanmasından korkarız.
+- Norman arabayı bataklığa iter, araba batarken bir an durur. Bu kez de batmasını isteriz.
+- Vicdanımız, kimin gözünden baktığımıza göre yer değiştirir. Film bunu anlatmaz, bize yaşatır.
+### Görünmeden bakmak
+- Norman duvardaki delikten Marion'u gözetler. Biz ise daha ilk sahnede, otel odasındaki gizli buluşmaya bakmışızdır.
+- Delik, sinema perdesinin bir benzeridir. İkisi de görünmeden görme rahatlığı verir.
+- Cinayetten sonra Marion'un kıpırdamayan gözünü görürüz. Bakmanın masum olmadığını bu göz hatırlatır.
+### Arınma ve ceza
+- Marion, Norman'la konuşunca kendi tuzağını tanır ve parayı geri vermeye karar verir. Duş, bir itiraftan sonra gelen yıkanmaya benzer.
+- Ölüm bu kararı hesaba katmaz. Pişmanlığın kurtardığı, cezanın hak edene geldiği düzen burada çöker.
+### Doldurulmuş hayat
+- Salondaki kuşlar canlı gibi durur, ama ölüdür. Norman annesinin bedenini de böyle saklar, sanki değişmesin ve gitmesin diye.
+- Norman herkesin bir tuzağı olduğunu, kendisinin ise tuzağında doğduğunu söyler. Marion geri dönebilir, Norman dönebileceği bir hayat tanımamıştır.
+### Ölü annenin buyruğu
+- Norman annesini öldürmüş, bu suça dayanamayınca onun sesini üstlenmiştir. Bastırılan suçluluk benliği ikiye böler.
+- Anne, arzuyu yasaklayan iç sestir. Norman bir kadına yaklaştığında bu ses cezalandırmaya gelir.
+- Kutsal sayılan aile evi, mahzeninde bir ceset saklar. Saygın görüntünün altında şiddet vardır.
+### Son sahneler
+- Psikiyatr olanları açıklar, ama korku dağılmaz. Kötülüğe ad koymak onu ortadan kaldırmaz.
+- Norman battaniyeye sarınmış oturur. Annenin sesi, herkesin onun için "bir sineği bile incitmez" diyeceğini söyler.
+- Araba bataklıktan çekilir, gömülen yüzeye çıkar. Delilik ile olağan hayat arasındaki sınır sandığımızdan incedir ve kötülük zararsız bir yüzle karşımızda oturabilir.
 ## Hatırla
 - Yönetmen: Alfred Hitchcock, ABD, 1960
 - Oyuncular: Anthony Perkins (Norman Bates), Janet Leigh (Marion Crane), Vera Miles (Lila Crane), John Gavin (Sam Loomis), Martin Balsam (Arbogast)

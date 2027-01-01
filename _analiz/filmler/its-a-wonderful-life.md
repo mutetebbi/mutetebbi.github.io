@@ -8,30 +8,44 @@ replik: Each man's life touches so many other lives. | Her insanın hayatı baş
 neden: Clarence bu sözü George'a, kendisinin hiç doğmadığı kasabayı gösterirken söyler. Film bir hayatın değerini bu görünmez bağlarla ölçer.
 soru: Bir hayatın değerini gerçekleşmeyen hayalleri mi, dokunduğu insanlar mı belirler?
 ozet: George Bailey dünyayı gezmek ister, ama küçük kasabası Bedford Falls'tan bir türlü ayrılamaz. Bir Noel gecesi her şeyini yitirdiğine inanır ve hayatından vazgeçmeyi düşünür. Henüz kanatlarını kazanamamış bir melek, ona yardım etmekle görevlendirilir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life ; Filmsite, 1. bölüm | https://www.filmsite.org/itsa.html ; Filmsite, 2. bölüm | https://www.filmsite.org/itsa2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/itsa3.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life ; Filmsite, 1. bölüm | https://www.filmsite.org/itsa.html ; Filmsite, 2. bölüm | https://www.filmsite.org/itsa2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/itsa3.html ; Wikipedia, Capra | https://en.wikipedia.org/wiki/Frank_Capra ; Slant Magazine | https://www.slantmagazine.com/dvd/its-a-wonderful-life
 
-## Yönetmen ve bağlam
-> Frank Capra filmi yönetir, yapımcılığını üstlenir ve senaryosuna katılır. Yapım, kendi şirketi Liberty Films'indir. James Stewart savaştan yeni dönmüştür ve önünde belirli bir iş yoktur. Capra 1946'daki bir söyleşide konuyu bireyin kendine inanması olarak açıklar.
-> Film gösterime girdiğinde karışık eleştiriler alır ve stüdyoya zarar yazdırır. Yıllar sonra televizyon gösterimleriyle bir Noel geleneğine dönüşür. 1947 tarihli bir FBI notu ise filmin bankacıları kötü gösterdiğini öne sürer. Bugün sıcak bulunan hikâye, kendi döneminde kuşku da uyandırmıştır.
+## Yönetmen: Frank Capra
+- 1897'de Sicilya'da doğar, 1903'te ailesiyle Amerika'ya göç eder. Gazete satarak büyür, kimya mühendisliği okur, ardından bir yıl kadar işsiz kalır.
+- Temel hikâyesi bellidir: Saf ve iyi bir insan, yerleşik açgözlülüğün karşısına çıkar ve sıradan insanların iyi niyetiyle kazanır.
+- Sıradan insanın iyiliğine inanır, gücü elinde toplayanlara güvenmez. Duygusallığı hem sevilir hem alaya alınır.
+- Siyasette muhafazakârdır ve New Deal'a karşıdır. Yine de filmlerinde paranın iktidarını sert biçimde eleştirir.
+- Savaşta, askerlere neden savaştıklarını anlatan belgeseller çeker. Şahane Hayat, savaştan sonra ortak kurduğu şirketin ilk filmidir.
 ## Anlatım
-> Film, Bedford Falls'ta George için edilen dualarla başlar. Dualar göğe ulaşır, Clarence görevlendirilir ve ardından George'un geçmişi açılır. Bu çerçeve sıradan bir hayatı, dikkatle bakılması gereken bir dosyaya çevirir. Seyirci George'u, yardıma muhtaç olduğunu bilerek tanır.
-> Yakın planlar, söylenmeyeni taşır. George ile Mary tek bir ahizeyi paylaşırken film onları kulak kulağa, uzun bir yakın planda tutar. George telefondaki iş teklifini dinler, ama yüzü Mary'ye yenilir. Bir hayat, tek bir yakın planın içinde yön değiştirir.
+- Film göğe yükselen dualarla başlar ve George'un hayatı melek Clarence'a gösterilir. Sıradan bir hayat, incelenmeye değer bir dosya olur.
+- George'un intiharın eşiğinde olduğunu baştan biliriz. Neşeli sahneleri bile bu bilgiyle izleriz.
+- James Stewart'ın sıcaklığının altında kaygı ve öfke vardır. İyi insan rolü bu yüzden inandırıcıdır.
+- Pottersville bölümü kara film ve korku filmi öğeleri kullanır. Karanlık, şirin kasabanın altında hep durmuştur.
 ## Film analizi
-### Her iyilik bir yolculuğu erteler
-> George on iki yaşında kardeşi Harry'yi buz tutmuş gölden kurtarır ve sol kulağı işitmez olur. Film onun iyiliğini baştan bir kayıpla birlikte gösterir. Bir can kurtulur, bedeli bedende kalır.
-> Babası ölünce George yolculuğunu erteler. Yönetim kurulu, aile şirketinin kapanmamasını onun başa geçmesine bağlar. George üniversite parasını Harry'ye verir. Harry evlenmiş ve başka yerde iş bulmuş olarak dönünce George yine kalır. Kimse onu zorla tutmaz. Onu tutan, gitmenin başkalarına neye mal olacağını bilmesidir.
-### Ev, borçla yönetilen kasabada özgürlüktür
-> Potter kasabadaki işletmelerin çoğuna sahiptir ve yoksul evlerinden kira toplar. Bailey'lerin şirketi ise kiracıların kendi evlerine sahip olmasını sağlar. Bailey Park bu düşüncenin sokaklara dökülmüş hâlidir.
-> Bankaya hücum başladığında Mary, balayı için ayırdıkları iki bin doları uzatır. Şirket bu parayla ayakta kalır. Potter'ın elinde para bir baskı aracıdır, burada ise güvene dönüşür. Potter sonra George'a yüksek maaşlı bir iş önerir. George, amacın şirketi kapatmak olduğunu anlar ve reddeder.
-### İyi insan da öfkelenir
-> Billy amca sekiz bin doları yanlışlıkla Potter'ın gazetesinin arasında bırakır. Potter parayı bulur ve geri vermez. George'un yıllarca biriktirdiği güven, bir günde suç kuşkusuna döner.
-> George eve gelir, piyano çalan kızına bağırır, öğretmene telefonda hakaret eder, maket masasını devirir. Bu maketler kuramadığı köprülerin ve binaların küçük hâlidir. Merdivenin gevşek topuzu elinde kalınca onu neredeyse fırlatır. Film bu öfkeyi yumuşatmaz. Vazgeçilen hayaller yok olmamış, evin içinde beklemiştir.
-### Yokluk, varlığın ölçüsü olur
-> Potter ona ölüsünün dirisinden daha değerli olduğunu söyler. Hesap sigorta poliçesine dayanır. George köprüye bu cümlenin ağırlığıyla gider. Ama Clarence suya atlayınca onu kurtarır. Kendi hayatını değersiz bulduğu anda bile bir başkasınınkini değerli sayar.
-> George hiç doğmamış olmayı diler. Kasaba artık Pottersville'dir, Bailey Park'ın yerinde mezarlık vardır. Eczacı Gower hapse girmiştir, çünkü ilaca yanlışlıkla kattığı zehri fark edecek bir George yoktur. Harry ölmüştür, onun kurtaracağı askerler de. Annesi kapıyı yüzüne kapatır. Bir insanın eksikliği, tanımadığı insanlara kadar uzanır.
-### Kasaba borcunu geri verir
-> George yaşamak ister ve eve koşar. Hapse gireceğini düşünür, buna bile sevinir. Az önce fırlatmak istediği topuzu öper. Ev aynı evdir, değişen onun bakışıdır.
-> Mary kasabalıları toplamıştır. İnsanlar masaya para bırakır, hesapları denetlemeye gelen müfettiş de katılır. George'un yıllarca dağıttığı güven, bir gecede ona döner. Potter'ın ceza görmemesi bu sevinci eksiltmez, ama dünyanın düzelmediğini hatırlatır. Harry kardeşini kasabanın en zengin adamı ilan eder. Zenginliğin tanımı artık Potter'ın elinde değildir.
+### Ertelenen hayat
+- George dünyayı gezmek ister. Babasının ölümü, kardeşinin evliliği ve bankaya hücum onu her seferinde kasabada tutar.
+- Fedakârlık burada tek bir kahramanlık anı değildir. Yıllar süren, çoğu zaman kimsenin görmediği vazgeçişlerdir.
+- George ile Mary aynı ahizeden telefonu dinler. George'un yüzünde aşk ile tuzağa düşmüş olma duygusu birlikte görünür.
+### Ev ve para
+- Potter yoksullara kiracı gözüyle bakar. Bailey'lerin şirketi ise onların ev sahibi olmasını sağlar. İki farklı ekonomi, iki farklı insan anlayışıdır.
+- Bankaya hücumda Mary balayı parasını ortaya koyar. Kredi kelimesi burada asıl anlamına, güvene döner.
+- 1947'de bir FBI notu, filmi bankacıları kötü gösterdiği için kuşkulu bulur. Savaş sonrası Amerika'da paranın eleştirisi siyasi kuşku uyandırabilir.
+### İyiliğin altındaki öfke
+- Potter, George'a hayal kırıklığı içinde bir genç olduğunu söyler. Film bu sözü çürütemez, çünkü sözde gerçek payı vardır.
+- Sekiz bin dolar kaybolunca George piyano çalan kızına bağırır ve maket masasını devirir. Kuramadığı köprüler ve binalar o masadadır.
+- George vazgeçtiği hayallere üzülür ve yine de iyi davranır. Film iyiliği bu çelişkiyle birlikte gösterir.
+### İnsanın fiyatı
+- Potter, George'un ölüsünün dirisinden değerli olduğunu söyler. Ölçü, sigorta poliçesidir.
+- George bir an bu hesaba inanır. Umutsuzluğu, insan hayatını parayla ölçen düşünceye kapılmasından doğar.
+- Clarence suya atlayınca George onu kurtarır. Kendi hayatından vazgeçerken bile başkasınınkini değerli bulur.
+### Pottersville
+- George'suz kasabada Bailey Park'ın yerinde mezarlık vardır. Harry ölmüş, onun kurtaracağı askerler de ölmüştür.
+- Bu bölüm bir düşünce deneyidir: İnsanın değeri, yokluğunda açılan boşlukla görülür.
+- Pottersville, dayanışmanın çözüldüğü ve tek kişinin adını taşıyan bir toplumdur. İki kasaba arasında çok ince bir çizgi vardır.
+### Son sahneler
+- George eve sevinçle döner ve az önce fırlatmak istediği kopuk topuzu öper. Ev aynıdır, ona bakışı değişmiştir.
+- Kasabalılar masaya para yığar. Yıllarca verdiği güven ona geri gelir, hayatı bu kez hesapla ölçülmez.
+- Bu mutlu son bir kaçış gibi de görülebilir. Potter ceza almaz, George'un hayalleri gerçekleşmez. Film yine de insanın tek başına taşıyamadığı hayatı ancak başkalarıyla taşıyabileceğini söyler.
 ## Hatırla
 - Yönetmen: Frank Capra, ABD, 1946
 - Oyuncular: James Stewart (George), Donna Reed (Mary), Lionel Barrymore (Potter), Henry Travers (Clarence), Thomas Mitchell (Billy amca), Todd Karns (Harry)

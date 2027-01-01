@@ -7,43 +7,55 @@ replik:  | Resmin sen değilsin ki, resim benim dünyama ait bir şey. | Halil
 neden: Halil, sevdiği görüntü ile karşısındaki insanı birbirinden ayırır. Filmin bütün gerilimi bu ayrımdan doğar.
 soru: Birini mi severiz, onun zihnimizdeki resmini mi?
 ozet: Yoksul bir boyacı olan Halil, çalıştığı ada evinde bir kadının resmine âşık olur. Resmin sahibi Meral bu aşka karşılık vermek ister. Halil ise resmi sevmeyi, resimdeki insanı sevmeye yeğler.
-kaynakca: Suphi Keskin, FSM İlmî Araştırmalar | https://dergipark.org.tr/tr/download/article-file/744067 ; Kutlukhan Kutlu, MUBI Notebook | https://mubi.com/en/notebook/posts/isles-of-passion ; Wikipedia | https://en.wikipedia.org/wiki/Time_to_Love_(1965_film) ; KÜRE Ansiklopedi | https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md
+kaynakca: Suphi Keskin, FSM İlmî Araştırmalar | https://dergipark.org.tr/tr/download/article-file/744067 ; Kutlukhan Kutlu, MUBI Notebook | https://mubi.com/en/notebook/posts/isles-of-passion ; Wikipedia | https://en.wikipedia.org/wiki/Time_to_Love_(1965_film) ; KÜRE Ansiklopedi | https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md ; Auteur Kuramı ve Metin Erksan Sineması | https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf ; Wikipedia, Metin Erksan | https://en.wikipedia.org/wiki/Metin_Erksan
 
-## Yönetmen ve bağlam
-> Metin Erksan, Gecelerin Ötesi ve Berlin'de Altın Ayı alan Susuz Yaz ile toplumsal gerçekçiliğin öncülerinden sayılır. Sevmek Zamanı'nda ise bir adamın iç dünyasına girer. Senaryoda Kemal Demirel'le birlikte çalışır.
-> Erksan 1965'te filmi sinemalarda gösterecek kimseyi bulamaz. Kutlukhan Kutlu, filmin haklarını almamayı öğütleyen bir yapımcının Halil'i deli gibi gördüğünü aktarır. Yıllar sonra film onarılır ve yeniden izleyici önüne çıkar. Meral'in sevgisi gibi film de karşılığını geç bulur.
+## Yönetmen: Metin Erksan
+- 1929'da Çanakkale'de doğar, 2012'de ölür. Sanat tarihi okur, yönetmenlikten önce sinema üzerine yazar.
+- Dört konuya döner: mülkiyet, suç, tutku, cinsellik. Toprağa, suya ya da bir insana sahip olma isteğinin nasıl şiddete vardığını anlatır.
+- Kişileri bütünüyle iyi ya da kötü değildir. Susuz Yaz'ın Osman'ı gibileri tutkularına yenilir, kendilerini haklı görür.
+- Yılanların Öcü ve Susuz Yaz gibi filmleri sansürle karşılaşır. Toplumsal gerçekçiliğin öncülerinden sayılır.
+- Sevmek Zamanı'nda köyden ve topraktan uzaklaşır. Sahip olma sorusunu bu kez aşka sorar.
 ## Anlatım
-> Yağmur neredeyse hiç dinmez. Pencere camlarını ve camın ardındaki yüzleri bulanıklaştırır. Kutlu, kişilerin çoğu kez aynı kareyi paylaşırken göz göze gelmekten kaçındığını yazar. Yan yana durmak, buluşmak anlamına gelmez.
-> Suphi Keskin'e göre kamera yer yer gizli bir gözlemci gibi davranır. Meral'i pencere kenarlarından ve kapı boşluklarından izler, planlar birer fotoğraf gibi kurulur. Su yansımaları da ayna düşüncesine bağlanır. Böylece bir resme âşık olan adamın dünyası da resimlerden oluşur.
+- Yağmur neredeyse hiç dinmez. Islak camlar yüzleri bulanıklaştırır, kişiler birbirini hep bir engelin ardından görür.
+- Kişiler aynı karede durur, ama göz göze gelmez. Yakınlık ile ayrılık tek bir görüntüye sığar.
+- Yüzler değişmez, hikâye masal gibi ilerler. Kişiler minyatürdeki gibi iki boyutludur, çünkü film psikolojiden çok bir düşünceyi anlatır.
+- Planlar fotoğraf gibi kurulur, su yüzeyi ayna olur. Resme âşık bir adamın dünyası da resimlerden oluşur.
 ## Film analizi
-### Resim geri çevirmez
-> Halil ada evini boyarken Meral'in resmini görür ve ona bağlanır. Meral karşısına çıkıp bu sevgiye karşılık vermek isteyince Halil geri çekilir. Resmin Meral olmadığını, kendi dünyasına ait olduğunu söyler.
-> Bu cümle hem açık yürekli hem acımasızdır. Resim değişmez, istemez, reddetmez. Halil'in sevgisi bu yüzden güvendedir. Ama aynı sevgide Meral'e yer yoktur.
-### Sevilen kadın kendi resmine rakip olur
-> Halil ondan dünyasına girmemesini ister, çünkü Meral'in bu dünyayı acımadan yıkacağını düşünür. Meral böylece alışılmadık bir durumda kalır. Kendi yüzü sevilmektedir, kendisi ise bu sevgiye yaklaşamaz.
-> Kutlu'nun aktardığı bir sözünde Meral, aşkta yalnız ve cesur olmayı öğrendiğini söyler. Halil'in korunmak için kurduğu yalnızlık, Meral'de bir cesarete dönüşür. Aşkın sorumluluğunu ondan önce Meral üstlenir.
-### Suret, bir kapı da olabilir duvar da
-> Keskin filmi tasavvufla okur. Bu okumanın merkezinde suret ile hakikat arasındaki bağ durur. Halil'in ustası Derviş Mustafa bir udidir, Halil büyülendiğinde de fonda ut duyulur.
-> Kutlu ise Leyla ile Mecnun'u ve Hüsrev ile Şirin'i anar, hayal gücüyle beslenen, insanın kendi seçtiği bir ayrılıktan söz eder. İki yorum aynı soruda buluşur: Resim Halil'i Meral'e mi götürür, ondan mı saklar? Film cevabı uzun süre açık bırakır.
-### Yoksulluk, korkuya bir gerekçe verir
-> Meral varlıklı bir ailenin kızıdır, Halil onun evinde çalışan bir boyacıdır. Halil yoksulluğu yüzünden kendini ona layık görmez. İlişkileri bir yakınlaşır, bir uzaklaşır. Keskin bu sınıf çatışmasının filmi ana ekseninden kaydırdığını düşünür.
-> Yine de çatışma, Halil'in korkusuna bir zemin sağlar. Resme bakarken yoksul olmak önemsizdir. Meral'in kendisine yaklaşınca ise yoksulluk yeniden araya girer. Resim, sınıfın ortadan kalktığı tek yerdir.
-### Manken gider, insan gelir
-> Meral İstanbul'a döner ve sevmediği zengin Başar'la nişanlanır. Halil onu sevdiğini anladığında geç kaldığını düşünür. Gelinlikli bir mankeni kayığa alıp suya açılır. Resmin yerini bu kez başka bir suret almıştır.
-> Meral düğününden kaçar, kayığa biner ve mankeni atıp yerine kendisi geçer. Filmin düğümü bu hareketle çözülür. Suret suya gider, insan kalır. Halil'in karşısında artık bir görüntü yoktur, Meral vardır.
-### Buluşma, yaşamaya vakit bulamaz
-> Başar gelir ve ikisini de vurur. Sonra pişmanlıkla bir ağaca yığılıp ağlar. Meral'i sahip olunacak biri gibi gören adam, onu bütünüyle yitirir.
-> Halil kendi dünyasının yıkılmasından korkuyordu. Son, bu korkuyu doğrular gibidir. Ama iki sevgili ölmeden önce kısa bir an için birbirini bulur. Film sevmenin zamanını sorar ve onu hep ertelemenin bedelini gösterir.
+### Resim ve insan
+- Film, sevdiğimiz kişi ile onun zihnimizdeki görüntüsünü ayırır.
+- Halil boyadığı evde Meral'in resmine âşık olur. Meral karşısına çıkınca geri çekilir, resmin kendi dünyasına ait olduğunu söyler.
+- Resim değişmez, istemez, terk etmez. Halil'in sevgisi saftır, ama içinde karşısındaki insana yer yoktur.
+### Suret ve hakikat
+- Surete âşık olmak tasavvuf geleneğinden gelir. Görünen güzellik, daha yüksek bir hakikate açılan kapı olabilir.
+- Halil'in ustası Derviş Mustafa ut çalar, Halil büyülendiğinde de ut duyulur. Leyla ile Mecnun'daki gibi, ayrılık aşkı besler.
+- Film bu yolun tehlikesini de gösterir. Suret insanı hakikate götürebilir ya da onun yerine geçebilir.
+### Meral'in cesareti
+- Meral sevilir, ama sevgiye yaklaşamaz. Kendi resmi ona rakip olur.
+- Halil dünyasının yıkılmasından korkar. Meral ise aşkta yalnız ve cesur olmayı öğrendiğini söyler. Değişmeyi ilk göze alan odur.
+### Sınıf
+- Halil yoksul bir boyacıdır, Meral varlıklı bir ailenin kızı. Halil kendini ona layık görmez.
+- Resim karşısında sınıf farkı silinir. Meral'in kendisi yaklaşınca yoksulluk geri döner.
+### Doğu ve Batı
+- Aşkın iki dili vardır. Halil'in dünyasında derviş, ut ve hayal bulunur. Meral ise varlıklı ve Batılı bir çevreden gelir.
+- Film Batı'dan gelen bir sanatı minyatür, masal ve tasavvufla buluşturur. Yerli bir sinema dili arar.
+### Sahip olmak ve sevmek
+- Meral'in nişanlısı Başar zengin ve kabadır, Meral onu sevmez. Erksan'ın mülkiyet konusu burada aşka taşınmış gibidir: Sevdiğini kendine ait sayan, onun kararını kabul edemez.
+- Halil ile Başar birbirinin tersidir. Biri yaklaşmaktan kaçar, öteki elinde tutmak ister. İkisinin dünyasında da Meral'in ne istediği geride kalır.
+### Son sahneler
+- Halil, Meral'i yitirdiğini düşünür ve gelinlikli bir mankenle kayığa biner. Manken, resmin son hâlidir.
+- Meral düğününden kaçar, mankeni atıp onun yerine geçer. Suretin yerini insan alır.
+- Başar ikisini de vurur, sonra ağlar. Halil'in kurduğu hayal dünyası, gerçeğe açıldığı anda yıkılır.
+- Halil, Meral'i sevdiğini anlamakta geç kalmıştır. Film, saf duygunun dünyada yaşayacak bir yer bulup bulamayacağını sorar.
 ## Hatırla
 - Yönetmen: Metin Erksan, Türkiye, 1965
 - Oyuncular: Müşfik Kenter (Halil), Sema Özcan (Meral), Süleyman Tekcan (Başar), Fadıl Garan (Derviş Mustafa), Adnan Uygur (Meral'in babası)
 - Senaryo: Metin Erksan ve Kemal Demirel
 - Görüntü: Mengü Yeğin
 - Müzik: Metin Bükey, ut ve piyano
-- Mekân: İstanbul'un adaları
+- Mekân: İstanbul, Adalar
 - Ana tema: Surete duyulan aşk ile insana duyulan aşk
 - Unutulmaz sahneler: Resme bakan Halil, yağmurlu camlar, kayıkta manken ve gelinlik
 - Simgeler: Resim = incitmeyen sevgi, manken = suretin son hâli, yağmurlu cam = aradaki engel
 - Karşıtlık: Resim değişmez, insan karşılık bekler
 - Son: Meral mankenin yerine geçer, Başar iki sevgiliyi vurur
-- Yeri: 1965'te sinemalarda gösterilemez, yıllar sonra onarılarak yeniden izleyiciye ulaşır
+- Yeri: 1965'te gösterecek sinema bulamaz, yıllar sonra onarılarak yeniden izleyiciye ulaşır

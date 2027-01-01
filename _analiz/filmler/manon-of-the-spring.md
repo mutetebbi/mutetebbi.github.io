@@ -6,34 +6,45 @@ etiket: edebiyat uyarlaması
 kaynak: Marcel Pagnol'un iki ciltlik "L'Eau des collines" romanının ikinci cildi
 soru: Bilmeden yaptığımız kötülüğün yükü daha mı hafiftir?
 ozet: Jean de Florette'teki olayların üzerinden on yıl geçmiştir. Jean'ın kızı Manon, babasının eski çiftliğinin yakınında keçi güder ve köyün dışında yaşar. Bir gün, babasına yapılanı köyde pek çok kişinin bildiğini öğrenir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manon_des_Sources_(1986_film) ; Wikipédia (Fransızca) | https://fr.wikipedia.org/wiki/Manon_des_sources_(film,_1986) ; Wikipedia, Jean de Florette | https://en.wikipedia.org/wiki/Jean_de_Florette ; Jean de Florette and Manon of the Spring: Eternal Springs, Criterion | https://www.criterion.com/current/posts/8781-jean-de-florette-and-manon-of-the-spring-eternal-springs
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manon_des_Sources_(1986_film) ; Wikipédia (Fransızca) | https://fr.wikipedia.org/wiki/Manon_des_sources_(film,_1986) ; Wikipedia, Jean de Florette | https://en.wikipedia.org/wiki/Jean_de_Florette ; Jean de Florette and Manon of the Spring: Eternal Springs, Criterion | https://www.criterion.com/current/posts/8781-jean-de-florette-and-manon-of-the-spring-eternal-springs ; Wikipedia, Berri | https://en.wikipedia.org/wiki/Claude_Berri ; Christian Science Monitor | https://www.csmonitor.com/1987/0703/lberri.html ; First Things | https://firstthings.com/jean-de-florette/ ; Oedipus in Provence, Project MUSE | https://muse.jhu.edu/article/365925/summary
 
-## Yönetmen ve bağlam
-> Claude Berri'nin Pagnol uyarlamasının ikinci yarısıdır. Hikâyenin geçmişi alışılmadık bir yol izler. Pagnol Manon'u önce 1952'de sinemada anlatır, sonra Jean'ın hikâyesini de ekleyerek 1962'de iki ciltlik bir roman yazar. Berri bu bütünü iki filmde perdeye taşır.
-> İki film 1985'te art arda çekilir ve 1986'da birkaç ay arayla gösterime girer. İlk film bir suçun nasıl işlendiğini gösterir. İkincisi, o suçun kimlere ait olduğunu sorar.
+## Yönetmen: Claude Berri
+- 1934 doğumlu, Fransız. Göçmen bir Yahudi ailenin oğludur. İşgal yıllarında, kimliğini bilmeyen Yahudi düşmanı bir çiftin yanında saklanır.
+- The Two of Us (1967) bu anıdan izler taşır. Birbirine benzemeyen insanları başka filmlerinde de yan yana getirir.
+- 1970'lerde daha çok güldürü çeker. 1980'lerin ortasından sonra Pagnol, Aymé ve Zola uyarlamalarıyla Fransa'nın geçmişine yönelir.
+- İnsanı iyi ve kötü diye ikiye ayırmaz. Aynı kişide ikisini de gösterir, yargıyı seyirciye bırakmak ister.
+- Geçmişine pişmanlıkla bakan insan, kendi sözüyle, ona yakın bir konudur. Bu filmde César'ın sonu bu konuyu taşır.
 ## Anlatım
-> Aynı ağaçlar, taş evler ve toprak yollar iki filmi birbirine bağlar. Keçi çanları ve çeşme sesi görüntüye eşlik eder. Bu sesler süs olarak kalmaz. Su kesildiğinde köyün hayatı da susar.
-> Jean-Claude Petit'nin müziği Verdi'den esinlenir ve ana ezgi kaderin gücünü adında taşır. Hem Jean hem Manon armonika çalar. Babasından ona kalan, topraktan önce bu sestir.
+- İlk filmin taş evleri, ağaçları ve toprak yolları geri gelir. Seyirci manzaraya artık orada işlenen suçu bilerek bakar.
+- İki film birbirinin aynası gibi kurulur. İlkinde Jean'ın suyu kesilir, ikincisinde köyün suyu kesilir.
+- Jean gibi Manon da armonika çalar. Babanın sesi, ölümünden sonra da kızında yaşar.
+- Köyün çeşmesi sustuğunda alışılmış hayat da durur. Sessizlik, köyün sakladığı suçu duyurur.
 ## Film analizi
-### Manon köyün dışında, suçun yanında yaşar
-> Manon yaşlı bir Piemonteli çiftin yanında kalır, keçi güder, kuş ve tavşan avlar. Babasının çiftliği yakındadır, ama artık onun değildir. Köyün yanı başındaki bu genç kadın, kimsenin konuşmadığı bir olayın canlı izidir.
-> Bir gün köylülerin konuşmasına kulak misafiri olur. Pek çok kişinin suçu bildiğini ve sustuğunu anlar. O ana kadar düşmanı iki kişiydi. Şimdi karşısında bütün bir köy vardır.
-### İntikam, suçun yöntemini kullanır
-> Manon yarığa düşen bir keçiyi ararken köyün suyunu besleyen yeraltı kaynağını bulur ve onu kil ve taşlarla kapatır. César ile Ugolin de bir zamanlar babasının kaynağını tıkamıştı.
-> Köy susuz kalır ve Jean'ın yaşadığını yaşar. İntikamın adaleti burada görünür: Bilip susanlar, sustukları şeyin ne olduğunu öğrenir. Ama Manon da artık bilip susan biridir. Öfkesi haklıdır, yöntemi ise suçluların yöntemidir.
-### Susuzluk köyün dilini çözer
-> Köylüler kuraklığı ilahi bir ceza gibi görmeye başlar. Manon herkesin önünde César ile Ugolin'i suçlar. César suçlamadan sıyrılmaya çalışır, ama vaktiyle o araziye izinsiz giren bir kaçak avcı suçu gördüğünü söyler.
-> Köylüler de kendi paylarını kabul eder. Jean'ı yabancı olduğu ve kamburu yüzünden dışlamışlardır. Gerçek yeni ortaya çıkmaz, çünkü pek çok kişi onu zaten bilir. Yeni olan, yüksek sesle söylenmesidir.
-### Ugolin sevdiği kişinin gözünde suçludur
-> Ugolin, dağda gördüğü Manon'a tutulur ve ondan karşılık görmez. Onun saçından bir kurdeleyi kendi göğsüne diker. Yitirttiği hayatı bedeninde taşımak ister gibidir.
-> Suçu ortaya çıktığında bile ona evlenme teklif eder. Sunduğu hayatın altında, Manon'un ailesinden alınan toprak vardır. Manon reddeder ve Ugolin kendini asar. İlk filmde gözyaşını gözlerine yüklemişti. Artık acısını kendinden ayıramaz.
-### Su, bağışlamadan önce gelir
-> Köylüler Manon'dan çeşmeye yapılacak dinsel yürüyüşe katılmasını ister. Manon, öğretmen Bernard'ın yardımıyla kaynağı önceden açar. Yürüyüş çeşmeye vardığında su da gelir.
-> Bu an bir mucize gibi görünebilir, ama seyirci arkasındaki eli bilir. Kaynağı açmak, her şeyi unutmak anlamına gelmez. Manon cezayı sürdürmemeyi seçer. Ardından Bernard'la evlenir ve yıllardır dışında durduğu topluluğa girer.
-### César kendi soyunu yok etmiştir
-> Delphine, César'a eski bir sevgiliden söz eder. Florette ona hamile olduğunu yazmıştır. César o sırada askerlik için Afrika'dadır ve mektup eline geçmez. Florette karşılık alamaz, bir demirciyle evlenir ve kambur bir oğul doğurur. Bu çocuk Jean'dır.
-> César toprağı yeğeninin karanfilleri için istemiş, bu uğurda öz oğlunu yıkıma sürüklemiştir. Jean'ı uzaktan izlemiş, onunla yalnızca bir kez, kısaca karşılaşmıştır. Mektubun gelmemesi kaderdir, Jean'a yapılanlar ise seçimdir. Film ikisini birbirinden ayırır.
-> César, hamile Manon'un gece eve dönüşünü izler. Bir mektupla onu torunu olarak tanır, malını ona bırakır ve uykusunda ölür. Toprak sonunda asıl mirasçısını bulur. Geç öğrendiği gerçek, hiçbir mahkemenin vermediği cezadır.
+### Suçun mirası
+- Manon babasının eski çiftliğinin yakınında, köyün dışında yaşar. Toprak başkasına geçmiştir, ona kalan miras haksızlığın anısıdır.
+- İki köylünün konuşmasından, pek çok kişinin suçu bildiğini öğrenir. Karşısında artık iki suçlu kadar susan bir topluluk da vardır.
+### İntikam ve adalet
+- Manon köyü besleyen kaynağı kapatır. Babasına yapılanı topluluğa geri verir, köy de susuzluğun ne demek olduğunu öğrenir.
+- Öfkesi haklıdır, ama kullandığı yol suçluların yoludur. Bilerek susmanın cezasını o da susarak verir.
+- Film bir soruyu açık tutar: Herkes sustuğunda adaleti kim, hangi yolla isteyebilir?
+### Veba ve itiraf
+- Papaz susuzluğu Thebai'deki veba salgınına benzetir ve suçluyu itirafa çağırır. Köy, Oidipus'un kenti gibi felaketin nedenini kendi içinde aramak zorunda kalır.
+- Manon suçluları herkesin önünde açıklar, bir tanık da onu destekler. Gerçek yeni bir bilgi sayılmaz, yeni olan açıkça söylenmesidir.
+- Köylüler kendi paylarını da kabul eder. Kolektif suç, yalnızca iki kişiyi cezalandırarak kapanmaz.
+### Günah keçisinden azize
+- Jean yaşarken yabancı ve kambur olduğu için dışlanmıştır. Ölümünden sonra ise ona dua edilir.
+- Topluluk dışladığı kişiyi kutsallaştırarak da rahatlayabilir. Ölüye gösterilen saygı, yaşarken ondan esirgenenin yerini tutmaz.
+### Ugolin'in aşkı
+- Ugolin, Manon'a tutulur ve onun kurdelesini göğsüne diker. Sevgisi gerçektir, ama yıktığı hayatın karşılığı olamaz.
+- Suçu açıklandığında bile evlenmek ister. Manon'a bütün malını önerir. Reddedilince kendini asar. Pişmanlık geç kalmış, sevgi de takıntıya dönüşmüştür.
+### Kader ve seçim
+- César, Delphine'den Jean'ın kendi oğlu olduğunu öğrenir. Oidipus hikâyesi tersine döner: Burada baba, tanımadığı oğlunu yıkıma götürür.
+- Florette'in mektubunun César'a ulaşmaması bir rastlantıdır. Kaynağı kapatmak ise onun seçimidir. Film kaderi, yapılan kötülüğün özrü olarak kullanmaz.
+- César soyunun sürmesini ister ve bu uğurda kendi soyunu yok eder. Jean'ın bir yabancı olması gerçeği değiştirmezdi. Haksızlık, kurban akraba çıkınca başlamaz.
+### Son sahneler
+- Manon kaynağı açar ve su, dinsel yürüyüş sırasında çeşmeye gelir. Köylüler bunu mucize sayabilir, seyirci bağışlamanın bir insan kararı olduğunu bilir.
+- Manon öğretmen Bernard'la evlenir ve topluluğa katılır. Kuşaktan kuşağa geçen kötülük onun kararıyla durur.
+- César malını torununa bırakır ve uykusunda ölür. Toprak ailesine döner, oğlu geri gelmez. Film, gerçeği sonradan bilmenin sorumluluğu kaldırmadığını, yalnızca onu görünür kıldığını söyler.
 ## Hatırla
 - Yönetmen: Claude Berri, Fransa, 1986
 - Oyuncular: Emmanuelle Béart (Manon), Yves Montand (César, "Papet"), Daniel Auteuil (Ugolin), Hippolyte Girardot (Bernard), Yvonne Gamy (Delphine)

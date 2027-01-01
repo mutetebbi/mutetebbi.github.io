@@ -7,33 +7,43 @@ replik: I can't beat it. | Bunu yenemiyorum. | Lee Chandler
 neden: Lee, yas hikâyelerinden beklenen iyileşmeyi vaat etmez. Sınırını dürüstçe söylemesi, yeğenine gösterdiği sevginin bir parçasıdır.
 soru: Kendini bağışlayamayan bir insan yine de sevebilir mi?
 ozet: Lee Chandler, Boston yakınlarında bir bodrum katında yaşayan yalnız bir apartman görevlisidir. Kardeşi Joe ölünce onun yaşadığı kıyı kasabasına gider ve on altı yaşındaki yeğeni Patrick'in vasisi yapıldığını öğrenir. Ama bu kasabada kalmasını zorlaştıran bir geçmişi vardır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manchester_by_the_Sea_(film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/manchester-by-the-sea-2016 ; High on Films | https://www.highonfilms.com/manchester-by-the-sea-2016-ending-explained/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manchester_by_the_Sea_(film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/manchester-by-the-sea-2016 ; High on Films | https://www.highonfilms.com/manchester-by-the-sea-2016-ending-explained/ ; Film Comment, Kenneth Lonergan söyleşisi | https://www.filmcomment.com/interview-kenneth-lonergan-manchester-by-the-sea/ ; Wikipedia, Kenneth Lonergan | https://en.wikipedia.org/wiki/Kenneth_Lonergan
 
-## Yönetmen ve bağlam
-> Fikir John Krasinski ile Matt Damon'dan gelir. Kenneth Lonergan senaryo üzerinde üç yıl çalışır, Damon da filmi onun yönetmesinde ısrar eder. Damon'ın oynayacağı Lee rolünü sonunda Casey Affleck üstlenir.
-> Lonergan insanların yüzüne acıyı çarpmak istemediğini söyler. Ama herkesin her şeyi kolayca atlattığı yalanını da sevmez. Film bu iki sınırın arasında durur. Acıyı sergilemez, geçtiğini de söylemez.
+## Yönetmen: Kenneth Lonergan
+- 1962 doğumlu, New Yorklu. Önce oyun yazarı olarak tanınır. Bu film, yönettiği üçüncü uzun filmdir.
+- Gücünü aşan bir durumla baş etmeye çalışan insanlarla ilgilenir. Aile ilişkilerine ve kayba döner.
+- Dünyayı, pek çok farklı bakışın yan yana durduğu büyük bir yer olarak görür. Tek bir kişinin sesi bu kalabalıkta kaybolabilir.
+- Acıyı izleyicinin yüzüne çarpmak istemez. Herkesin her şeyi kolayca atlattığı yalanını da sevmez.
+- Yasın bir çözümü olduğunu düşünmez. Zamanın ve hayata giren başka duyguların yardım edebileceğini söyler. Bu film, bunların henüz yetmediği bir insanı izler.
 ## Anlatım
-> Geçmiş, bugünün en sıradan hareketini böler. Seitz bir bürodan çıkmak gibi kısa bir eylemin bile uzun geri dönüşlerle kesildiğini belirtir. Jennifer Lame'in kurgusunda anı, Lee'nin çağırdığı bir şey olmaktan çıkar, onu yakalayan bir şey olur.
-> Seitz filmi yas üzerine yapılmış en komik film sayar. Sağlık görevlileri sedyenin ayaklarını bir türlü katlayamaz. Lee'nin felaketi açığa çıkarken ise Albinoni'nin adıyla anılan Adagio çalar. Gülünç olan ile dayanılmaz olan aynı hayatın içindedir.
+- Geri dönüşler en sıradan hareketi böler. Lee geçmişi kendisi çağırmaz, geçmiş onu hazırlıksız yakalar.
+- Keder ile gülünç aksaklık yan yana durur. Sağlık görevlileri sedyenin ayaklarını bir türlü katlayamaz. Hayat, en ağır anda bile beceriksizce sürer.
+- Handel'in ve başka bestecilerin klasik müziği duyulur. Lonergan için bu müzik, olanlardan bağımsız süren güzelliğin sesidir. Dünya, Lee'nin felaketine rağmen durmamıştır.
+- Casey Affleck duyguyu dışarı vurmaz, içinde tutmaya çalışır. İzleyici acıyı onun söylemediklerinden anlar.
 ## Film analizi
-### Bodrum katı, seçilmiş bir cezadır
-> Lee Quincy'de bir bodrum dairesinde tek başına yaşar. Apartman görevlisi olarak çalışır, barlarda kavga çıkarır. İnsanlardan uzak durur ve az şey ister.
-> Bu hayat bir düzen gibi görünür, sonradan bir hüküm olduğu anlaşılır. Lee kendine yaşamak için en küçük yeri ayırmıştır. Yumruklar da belki kimsenin ona vermediği cezayı aramanın yoludur.
-### Donmuş toprak vedayı bekletir
-> Joe öldüğünde toprak donmuştur ve gömülmesi bahara kalır. Bedeni o zamana dek cenaze evinin dondurucusunda saklanır. Patrick ise babasının gömülmesini ister.
-> Yas için bile uygun mevsim gerekir. Cenazenin ertelenmesi Lee'yi kasabada tutar. Kaçtığı yerde beklemek zorunda kalır, donmuş toprak kendi içinin karşılığı olur.
-### Ceza verilmeyince suç bitmez
-> Lee bir gece içkiliyken şöminenin önüne paravanı koymayı unutur. Çıkan yangında üç çocuğu ölür. Polis bunu trajik bir kaza sayar ve onu suçlamaz. Lee karakolda bir polisin silahını kapar ve kendini vurmaya kalkışır.
-> Hukuk için dosya kapanır. Lee içinse suçsuz bulunmak bir kurtuluş sayılmaz, çünkü ödeyebileceği bir bedel de kalmamıştır. Kendi yargıcı olur ve kendini hiç salıvermez.
-### Vasiyet, ağır bir güvendir
-> Joe, oğlunu Lee'ye bırakır. Lee bunu avukattan öğrenir. Joe'nun gözünde kardeşi hâlâ bir çocuk emanet edilecek insandır. Lee'nin taşıyamadığı da tam olarak bu güvendir.
-> Patrick'in iki kız arkadaşı, müzik grubu, hokeyi ve babasından kalan teknesi vardır. Onun hayatı buradadır, Lee'ninki burada bitmiştir. Lee, tekne yüzünden çıkan anlaşmazlığı yeni bir motorla çözer. Söyleyemediğini, onararak söyler.
-### Af gelir, ama yerine ulaşmaz
-> Randi sokakta Lee ile karşılaşır, yanında yeni doğmuş bebeği vardır. Boşanırken ona davranışı için özür diler, onu öğle yemeğine çağırır ve ölüp gitmemesi için yalvarır. Lee uzaklaşır.
-> Affleck bu sahnede zor olanın bütün duyguları taşıyıp ağlamadan tutmak olduğunu söyler. Randi'nin sözleri içtendir, Lee de bunu bilir. Ama başkasının affı, kendini affetmeyen birinin içine giremez.
-### Yenilgiyi söylemek de sevgidir
-> Patrick neden kalamadığını sorunca Lee bunu yenemediğini söyler. George ile karısının Patrick'i evlat edinmesini sağlar, kendisi Boston'da bir işe girecektir. Kalmayı başaramaz, ama gidişini yeğeni yerinden olmasın diye düzenler.
-> Yine de Patrick gelebilsin diye fazladan odası olan bir ev arar. Bodrumda tek kişilik yaşayan adamın hayatında bir oda açılır. Son sahnede ikisi Joe'nun teknesinde balık tutar. Yas bitmemiştir, ama artık yanında biri vardır.
+### Cezası verilmeyen suç
+- Lee içkiliyken şöminenin paravanını unutur, çıkan yangında üç çocuğu ölür. Polis bunu kaza sayar ve onu bırakır.
+- Hukuk kasıt arar, vicdan sonuca bakar. Lee cezalandırılmayı bekler, ceza gelmeyince karakolda bir silah kapıp kendini öldürmeye kalkışır.
+- Ödeyecek bir bedel bulamadığı için borcu hiç bitmez. Kendi yargıcı olur ve kendini salıvermez.
+### Seçilmiş sürgün
+- Bodrumdaki yalnız hayat, Lee'nin kendine biçtiği cezadır. Barda çıkardığı kavgalar da kimsenin ona vermediği cezayı aramanın bir yolu gibidir.
+- Lee geçimini tamircilik ve apartman görevliliğiyle sağlar. Başkalarının evine bakar, kendi hayatında onarılacak yere dokunmaz.
+### Donmuş toprak
+- Joe kışın ölür, toprak donduğu için bahara kadar gömülemez. Yasın takvimini de doğa belirler.
+- Ertelenen cenaze, Lee'yi kaçtığı kasabada tutar. Donmuş toprak onun iç dünyasına benzer: Ne açılır ne de üstü kapanır.
+### İki yas
+- Patrick babasının yokluğunu kız arkadaşları, müzik grubu ve hokeyle doldurur. Lee ise hayatını boşaltarak yaşar.
+- Aynı ölüm iki insanda farklı görünür. Film hiçbirini yasın doğru biçimi saymaz.
+### Sevginin erkek dili
+- Geçimi balıkçılığa bağlı bu kasabada Lee ile Patrick, aralarındaki bağı açıkça konuşamaz. Sevgi bir iş yaparak gösterilir: Lee, tekne anlaşmazlığını yeni bir motorla çözer.
+- Joe'nun vasiyeti de böyle bir sözdür. Oğlunu Lee'ye bırakarak ona hâlâ güvendiğini söyler. Lee'nin en zor taşıdığı şey bu güvendir.
+### Af ve bağışlama
+- Eski eşi Randi sokakta ondan özür diler ve ölüp gitmemesi için yalvarır. Lee onu dinler, ama yanında kalamaz.
+- Bir özür her yarayı kapatmaz. Kendini bağışlamayan birine başkasının affı ulaşamaz.
+### Son sahneler
+- Yas hikâyeleri çoğunlukla iyileşmeyle biter. Lee ise "Bunu yenemiyorum" der. Film bu yenilgiyi bir kusur gibi göstermez.
+- Lee gider, ama Patrick'in kasabada kalabilmesini sağlar. Boston'da onun için fazladan bir oda arar. Sevebilmek için iyileşmeyi beklemez.
+- Son sahnede ikisi teknede balık tutar. Bazı acılar geçmez, yine de insanın hayatında bir başkasına yer açılabilir.
 ## Hatırla
 - Yönetmen: Kenneth Lonergan, ABD, 2016
 - Oyuncular: Casey Affleck (Lee), Lucas Hedges (Patrick), Michelle Williams (Randi), Kyle Chandler (Joe), Gretchen Mol (Elise), C. J. Wilson (George)

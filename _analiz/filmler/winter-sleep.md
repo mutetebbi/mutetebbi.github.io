@@ -5,34 +5,43 @@ tema: kibir, evlilik, sınıf, vicdan, taşra
 etiket: edebiyat uyarlaması
 kaynak: Anton Çehov'un "Karım" adlı uzun öyküsü ve Dostoyevski'nin Karamazov Kardeşler romanından bir yan hikâye
 soru: Kendimiz hakkında anlattığımız hikâyeye ne kadar inanıyoruz?
-ozet: Eski oyuncu Aydın, Kapadokya'da bir otel işletir ve yerel gazeteye yazılar yazar. Eşi Nihal ve kocasından boşanmış Necla ile aynı çatı altında yaşar. Bir çocuğun attığı taş, kış boyunca sürecek bir hesaplaşmayı başlatır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Winter_Sleep_(film) ; Money, Religion, and Symbolic Exchange in Winter Sleep, Lancaster Üniversitesi | https://eprints.lancs.ac.uk/id/eprint/86946/1/Winter_Sleep_the_author_accepted_manuscript_.pdf ; Zeynep Baki, "Kış Uykusu" Filminde Güç İstenci ve Yalnızlık | https://dergipark.org.tr/tr/download/article-file/1598754 ; Elif Gezgin ve Argun Abrek Canbolat, On Boredom in Winter Sleep | https://dergipark.org.tr/tr/download/article-file/772606
+ozet: Eski oyuncu Aydın, Kapadokya'da bir otel işletir ve yerel gazeteye yazılar yazar. Genç eşi Nihal ve boşanmış kız kardeşi Necla ile aynı çatı altında yaşar. Bir çocuğun Aydın'ın arabasına attığı taş, evin içinde ve dışında biriken öfkeyi görünür kılar.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Winter_Sleep_(film) ; Money, Religion, and Symbolic Exchange in Winter Sleep, Lancaster Üniversitesi | https://eprints.lancs.ac.uk/id/eprint/86946/1/Winter_Sleep_the_author_accepted_manuscript_.pdf ; Zeynep Baki, "Kış Uykusu" Filminde Güç İstenci ve Yalnızlık | https://dergipark.org.tr/tr/download/article-file/1598754 ; Elif Gezgin ve Argun Abrek Canbolat, On Boredom in Winter Sleep | https://dergipark.org.tr/tr/download/article-file/772606 ; Sight and Sound, Nuri Bilge Ceylan söyleşisi | https://bfi.org.uk/sight-and-sound/interviews/nuri-bilge-ceylan-winter-sleep ; BFI, Nuri Bilge Ceylan | https://www.bfi.org.uk/features/where-begin-nuri-bilge-ceylan ; Wikipedia, Nuri Bilge Ceylan | https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan
 
-## Yönetmen ve bağlam
-> Nuri Bilge Ceylan, Çehov'un "Karım" adlı uzun öyküsünü yaklaşık on beş yıl boyunca filme çekmek ister. Senaryoyu Ebru Ceylan'la birlikte yazar. Bir yan hikâye ise Karamazov Kardeşler'in dördüncü kitabından gelir.
-> Filmde iki ayrı ev karşı karşıya durur. Birinde okumuş insanlar vicdanı tartışır, ötekinde bir aile borcunu ödeyemez. Film, birinci evdeki sözleri ikinci evin gerçeğiyle sınar. Ceylan, Cannes'da kazandığı Altın Palmiye'yi hayatını kaybedenlerin de aralarında olduğu Türkiye'nin gençlerine adar.
+## Yönetmen: Nuri Bilge Ceylan
+- 1959'da İstanbul'da doğar. Mühendislik okur, sinemadan önce fotoğrafla uğraşır. Sinemadan çok edebiyata borçlu olduğunu söyler, filmlerinde Çehov öykülerinden yararlanır.
+- Hayal kırıklığını, yabancılaşmayı ve boşa çıkan umutları anlatır. Taşra onun için hem bir yer hem bir ruh hâlidir.
+- Aileye ve küçük topluluklara bakarak toplumu gösterir: küçük iktidarlar, sınıf farkı, söylenmeyen kırgınlıklar.
+- Uzun ve durağan planlar kullanır. Sessizlik, hava ve mevsim de kişiler kadar konuşur. İnsanların niyetini açıklamaz, tahmin etmeyi izleyiciye bırakır.
+- Bu filmde eğitimli insanların diline yönelir. Ona göre sinema, kişilerin kendilerini nasıl kandırdığını göstermeli ve gerçekle yüzleşmelidir.
 ## Anlatım
-> Açılışta kamera Aydın'a arkadan yaklaşır ve başına odaklanır. Lancaster Üniversitesi arşivindeki makale bunu, onun zihnine giriyormuşuz gibi anlatır. Bundan sonra gördüğümüz geniş dünya, bir adamın dar düşüncesiyle çevrilidir.
-> Dışarıda kar, içeride ateş vardır. Aynı makale filmin gücünü, buzun altındaki yanardağ patlamalarını gösterebilmesinde bulur. Gökhan Tiryaki'nin görüntülediği odalarda uzun konuşmalar sürer. İnsanlar bağırmadan da birbirini yaralar.
+- Film uzun konuşmalardan oluşur. Ceylan bu sahnelerde göze batmayan, yalın bir çekim kullanır. Dikkat sözlere ve sözlerin sakladığına gider.
+- Açılışta kamera Aydın'a arkadan yaklaşır ve başında durur. Sanki onun zihnine gireriz ve dünyayı oradan izleriz.
+- Dışarıda kar, içeride ateş vardır. Sakin ve kibar konuşmaların altında birikmiş bir öfke yanar.
+- Kapadokya'nın manzarası az görünür, film daha çok odalardaki konuşmalara yaslanır. Aydın dünya hakkında büyük sözler söyler, ama onunla arasına mesafe koyar.
 ## Film analizi
-### Taş, söylenmeyeni söyler
-> Aydın, işlerini gören Hidayet'le arabadayken İlyas adlı bir çocuk camı taşla kırar. Çocuğun babası İsmail kirayı ödeyememiştir. Eve haciz gelmiş, televizyon ve buzdolabı götürülmüştür.
-> Hidayet kapıya gidip tartışırken Aydın arabada oturur. Para işlerini adamlarına bırakmıştır. Taş bu mesafeyi kırar. Mülk sahibinin temiz kalan eli ile kapıya gelen haciz arasında bir bağ olduğunu bir çocuk gösterir.
-### El öptürmek özür sayılmaz
-> İmam Hamdi, yeğeni İlyas'ı özür dilemesi için Aydın'a getirir. Ondan Aydın'ın elini öpmesini ister. İlyas bayılır.
-> Beden, ağzın söyleyemediği itirazı yapar. Lancaster arşivindeki makale bu sahneyi, hemen ardından gelen yabani atın ehlileştirilmesiyle birlikte okur. İkisinde de boyun eğdirme, olağan bir iş gibi görünür.
-### Yazı, vicdanın yerine geçer
-> Aydın yazılarında çirkin şehirleri ve din adamlarını eleştirir. Hamdi'nin ziyareti bile ona yazı konusu olur. Kapısına gelen adamın derdini duymaz, ayak kokusuna takılır.
-> Necla önce Aydın'ın kalemini neden daha iyi kullanmadığını sorar, sonra yazılarını yüzeysel ve duygusal bulduğunu söyler. Zeynep Baki bu çıkışta bir güç arayışı görür. Necla'nın gözü keskindir, ama başkasını açığa çıkarmak onu da kendinden saklar.
-### Kötülüğe karşı koymamak da bir hesaptır
-> Necla, kötülüğe karşı koymamayı savunur. Ayrıldığı kocası Necdet artık daha çok içmektedir, Necla ondan özür dilemeyi düşünür. Aydın ise Necla'nın bu konudaki sorusunu içtenlikle yanıtlamaz ve konuyu kapatır.
-> Düşünce yüce görünür, altında pişmanlık vardır. Necla, asıl nedenin belki de evdekilerden uzaklaşmak olduğunu kendisi söyler. Film, fikrin doğruluğunu tartışırken onu söyleyenin neye ihtiyaç duyduğunu da sorar.
-### Yardım eden de kendini görmek ister
-> Nihal okullar için bağış toplar. Evde bir toplantı düzenlediğinde Aydın, deneyimsizliğini ve hesap tutuşunu öne sürerek bu işin yürümeyeceğini söyler. Giderken de derneğe para bırakır. Bağış, denetimin nazik biçimidir.
-> Nihal bu parayı İsmail'in ailesine götürür. İsmail parayı İlyas'a, Hamdi'ye, kendisine ve Nihal'e pay ederek sayar, sonra hepsini ateşe atar. Onun gözünde bu para, Nihal'in vicdanı için ödenen bir bedeldir. İsmail yoksulluğunu değiştiremez, ama başkasının vicdanını rahatlatmayı reddeder.
-### Dönüş, uyanmak anlamına gelmez
-> Aydın İstanbul'a gitmek için yola çıkar, ama tren kar yüzünden gecikince Suavi'nin evine gider. Orada öğretmen Levent, deprem sonrasında yardım etmediğini ima eder ve Shakespeare'den vicdan üzerine bir söz söyler. Aydın da insanın her girişiminde aldanmaya yazgılı olduğunu söyleyerek karşılık verir. Eski oyuncu, sıkışınca büyük sözlere sığınır.
-> Eve döndüğünde Nihal sessizce pencereden bakar. Aydın'ın sesi, ondan ayrılamadığını söyler ve bağışlanma diler. Lancaster arşivindeki makaleye göre bu sözleri Nihal'e mi söylediği, yoksa içinden mi geçirdiği belli değildir. Ardından Aydın, yazmayı tasarladığı Türk tiyatrosu tarihi kitabına başlar. Kar yağarken uyandığını mı, yoksa yeni bir uykuya mı daldığını bilemeyiz.
+### Aydın olmak
+- Kahramanın adı bir kimliktir. Film, toplum hakkında konuşan ama onun içinde yaşamayan aydını sorgular.
+- Aydın gazetede çirkin şehirleri ve din adamlarını eleştirir. Kapısına gelen İmam Hamdi'nin derdini geçiştirir, ayak kokusuna takılır.
+- Cesur görünmek ister, ama temkinlidir. Yazı, onun için sorumluluk almanın yerine geçer.
+### Mülk ve sınıf
+- Kiracısı İsmail borcunu ödeyemeyince eve haciz gelir, televizyon ve buzdolabı götürülür. Aydın bu işi adamlarına bırakır, Hidayet kapıyı çalarken arabada bekler.
+- İsmail'in oğlu İlyas arabanın camını taşla kırar. Taş, mülk sahibi ile haciz arasındaki bağı görünür kılar.
+- Hamdi, özür olarak İlyas'ın Aydın'ın elini öpmesini ister. Çocuk bayılır. Hemen ardından yabani bir at ehlileştirilir. İki sahne de boyun eğdirmeyi anlatır.
+### Sözün şiddeti
+- Bu evde insanlar bağırmadan birbirini yaralar. Birini iyi tanımak, zayıf yerini de bilmektir.
+- Necla, ağabeyinin yazılarını yüzeysel bulduğunu söyler. Haklı olabilir, ama eleştiri aynı zamanda üstün gelme çabasıdır. Aydın da son sözü söylemeyi sever.
+### Kötülüğe karşı koymamak
+- Necla, kötülükle savaşmak yerine ona karşı koymamayı savunur. Ahlaki bir ilke gibi duran bu düşünce, ayrıldığı kocasına dönme isteğini de taşır.
+- Film fikirleri, onları söyleyen kişinin ihtiyacıyla birlikte tartar.
+### Yardım ve onur
+- Nihal okullar için bağış toplar. İyilik, kocasının gölgesinden çıkıp kendine ait bir hayat kurma yoludur. Aydın hesap defterlerini eleştirerek buraya da karışır.
+- Nihal, Aydın'ın verdiği parayı İsmail'in ailesine götürür. İsmail parayı ateşe atar, çünkü onu Nihal'in vicdanı için ödenmiş bir bedel sayar.
+- Yoksulun elinde kalan son şey, reddetme hakkıdır. Ama yanan para aile için hayati bir paradır, film bu onuru rahatça alkışlatmaz.
+### Son sahneler
+- Aydın İstanbul'a gitmeye karar verir, kar treni geciktirince bir arkadaşının evine gider, sonra döner. Değiştirmesi gereken şey bulunduğu yerden çok kendi hayatıdır.
+- Nihal pencereden sessizce bakar. Aydın'ın sesi bağışlanma diler, ama bu sözleri ona söyleyip söylemediği belli olmaz. İç konuşma karşıdakine ulaşmazsa özür sayılır mı?
+- Sonra masasına oturur ve Türk tiyatrosu tarihi üzerine kitabına başlar. Kış uykusu, insanın kendini tanımadan sürdürdüğü hayattır. Film, Aydın'ın uyandığını da yeniden uykuya daldığını da söylemez.
 ## Hatırla
 - Yönetmen: Nuri Bilge Ceylan, Türkiye, 2014
 - Oyuncular: Haluk Bilginer (Aydın), Melisa Sözen (Nihal), Demet Akbağ (Necla), Nejat İşler (İsmail), Serhat Kılıç (Hamdi), Ayberk Pekcan (Hidayet), Emirhan Doruktutan (İlyas)

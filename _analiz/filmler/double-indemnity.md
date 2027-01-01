@@ -8,30 +8,46 @@ replik: I didn't get the money and I didn't get the woman. | Parayı da alamadı
 neden: Neff hikâyenin sonunu en başta açıklar. Suçun iki gerekçesi de tek cümlede boşa çıkar.
 soru: İnsanı suça iten tutku mudur, yakalanmayacağına duyduğu güven mi?
 ozet: Yaralı bir sigortacı gece vakti bürosuna gelir ve ses kayıt cihazına bir cinayeti itiraf eder. Walter Neff, Phyllis Dietrichson ile kocasını öldürüp sigorta parasını almayı planlamıştır. Film kusursuz görünen bir planın, onu yapanları nasıl tükettiğini izler.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Double_Indemnity ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944 ; Filmsite, 1. bölüm | https://www.filmsite.org/doub.html ; Filmsite, 4. bölüm | https://www.filmsite.org/doub4.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Double_Indemnity ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944 ; Filmsite, 1. bölüm | https://www.filmsite.org/doub.html ; Filmsite, 2. bölüm | https://www.filmsite.org/doub2.html ; Filmsite, 4. bölüm | https://www.filmsite.org/doub4.html ; Senses of Cinema, Wilder | https://www.sensesofcinema.com/2002/great-directors/wilder/ ; Wikipedia, Wilder | https://en.wikipedia.org/wiki/Billy_Wilder ; World Socialist Web Site | https://www.wsws.org/en/articles/2015/07/28/doub-j28.pdf
 
-## Yönetmen ve bağlam
-> Kitabın yazarı Cain hikâyesini gerçek bir olaydan çıkarır. 1927'de Ruth Snyder ile sevgilisi, Snyder'ın kocasını çifte tazminatlı bir sigorta poliçesinden sonra öldürür. Hollywood'un sansür kurumu bu hikâyeyi önce kabul edilemez bulur. Suçluların perdede cezalandırılması şarttır.
-> Billy Wilder senaryoyu Raymond Chandler ile yazar, ikisi sık sık çatışır. Keyes de bu uyarlamada değişir, Neff'in hem yol göstericisi hem rakibi olur. Fred MacMurray hafif komedilerde iyi adamları oynamaya alışkındır, Wilder'a hayatının hatasını yaptığını söyler. Seyirci cinayeti, tanıdığı sevimli bir yüzden dinler.
+## Yönetmen: Billy Wilder
+- 1906'da, bugün Polonya'da kalan Sucha'da, Yahudi bir ailede doğar. Viyana ve Berlin'de gazetecilik yapar, sonra senarist olur.
+- Hitler iktidara gelince Paris'e, 1934'te Hollywood'a gider. Annesi, üvey babası ve büyükannesi Holokost'ta öldürülür.
+- Amerika'ya sonradan gelmiş birinin gözüyle bakar. Para ve başarı düzeninin insana neler yaptırdığını gösterir.
+- Aldatma, sinemasının merkezindedir. Kahramanları çoğu kez çıkarları için ödün verir. Alaycılığı ile insancıllığı yan yana durur.
+- Çifte Tazminat'ta bu kahraman bir sigorta satıcısıdır. Düzeni içeriden bilen kişi, bilgisini ona karşı kullanır.
 ## Anlatım
-> John Seitz ışığı ve gölgeyi Alman dışavurumculuğuna yakın bir sertlikle kullanır. Dışarısı parlaktır, evlerin içi kasvetlidir. Jaluzilerden düşen çizgiler hapishane parmaklıklarını andırır. Görüntü, cezayı suçtan önce hatırlatır.
-> Film sondan başlar ve Neff'in sesiyle geriye döner. Ne olacağını biliriz, geriye nasıl olduğu kalır. Bir cinayet itirafı, iş arkadaşına bırakılan bir büro kaydı biçimini alır. Miklós Rózsa'nın yaylıları da bu soğuk anlatının altında huzursuzluğu sürdürür.
+- Film sondan başlar, olanları Neff'in itirafından dinleriz. Sonucu bildiğimiz için planın her başarısı bir adım daha çöküşe yaklaşır.
+- Dışarısı güneşli Kaliforniya'dır, evlerin içi kasvetli. Jaluzi gölgeleri hapishane parmaklığına benzer ve cezayı suçtan önce gösterir.
+- Cinayet itirafı bir büro kaydı gibi tutulur. Soğuk iş dili, yapılan şeyin korkunçluğunu artırır.
+- Fred MacMurray sevimli adam rolleriyle tanınır. Wilder onu katil yaparak suçun alışıldık bir yüzü olabileceğini gösterir.
 ## Film analizi
-### Arzu ile pazarlık aynı dili konuşur
-> Neff bir araba sigortasını yenilemeye gelir. Phyllis merdivenin başında havluyla görünür, ayak bileğinde adının yazılı olduğu bir halhal vardır. İkisi hız cezası üstüne şakalaşarak flört eder. Phyllis bu ilk görüşmede kaza sigortasını da sorar.
-> Neff evden ayrılır, ama onu düşünmeyi bırakamaz. Cinayete üçüncü buluşmalarında birlikte karar verirler. Neff kandırılmış biri sayılamaz. Ebert aşkı da parayı da bir bahane olarak görür, ikisinin kendi tavırlarıyla sarhoş olduğunu söyler. Suç, bir ihtiyaçtan çok bir meydan okuma gibi başlar.
-### Bir insanın ölümü poliçede bir maddeye iner
-> Dietrichson, araba sigortasının kopyası sandığı kâğıdı imzalar. Böylece kendi ölümünün belgesini onaylar. Neff ölümün trende olmuş bir kaza gibi görünmesini ister, çünkü çifte tazminat maddesi ancak o zaman işler.
-> Neff arabanın arka koltuğunda saklanır ve adamı boğar, direksiyonda Phyllis vardır. Plan her ayrıntıyı hesaplar, öldürülen kişiyi hesaba katmaz. Film ahlaki boşluğu bu eksikte gösterir.
-### Kurbanın yerine geçen, onun yazgısını da alır
-> Neff bacağına alçı takar ve trende Dietrichson gibi davranır. Bir süreliğine ölü bir adam olur.
-> Phyllis arabayı bir türlü çalıştıramaz. Seyirci bu bekleyişte katillerin telaşına ortak olur. Neff sonra kendi ayak seslerini duyamadığını söyler, yürüyüşünü bir ölünün yürüyüşüne benzetir. Plan başarıya ulaşmıştır, ama sahibini de yanında götürür.
-### Aynı tramvaya binen birbirinden kurtulamaz
-> Neff ile Phyllis bir markette gizlice buluşur. Cinayet, alışverişin sıradanlığı içinde konuşulur. Neff'in Keyes'ten aktardığı düşünceye göre iki suç ortağı aynı tramvaydadır ve yolculuk mezarlıkta biter. Neff ise inmek ister, suçu Zachetti'nin üstüne yıkmayı düşünür.
-> Son buluşmada Phyllis onu vurur, ikinci kez ateş edemez. O ana dek onu hiç sevmediğini söyler. Neff inanmaz ve kucaklaştıkları sırada onu öldürür. Yakınlık ile şiddet aynı harekette birleşir. Dışarıda ise Zachetti'yi tuzaktan uzaklaştırır, Lola'yı aramaya ikna eder. Geç kalmış bu küçük iyilik, Neff'in başka türlü de davranabileceğini gösterir.
-### Asıl yakınlık masanın karşısındadır
-> Keyes sahte talepleri içindeki "küçük adam" sayesinde sezer. Neff'in suç ortağı olduğunu ise göremez, tersine ona kefil olduğunu kayda geçirir. Sezgisi güvendiği insanın önünde susar.
-> Neff, Keyes'in aradığı adamın fazla yakında, masanın tam karşısında olduğunu söyler. Keyes daha da yakın olduğunu söyleyerek karşılık verir. Film boyunca Keyes'in purosunu Neff yakar, sonda Neff'in sigarasını Keyes yakar. Ebert, Keyes'i bir baba figürü olarak görür. Wilder idam sahnesini çeker, sonra hikâyenin iki erkek arasında geçtiğini söyleyip filmi büroda bitirir. Neff parayı ve kadını saydığında, asıl kaybını listeye koymamıştır.
+### Ölümün fiyatı
+- Sigorta düzeni insan hayatını sayılara çevirir. Çifte tazminat maddesi bazı ölümlere iki kat değer biçer.
+- Dietrichson kendi ölümünün poliçesini ne olduğunu bilmeden imzalar. Katiller için bir insandan çok, tahsil edilecek bir tutardır.
+- Şirket parayı, Neff ile Phyllis kazancı hesaplar. Suç, iş hayatının dilini ve mantığını kullanır.
+### Kısa yoldan zenginlik
+- Neff zorunluluktan öldürmez. Yıllardır içinde çalıştığı düzeni yenebileceğini düşünür.
+- Büro birbirinin aynı masalarla doludur. Bu tekdüzelikten çıkış, emekle değil, tek bir vurgunla aranır.
+- Film, Amerikan başarı düşünün karanlık yüzüne bakar: Herkes büyük fırsatı bekler, bedelini başkası öder.
+### Arzu ve güç oyunu
+- Neff ile Phyllis hız cezası üstüne şakalaşarak tanışır. Flört, kimin üstün geleceği belli olmayan bir pazarlıktır.
+- Phyllis kendini "yüreğine kadar çürümüş" diye tanımlar. Yine de suçu baştan çıkaran kadına yıkmak kolaycılık olur, Neff planı kendi isteğiyle kurar.
+- Aşk ve para birer bahanedir. İkisini de asıl sarhoş eden kendi cesaretleridir.
+### Ölü adamın yürüyüşü
+- Neff trende öldürdüğü adamın kılığına girer. Kurbanın yerini alan, onun yazgısını da üstlenir.
+- Cinayetten sonra kendi ayak seslerini duyamaz ve yürüyüşünü bir ölününkine benzetir. Ceza, yakalanmadan önce içeride başlar.
+### Aynı tramvay
+- Keyes'e göre iki suç ortağı aynı tramvaya binmiştir, son durak mezarlıktır. Suç insanları sevgi kadar sıkı bağlar.
+- İkisi de ötekinden kurtulmak ister. Arzuyla başlayan ortaklık güvensizlikle biter.
+- Son buluşmada Phyllis ikinci kez ateş edemez, Neff onu sarılırken öldürür. Sevginin mümkün olduğu an ile ölüm anı aynıdır.
+### Güven ve ihanet
+- Keyes sahte talepleri "içindeki küçük adam" sayesinde sezer, ama Neff'e kefil olur. En yakınındakini göremez.
+- Filmin en sıcak bağı bu iki erkek arasındadır. Keyes dost, baba ve vicdan gibidir. Neff yasaya olduğu kadar ona da ihanet eder.
+### Son sahneler
+- Neff, aranan adamın masanın tam karşısında oturduğunu söyler. Keyes onun daha da yakın olduğunu söyler.
+- Film boyunca Keyes'in purosunu Neff yakmıştır, sonda Neff'in sigarasını Keyes yakar. Yargı da merhamet de bu küçük harekettedir.
+- Neff parayı da kadını da alamadığını söyler. Saymadığı kayıp, kendisine güvenen tek insandır. Her şeyi hesaplayan düzen, insan bağının değerini hesaba katmamıştır.
 ## Hatırla
 - Yönetmen: Billy Wilder, ABD, 1944
 - Oyuncular: Fred MacMurray (Walter Neff), Barbara Stanwyck (Phyllis), Edward G. Robinson (Barton Keyes), Jean Heather (Lola), Tom Powers (Dietrichson), Byron Barr (Nino Zachetti)

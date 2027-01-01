@@ -8,33 +8,45 @@ replik: Last night I dreamt I went to Manderley again. | Dün gece rüyamda yine
 neden: Film, geri dönülemeyen bir eve rüyada dönülerek açılır. Geçmişin insanı bırakmadığını daha ilk cümlede söyler.
 soru: Birinin yerini almaya çalışırken kendimizden ne kaybederiz?
 ozet: Adını öğrenmediğimiz genç bir kadın, dul Maxim de Winter'la evlenip Manderley malikânesine gelir. Evde ilk eş Rebecca'nın izleri her yerdedir, kâhya Bayan Danvers da bu izleri korur. Yeni eş, hiç görmediği bir kadınla yarışmak zorunda kalır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rebecca_(1940_film) ; Filmsite, 1. bölüm | https://filmsite.org/rebec.html ; Filmsite, 2. bölüm | https://www.filmsite.org/rebec2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/rebec3.html ; Filmsite, 4. bölüm | https://www.filmsite.org/rebec4.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rebecca_(1940_film) ; Filmsite, 1. bölüm | https://filmsite.org/rebec.html ; Filmsite, 2. bölüm | https://www.filmsite.org/rebec2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/rebec3.html ; Filmsite, 4. bölüm | https://www.filmsite.org/rebec4.html ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; BFI, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca
 
-## Yönetmen ve bağlam
-> Hitchcock'un ilk Amerikan filmidir. Yapımcı Selznick romana bağlı kalınmasını ister, yönetmen ise değişiklik yapmak ve ikinci eşi daha hareketli kılmak ister. Hitchcock, yapımcının filmi yeniden kurmasını zorlaştırmak için kurguyu çekim sırasında düşünür. Selznick yine de kurguyu kendisi ele alır.
-> Yapım Kuralları romanın bir noktasını değiştirtir. Ya Maxim cezalandırılacak ya da Rebecca'nın ölümü kaza olacaktır, filmde ikinci yol seçilir. Film, sahibinin iradesiyle yönetilen bir evi anlatırken kendisi de birkaç iradenin arasında biçimlenir.
+## Yönetmen: Alfred Hitchcock
+- 1899'da Londra'da doğar. Katolik bir ailede büyür, Cizvit okulunda okur ve korku duygusunu orada geliştirdiğini söyler.
+- Sinemaya sessiz film döneminde başlar, Almanya'da çalışır ve dışavurumculuktan etkilenir. Hikâyeyi sözden önce görüntüyle kurar. İlk Amerikan filmini 1940'ta yapar.
+- Suçluluk, gizlice bakmak, çift kişilik, sorunlu anne oğul ilişkisi ve haksız yere suçlanan insan sık döndüğü konulardır. Polise ve otoriteye güvenmez.
+- İzleyicinin dışarıda durup yargılamasına izin vermez. Onu bakışın, bazen de suçun ortağı yapar.
+- Rebecca ilk Amerikan filmidir. Olayları korkan bir kadının gözünden göstermeyi burada sistemli biçimde dener.
 ## Anlatım
-> Açılışta kamera Manderley'in demir kapısından geçer, otların bürüdüğü yolda ilerler ve yanmış eve varır. Sis, gölge ve ay ışığı evi bir anıya çevirir. George Barnes görüntü çalışmasıyla Oscar kazanır.
-> Rebecca hiç gösterilmez. Onu adının baş harfinden, el sürülmemiş odasından ve başkalarının sözlerinden tanırız. Seyirci de yeni eş gibi boşluğu kendisi doldurur. Bu yüzden Rebecca giderek büyür.
+- Film ikinci eşin sesiyle ve yanmış evin kalıntılarıyla açılır. Hikâye baştan bir hatıradır, mutlu bir eve girmediğimizi biliriz.
+- Rebecca hiç gösterilmez. Onu baş harfinden, odasından ve başkalarının sözlerinden tanırız. İzleyici de yeni eş gibi boşluğu kendi hayaliyle doldurur.
+- Genç kadın büyük salonların ve yüksek kapıların yanında küçücük kalır. Bayan Danvers ise birdenbire, sessizce belirir.
+- Dönemin sansür kuralları Rebecca'nın ölümünü kazaya çevirtir. Böylece Maxim'in suçu hafifler, film ondan çok Rebecca'yı yargılar.
 ## Film analizi
-### Adı olmayan kadın bir unvana sığınır
-> Genç kadın, kendini beğenmiş Bayan Van Hopper'ın ücretli yol arkadaşıdır. Maxim ona banyodan, kendisi görünmeden evlenme teklif eder ve "küçük aptal" der. Kadın önce kendisine sekreterlik önerildiğini sanır.
-> Adı film boyunca söylenmez. İlk senaryo taslaklarında ona Daphne denmiştir, sonra bu ad kalkar. Evlenince bir unvan kazanır, ama o unvanın bir önceki sahibi vardır. Sevgi ona bir yer verir, kim olduğunu söylemez.
-### Ölünün odası evi yönetir
-> Van Hopper, Maxim'in boş evde yalnız yaşayamadığı için evlendiğini söyler. Genç kadının büyük bir evin hanımı olacak deneyimi bulunmadığını ekler. Bayan Danvers bu kuşkuyu evin düzenine çevirir. Rebecca'nın odasını olduğu gibi saklar ve yeni eşe gösterir.
-> Danvers bir hizmetlidir, ama evin geçmişini elinde tutar. Yeni eş ise evin hanımıdır ve bir konuk gibi yaşar. İktidar burada unvandan çok, kimin neyi hatırladığına bağlıdır.
-### Taklit, sevilenin yerini tutmaz
-> Kostümlü balo için Danvers bir atanın portresindeki elbiseyi önerir. Genç kadın bu öneriye güvenir. Oysa Rebecca son balosunda aynı elbiseyi giymiştir, Maxim onu görünce dehşete kapılır.
-> Beğenilmek için attığı adım, onu ölmüş kadının kopyası yapar. Kendine en çok yaklaşmak istediği gece, kendinden en uzak görünüştedir.
-### Yas, başkasını ölüme çağırır
-> Danvers genç kadına Rebecca'nın yerini asla alamayacağını söyler ve pencereden atlaması için onu kışkırtır. Danvers'ın bağlılığı sevgiden çıkmış, yaşayana yer bırakmayan bir takıntı olmuştur.
-> Alarm sesi büyüyü bozar. Karaya oturan bir gemi, Rebecca'nın batık teknesinin ve bedeninin bulunmasına yol açar. Evin sakladığı geçmiş, bu kez denizden çıkar.
-### Gerçek özgürleştirir ve ortak eder
-> Maxim, Rebecca'yla evliliğinin bir gösterişten ibaret olduğunu itiraf eder. Rebecca ona başkasından hamile olduğunu söyleyip onu kışkırtmış, tartışmada düşüp başını çarparak ölmüştür. Maxim bedeni tekneyle batırmış, sonra başka bir cesedi Rebecca diye tanımıştır.
-> Genç kadının kıskandığı büyük aşk hiç yaşanmamıştır. Gölge kalkar, ama yerine bir sır gelir. Genç kadın Rebecca'yla yarışmaktan kurtulur, ama bu sırrın ortağı olur.
-### Ev yanar, rüya kalır
-> Doktor, Rebecca'nın hamile olmadığını, ölümcül kanser olduğunu açıklar. Maxim onun kendisini öldürtmeye çalıştığını anlar. Danvers ise Manderley'i ateşe verir ve Rebecca'nın odasında ölür.
-> Selznick dumanın gökte dev bir R çizmesini ister. Hitchcock bunun yerine yastığın üstünde yanan, baş harf işlemeli bir gecelik kılıfı gösterir. Harf yanar, ama film zaten bu eve rüyada dönen bir sesle açılmıştır. Geçmişin evi yıkılabilir, onu hatırlayanın içindeki ev ayakta kalır.
+### Adı olmayan kadın
+- Genç kadının adı hiç söylenmez. Önce yaşlı bir kadının ücretli yol arkadaşıdır, sonra Maxim'in eşi olur. Kimliği hep bir başkasına bağlıdır.
+- Maxim ona banyodan, görünmeden evlenme teklif eder ve "küçük aptal" der. Kahvaltıda ona çocuk gibi seslenir.
+- Evlilik ona bir unvan verir, ama eşitlik vermez.
+### Yokluğun gücü
+- Ölü kadının baş harfi evdeki eşyaların üstündedir, yaşayan kadının adını kimse anmaz.
+- Hatıra ile yarışılmaz, çünkü kusurları silinmiştir. Genç kadın kendi eksikliklerinden kusursuz bir rakip kurar.
+### Ev ve sınıf
+- Manderley, zamanı durmuş eski bir İngiltere'dir. Hizmetlilerin varlığı, karı koca arasında yakınlığa yer bırakmaz.
+- Yeni eş kâğıt üzerinde evin hanımıdır, içeride ise bir yabancı gibi yaşar. Danvers hizmetlidir, ama kuralları o bilir.
+- Sınıf yalnızca servetle ilgili değildir. Bir yere ait olduğunu hiç düşünmeden davranabilmek de sınıfın işaretidir.
+### Taklidin bedeli
+- Danvers balo için bir atanın portresindeki elbiseyi önerir. Rebecca son balosunda aynısını giymiştir.
+- Genç kadın kocasına beğenilmek isterken ölmüş bir kadının kopyası olur. Başkasının yerini doldurmaya çalışan, kendi yerini de bulamaz.
+### Yas ve arzu
+- Danvers, Rebecca'nın odasını olduğu gibi korur ve giysilerini yeni eşe gösterir. Bu bağlılık yas olarak da, söylenemeyen bir aşk olarak da okunabilir.
+- Genç kadını pencereden atlamaya kışkırtır. Bitmeyen yas, yaşayanlara da yer bırakmaz.
+### Uysal eş, asi eş
+- Maxim evliliğinin bir gösteriş olduğunu itiraf eder. Rebecca'yı yalnızca başkalarının ağzından dinleriz, kendini savunamaz.
+- Bir okumada sevgisiz ve acımasız bir kadındır. Ötekinde, erkeklerin kurduğu evlilik düzenine boyun eğmeyen bir kadındır ve bu yüzden cezalandırılır.
+- Genç kadın sırrı öğrenince saflığından sıyrılır ve kocasının sırrına ortak olur. Büyümesinin bedeli masumiyetidir.
+### Son sahneler
+- Danvers Manderley'i yakar ve Rebecca'nın odasında ölür. Yeni çifti orada mutlu görmektense evi yok etmeyi seçer.
+- Alevler, yastığın üstündeki R harfine ulaşır. Evle birlikte eski düzen de yıkılır.
+- Yine de anlatıcı bu eve rüyasında döner. Geçmişin duvarları yanabilir, içimizde kurduğumuz ev ise ondan sonra da bizi çağırır.
 ## Hatırla
 - Yönetmen: Alfred Hitchcock, ABD, 1940
 - Oyuncular: Joan Fontaine (ikinci Bayan de Winter), Laurence Olivier (Maxim de Winter), Judith Anderson (Bayan Danvers), George Sanders (Jack Favell), Florence Bates (Bayan Van Hopper)

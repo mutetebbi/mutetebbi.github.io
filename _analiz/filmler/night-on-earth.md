@@ -7,30 +7,45 @@ replik:  | Senin yapabildiğin her şeyi yapabilirim. | Paris'teki görme engell
 neden: Kadın, körlüğü üzerine sorular soran şoförün karşısında kendini eksik saymaz. Film, insanın yanındakini ne kadar az tanıdığını bu cevapta duyurur.
 soru: Bir daha görmeyeceğimiz birine neden içimizi açarız?
 ozet: Aynı gece beş şehirde beş taksi yola çıkar: Los Angeles, New York, Paris, Roma ve Helsinki. Her birinde bir şoför ile yolcusu kısa bir süre aynı kapalı yeri paylaşır. Film, bu geçici yakınlığın insanlara ne söylettiğine bakar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Night_on_Earth ; Paris: Talk the Talk, Criterion | https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk ; PopMatters | https://www.popmatters.com/night-on-earth-jim-jarmusch ; Roger Ebert | https://www.rogerebert.com/reviews/night-on-earth-1992
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Night_on_Earth ; Paris: Talk the Talk, Criterion | https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk ; PopMatters | https://www.popmatters.com/night-on-earth-jim-jarmusch ; Roger Ebert | https://www.rogerebert.com/reviews/night-on-earth-1992 ; Senses of Cinema, Jarmusch | https://www.sensesofcinema.com/2003/great-directors/jarmusch/
 
-## Yönetmen ve bağlam
-> Jim Jarmusch senaryoyu yaklaşık sekiz günde yazar. Şehirleri çoğunlukla birlikte çalışmak istediği oyunculara göre seçer. Film bu yüzden bir dünya turundan çok, insan yüzlerinden kurulmuş bir haritaya benzer.
-> Jarmusch taksinin tam bir konuşma özgürlüğü verdiğini söyler, çünkü iki yabancının ne geçmişi ne geleceği vardır. Filmin düzeni bu fikre dayanır. Yol bitince ilişki de biter, konuşmaya değer katan da budur.
+## Yönetmen: Jim Jarmusch
+- 1953 doğumlu, Amerikalı. New York'ta edebiyat okur, Paris'te geçirdiği bir yılda Sinematek'e sık sık gider. Bir müzik grubunda da çalar.
+- Kenarda yaşayanları, düzenli işe ve Amerikan rüyasına uymayanları anlatır. Kişileri kendi ülkelerinde bile yabancı gibidir.
+- Olayın kendisinden çok, ona giden yolu ve sıradan anları sever. Kamera az kıpırdar, hikâyeler gevşek kurulur, sonlar açık kalır.
+- Farklı kültürlerden insanları karşı karşıya getirir. Aynı dili konuşmayanlar bile anlaşabilir.
+- Dünyada Bir Gece'de bu ilgileri beş kısa hikâyeye böler. Hepsi yolda ve yabancılar arasında geçer.
 ## Anlatım
-> Hikâyeler neredeyse bütünüyle arabanın içinde geçer. Görüntü yönetmeni Frederick Elmes'in çalışmasında her şehrin kendi rengi vardır. Camdan giren renkli ışık yolcuların yüzüne vurur. Şehir dışarıda kalır, ama yüzlere sızar.
-> Criterion'daki yazı, Paris bölümünde bakışların sokağa ya da dikiz aynasına gittiğine dikkat çeker. Kişiler birbirine doğrudan bakmaz. Yan yana olmadan, göz göze gelmeden konuşmak da bir yakınlık türüdür. Tom Waits'in müziği beş hikâyeyi birbirine bağlar.
+- Hikâyeler neredeyse bütünüyle taksinin içinde geçer. Dar yer iki yabancıyı birbirine yaklaştırır.
+- Her şehrin kendi rengi vardır. Camdan giren renkli ışık yüzlere vurur. Şehir, insanların üzerinden görünür.
+- Paris bölümünde kişiler birbirine doğrudan bakmaz, gözleri sokağa ya da dikiz aynasına gider. Yüz yüze gelmemek bazen konuşmayı kolaylaştırır.
+- Beş hikâyenin kişileri birbirini tanımaz. Tom Waits'in müziği onları aynı gecede birleştirir.
 ## Film analizi
-### Herkes aynı hayali kurmaz
-> Los Angeles'ta şoför Corky, oyuncu seçimi yapan Victoria'yı havaalanından alır. Victoria yolda telefonla iş görüşür. Yolun sonunda Corky'ye bir film rolü için uygun olduğunu söyler. Corky tamirci olmak ister ve teklifi geri çevirir.
-> Victoria ona bir şans sunduğunu düşünür. Corky ise şansını zaten seçmiştir. Beverly Hills'teki malikânenin önünde en özgür kişi, ne istediğini bilen şofördür. İkisi dostça ayrılır, çünkü geri çevrilen teklif bir hakaret sayılmaz.
-### Direksiyon el değiştirir
-> New York'ta taksiler YoYo'nun önünden geçip gider. Sonunda duran Helmut, Doğu Alman eski bir palyaçodur ve işinin ilk günüdür. Arabayı süremez, yolu bilmez. YoYo direksiyona geçer, şoför yolcu olur.
-> Biri Brooklyn'e gidecek taksi bulamaz, öteki yeni işinde yolunu. Yer değiştirince ikisi de istediğine kavuşur. Ama yolcuları inince Helmut yine tek başınadır ve Manhattan'a dönmekte zorlanır. Yakınlık sahicidir, yalnızca yolculuk kadar sürer.
-### Görmek göz işi sayılmaz
-> Paris'te iki yolcu, Fildişi Sahilli şoförle alay eder. Fransızcada "ivoirien" sözcüğünü "hiçbir şey görmüyor" anlamına gelecek biçimde söylerler. Şoför onları arabadan indirir. Ardından görme engelli bir kadın biner. Bu kez şoför ona körlüğü üzerine sorular sorar.
-> Kadın buna kızar, dünyayı onun hiç bilemeyeceği biçimde hissettiğini söyler. İndikten sonra bir çarpma sesi duyulur. Öteki sürücü şoföre öfkeyle kör olup olmadığını sorar, kadın gülümser. Gecenin başındaki alay geri dönmüştür. Önyargıdan incinen insan, başkasına önyargıyla bakabilir.
-### İtirafı dinleyen kalmaz
-> Roma'da Gino, arabasına binen papazın itirazına aldırmadan günahlarını anlatır. Balkabağından koyuna, oradan kardeşinin karısına uzanan hikâyeler sıralar. Hasta papaz kalp krizinden ölür. Gino onu bir banka bırakıp uzaklaşır.
-> İçini dökme isteği burada en gülünç hâline varır. Gino konuşur ama karşısındakini görmez. Film, konuşma özgürlüğünün öteki yüzünü gösterir. Dinleyen hesaba katılmazsa itiraf bir saldırıya dönüşür.
-### Acının terazisi yoktur
-> Helsinki'de üç sarhoştan biri sızmıştır. Arkadaşları onun işini yitirdiğini, arabasının parçalandığını, karısının boşanmak istediğini anlatır. Şoför Mika daha kötüsü de olabilir der. Eşiyle bekledikleri bebeğin erken doğduğunu ve öldüğünü anlatır.
-> Arkadaşlar sarsılır, sonra Aki'nin derdini küçümser ve onu arabada bırakır. Bir acıya duyulan merhamet, ötekinden esirgenir. Aki karlı yere oturur, geçen komşularıyla selamlaşır. Gece hiçbir şeyi onarmamıştır. Yine de film bir selamla biter.
+### Geçici yakınlık
+- Jarmusch'a göre takside tam bir konuşma özgürlüğü vardır, çünkü iki yabancının ne geçmişi ne geleceği olur.
+- Taksi, yol boyunca paylaşılan bir odadır. Yolculuk bitince ilişki de biter. Film modern şehirde yakınlığın ne kadar kısa sürdüğünü gösterir.
+### Amerikan rüyası
+- Los Angeles'ta oyuncu seçen Victoria, şoför Corky'ye bir film rolü önerir. Corky tamirci olmak istediği için geri çevirir.
+- Sinema kentinde herkesin aynı hayali kurduğu sanılır. Corky kendi hayatını eksik görmez, kurtarılmayı da beklemez.
+### Yabancı
+- New York'ta taksiler YoYo'yu almadan geçer. Duran Helmut ise Doğu Almanya'dan gelmiş eski bir palyaçodur, otomatik vitesi kullanamaz ve kenti bilmez.
+- Biri kendi kentinde yolda bırakılır, öteki kentin yabancısıdır. Direksiyon el değiştirince birbirlerinin eksiğini kapatırlar.
+- Yolcular inince Helmut yolu bulmakta yine zorlanır. Yakınlık gerçektir, ama yalnızlığı bitirmez.
+### Görmek ve önyargı
+- Paris'te iki yolcu, şoförün Fildişi Sahilli olmasıyla alay eder. Fransızca "ivoirien" sözcüğünü "hiçbir şey görmüyor" gibi söylerler.
+- Şoför sonra görme engelli bir kadın alır ve ona körlüğü üzerine sorular sorar. Kökenine indirgenen adam, şimdi başkasını bedenine indirger.
+- Kadın dünyayı onun anlayamayacağı biçimde hissettiğini söyler. Film görmek ile anlamayı birbirinden ayırır.
+- Şoför kaza yapınca öteki sürücü ona kör olup olmadığını sorar. Bölümün başındaki alay geri döner.
+### İtiraf ve dinlemek
+- Roma'da Gino, bir papaza itirazına aldırmadan günahlarını anlatır. Günah çıkarma, kutsal bir törenden gülünç bir monoloğa dönüşür.
+- Hasta papaz bu sırada ölür. Karşısındakini görmeden konuşan insan, sözüyle de zarar verebilir. Konuşma özgürlüğünün öteki yüzü budur.
+### Acının ölçüsü
+- Helsinki'de arkadaşları, sızmış Aki'nin işini yitirdiğini, karısının da boşanmak istediğini anlatır. Şoför Mika ise bebeğini kaybetmiştir.
+- Mika'nın hikâyesinden sonra arkadaşları Aki'ye anlayış göstermez, onu takside bırakıp gider. Acılar yarıştırılınca merhamet birinden alınıp ötekine verilir. Film hangisinin daha ağır olduğuna karar vermez.
+### Son sahneler
+- Aki takside tek başına kalır, sonra inip karlı yere oturur. Geçen komşuları selam verir, o da karşılık verir.
+- Bu selam hiçbir derdini çözmez, ama onu yeniden insanların arasına alır.
+- Herkes kendi gecesini dünyanın merkezi sanır. Film beş geceyi yan yana koyarak, yanımızdan geçen her yabancının bizimki kadar dolu bir hayatı olduğunu hatırlatır.
 ## Hatırla
 - Yönetmen: Jim Jarmusch, ABD, 1991
 - Oyuncular: Winona Ryder (Corky), Gena Rowlands (Victoria), Armin Mueller-Stahl (Helmut), Giancarlo Esposito (YoYo), Isaach de Bankolé (Paris'teki şoför), Béatrice Dalle (görme engelli kadın), Roberto Benigni (Gino), Matti Pellonpää (Mika)

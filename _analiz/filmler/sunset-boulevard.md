@@ -7,31 +7,46 @@ replik: I am big. It's the pictures that got small. | Ben büyüğüm. Küçüle
 neden: Norma'nın cümlesi hem bir sanrı hem bir sitemdir. Onu büyüten sinema değişmiş, onu geride bırakmıştır.
 soru: Bir yanılsamayı yaşatmak merhamet midir, zulüm mü?
 ozet: Arabasına el konmak üzere olan senarist Joe Gillis, sessiz sinemanın unutulmuş yıldızı Norma Desmond'un köşküne sığınır. Norma'nın dönüş hayali için senaryo düzeltirken onun kurduğu dünyaya hapsolur. Film, Hollywood'un yarattığı insanları nasıl unuttuğunu Hollywood'un içinden anlatır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sunset_Boulevard_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-sunset-boulevard-1950 ; Filmsite, 1. bölüm | https://www.filmsite.org/suns.html ; Filmsite, 2. bölüm | https://www.filmsite.org/suns2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/suns3.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sunset_Boulevard_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-sunset-boulevard-1950 ; Filmsite, 1. bölüm | https://www.filmsite.org/suns.html ; Filmsite, 2. bölüm | https://www.filmsite.org/suns2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/suns3.html ; Senses of Cinema, Wilder | https://www.sensesofcinema.com/2002/great-directors/wilder/ ; Wikipedia, Wilder | https://en.wikipedia.org/wiki/Billy_Wilder ; Bright Lights Film Journal | https://brightlightsfilm.com/owns-place-clashing-values-sunset-blvd/amp/
 
-## Yönetmen ve bağlam
-> Billy Wilder senaryoyu Charles Brackett ve D.M. Marshman Jr. ile yazar. Paramount filmde kendi adıyla görünür, yönetmen Cecil B. DeMille kendini oynar. Sansürden kaçınmak için senaryo stüdyoya birkaç sayfalık parçalarla verilir. Louis B. Mayer ise Wilder'ı, onu besleyen sektörü rezil etmekle suçlar.
-> Oyuncu seçimi kurmaca ile gerçeği iç içe geçirir. Gloria Swanson, Queen Kelly'nin başrolündedir, filmi Erich von Stroheim yönetmiştir. Norma da Joe'ya bu filmi izletir, gösterimi uşak Max yapar. Roger Ebert'e göre iki oyuncu o anda yalnızca kendilerini oynar.
+## Yönetmen: Billy Wilder
+- 1906'da, bugün Polonya'da kalan Sucha'da, Yahudi bir ailede doğar. Viyana ve Berlin'de gazetecilik yapar, sonra senarist olur.
+- Hitler iktidara gelince Paris'e, 1934'te Hollywood'a gider. Annesi, üvey babası ve büyükannesi Holokost'ta öldürülür.
+- Amerika'ya sonradan gelmiş birinin gözüyle bakar. Para ve başarı düzeninin insana neler yaptırdığını gösterir.
+- Aldatma, sinemasının merkezindedir. Kahramanları çoğu kez çıkarları için ödün verir. Alaycılığı ile insancıllığı yan yana durur.
+- Sunset Bulvarı'nda baktığı yer kendi dünyasıdır. Hollywood'u, onun içinde çalışan biri olarak yargılar.
 ## Anlatım
-> Görüntü yönetmeni John F. Seitz, havuzdaki cesedi dipteki bir aynadan yansıtarak çeker. Bazı iç mekânlarda kameranın önüne toz serper, köşk küf kokar gibi görünür. Kara filmin suç hikâyesi burada unutulmuş bir şöhrete uygulanır.
-> Ebert, Swanson'ın teatral jestlerinin parodinin sınırına yaklaştığını yazar, yine de bunu sinemanın en büyük oyunculuklarından biri sayar. Franz Waxman, Norma'ya giderek uyumsuzlaşan bir tango teması, Joe'ya ise bebop yazar. Aynı evde yaşayan iki insan, müzikte ayrı çağlardadır.
+- Hikâyeyi ölü bir adam anlatır. Umut baştan kapanır, geriye bu sona nasıl varıldığı kalır.
+- Kurmaca gerçekle karışır. Norma'nın evinde izlenen Queen Kelly'de Gloria Swanson gerçekten oynamıştır. Queen Kelly'nin yönetmeni de burada uşağı oynayan Erich von Stroheim'dır.
+- Bazı iç mekânlarda kamera önüne toz serpilir. Köşk, içinde yaşanan bir mezar gibi görünür.
+- Norma'ya tango, Joe'ya bebop eşlik eder. Aynı evde iki ayrı çağ yaşar.
 ## Film analizi
-### Ölü bir yazar son hikâyesini anlatır
-> Film, havuzda yüzüstü yatan bir cesetle açılır. Anlatan ses ölünün kendisidir ve hep bir havuzu olsun istediğini söyler. İstediğini almış, karşılığında hayatını vermiştir. Hollywood hayali daha ilk sahnede bir faturaya dönüşür.
-### Unutulan yıldız kendi müzesinde yaşar
-> Joe, arabasına el koymak isteyenlerden kaçarken köşke girer. Norma'nın evcil maymunu ölmüştür ve Joe cenazeci sanılır. Bu eve gelen kişi, baştan bir cenazeye çağrılmış gibidir.
-> Joe onun eskiden büyük olduğunu söyler, Norma hâlâ büyük olduğunu. Briç masasında Buster Keaton, Anna Q. Nilsson ve H.B. Warner kendileri olarak oturur. Joe bu eski yıldızlara "balmumu heykeller" der. Alay eder, ama sinemanın insanı ne çabuk eşyaya çevirdiğini de söylemiş olur.
-### Avcı sandığı kişi avdır
-> Joe, Norma'nın Salome senaryosunu kötü bulur ama över. Oltayı attığını, Norma'nın da yuttuğunu düşünür. Oysa köşke yerleşen kendisidir. Yılbaşı partisinde başka konuk yoktur. Joe uzaklaşınca Norma bileklerini keser, Joe geri döner ve sevgilisi olur.
-> Geceleri Betty'yle gizlice, kendi eski hikâyesinden bir senaryo geliştirir. Orada olabileceği yazara yaklaşır. Norma telefonla Betty'yi arayınca Joe onu köşke çağırır. Halinden memnun bir jigolo gibi davranır, Betty'nin Artie'ye dönmesini ister. İyilik yapmak için bile rol oynaması gerekir.
-### Yalanı en çok seven besler
-> Norma'ya gelen hayran mektuplarını Max yazar. Bir zamanlar onu keşfeden yönetmen ve ilk kocasıdır, şimdi uşağıdır. Ebert, seyircinin Norma'da sevilecek bir yan bulmasını Max'in bağlılığına bağlar. Ama aynı bağlılık Norma'yı gerçeğe karşı savunmasız bırakır.
-> Paramount'tan telefonlar gelince Norma, DeMille'i görmeye gider. DeMille ona saygı gösterir, senaryo konusunda ise açık konuşmaz. Sonra stüdyonun yalnızca Norma'nın eski arabasını kiralamak istediğini öğrenir ve bunun ondan saklanmasını söyler. Çevresindeki her nezaket, düşeceği yeri biraz daha yükseltir.
-### Gerçek geç ve sert gelir
-> Joe gitmeye karar verir. Norma'ya dönüşün olmayacağını, mektupları Max'in yazdığını, unutulduğunu söyler. Max bu hayali bozmayı reddeder. Norma, uzaklaşan Joe'yu vurur ve Joe havuza düşer. Yıllarca ertelenen gerçek, bir anda söylenince taşınamaz.
-### Kameralar sonunda döner
-> Köşke polis ve haber kameraları dolar. Norma bunları film kamerası sanır. Max yeniden yönetmen olur, ona sahnesini oynatır. Norma merdivenden iner, film çekmekten duyduğu mutluluğu anlatır ve yakın plana hazır olduğunu söyler.
-> Max onu son bir kez korur, aynı anda hayalin içine kapatır. Merhamet ile zulüm bu merdivende birbirinden ayrılmaz. Norma kameraya doğru yürür. Beklediği bakışa kavuşur, ama artık o bakışın neye baktığını bilmez.
+### Ölü anlatıcı
+- Joe'nun cesedi havuzda yüzer. Hep bir havuzu olsun istemiştir, sonunda olmuştur.
+- Hollywood başarı vaat eder, karşılığında insanın kendisini ister. Yazar kendi hikâyesini ancak öldükten sonra anlatır.
+### Unutan endüstri
+- Sesli film gelince sessiz dönemin yıldızları gözden düşer. Norma'nın sözleri bir kişinin kaprisi olduğu kadar, bir kuşağın sitemidir.
+- Briç masasında Buster Keaton gibi eski oyuncular kendilerini oynar. Joe onlara "balmumu heykeller" der.
+- Endüstri insanı önce ilah yapar, sonra eskimiş bir eşya gibi bırakır. Stüdyonun Norma'dan istediği tek şey eski arabasıdır.
+### Yaşlanan kadın
+- Norma elli yaşındadır ve genç Salome'yi oynamak ister. Yaşını kabul etmek, perdeden silinmeyi kabul etmektir.
+- Yönetmen DeMille ise hâlâ setin başındadır. Yaş, erkeğe ustalık kazandırırken kadının elinden işini alır.
+- Norma'yı yalnızca deli saymak kolaydır. Onu bu hale getiren, kadının değerini genç yüzüyle ölçen düzendir.
+### Kendini satan yazar
+- Joe, Norma'yı kullandığını sanır. Kötü bulduğu senaryoyu işi almak için över ve köşke yerleşir.
+- Norma bileklerini kesince geri döner ve sevgilisi olur. Acıma, çıkar ve alışkanlık birbirine karışır.
+- Geceleri Betty ile eski bir hikâyesinden senaryo yazar. Olabileceği kişiye en yakın olduğu zaman budur. Betty'yi uzaklaştırmak için halinden memnun bir jigolo rolü yapar.
+### Merhametin yalanı
+- Hayran mektuplarını Max yazar. Norma'yı keşfeden yönetmen ve ilk kocasıdır, şimdi onun uşağıdır.
+- DeMille de gerçeği söylemez, Norma'yı nezaketle oyalar.
+- Yalan sevgiden doğar, ama Norma'yı gerçeğe karşı savunmasız bırakır. Onu koruyanlar, aynı zamanda kapatanlardır.
+### Hollywood'un aynası
+- Film kendi endüstrisini onun olanaklarıyla eleştirir. Paramount kendi adıyla görünür, DeMille kendini oynar.
+- Hollywood patronlarından Louis B. Mayer, Wilder'ı kendisini besleyen sektörü rezil etmekle suçlar. Bu öfke filmin sorusunu doğrular: Düş satan bir yer, kendi gerçeğine bakabilir mi?
+### Son sahneler
+- Joe gerçeği bir anda söyler: Dönüş olmayacaktır, mektuplar sahtedir. Norma onu vurur. Yıllarca ertelenen gerçek, yıkıcı bir güçle gelir.
+- Köşke haber kameraları dolar, Norma film çekildiğini sanır. Max son kez yönetmen olur ve ona sahnesini verir.
+- Norma yakın plana hazır olduğunu söyleyerek kameraya yürür. Beklediği ilgi sonunda gelmiştir, ama sanatçı olduğu için değil, skandal olduğu için. Bakılmadan var olamayan insan, kendini başkalarının gözünde yitirir.
 ## Hatırla
 - Yönetmen: Billy Wilder, ABD, 1950
 - Oyuncular: Gloria Swanson (Norma Desmond), William Holden (Joe Gillis), Erich von Stroheim (Max)

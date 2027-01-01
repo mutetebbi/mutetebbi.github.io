@@ -7,34 +7,45 @@ replik:  | Onurunu koru, kendine sadık kal. | Marjane'ın büyükannesi
 neden: Baskı da sürgün de Marjane'ı başka biri gibi görünmeye zorlar. Büyükannenin öğüdü, ona nereye giderse gitsin kaybetmemesi gerekeni söyler.
 soru: İki ülkede de yabancıysak, eve nasıl döneriz?
 ozet: Marjane, Paris'te bir havaalanında Tahran'daki çocukluğunu hatırlar. Devrim ve yasaklar onun büyümesinin içinden geçer, ailesi de onu Viyana'ya gönderir. Film, büyük tarihin tek bir hayatta nasıl iz bıraktığını anlatır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Persepolis_(film) ; Joanna Di Mattia, SBS | https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political ; Roger Ebert | https://www.rogerebert.com/reviews/persepolis-2008
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Persepolis_(film) ; Joanna Di Mattia, SBS | https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political ; Roger Ebert | https://www.rogerebert.com/reviews/persepolis-2008 ; Wikipedia, Marjane Satrapi | https://en.wikipedia.org/wiki/Marjane_Satrapi
 
-## Yönetmen ve bağlam
-> Marjane Satrapi, kendi hayatından yola çıkan çizgi romanını Vincent Paronnaud ile birlikte sinemaya uyarlar. Satrapi'ye göre film canlı oyuncularla çekilseydi, uzak bir ülkede yaşayan ve bize benzemeyen insanların hikâyesine dönüşürdü. Siyah beyaz da aynı kaygıdan doğar: Kişiler yabancı gibi durmasın istenir.
-> Film daha Cannes'da gösterilmeden İran'da yönetime yakın Farabi Vakfı, Tahran'daki Fransız büyükelçiliğine mektup gönderir. 2008'de Tahran'da sınırlı gösterime izin çıkar, ama altı sahne sansürlenir. Satrapi Cannes'da filmin evrensel olduğunu söyler, ödülünü de bütün İranlılara adar.
+## Yönetmen: Marjane Satrapi ve Vincent Paronnaud
+- Satrapi 1969'da İran'da doğar, Tahran'da büyür, 2026'da Paris'te ölür. Ailesi Şah'a karşı çıkan solculardandır. On dört yaşında Viyana'ya gönderilir, sonra Fransa'ya yerleşir.
+- Önce çizgi roman yazıp çizer. Kendi hayatını anlatırken ülkesinin tarihini de anlatır.
+- İran ile Batı arasındaki farka, değişen yönetimlerin baskısına ve büyümeye döner. Acı konulara kara mizahla yaklaşır.
+- Paronnaud ile Persepolis'in ardından Chicken with Plums filmini de birlikte yönetir.
+- Satrapi siyasi tavrını sinema dışında da açıkça söylemiştir. 2022'de İran'daki "Kadın, Yaşam, Özgürlük" hareketini destekler.
 ## Anlatım
-> Film, Satrapi'nin isteğiyle geleneksel yöntemlerle canlandırılır. Çizimler yalın kalsın, görüntü çabuk eskimesin istenir. Bugünde geçen sahneler renklidir, geçmiş siyah beyazdır. Bazı tarih bölümleri gölge tiyatrosunu andırır. Bellek böylece ayrı bir ülke gibi görünür.
-> Ebert, derinlikten bilerek vazgeçen bu iki boyutlu çizimi şaşırtıcı ölçüde sürükleyici bulur. Yalınlık geçişleri de keskinleştirir. Kapanan bir perde, örtülü kızlarla dolu bir sınıfa dönüşür. Koca bir rejim değişikliği tek bir görüntüye sığar.
+- Film elle çizilmiş, yalın bir canlandırmadır. Gerçek oyuncular uzak bir ülkenin insanları gibi görünebilirdi, çizgi yüzlerde izleyici kendini de bulabilir.
+- Bugün renkli, geçmiş siyah beyazdır. Sürgündeki Marjane için hatıralar ayrı bir ülke gibidir.
+- Tarih bölümleri gölge oyununa benzer. Büyük olaylar, bir çocuğun dinlediği masala dönüşür.
+- Kapanan bir perde, örtülü kızlarla dolu bir sınıfa dönüşür. Bir dönemin kapandığı tek geçişle anlatılır.
 ## Film analizi
-### Devrimin önce bir yüzü olur
-> Marji, Tanrı'nın seçtiği bir peygamber olduğuna inanan canlı bir çocuktur. Gösteriler başlayınca ailesi yürüyüşlere katılır, ona ise izin verilmez. Devrimi sokakta göremez, evde konuşulanlardan öğrenir.
-> Hapisten çıkan Anuş amca yemeğe gelir ve kaçak yıllarını anlatır. Sonra yeniden tutuklanır ve idam edilir. Marji için tarih artık sevdiği bir insanın yokluğudur. Film, siyaseti bu ölçüye indirerek anlaşılır kılar.
-### Baskı gündelik hayata yerleşir
-> Sokakta erkekler kadınlara başörtülerini düzeltmelerini söyler. Öğretmenler Marji'nin Michael Jackson rozetini Batı yozlaşması sayar. O da Iron Maiden dinler, okul üniformasının üstüne "Punk is not ded" yazılı ceketini giyer. Yazım yanlıştır, karşı çıkış yerindedir.
-> Kalp krizi geçiren Taher'in ameliyat için İngiltere'ye gitmesi gerekir. Hastanenin yöneticisi ise bir zamanlar Taher'in karısının camlarını silen adamdır. Taher ülkeden çıkamadan ölür. Baskı burada bir bağırışla gelmez, bir masanın ardında oturur.
-### Kökenini saklayan, sesini de saklar
-> Marji okulda öğretmeninin yalanlarına karşı çıkınca atılır, ailesi onu Viyana'ya yollar. Özgürlük oradadır, ama yeri yoktur. Bir evden ötekine geçer. Bir partide Fransız olduğunu söyler ve büyükannesinin sesi ona kendine sadık kalmasını hatırlatır.
-> Sevgilisi Markus onu aldatır, ev sahibi onu hırsızlıkla suçlar. Marjane birkaç ay sokakta yaşar, bronşitten ölümün eşiğine gelir. Kökenini saklamak onu korumamış, yalnızca kendi sesinden de uzaklaştırmıştır.
-### Dönmek, eve varmaya yetmez
-> İran'a döndüğünde bunalıma girer ve ilaçla ölmek ister. Rüyasında Tanrı ona vaktinin dolmadığını söyler. Filmde bir de bacak ağdası ve "Eye of the Tiger" eşliğinde yapılan aerobik vardır. Film acıyı küçültmez, ama ona gülünecek bir yan bulur.
-### Onur, küçük bir yalanda sınanır
-> Marjane makyajı yüzünden yakalanmamak için bir adamın kendisine laf attığını söyler. Kurtulur, ama büyükannesi hayal kırıklığına uğrar. Baskının en sinsi yanı burada görünür: İnsanı korkutur, sonra onu da haksızlığa ortak eder.
-> Sonra üniversitede kadınlara ve erkeklere uygulanan çifte ölçüye açıkça karşı çıkar. Aynı ses bu kez kendini korumak için bir başkasını harcamaz. Öğüt yerini bulmuştur.
-### Uzun yol tek bir sözcüğe varır
-> Reza ile el ele yakalanınca aileleri ceza öder. Evlenirler, bir yıl sonra ayrılırlar. Polisin bastığı bir partide erkekler damlardan kaçar, Nima düşüp ölür. Marjane ülkeden ayrılmaya karar verir, annesi de geri dönmesini yasaklar. Gitmek, ailenin ona verebildiği son korumadır.
-> Taksici ona nereden geldiğini sorar, Marjane "İran" der. Viyana'da sakladığı sözcüğü şimdi söyleyebilir. Film, büyükannesinin anısıyla kapanır. Ev artık dönülecek bir yerden çok, inkâr edilmeyen bir geçmiştir.
+### Elden giden devrim
+- Marji'nin ailesi özgürlük umuduyla Şah'a karşı yürür. Şah gider, yerine gelen köktendinci yönetim yeni yasaklar koyar.
+- Anuş amca hapisten çıkar, sonra yeniden tutuklanıp idam edilir. Yönetim değişir, ama insanlar yine düşünceleri yüzünden cezalandırılır.
+- Film devrimi istemiş olanların yenilgisini anlatır. İran'ı yalnızca onu yönetenlerle tanıyan bakışa da karşı çıkar.
+### Gündelik hayatta baskı
+- Baskı en çok küçük şeylerde duyulur: başörtüsü, müzik, makyaj, el ele tutuşmak. Irak'la savaş başlayınca yasaklar daha da artar.
+- Denetim kadının bedeninden başlar. Sokaktaki herhangi bir erkek ona örtüsünü düzeltmesini söyleyebilir.
+- Marji'nin "Punk is not ded" yazılı ceketi bu yüzden siyasidir. Müzik dinlemek, kendi hayatına sahip çıkmaktır.
+### İki kez yabancı
+- Viyana'da özgürdür, ama yalnızdır. Bir partide Fransız olduğunu söyler. İranlı olmak, gizlenmesi gereken bir şeye dönüşmüştür.
+- Dönünce de rahat edemez. İran'da fazla Batılı, Avrupa'da fazla İranlıdır.
+- Sürgün yalnızca yer değiştirmek anlamına gelmez. İnsan, kendini açıklamak zorunda kalmadığı yeri yitirir.
+### Onur
+- Büyükannesinin öğüdü filmin ahlakını taşır: Kendine sadık kal. Korku ise insanı başka biri gibi davranmaya zorlar.
+- Marjane makyajı yüzünden tutuklanmamak için bir adamı kendisine laf atmakla suçlar. Büyükannesi ona, özgürlük uğruna ölen dedesini ve amcasını hatırlatır.
+- Baskı, kurbanını da haksızlığa ortak edebilir. Marjane sonra üniversitede çifte ölçüye açıkça karşı çıkar ve sesini geri kazanır.
+### Gülmek
+- Ağır bir bunalımı anlatan film, "Eye of the Tiger" eşliğinde yapılan aerobiğe de yer verir. Acıyı küçültmez, ama insanı yalnızca acısıyla tanımlamaz.
+- Yasak partiler ve şakalar, hayatı elden bırakmamanın yoludur. Bedeli ağır olabilir: Polis baskınında Nima damdan düşüp ölür.
+### Son sahneler
+- Annesi Marjane'a dönmesini yasaklar. Sevgi, çocuğunu uzağa göndermek zorunda kalır. Büyükannesi kısa süre sonra ölür.
+- Taksici nereden geldiğini sorar, Marjane "İran" der. Viyana'da sakladığı kimliği artık taşıyabilir.
+- Film onu eve kavuşturmaz, büyükannesinin anısıyla biter. Ülke yitirilse de ondan kalan hafıza ve ahlak insanla birlikte gider.
 ## Hatırla
-- Yönetmen: Marjane Satrapi ve Vincent Paronnaud, Fransa, 2007
+- Yönetmen: Marjane Satrapi ve Vincent Paronnaud, Fransa ve ABD ortak yapımı, 2007
 - Oyuncular: Chiara Mastroianni (Marjane), Catherine Deneuve (anne), Danielle Darrieux (büyükanne), Simon Abkarian (baba), François Jerosme (Anuş amca), Fransızca seslendirme
 - Görüntü: Geleneksel yöntemlerle canlandırma, renkli bugün, siyah beyaz geçmiş
 - Müzik: Olivier Bernet

@@ -1,5 +1,5 @@
 {
-"dosya": "552291321038229f5ff783a39fb17c6f0a733bee83e95596df558b0d20d3f3bf",
+"dosya": "5aaea4e917caf30d851e127f1e9dd3a3062d21db75a762f6ee8a60e420450be6",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -34,342 +34,202 @@
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Coppola teklifi önce geri çevirir, romanı ucuz bulur"
+"kaynak": "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+"kanit": "7 Nisan 1939 Detroit doğumlu; büyük ebeveynleri Bernalda ve Napoli'den göçmüş; New Hollywood'un önde gelen adlarından"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Zoetrope'un Warner'a borcu ve çevresinin öğüdüyle kabul eder"
+"kaynak": "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+"kanit": "American Zoetrope'u, görüşlerini boğduğunu düşündüğü stüdyo düzenine karşı kurar; Zoetrope borçlanır, sonra iflas korumasına başvurur"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Filmi aile tarihi ve Amerikan kapitalizmi eğretilemesi olarak ele alır"
+"kaynak": "https://www.sensesofcinema.com/2006/great-directors/coppola/",
+"kanit": "Ailelere büyük ilgi duyar; aile doğumla, toplumsal güçlerle ya da ortak amaçla kurulabilir"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Uyarlama senaryo ödülü Puzo ile Coppola'nın"
+"kaynak": "https://www.sensesofcinema.com/2006/great-directors/coppola/",
+"kanit": "Baba filmleri hem bir ailenin hem bir ulusun hikâyesi sayılır; her yeni Don aile sorumluluğundan biraz daha uzaklaşır"
 },
 "12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Yöneticiler Brando'ya karşı çıkar, Pacino'yu kısa bulur"
+"kanit": "Filmi aile tarihi ve Amerikan kapitalizmi eğretilemesi olarak ele alır"
 },
 "13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Brando bu filmle En İyi Erkek Oyuncu seçilir, Ebert onu Vito rolünde ele alır"
-},
-"14": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Ebert, Brando'nun kedi gibi aksesuarlara yaslanmadan karaktere büründüğünü yazar"
-},
-"15": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Willis az pozlayarak sarımsı ton elde eder"
 },
-"16": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Willis'in görüntüsü karanlığıyla ünlü diye anılır"
-},
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Tablo biçimi benimsenir, zumdan kaçınılır"
 },
-"18": {
-"tur": "yorum"
+"15": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
+"kanit": "Film kapalı bir dünyanın içinden anlatır; Suçun sivil kurbanları perdede yok, önemli konuşması olan tek polis yozlaşmış; Coppola'nın Corleone'lere yakınlık duydurduğu yazılır"
 },
-"19": {
-"tur": "yorum"
-},
-"20": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
 "kanit": "Ebert ana temada hüzün ve nostalji duyar"
 },
+"17": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Bonasera Amerika'ya inandığını, servetini orada yaptığını, kızını Amerikan usulünce büyüttüğünü söyler"
+},
+"18": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Kızına saldıran iki gencin cezası ertelenir ve aynı gün serbest kalırlar; Bonasera adaleti Vito'dan ister"
+},
+"19": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Corleone ailesinin toplumsal önyargıyla dışlandığı için sistemin dışında çalıştığı yazılır"
+},
+"20": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Vito para teklifini geri çevirir, dostluk ve saygı gösterilmediğine sitem eder, bir gün karşılığında bir hizmet isteyebileceğini söyler"
+},
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Dışarıda parlak güneş altında düğün eğlencesi vardır; Çalışma odası karanlık ve az ışıklıdır"
 },
 "22": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/godf.html",
+"kanit": "Ailenin iş yapma biçimi, kâr güden kapitalist şirketlerin ve yönetim çevrelerinin eğretilemesi olarak sunulur"
 },
 "23": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Kamera Bonasera'dan yavaşça geriye çekilir"
-},
-"24": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Bonasera kızını döven iki genç için öç ister"
-},
-"25": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Vito daha önce gelmediği ve dostluk göstermediği için onu azarlar"
-},
-"26": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Bonasera dostluk ister, Don'un elini öper"
-},
-"27": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Dışarıda parlak güneş altında düğün eğlencesi vardır"
-},
-"28": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Çalışma odası karanlık ve az ışıklıdır"
-},
-"29": {
-"tur": "yorum"
-},
-"30": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Vito düğün günü dilekleri yerine getirir"
-},
-"31": {
-"tur": "yorum"
-},
-"32": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Film kapalı bir dünyanın içinden anlatır"
-},
-"33": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Suçun sivil kurbanları perdede yok, önemli konuşması olan tek polis yozlaşmış"
-},
-"34": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Coppola'nın Corleone'lere yakınlık duydurduğu yazılır"
-},
-"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikiquote.org/wiki/The_Godfather",
 "kanit": "Vito, Sollozzo'ya uyuşturucunun kirli iş olduğunu söyler, Vikipedi korumayı reddettiğini yazar"
 },
-"36": {
-"tur": "yorum"
-},
-"37": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Hagen Los Angeles'a gider, reddeden Woltz atının kesik başını yatağında bulur"
 },
-"38": {
-"tur": "yorum"
-},
-"39": {
-"tur": "yorum"
-},
-"40": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://en.wikiquote.org/wiki/The_Godfather",
-"kanit": "Luca Brasi'nin silahıyla sözleşmenin bozdurulduğunu Kay'e anlatır"
+"kanit": "Michael, orkestra şefi hikâyesinden sonra Kay'e bu sözü söyler"
 },
-"41": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/godf.html",
-"kanit": "Michael ailesinin böyle olduğunu, kendisinin olmadığını söyler"
-},
-"42": {
-"tur": "yorum"
-},
-"43": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Babasını başka odaya aldırır ve korur"
 },
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "yorum"
-},
-"47": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Michael Sollozzo ile McCluskey'yi vurur, Ebert öne çıkan tek polise yozlaşmış der"
+"kanit": "Michael Sollozzo ile McCluskey'yi vurur, Ebert öne çıkan tek polise yozlaşmış der; Cinayetten sonra Sicilya'ya kaçar"
 },
-"48": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Cinayetten sonra Sicilya'ya kaçar"
+"kanit": "Apollonia ile evlenir, Michael için konan bomba Apollonia'yı öldürür; Sonny otoyol gişesinde pusuda öldürülür"
 },
-"49": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Apollonia ile evlenir, Michael için konan bomba Apollonia'yı öldürür"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Sonny otoyol gişesinde pusuda öldürülür"
-},
-"51": {
-"tur": "yorum"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/The_Godfather",
-"kanit": "Vito aile başları toplantısında ödeşildiğini, eski düzene dönmeye razı olduğunu söyler"
-},
-"53": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
 "kanit": "Domates fideleri arasında ölür, Vikipedi torunu Anthony ile oynarken kalp krizi der"
 },
-"54": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Ebert bir devin göçtüğünün hissedildiğini yazar"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "yorum"
-},
-"57": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Connie ile Carlo'nun oğlunun vaftizinde Michael vaftiz babası olur, adamları öteki aile başlarını öldürür"
+"kanit": "Connie ile Carlo'nun oğlunun vaftizinde Michael vaftiz babası olur, adamları öteki aile başlarını öldürür; Vaftiz Michael'a sağlam bir mazeret sağlar [https://www.rogerebert.com/reviews/great-movie-the-godfather-1972]"
 },
-"58": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Vaftiz Michael'a sağlam bir mazeret sağlar"
-},
-"59": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Vaftiz ile cinayetler aynı anda olur"
+"kanit": "Michael Carlo'yu öldürtür, Clemenza boğar; Carlo Connie'nin kocasıdır"
 },
-"60": {
-"tur": "yorum"
-},
-"61": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Michael Carlo'yu öldürtür, Clemenza boğar"
+"kanit": "Clemenza el öper ve Don Corleone diye seslenir; Neri kapıyı Kay'in yüzüne kapatır; Ebert filmde kadınlara az yer olduğunu yazar [https://www.rogerebert.com/reviews/great-movie-the-godfather-1972]"
 },
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Carlo Connie'nin kocasıdır"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Clemenza el öper ve Don Corleone diye seslenir"
-},
-"64": {
-"tur": "yorum"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Neri kapıyı Kay'in yüzüne kapatır"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
-"kanit": "Ebert filmde kadınlara az yer olduğunu yazar"
-},
-"67": {
-"tur": "yorum"
-},
-"68": {
-"tur": "yorum"
-},
-"69": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972",
 "kanit": "Adın sonunda babayı değil oğlu anlattığı yazılır"
 },
-"70": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Coppola'nın 1972 tarihli filmi"
 },
-"72": {
+"35": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
+"kanit": "Oyuncu listesi: Brando Vito, Pacino Michael, Caan Sonny, Duvall Tom Hagen, Keaton Kay, Cazale Fredo, Shire Connie"
+},
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Willis, az pozlama ve sarımsı ton"
 },
-"73": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Besteci Nino Rota"
 },
-"74": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Roman 1969'da yayımlandı"
 },
-"75": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/godf.html",
 "kanit": "Düğün Ağustos 1945'in son cumartesisi"
 },
-"76": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Coppola'nın aile tarihi ve kapitalizm eğretilemesi yaklaşımı"
 },
-"77": {
+"41": {
 "tur": "yorum"
 },
-"78": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "At başı, lokanta ve vaftiz olay örgüsünde, karanlık oda Filmsite'ta"
 },
-"79": {
+"43": {
 "tur": "yorum"
 },
-"80": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/godf.html",
 "kanit": "Loş oda ile güneşli dış mekân karşıtlığı anlatılır"
 },
-"81": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Michael Don diye selamlanır, kapı Kay'e kapanır"
 },
-"82": {
+"46": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
 "kanit": "Üç ödül sayılır, Brando ödülü geri çevirir"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Godfather",
-"kanit": "Oyuncu listesi: Brando Vito, Pacino Michael, Caan Sonny, Duvall Tom Hagen, Keaton Kay, Cazale Fredo, Shire Connie"
 }
 },
 "degisen": [
-"artık yanında olduğunu söyler -> başında nöbet tutar (söz açılan sayfalarda bulunamadı)",
-"Silah oraya önceden saklanmıştır -> çıkarıldı (açılan sayfalarda bulunamadı)",
-"Michael bir vaftiz törenindeyken -> kız kardeşi Connie'nin oğluna vaftiz babası olurken (Vikipedi, Wikiquote)",
-"Vito'nun ölüm yeri doğrulandı: domatesleri arasında (Ebert), torunuyla oynarken kalp krizi (Vikipedi)",
-"Gölge ve az ışık içteki değişimi gösterir -> çıkarıldı; Coppola ikisinde de direnir -> Vito'yu yine de Brando oynar",
-"Sonra isteği kabul eder -> Bonasera dostluk diler ve elini öper; Kay bunu görür -> çıkarıldı"
+"Kan bağı kadar ortak çıkar ve toplumsal baskı da insanları aile yapar. -> Kan bağı kadar ortak bir amaç ya da toplumsal baskı da insanları aile yapar. (kaynak: shared goals)",
+"Kızını dövenler mahkemeden serbest çıkınca adaleti Vito'dan ister. -> Kızını dövenler ertelenmiş cezayla serbest kalınca adaleti Vito'dan ister. (beraat değil, ertelenmiş ceza)",
+"Yaptığı her iyilik, ileride ödenecek bir borçtur. -> Yaptığı iyilik, günü gelince karşılığı istenebilecek bir borçtur. (Vito 'bir gün isteyebilirim' der, kesinlik fazlaydı)",
+"Ahlaki sınırı vardır, ama bu sınırı da gücünü korumak için kullanır. -> Ahlaki bir sınırı vardır, ama bu sınır gücünü korumaya da yarar. (kesinlik yumuşatıldı)",
+"Kibar teklifin arkasında hep zor vardır. -> Kibar teklifin arkasında zor vardır. ('hep' çıkarıldı)",
+"\"O benim ailem, ben değilim\" -> \"O benim ailem Kay, ben değilim\" (replikle aynı yapıldı)"
 ]
 }

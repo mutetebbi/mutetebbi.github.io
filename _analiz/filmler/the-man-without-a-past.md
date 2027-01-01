@@ -7,33 +7,43 @@ replik:  | Beni yol kenarında yüzüstü bulursan sırtüstü çevir. | Elektri
 neden: M, elektriğini bağlayan adama borcunu ödemek ister ve bu karşılığı alır. Yoksullar arasında yardımın bedeli, gün gelince aynı yardımı göstermektir.
 soru: Adını ve geçmişini yitiren insandan geriye ne kalır?
 ozet: Helsinki'ye trenle gelen bir adam, bir parkta dövülür ve belleğini yitirir. Adı da işi de yoktur. Limanda konteynerlerde yaşayan yoksullar ona yer açar, o da orada yeni bir hayat kurmaya girişir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Man_Without_a_Past ; Roger Ebert | https://www.rogerebert.com/reviews/the-man-without-a-past-2003 ; Lawrence D. Smith, Scandinavian-Canadian Studies | https://hcmc.uvic.ca/~scancan/smith_1_19.htm ; Reids on Film | https://reidsonfilm.substack.com/p/the-man-without-a-past
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Man_Without_a_Past ; Roger Ebert | https://www.rogerebert.com/reviews/the-man-without-a-past-2003 ; Lawrence D. Smith, Scandinavian-Canadian Studies | https://hcmc.uvic.ca/~scancan/smith_1_19.htm ; Reids on Film | https://reidsonfilm.substack.com/p/the-man-without-a-past ; Senses of Cinema, Kaurismäki | https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/
 
-## Yönetmen ve bağlam
-> Aki Kaurismäki filmi yazar, yönetir ve yapımcılığını üstlenir. Drifting Clouds ile başlayan, Lights in the Dusk ile biten Finlandiya üçlemesinin ortasında yer alır. Üçleme işsizliğe ve evsizliğe bakar.
-> Film Cannes'da Büyük Ödül'ü alır, Kati Outinen de en iyi kadın oyuncu seçilir. Yabancı dilde Oscar'a aday olur, ama Kaurismäki Irak Savaşı'nı protesto ederek törene gitmez. Film de yoksulluğu yoksulların kusuru saymaz.
+## Yönetmen: Aki Kaurismäki
+- 1957 doğumlu, Finlandiyalı. Sinema okuluna kabul edilmez, postacılık ve bulaşıkçılık yapar.
+- İşçileri, işsizleri ve kaybedenleri anlatır. Kahramanı çoğu kez yalnız ve dürüst bir insandır, sevgi ve düzenli bir iş arar.
+- Oyuncular duygularını yüzlerine yansıtmadan, az konuşarak oynar. Mizah, bu ağırbaşlılık ile durumun tuhaflığı arasından çıkar.
+- Toplumu eleştirirken ders vermez. Memurlar ve patronlar gülünçleşir, yoksullar ise birbirine cömert davranır.
+- Eski arabalar, plaklar, Fin tangosu ve rock müziği filmlerinde tekrar eder. Bu film, işsizlik ve evsizlik üzerine üçlemesinin ortasındadır.
 ## Anlatım
-> Timo Salminen'in kamerası çoğunlukla yerinde durur ve insanları izler. Transistörlü radyolar ve eski telefonlar Helsinki'yi zamanın dışında bir kent gibi gösterir. Hikâye belli bir yıla bağlı görünmez.
-> Ebert, bu insanların yere sağlam basıp sözlerini sonsuz gerçekler dile getiriyormuş gibi söylediğine dikkat çeker. Ona göre mizah şakalardan çok insanın hâlinden çıkar. Fin tangosu ile rock'n'roll da kişilerin söyleyemediklerini üstlenir.
+- Kamera çoğunlukla yerinde durur ve kişileri düz bir bakışla izler. Yoksulluk acındırılmadan gösterilir.
+- Zaman belirsizdir. Büyük Bunalım yıllarını hatırlatan barakalar ile bugünün ayrıntıları yan yana durur. Kriz tek bir yıla ait olmaktan çıkar.
+- Kişiler en sıradan sözü bile sonsuz bir gerçeği dile getirir gibi söyler. Bu hem güldürür hem onlara saygınlık verir.
+- Tango ve rock'n'roll, kişilerin söyleyemediklerini üstlenir.
 ## Film analizi
-### Ölü sayılan adam ayağa kalkar
-> Üç serseri adamı döver ve soyar. Hastanede öldüğü bildirilir, o ise sargılı başıyla doğrulur, aynada kırık burnunu düzeltir ve çıkar gider.
-> Sahne hem komiktir hem bir yeniden doğuş gibidir. Jenerikte ona yalnızca M denir. Kaurismäki bunu Fincede neden, ne zaman ve nerede sorularının ortak ilk harfi olarak açıklar. Adam bir cevapla değil, sorularla yaşamaya başlar.
-### Evi olmayanlar ev sahibi olur
-> Limanda baygın yatan adamı iki çocuk görür ve ona yardım etmeye karar verir. Onu bulan Nieminen ailesinin evi, limanın yakınında terk edilmiş bir yük konteyneridir.
-> Bekçi Anttila da ona bir konteyner kiralar. Kira ödenmezse azgın köpeğini salacağını söyler. Ebert köpeğin film boyunca bir kez bile havlamadığını hatırlatır. Tehdit de köpek gibi yumuşaktır. Burada sert sözlerin altından yardım çıkar.
-### Adı olmayanın hesabı da olmaz
-> İş bulma kurumu adamı geri çevirir, çünkü adı ve sosyal güvenlik numarası yoktur. Tersanede kaynak yapabildiği anlaşılır, ama banka hesabı olmadan ücretini alamaz. Eli mesleğini hatırlar, kurumlar onu tanımaz.
-> Hesap açtırmak istediği bankada soygun çıkar. Soyguncu, varlığını yitirmiş bir müteahhittir. Sonradan M'den, eski işçilerine birikmiş ücretlerini götürmesini ister ve ardından kendini öldürür. Bir suçlunun borcuna gösterdiği özen, düzenin göstermediği özendir.
-### Müzik kutusu bir mahalle kurar
-> M atılmış bir müzik kutusu bulur. Bu müzikle Selamet Ordusu'nun orkestrasını yeni bir türe çeker, kasvetli dağarına rock'n'roll girer. Araştırmacı Lawrence Smith filmde üretken bir geçmiş özlemi görür.
-> Atılmış bir eşya yeniden çalışır, atılmış insanlar yeniden bir araya gelir. M kendi geçmişini bulamaz, ama ortak bir geçmişin şarkılarını bulur. Bellek, burada bir kişinin başında durmaz, birlikte dinlenen bir şarkıda durur.
-### Sevmek için özgeçmiş gerekmez
-> Irma, Selamet Ordusu'nda çalışan yalnız bir kadındır. M ile yakınlıkları utangaç ve ağır ilerler. İlk öpüşmelerine The Renegades'in bir şarkısı eşlik eder.
-> Irma karşısındakinin kim olduğunu bilmez, nasıl davrandığını görür. Resmî kurumların istediği bilgi, aşkın sormadığı bilgidir.
-### Geçmiş öğrenilir, ama geri alınmaz
-> Eski karısı onu bir kayıp ilanından tanır. Adı Jaakko Lujanen'dir ve metal işçisidir. Eve döndüğünde boşandıklarını, kumar yüzünden plaklarını bile yitirdiğini öğrenir. Kadının yeni sevgilisiyle kavga için dışarı çıkar, ama buna gerek kalmaz.
-> Bilgiler gelir, anılar gelmez. M eski kimliğini geride bırakmaktan hoşnuttur. Helsinki'ye döndüğünde aynı serseriler karşısına çıkar. Bu kez evsizler ve liman işçileri onu korur. İlk gece yalnızdı ve ölü sayıldı, şimdi yanında insanlar vardır. Geçmişten geriye kalan boşluğu bir topluluk doldurur.
+### Ölüm ve yeniden doğuş
+- Adam dövülür, hastanede öldüğü bildirilir, sonra sargılarıyla kalkıp gider. Film bir dirilişi soğukkanlı bir şaka gibi anlatır.
+- Jenerikte adı M'dir. Kaurismäki'ye göre bu harf, Fincede "neden", "ne zaman" ve "nerede" sorularının ortak ilk harfidir.
+- Belleğini yitirmek bir kayıptır, ama yeniden başlama özgürlüğü de verir. Heidegger'e göre ölümün farkına varmak, insanı başkalarının beklentisinden çıkarıp kendi hayatını üstlenmeye götürebilir.
+### Kâğıt üzerindeki insan
+- İş bulma kurumu M'yi adı ve sosyal güvenlik numarası olmadığı için geri çevirir. Düzenin gözünde insan, belgeleri kadar vardır.
+- Kaynak yapabildiği anlaşılır, ama banka hesabı olmadan ücretini alamaz. Elleri mesleğini hatırlar, kurumlar onu tanımaz.
+### Yoksulların cömertliği
+- M'ye yer açanlar konteynerlerde yaşayanlardır. Az şeyi olanlar, olanı paylaşır.
+- Konteyner dünya ticaretinin kutusudur. Mal taşımak için yapılmış bu kutu, o ticaretin dışında kalanlara ev olur.
+- Elektrikçi para istemez, yalnızca bir gün aynı yardımı bekler. Alışverişin yerini karşılıklı güven alır.
+### Borç ve adalet
+- Bankayı soyan adam, varlığını yitirmiş bir müteahhittir. M'den, eski işçilerine birikmiş ücretlerini götürmesini ister ve sonra kendini öldürür.
+- Suç işleyen adam işçilerine olan borcunu unutmaz. Yasa ile adalet burada ayrı yerlerde durur.
+- Geçmişini bilmeyen M, bir başkasının geçmişten kalan borcunu taşır.
+### Ortak bellek
+- Bulduğu atılmış müzik kutusuyla Selamet Ordusu'nun orkestrasını rock'n'roll'la tanıştırır. Geçmiş özlemi burada yeni bir şey üretir.
+- M toprağı temizleyip bahçe yapar, komşularla müzik paylaşır. Ayrı ayrı hayatta kalmaya çalışan insanlar bir topluluğa dönüşür.
+- Irma onu geçmişini bilmeden sever. Kurumların istediği bilgi, sevmek için gerekmez.
+### Son sahneler
+- M'nin adı ve eski hayatı ortaya çıkar. Evliliği bitmiş, plakları kumarda gitmiştir. Bilgiler gelir, anılar gelmez.
+- Eski kimliğini geride bırakmaktan hoşnuttur. Kimlik, geçmişte bulunan bir şey olmaktan çok bugün kurulan bir hayattır.
+- Aynı serseriler limanda yeniden karşısına çıkar. Bu kez evsizler ve liman işçileri onları kovalar. İlk gece kimsesi olmayan adamın artık bir topluluğu vardır. Film, insanı ayakta tutanın belgeleri ve geçmişi kadar, yanında duran insanlar olduğunu söyler.
 ## Hatırla
 - Yönetmen: Aki Kaurismäki, Finlandiya, 2002
 - Oyuncular: Markku Peltola (M), Kati Outinen (Irma), Juhani Niemelä (Nieminen), Kaija Pakarinen (Kaisa), Sakari Kuosmanen (Anttila), Esko Nikkari (banka soyguncusu)

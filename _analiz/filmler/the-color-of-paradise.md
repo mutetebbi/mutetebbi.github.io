@@ -7,33 +7,44 @@ replik:  | Tanrı görünmez. O her yerdedir. | Muhammed, öğretmeninin sözün
 neden: Görmeyen çocuk, herkes için görünmez olan bir şeyi arar. Bu sözle görmek, dokunmanın ve inanmanın başka bir adı olur.
 soru: Görmek için göz yeter mi?
 ozet: Görme engelli Muhammed, Tahran'daki özel okulundan yaz tatili için köyüne döner. Büyükannesi ve kız kardeşleri onu sevgiyle karşılar. Yeniden evlenmek isteyen babası ise oğlunu saklanması gereken bir yük gibi görür.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Color_of_Paradise ; Roger Ebert | https://www.rogerebert.com/reviews/the-color-of-paradise-2000 ; The Call of the Nightingale, Christianity Today | https://christianitytoday.com/?p=98635
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Color_of_Paradise ; Roger Ebert | https://www.rogerebert.com/reviews/the-color-of-paradise-2000 ; The Call of the Nightingale, Christianity Today | https://christianitytoday.com/?p=98635 ; Roger Ebert, Majid Majidi söyleşisi | https://www.rogerebert.com/interviews/iran-director-picks-people-over-politics ; Open, Majid Majidi söyleşisi | https://openthemagazine.com/cinema/i-prefer-telling-stories-of-common-people-says-majid-majidi ; Wikipedia, Majid Majidi | https://en.wikipedia.org/wiki/Majid_Majidi
 
-## Yönetmen ve bağlam
-> Filmi Majid Majidi yazar ve yönetir. Farsça adı Reng-i Hoda, "Tanrı'nın Rengi" demektir. Görmeyen bir çocuğun hikâyesine renk adını vermek, filmin sorusunu baştan kurar: Görünmeyen bir şey nasıl tanınır?
-> Film, Tanrı'nın yüceliğine adandığını söyleyen bir yazıyla açılır. Roger Ebert bunu Katolik okulunda ödevlerinin başına yazdığı kısaltmaya benzetir. Ona göre Majidi'nin sineması bir inancı ötekine üstün tutmaya çalışmaz, içtenlikle Tanrı'ya yönelir. Ebert filmi yönetmenin daha önceki Cennetin Çocukları ile birlikte anar.
+## Yönetmen: Majid Majidi
+- 1959 doğumlu, Tahran'da büyür. On dört yaşında amatör tiyatroyla başlar, yönetmenlikten önce oyunculuk yapar.
+- Çocukların ve sıradan insanların hikâyelerini anlatır. Yoksulluk, aile bağı ve dayanışma filmlerinde tekrar eder.
+- İran'da amatör oyuncularla çalışır, çünkü gerçekliğe önem verir. Filmlerinde gizli bir siyasi yorum olup olmadığı sorulunca yok der, hikâyelerin göründükleri gibi olduğunu söyler.
+- Umudu sık sık ele alır. Zor bir hayatın içinde iyiliğin nasıl ayakta kaldığına bakar.
+- Bu filmden önce görme engelli çocukların okulunda gözlem yapar. Üç öğrenciyi Hazar kıyısına götürür, onların çiçek yapraklarını Braille gibi okuduğunu görür. Film bu yolculuktan doğar.
 ## Anlatım
-> Filmde ses, görüntü kadar yer anlatır. Kuşlar, böcekler, ağaçkakanlar, insan sesleri ve adımlar mekânı kurar. Ebert, görmeyen bir izleyicinin de nerede olduğunu ve ne yaşandığını anlayabileceğini yazar. Seyirci böylece Muhammed'in dünyasına kulaktan girer.
-> Muhammed'i Mohsen Ramezani oynar. Ebert onda hesapsız, yapmacıksız bir hâl bulur. Film de çocuğa acıyarak bakmaz, onun merakını izler.
+- Ses, görüntü kadar önemlidir. Kuşlar, böcekler, insan sesleri ve adımlar mekânı kurar, izleyici dünyayı Muhammed gibi kulağıyla tanır.
+- Köyün ve kırların güzelliğini biz görürüz, filmin kahramanı göremez. Görmenin ne işe yaradığı sorusu buradan doğar.
+- Film, Tanrı'ya adandığını söyleyen bir yazıyla açılır. Hikâye bir dua gibi okunabilir.
+- Oyunculuk sadedir. Kamera çocuğa acımaz, onun merakını izler.
 ## Film analizi
-### Beklemek, istenmediğini öğrenmektir
-> Okul yaz için kapanır, Muhammed'in babası geç kalır. Çocuk yuvasından düşmüş bir yavru kuşun sesini duyar, ağaca tırmanır ve onu yuvasına bırakır. Kendi evinde istenmeyen çocuk, bir başkasını evine ulaştırır.
-> Ebert bu sahnede, düşen serçeyi bile gören Tanrı düşüncesini hatırlar. Baba Haşim ise müdürden oğlunu yaz boyunca okulda tutmasını ister. Müdür kabul etmez. Kuşa gösterilen özen, çocuğa gösterilmez.
-### Dünya parmak uçlarıyla okunur
-> Muhammed kız kardeşleriyle tepelerde dolaşır, çevresindeki doğaya dokunur. Dokuları ve ritimleri bir dil gibi okumaya çalışır. Köy okulunda dersini Braille alfabesinden okuyunca öğretmen ve öğrenciler şaşırır.
-> Onda eksik sayılan şey, başka bir dikkatin yolunu açmıştır. Doğa ona yazılmış bir metin gibidir. Bu metnin sahibini de aynı yolla, dokunarak bulmak ister.
-### Baba, oğlundan çok bakışlardan korkar
-> Haşim dul bir adamdır ve hâli vakti yerinde bir ailenin kızıyla evlenmek ister. Armağanlar götürür, aileden onay alır. Oğlunun görmediğini ise saklar, çünkü bunun uğursuzluk sayılacağını düşünür.
-> Film onu yalnızca acımasız biri olarak göstermez. Haşim ölen karısına ve oğlunun durumuna yanar, yeni bir hayat kurmak ister. Yine de kendi acısına bakarken çocuğunkini görmez. Filmde gözü gören kişi, yanındakini görmeyi en geç öğrenendir.
-### İnanç, bir çocuğun itirazından geçer
-> Haşim oğlunu görme engelli bir marangozun yanına çırak verir. Muhammed orada ağlar. Tanrı onu gerçekten sevseydi neden görmesine izin vermesin? Öğretmeni ona Tanrı'nın her yerde olduğunu ve hissedilebileceğini söylemiştir. Çocuk bu sözü bırakmaz, ama onunla yetinemez.
-> Marangoz öğretmene katıldığını söyler ve uzaklaşır. Kısa cevap, çocuğun acısını gidermez. Onu dinleyen kişinin de görmemesi sahneyi ağırlaştırır. İnanç burada hazır bir teselli olmaz. Aranan, sorulan ve bazen küsülen bir şeydir.
-### Karşılıksız sevgi evi terk eder
-> Büyükanne, Muhammed'in gönderildiğini öğrenince yıkılır ve evden ayrılır. Haşim onu durdurmaya çalışır. Yaşlı kadın yolda bayılır, oğlu onu eve taşır. Bir süre sonra ölür.
-> Gelinin ailesi bu ölümü uğursuzluk sayar ve düğünü iptal eder. Haşim'in çocuğu saklayarak önlemeye çalıştığı şey yine de olur. Utanç, korumak istediği geleceği de elinden alır.
-### Tanrı'nın rengi bir eldedir
-> Haşim oğlunu geri almaya gider. Dönüşte ahşap köprü çöker, Muhammed azgın suya kapılır. Baba bir an donup kalır. Yükünden kurtulmak ile oğlunu kurtarmak arasındaki bu duraksama, film boyunca sakladığı düşünceyi açığa çıkarır. Sonra suya atlar.
-> Kıyıda uyanır ve hareketsiz yatan oğluna sarılıp ağlar. Bir ağaçkakan duyulur, güneş açar, Muhammed'in parmakları kıpırdar. Çocuk yaşıyor mudur, yoksa aradığına ölümde mi dokunmuştur? Film karar vermez. Ebert burada Tanrı'nın doğrudan araya girdiğini düşünür ve bunun Batılı izleyicilere zorlama gelebileceğini ekler.
+### Görmek
+- Filmde asıl körlük babadadır. Muhammed'in gözleri görmez, ama çevresindeki hayatı fark eder. Haşim görür, ama oğlunu tanımaz.
+- Görmek burada bir organın işi olmaktan çıkar, sevgi ve dikkatle ilgili bir yetenek olur.
+### Doğanın alfabesi
+- Muhammed kız kardeşleriyle tepelerde dolaşır, dokunduğu her şeyi Braille harfleri gibi okumaya çalışır. Doğa onun için Tanrı'nın yazdığı bir kitaptır.
+- Özgün ad "Tanrı'nın Rengi" demektir. Renk, gözle görülen bir şeyden çok her varlıktaki ilahi izdir.
+### Düşen kuş
+- Babasını beklerken yuvadan düşmüş bir yavru kuşu duyar, ağaca tırmanıp yerine koyar. Kendisi istenmeyen bir çocuktur, ama korunmaya muhtaç olanı korur.
+- Babası Haşim ise müdürden oğlunu yaz boyunca okulda tutmasını ister. İki davranış yan yana gelince merhametin gözle ilgisi olmadığı anlaşılır.
+### Babanın utancı
+- Haşim duldur, varlıklı bir ailenin kızıyla evlenmek ister. Gelinin ailesi uğursuzluk sayar diye oğlunu gizler.
+- Körlüğü ayıba çeviren, çevrenin yargısıdır. Engelli çocuk kusurlu olduğu için değil, kusurlu görüldüğü için dışarıda kalır.
+- Film babayı kötü biri yapmaz. O da yitirdiği eşine yanar ve kaderinden yakınır. Kendini kurban saydıkça oğlunun acısını göremez.
+### Tanrı'ya sorulan soru
+- Muhammed görme engelli marangozun yanında ağlar: Tanrı onu sevseydi neden kör yaratsın? Bu, acının varlığı karşısında inancın en eski sorusudur.
+- Öğretmeni ona Tanrı'nın görünmediğini, her yerde olduğunu söylemiştir. Öyleyse kimse Tanrı'yı görmez ve Muhammed bu konuda herkesle eşittir.
+- Çocuk O'na elleriyle ulaşmak ister. İnanç burada hazır bir cevap sayılmaz, süren bir arayıştır.
+### Karşılıksız sevgi
+- Büyükanne torununu olduğu gibi sever. Çocuk evden gönderilince o da evi terk eder. Bu gidiş, oğluna bir itirazdır.
+- Onun ölümü uğursuzluk sayılır ve düğün bozulur. Haşim, çocuğunu feda ederek kurmak istediği geleceği yine de yitirir.
+### Son sahneler
+- Köprü çöker, Muhammed suya kapılır. Haşim bir an donar. Bu duraksama, oğlundan kurtulma isteğiyle yüzleştiği andır. Sonra suya atlar.
+- Kıyıda oğluna sarılıp ağlar. Yük saydığı çocuğu ilk kez bütünüyle sever, ama belki de geç kalmıştır.
+- Güneş açar, çocuğun parmakları kıpırdar. Muhammed yaşıyor olabilir ya da aradığı Tanrı'ya ölürken dokunmuştur. İki okumada da film, görmenin sevmekle başladığını söyler.
 ## Hatırla
 - Yönetmen: Majid Majidi, İran, 1999
 - Oyuncular: Mohsen Ramezani (Muhammed), Hossein Mahjoub (Haşim), Salameh Feyzi (büyükanne)

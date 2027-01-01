@@ -1,10 +1,10 @@
 {
-"dosya": "b8f3ea9a6cebb9c2eb47a5f1f86b5618be9530220bc63699e34eb30f5a9f09c7",
+"dosya": "fc9d864cd7c3711b06cc5e595f121294295437561e0856a65a6d873d0fd9d1fc",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Filmin adının Sohrab Sepehri'nin bir şiirinden geldiği yazıyor; söz, özgün adın Türkçe karşılığı"
+"kanit": "Filmin adı Sohrab Sepehri'nin bir şiirinden gelir; söz özgün adın Türkçe karşılığıdır"
 },
 "2": {
 "tur": "yorum"
@@ -15,340 +15,206 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Sekiz yaşındaki Ahmad, Nematzadeh'in defterini yanlışlıkla eve götürür"
+"kanit": "Sekiz yaşındaki Ahmad arkadaşının defterini yanlışlıkla eve götürür"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Öğretmen, tekrarlanan eksik ödevler yüzünden bir sonraki kusurda okuldan atmakla tehdit eder"
+"kanit": "Öğretmen tekrarlanan eksik ödevler yüzünden bir sonraki kusurda okuldan atmakla tehdit eder"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Ahmad, Reza'nın evini aramak için komşu Poshteh'e gider"
+"kanit": "Ahmad, Reza'nın evini komşu köy Poshteh'te arar"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Film, birbirine bağlı üç filmden oluşan Koker üçlemesinin ilkidir"
+"kaynak": "https://en.wikipedia.org/wiki/Abbas_Kiarostami",
+"kanit": "22 Haziran 1940 Tahran, 4 Temmuz 2016; resim ve grafik; 1970'te Kanun'da film bölümünün kurulmasına yardım eder"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Koker filmleri ona Avrupa festivallerinde ilk ödülleri getirdi ve Batılı eleştirmenler arasında ününü başlattı"
+"kaynak": "https://en.wikipedia.org/wiki/Abbas_Kiarostami",
+"kanit": "Çocuk kişiler, köyler, yaşam ve ölüm başlıca konulardır; öteki Senses yazısı yolları anar"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Künyede yapım kuruluşu olarak Çocuk ve Gençlerin Zihinsel Gelişimi Enstitüsü (Kanun) yer alır"
+"kaynak": "https://en.wikipedia.org/wiki/Abbas_Kiarostami",
+"kanit": "Kurmaca ile belgeseli karıştırır; gerçeğe ancak yalanla yaklaşılabileceğini söyler"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Kiarostami'nin merkezin kurulmasına yardım ettiği yazıyor"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/kiarostami/",
+"kanit": "Çoğunlukla oyuncu olmayanlarla çalışır, az olaylı, eksiltili anlatı; izleyici boşluğu hayal eder"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Televizyon reklamlarıyla tanındığı yazıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Abbas_Kiarostami",
+"kanit": "Diyalog ve adlarda İran şiirini kullanır; film sayfası adın Sepehri'nin şiirinden geldiğini yazar"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Lim, Naficy'den aktarır: reklamcılık ona kısalık ve anlatım kesinliği öğretti"
+"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
+"kanit": "Görüntüler çocuğun boyuna göredir, yetişkinlerin başı sık sık kadraj dışında kalır"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Saeed-Vafa'ya göre 70'ler ve 80'lerde birçok çağdaşı sürgüne gitti, Kiarostami kaldı"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/kiarostami/",
+"kanit": "Bu filmdeki zikzaklı patika ve çocuğun dönüşleri anlatılır; High On Films tepenin uzak planını yazar"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
+"kanit": "Köker köyünden, oyunculuk yapmayan çocuklar kullanılmıştır"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Görüntüler çocuğun boyuna göre çekilmiş ya da açılanmıştır"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Defter ertesi günkü kontrolden önce ulaştırılmalıdır; gerilim yorumu"
 },
 "16": {
-"tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Dar planlar sık sık yetişkinlerin başını kadraj dışında bırakır"
+"tur": "yorum"
 },
 "17": {
 "tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Geniş planlarda merdiven inip çıkar ve arazide koşar, yakın planlarda bakışları ve ricaları vardır; Wood da tepeye tırmanışı anlatır"
+"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
+"kanit": "Defterler aynı göründüğü için Reza'nınkini de almıştır"
 },
 "18": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Koker köyünden, oyunculuk yapmayan çocuklar kullanılmıştır"
+"kanit": "Çocuklar itaat ve ceza korkusuyla davranır, Kiyarüstemi onlara güçlü bir ahlak duygusu verir"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Çocuklara verilen fotoğraf Nematzadeh'in defterine konur, öğretmenin bulursa kızacağı söylenir, çocuk ağlar"
+"kaynak": "https://filmint.nu/?p=1574",
+"kanit": "Dede ihtiyacı olmadığı hâlde sigara almasını buyurur, çocuğun düzgün yetişmesini ister"
 },
 "20": {
-"tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Gerçekçiliğinin belgesel ile kurmaca arasında gidip geldiği yazıyor"
+"tur": "yorum"
 },
 "21": {
 "tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Kiarostami bu filmin, Homework'te çocukların söylediklerinin doğru olduğunu gösterdiğini söyler"
+"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
+"kanit": "Dede iyi yurttaş olması için çocuğa itaat öğretilmesi gerektiğini söyler"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Açılışta mavi kapı yaklaşık 1 dakika 20 saniye gürültüyle çarpar, dışarıdan çocuk bağırışları duyulur"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Yetişkinlerin çoğu onu önemsemez ya da yanıtlayamaz; High On Films: anne duymaz, ev işi buyurur"
 },
 "23": {
-"tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Kapının açılması öğretmenin gelişini gösterir"
+"tur": "yorum"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Tekrarlanan eksik ödevler yüzünden öğretmen okuldan atma tehdidinde bulunur; Wood ödevin yanlış deftere yazıldığını söyler"
+"kaynak": "https://filmint.nu/?p=1574",
+"kanit": "Aynı sınıftan Morteza babasının süt kaplarını taşımasına yardım eder"
 },
 "25": {
 "tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Ödevini yapmaya koyulur koyulmaz yanlışlığı fark eder"
+"kaynak": "https://filmint.nu/?p=1574",
+"kanit": "Tarifte önünde merdiven olan mavi kapı geçer; Vikipedi yanlış ipuçları ve çıkmazları yazar"
 },
 "26": {
 "tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Defterlerin aynı görünmesi yüzünden Reza'nınkini de almıştır"
+"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
+"kanit": "Bir satıcı demir kapı satar, yaşlı adam ahşap kapıları anlatır; köyde modernleşme"
 },
 "27": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
+"kanit": "Satıcı ısrarla demir kapı satar, yaşlı adam ahşap kapıları uzun uzun anlatır; gerisi yorumdur"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Anne ilgisizdir, onu duymaz bile"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Evi bulamadan döner, iki çocuğun da ödevini yapar"
 },
 "29": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Anne duymaz, ev işi buyurur ve defteri ertesi gün geri vermesini söyler"
+"tur": "yorum"
 },
 "30": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Bir sonraki kusurda okuldan atılacaktır, ödevler ertesi gün kontrol edilir"
+"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
+"kanit": "Rüzgâr kapıyı ardına kadar açar, ötesinde dalgalanan çarşaflar vardır; High On Films ödev yaptığı anı belirtir"
 },
 "31": {
 "tur": "olgu",
 "kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Annesi ekmek almasını söyleyince koşup gider; aradığı yer Poshteh köyüdür"
+"kanit": "Öğretmen ödevi kuşkulanmadan onaylar"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Çocuklar itaat ve ceza korkusuyla davranır, Kiarostami onlara güçlü bir ahlak duygusu da verir"
+"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
+"kanit": "Son planda defterin arasındaki çiçek özverinin simgesidir"
 },
 "33": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
+"kanit": "Film Abbas Kiarostami, 1987 olarak verilir; Vikipedi Koker, İran der"
 },
 "34": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Oyuncu listesinde beş oyuncu bu rollerle yer alır"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://filmint.nu/?p=1574",
-"kanit": "Dede Ahmad'a sigara almasını buyurur"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Yazan ve kurgulayan Abbas Kiarostami"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Komşu dedeye sigara uzatır, dede kabul etmez"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Görüntü yönetmeni Farhad Saba; UW: kadraj çocuğun boyuna göre kurulur"
 },
 "37": {
 "tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Dede, iyi bir yurttaş olması için çocuğa terbiye ve itaat öğretilmesi gerektiğini söyler"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Ad Sohrab Sepehri'nin bir şiirinden gelir"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://filmint.nu/?p=1574",
-"kanit": "Dedenin sigaraya ihtiyacı yoktur, yeterince vardır; çocuğun düzgün yetişmesini ister"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Ahmad Koker'lidir, evi Poshteh'te arar"
 },
 "39": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "Koker üçlemesinin ilki; ardından And Life Goes On ve Through the Olive Trees"
 },
 "40": {
 "tur": "yorum"
 },
 "41": {
-"tur": "yorum"
-},
-"42": {
 "tur": "olgu",
 "kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Poshteh'in dar ve dik sokakları anlatılır; Vikipedi yanlış ipuçları ve çıkmazlardan söz eder"
+"kanit": "Tepe, patika ve tek ağaç planı, karanlık sokaklar, rüzgârın açtığı kapı; zikzak Senses of Cinema'da"
+},
+"42": {
+"tur": "yorum"
 },
 "43": {
-"tur": "olgu",
-"kaynak": "https://filmint.nu/?p=1574",
-"kanit": "Tarifte önünde merdiven ve mavi bir kapı olduğu söylenir"
+"tur": "yorum"
 },
 "44": {
 "tur": "olgu",
-"kaynak": "https://filmint.nu/?p=1574",
-"kanit": "Aynı sınıftan Morteza babasının süt kaplarını taşımasına yardım eder"
+"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+"kanit": "İki ödevi de yapar, öğretmen çok iyi bulur; High On Films kuşkulanmadığını yazar"
 },
 "45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Bir satıcı ısrarla demir kapı satar, yaşlı bir adam geleneksel ahşap kapıları uzun uzun anlatır"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Karşıtlığın kırsal İran'da modernleşmeyi ve kaçınılması gereken iki narsist erkeklik biçimini gösterdiği yazıyor"
-},
-"48": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Yetişkinlerin çoğu onu önemsemez ya da sorusunu yanıtlayamaz"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Karanlık bastırmıştır, uzakta köpekler havlar, bir pencereden az ışık sızar"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Gece olur, arkadaşının evini bulamadan eve döner"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/",
-"kanit": "Rüzgâr kapıyı ardına kadar açar, ötesinde ipte annenin dalgalanan çarşafları vardır; High On Films ödev yaptığı anı belirtir"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://filmint.nu/?p=1574",
-"kanit": "Ahmad gece ödevi yazarken fırtına çıkar"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Eve dönüp iki çocuğun da ödevini yapar"
-},
-"54": {
-"tur": "yorum"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Öğretmen ödevleri sabırla kontrol eder"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Tam zamanında yetişir, öğretmen ödevi çok iyi bulur; High On Films öğretmenin kuşkulanmadan onayladığını yazar"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Son görüntüde Reza'nın defterinde bir çiçek vardır"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "yorum"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Evi bulamadan döner ve ödevi onun yerine yapar"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/",
-"kanit": "Yazının adresi ve konusu filmi Abbas Kiarostami, 1987 olarak verir; Vikipedi filmin Koker, İran'da geçtiğini yazar"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Oyuncu listesinde beş oyuncu bu rollerle yer alır"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Yazan ve kurgulayan Abbas Kiarostami"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Görüntü yönetmeni Farhad Saba; UW Cinematheque kadrajın çocuğun boyuna göre kurulduğunu yazar"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Ad, Sohrab Sepehri'nin bir şiirinden gelir"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Ahmad Koker'lidir, arkadaşının evini Poshteh'te arar"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "Ardından And Life Goes On ve Through the Olive Trees gelir"
-},
-"69": {
-"tur": "yorum"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Eğik patikalı ve tek ağaçlı tepe planı, karanlık sokaklar ve rüzgârın açtığı kapı anlatılır"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Son plandaki çiçeği özverinin simgesi sayar; öteki iki simge yorumdur"
-},
-"72": {
-"tur": "yorum"
-},
-"73": {
-"tur": "olgu",
-"kaynak": "https://www.highonfilms.com/friends-home-multi-layered-parable/",
-"kanit": "Reza'nın ödevini de yapar, öğretmen kuşkulanmadan onaylar"
-},
-"74": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
-"kanit": "1989 Locarno'da Bronz Leopar; Kurosawa filmi sevdiği filmler arasında anmıştır"
+"kanit": "1989 Locarno Bronz Leopar; Kurosawa sevdiği filmler arasında anar"
 }
 },
 "degisen": [
-"Üçlemenin ilk filmi ona uluslararası ilk büyük ilgiyi getirir -> bu etki üçlemenin bütünü için yazıldı (UW kaynağı böyle diyor)",
-"Nimetzade ödevini getirmemiştir -> ödevi istendiği gibi değildir (Wood: ödev yanlış yere yazılmış)",
-"Alçak açı başları dışarıda bırakır -> dar planlar (kaynak dar planları söylüyor)",
-"Sınıf arkadaşı merdiven, köprü ve mavi kapıyı anlatır, sırtı ağrımıştır -> tarif edilen merdivenli mavi kapılı ev ve babasına yardım eden Murtaza (köprü, sırt ağrısı ve tarifi verenin kimliği kaynakta yok)",
-"Nimetzade cezasını bekler -> öğretmen ödevleri kontrol eder",
-"Ve Yaşam Sürüyor, Zeytin Ağaçları Altında -> İngilizce adlar",
-"Zikzaklı tepe yolu -> eğik patika ve yalnız ağaç",
-"Yollar uzar, konuşmalar tekrarlanır; Ahmed bunu izler -> çıkarıldı (kaynakta yok)",
-"Kaynakçaya Robin Wood yazısı eklendi"
+"Arkadaşı ödev konusunda bir kez daha kusur ederse okuldan atılacaktır. -> Öğretmen bu arkadaşı, ödevini bir kez daha eksik getirirse okuldan atmakla tehdit etmiştir. (kesin sonuç değil, tehdit)",
+"Uzak planlarda Ahmed zikzaklı bir patikada küçücük koşar. -> Uzak planlarda Ahmed, tepeye çıkan zikzaklı patikada küçücük kalır. (patika doğrulandı, cümle açıldı)",
+"Oyuncular köyün çocuklarıdır. Korkuları -> Çocuk oyuncular Köker köyündendir, daha önce oyunculuk yapmamışlardır. Korkuları (yetişkin oyuncuları da kapsıyordu)",
+"başkaları sözünü keser ya da cevap vermez. -> başkaları onu önemsemez ya da cevap veremez. (söz kesme kaynakta yok)",
+"Tepedeki eğik patika ve yalnız ağaç -> Tepedeki zikzaklı patika ve yalnız ağaç (Anlatım bölümüyle tutarlılık)",
+"İkisi de kapılardan uzun uzun söz eder. Çocuğun hangi kapıyı aradığı ise arada kaybolur. -> İkisi de kapılardan söz eder. Çocuğun hangi kapıyı aradığı ise arada kaybolur. (uzun anlatan yalnızca yaşlı adam)"
 ]
 }

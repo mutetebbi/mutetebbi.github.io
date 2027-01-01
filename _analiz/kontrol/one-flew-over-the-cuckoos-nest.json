@@ -1,5 +1,5 @@
 {
-"dosya": "53f07c88558d3f141f4becf715b611649fc5f80b57be637a4ac011e3727059ff",
+"dosya": "eac62730cd468a49b89ffa5acdc7f094568c43bdb5fa4feaacba31e4688f202a",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -34,329 +34,199 @@
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975",
-"kanit": "Forman 1932'de Çekoslovakya'da doğdu, Prag Baharı'nı izleyen Sovyet baskısından sonra Amerika'ya kaçtı"
+"kaynak": "https://en.wikipedia.org/wiki/Milo%C5%A1_Forman",
+"kanit": "1932'de Čáslav, Çekoslovakya'da doğar; annesi Mart 1943'te Auschwitz'te öldürülür; savaştan sonra komünist dönemde çalışır"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Forman 2012'de Komünist Parti'nin kendisine ne yapıp ne yapamayacağını söyleyen Hemşire Ratched'ı olduğunu yazdı"
+"kaynak": "https://en.wikipedia.org/wiki/Milo%C5%A1_Forman",
+"kanit": "Çekoslovak Yeni Dalgası'nın önemli adı; The Firemen's Ball taşrada kötü giden bir etkinliği anlatır, komünizm yergisi sayılır, 1968 işgalinden sonra yasaklanır; Beceriksiz itfaiyeciler ellerine yüzlerine bulaştırırken çevrelerinde her şey çöker [https://www.bfi.org.uk/sight-and-sound/news/milos-forman-obituary-bohemian-who-conquered-hollywood]"
 },
 "10": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/news/milos-forman-obituary-bohemian-who-conquered-hollywood",
+"kanit": "Çoğunlukla amatör oyuncu kullanır; insan zaaflarına ömür boyu ilgi duyar; insanların nasıl konuşup davrandığını yakalamak ister"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Kesey'nin senaryosu Şef'in birinci kişi bakışındandı ve kullanılmadı"
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/news/milos-forman-obituary-bohemian-who-conquered-hollywood",
+"kanit": "McMurphy içgüdüsel olarak asi, Larry Flynt ve Andy Kaufman ise aykırı Amerikalılar olarak anılır"
 },
 "12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Hauben ve Goldman üçüncü kişi anlatımlı bir senaryo yazdı"
+"kanit": "Forman 2012'de Komünist Parti'nin kendisine ne yapıp ne yapamayacağını söyleyen Hemşire Ratched'ı olduğunu yazdı"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975",
-"kanit": "Şef dilsiz değildir, sağır ve dilsiz sanılmayı seçmiştir"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Film, gerçek bir psikiyatri hastanesi olan Oregon State Hospital'da çekildi; Hastane müdürü Dean Brooks, Dr. John Spivey'yi oynadı"
 },
 "14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Film, gerçek bir psikiyatri hastanesi olan Oregon State Hospital'da çekildi"
+"kanit": "Grup terapisi sahnelerini üç kamera aynı anda çekti"
 },
 "15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Her oyuncu bir hastayı izledi, bazı oyuncular koğuşlarda uyudu"
+"kanit": "Hauben ve Goldman üçüncü kişi anlatımlı bir senaryo yazdı; Şef dilsiz değildir, sağır ve dilsiz sanılmayı seçmiştir [https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975]; Romanı Şef anlatır, film bu bakışı bırakır [https://www.ejumpcut.org/archive/onlinessays/JC10-11folder/CuckooVanwert.html]"
 },
 "16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Hastane müdürü Dean Brooks, Dr. John Spivey'yi oynadı"
+"kanit": "Nitzsche'nin müziğinde yayla çalınan testere ve şarap kadehleri vardır"
 },
 "17": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Çalışma çiftliğindeki ağır işten kaçmak için akıl hastası gibi davranır ve kuruma nakledilir"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Grup terapisi sahnelerini üç kamera aynı anda çekti"
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975",
+"kanit": "Tekneyi çalmakla ilgili sorgulanınca arkadaşlarını doktor diye tanıtır; Film her birine geçer, hepsi o anda doktor gibi görünür"
 },
 "19": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/onef.html",
+"kanit": "McMurphy koğuşa verilen müziği kıstırmak ister; Ratched kısma isteğini reddeder, gerekçesi müziğin herkes için olmasıdır; Ratched sigaraları karneye bağlar, kâğıt oyunu hakkını askıya alır [https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)]"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Nitzsche'nin müziğinde yayla çalınan testere ve şarap kadehleri vardır"
+"kaynak": "https://www.filmsite.org/onef.html",
+"kanit": "Şef elini kaldırınca Ratched toplantı kapandığında oyların 9'a 9 olduğunu söyleyip onu saymaz"
 },
 "21": {
 "tur": "yorum"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "McMurphy koğuşa verilen müziği kıstırmak ister"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Yalnızca Şef, Taber ve McMurphy zorunlu yatmaktadır, ötekiler gönüllüdür; Gönüllü yatanlar ayrılmaktan çok korkar"
 },
 "23": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Ratched müziğin herkes için olduğunu söyler"
+"tur": "yorum"
 },
 "24": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Ratched kısma isteğini reddeder, gerekçesi müziğin herkes için olmasıdır"
+"kanit": "McMurphy mermer kenarlı ağır su ünitesini kaldırmaya bahse girer ve başaramaz; Başaramayınca en azından denediğini söyler"
 },
 "25": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Ratched sigaraları karneye bağlar, kâğıt oyunu hakkını askıya alır"
+"kaynak": "https://www.filmsite.org/onef.html",
+"kanit": "McMurphy boş ekranın karşısında ikinci maçı anlatıyormuş gibi yapar; Öteki hastalar da karanlık ekrana bakıp ona katılır; Ratched izin vermemiştir, hastalar hayali maça neredeyse inanır"
 },
 "26": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Hastalar Dünya Serisi'ni izlemek için iki kez oylama yapar"
+"kaynak": "https://www.filmsite.org/onef2.html",
+"kanit": "Ratched utanmıyor musun diye sorar, Billy kekelemeden hayır der; Ratched annesinin bunu nasıl karşılayacağını söyleyince Billy yeniden kekeler; Billy kapatıldığı odada kendini öldürür [https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)]"
 },
 "27": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "İlk oylamada öneriyi yalnızca üç oy destekler"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Annesine söyleme tehdidi Billy'nin yeniden kekelemesine yeter; McMurphy Ratched'ın boğazını sıkar, görevliler onu durdurur"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Şef elini kaldırınca Ratched toplantı kapandığında oyların 9'a 9 olduğunu söyleyip onu saymaz"
+"kaynak": "https://www.ejumpcut.org/archive/onlinessays/JC10-11folder/CuckooVanwert.html",
+"kanit": "Ratched ile siyah görevliler baskının tarafında gösterilir; film sönen beyaz erkek gücünün eğretilemesi olarak okunur"
 },
 "29": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.ejumpcut.org/archive/onlinessays/JC10-11folder/CuckooVanwert.html",
+"kanit": "Romanda anlatıcı olan Şef yerli Amerikalıların sesini duyurur; film bu bakışı bırakır"
 },
 "30": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "McMurphy lobotomi edilmiş olarak geri getirilir"
 },
 "31": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "McMurphy boş ekranın karşısında ikinci maçı anlatıyormuş gibi yapar"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Şef onu yastıkla boğar; Sayfa bunu merhametle öldürme diye adlandırır [https://www.filmsite.org/onef2.html]"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Öteki hastalar da karanlık ekrana bakıp ona katılır"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Şef çeşmeyi söker, pencereden atar ve kaçar; McMurphy ölür, kaçan Şef'tir"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Ratched izin vermemiştir, hastalar hayali maça neredeyse inanır"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Forman'ın 1975 tarihli filmi; ülke künyede ABD"
 },
 "34": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975",
-"kanit": "Tekneyi çalmakla ilgili sorgulanınca arkadaşlarını doktor diye tanıtır"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Oyuncu listesi bu adları bu rollerle verir; Ebert'in sayfası da doğrular"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975",
-"kanit": "Film her birine geçer, hepsi o anda doktor gibi görünür"
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Haskell Wexler işten çıkarıldı, yerine Bill Butler geçti"
 },
 "36": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Jack Nitzsche; yayla çalınan testere ve şarap kadehleri"
 },
 "37": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
+"kanit": "Ken Kesey'nin 1962'de yayımlanan romanı"
 },
 "38": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/onef.html",
+"kanit": "Başlık bir çocuk tekerlemesinden gelir, yuvanın üstünden uçan Şef diye yorumlanır"
 },
 "39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Bir görevli ona kalış süresinin belirsiz olduğunu açıklar, McMurphy bunu bilmiyordur"
+"kanit": "Olay 1963'te Oregon'da geçer"
 },
 "40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Yalnızca Şef, Taber ve McMurphy zorunlu yatmaktadır, ötekiler gönüllüdür"
+"kanit": "Forman Komünist Parti'yi kendi Hemşire Ratched'ı diye niteledi"
 },
 "41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Gönüllü yatanlar ayrılmaktan çok korkar"
+"tur": "yorum"
 },
 "42": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/onef.html",
+"kanit": "Mermer çeşme bahsi ve hayali maç burada; balık gezisi ve kırılan pencere Vikipedi'de geçer"
 },
 "43": {
 "tur": "yorum"
 },
 "44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "McMurphy, Billy ile Candy'nin geceyi birlikte geçirmesini sağlar"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef2.html",
-"kanit": "Billy döndüğünde hastalar alkışlar"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef2.html",
-"kanit": "Ratched utanmıyor musun diye sorar, Billy kekelemeden hayır der"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef2.html",
-"kanit": "Ratched annesinin bunu nasıl karşılayacağını söyleyince Billy yeniden kekeler"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Billy kapatıldığı odada kendini öldürür"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Annesine söyleme tehdidi Billy'nin yeniden kekelemesine yeter"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "McMurphy Ratched'ın boğazını sıkar, görevliler onu durdurur"
-},
-"53": {
-"tur": "yorum"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "McMurphy mermer kenarlı ağır su ünitesini kaldırmaya bahse girer ve başaramaz"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Başaramayınca en azından denediğini söyler"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Ağır hastaların koğuşuna gönderildiklerinde Şef sağır dilsiz taklidi yaptığını ona açar"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Şef başkalarıyla ilişki kurmamak için böyle davranmıştır"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "McMurphy lobotomi edilmiş olarak geri getirilir"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Şef onu yastıkla boğar"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef2.html",
-"kanit": "Sayfa bunu merhametle öldürme diye adlandırır"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Şef çeşmeyi söker, pencereden atar ve kaçar"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Taber ve öteki hastalar uyanır ve onu coşkuyla uğurlar"
-},
-"63": {
-"tur": "yorum"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "McMurphy ölür, kaçan Şef'tir"
-},
-"65": {
-"tur": "yorum"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Forman'ın 1975 tarihli filmi; ülke künyede ABD"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Oyuncu listesi bu adları bu rollerle verir; Ebert'in sayfası da doğrular"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Haskell Wexler işten çıkarıldı, yerine Bill Butler geçti"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Jack Nitzsche; yayla çalınan testere ve şarap kadehleri"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Ken Kesey'nin 1962'de yayımlanan romanı"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Başlık bir çocuk tekerlemesinden gelir, yuvanın üstünden uçan Şef diye yorumlanır"
-},
-"72": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Olay 1963'te Oregon'da geçer"
-},
-"73": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
-"kanit": "Forman Komünist Parti'yi kendi Hemşire Ratched'ı diye niteledi"
-},
-"74": {
-"tur": "yorum"
-},
-"75": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/onef.html",
-"kanit": "Mermer çeşme bahsi ve hayali maç burada; balık gezisi ve kırılan pencere Vikipedi'de geçer"
-},
-"76": {
-"tur": "yorum"
-},
-"77": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
 "kanit": "Şef McMurphy'yi boğar, çeşmeyi pencereden atıp kaçar"
 },
-"78": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)",
 "kanit": "En iyi film, erkek oyuncu, kadın oyuncu, yönetmen ve uyarlama senaryo Oscar'ları"
 }
 },
 "degisen": [
-"Forman'ın yönetmenlik yapması engellenir, hikâyeyi gerçek hayat sayar -> Prag Baharı bastırıldıktan sonra Amerika'ya gider (kaynak böyle, 'gerçek hayat' sözü bulunamadı)",
-"Ratched ilk oylamayı kabul etmez -> ilk oylamada yalnızca üç oy çıkar, ikincide Şef'in oyunu saymaz (Filmsite)",
-"Liman görevlisine tanıtır -> tekne sorulunca tanıtır (Ebert soranı belirtmiyor)",
-"Alkış Billy'nin cevabından sonra -> Billy döndüğünde (Filmsite)",
-"McMurphy taşı kaldıramaz -> çeşmeyi kaldıramaz"
+"Gülünç olanı sever, insanların kusurlarına merakla bakar. Amatör oyuncularla çalışır, gerçek konuşma ve davranışların peşindedir. -> İnsanların kusurlarına merakla bakar. Çoğunlukla amatör oyuncularla çalışır, gerçek konuşma ve davranışların peşindedir. (kaynakta olmayan kısım çıkarıldı, 'çoğunlukla' eklendi)",
+"Amerika'da çektiği filmlerde uyumsuzlara döner. Kurallara sığmayan insanın çevresine ne gösterdiğini merak eder. -> Amerika'da çektiği birkaç filmde aykırı kişileri anlatır. Kurallara sığmayan insanın çevresine ne gösterdiğini merak eder. (bütün Amerika filmlerine genellenmişti)",
+"### Güler yüzlü iktidar -> ### İyilik adına iktidar (Ratched kaynaklarda soğuk biri)",
+"Ratched bağırmaz, kuralları herkesin iyiliği için koyduğunu söyler. Müziğin sesi, sigara ve kâğıt oyunu onun elindedir. -> Ratched, müziğin kısılması isteğini herkesi düşündüğünü söyleyerek geri çevirir. Sigara ve kâğıt oyunu da onun elindedir. (kaynak yalnızca müzik için bu gerekçeyi veriyor, 'bağırmaz' doğrulanamadı)",
+"ama Ratched toplantının bittiğini söyler. Demokrasi -> ama Ratched toplantının bittiğini söyleyip bu oyu saymaz. Demokrasi (eksik olay tamamlandı)",
+"Koğuş, Foucault'nun anlattığı disiplin kurumlarını andırır. Baskı burada bakım ve tedavi adını alır. -> Koğuş, Foucault'nun anlattığı disiplin kurumları gibi de okunabilir. Denetim burada bakım ve tedavi adını alır. (ölçülü dil)",
+"Film bunu bir hastaneden bütün topluma genişletir. -> Koğuş bu yönüyle küçük bir topluma benzer. (kesinlik yumuşatıldı)",
+"olmayan bir maçı anlatır ve hepsi coşar. -> olmayan bir maçı anlatır, ötekiler de coşkuyla katılır. ('hepsi' kesinliği)",
+"### Filmin kör noktası -> ### Tartışmalı bir karşıtlık (ölçülü dil)",
+"Baskıyı bir kadın ile siyah görevliler temsil eder, özgürlüğü ise beyaz bir erkek. Film bu yüzden tehdit altındaki erkekliğin hikâyesi olarak da okunur. -> Baskının görünen yüzü bir kadın ile siyah görevlilerdir, özgürlüğü ise beyaz bir erkek temsil eder. Film bu yüzden, gücünü yitiren beyaz erkekliğin hikâyesi olarak da okunur. (okuma kaynağın söylediğine yaklaştırıldı)",
+"Şef'in yerli kimliği romandaki ağırlığını yitirir. Toprağı elinden alınmış bir halkın sesi, McMurphy'nin hikâyesinin yanında geride kalır. -> Romanda Şef, yerli Amerikalıların sesini de taşır. Filmde Şef anlatıcı olmadığı için bu ses McMurphy'nin hikâyesinin yanında geride kalır. (toprak bilgisi kaynakta yok)",
+"Çoğunlukla amatör oyuncularla çalışır, gerçek -> Çek filmlerinde çoğunlukla amatör oyuncularla çalışır, gerçek (Guguk Kuşu'nda konuşan rollerin çoğu profesyonel)"
 ]
 }

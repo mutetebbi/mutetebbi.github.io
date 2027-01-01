@@ -5,34 +5,43 @@ tema: taşra, gerçek, suçluluk, vicdan, ölüm
 etiket: özgün senaryo, gerçek olay
 soru: Gerçeği saklamak ne zaman iyilik, ne zaman suç ortaklığıdır?
 ozet: Bir komiser, bir savcı ve bir doktor, yanlarında zanlılarla gece boyunca bozkırda gömülü bir ceset arar. Zanlı yeri bir türlü bulamaz. Yol uzadıkça herkes kendi sakladığına yaklaşır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Anatolia ; PopMatters | https://www.popmatters.com/152845-once-upon-a-time-in-anatolia-tells-a-tale-of-pain-and-men-and-women-2495901483.html ; RogerEbert.com | https://www.rogerebert.com/reviews/once-upon-a-time-in-anatolia-2012 ; MUBI Notebook | https://mubi.com/notebook/posts/the-wages-of-truth-close-up-on-once-upon-a-time-in-anatolia ; Duru Çiğdem Şimşek, film incelemesi | https://avys.omu.edu.tr/storage/app/public/nekeskin/131577/KPY7-Bir%20zamanlar%20Anadoluda.pdf
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Anatolia ; PopMatters | https://www.popmatters.com/152845-once-upon-a-time-in-anatolia-tells-a-tale-of-pain-and-men-and-women-2495901483.html ; RogerEbert.com | https://www.rogerebert.com/reviews/once-upon-a-time-in-anatolia-2012 ; MUBI Notebook | https://mubi.com/notebook/posts/the-wages-of-truth-close-up-on-once-upon-a-time-in-anatolia ; Duru Çiğdem Şimşek, film incelemesi | https://avys.omu.edu.tr/storage/app/public/nekeskin/131577/KPY7-Bir%20zamanlar%20Anadoluda.pdf ; BFI, Nuri Bilge Ceylan | https://www.bfi.org.uk/features/where-begin-nuri-bilge-ceylan ; Wikipedia, Nuri Bilge Ceylan | https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan
 
-## Yönetmen ve bağlam
-> Nuri Bilge Ceylan senaryoyu Ebru Ceylan ve Ercan Kesal'la yazar. Hikâye gerçek olaylara dayanır. Senaristlerden biri doktordur ve kasabada geçirdiği iki yılda yaşadıklarını filme taşır. Çehov'un öykülerinden alıntılar da senaryoya işlenir.
-> Ceylan, zihniyeti ve hiyerarşisi filmdekine benzeyen küçük bir kasabada büyümüştür. Başlık, Sergio Leone'nin Bir Zamanlar Batı'da filmini çağırır. Gerçek olay sırasında şoförlerden biri de benzer bir söz etmiştir. Masal gibi başlayan bu ad, bozkırda görev yapan yorgun memurlara verilir.
+## Yönetmen: Nuri Bilge Ceylan
+- 1959'da İstanbul'da doğar. Mühendislik okur, sinemadan önce fotoğrafla uğraşır. Sinemadan çok edebiyata borçlu olduğunu söyler, filmlerinde Çehov öykülerinden yararlanır.
+- Hayal kırıklığını, yabancılaşmayı ve boşa çıkan umutları anlatır. Taşra onun için hem bir yer hem bir ruh hâlidir.
+- Aileye ve küçük topluluklara bakarak toplumu gösterir: küçük iktidarlar, sınıf farkı, söylenmeyen kırgınlıklar.
+- Uzun ve durağan planlar kullanır. Sessizlik, hava ve mevsim de kişiler kadar konuşur. İnsanların niyetini açıklamaz, tahmin etmeyi izleyiciye bırakır.
+- Bu filmde cinayeti, kişileri taşıyan bir iskelet olarak kullanır. Asıl soru insanların kendilerinden ne sakladığıdır.
 ## Anlatım
-> Filmin görüntü yönetmeni Gökhan Tiryaki'dir. Aramanın başında üç aracın farları boş yolda kıvrılır, kamera onlara çok yüksekten bakar. Duran arabaların ışığı, rüzgârda dalgalanan otlara düşer. Seyirci de arayanlar kadar az görür.
-> Arabada yoğurt üzerine konuşulurken kamera yavaşça içeri sokulur. Konuşan polisler kadrajın dışında kalır, görüntü aralarında sessizce oturan zanlıda durur. Konuşulan önemsiz, bakış ağırdır. Açılışta duyulan gök gürültüsü ve köpek havlaması da insan sözünden önce gelen bir huzursuzluk kurar.
+- Polisiye gibi başlar, ama zanlı baştan bellidir. Merak, suçtan suçu arayanlara kayar.
+- Aramayı araba farları aydınlatır. Işığın dışında kalan yer karanlıktır, izleyici de arayanlar kadar az görür.
+- Cinayet hiç gösterilmez. Ne olduğunu yalnızca anlatılanlardan öğreniriz, bu yüzden emin olamayız.
+- Arabada yoğurt konuşulurken kamera yavaşça ilerler ve arkada susan zanlıda durur. Gündelik söz ile ağır suç aynı arabada yan yanadır.
+- Başlık hem masal açılışını hem Sergio Leone'nin Bir Zamanlar Batı'da filmini çağırır. Destan havası taşıyan bu ad, yorgun memurların bir gecesine verilir.
 ## Film analizi
-### Bozkır her yerde aynıdır
-> Kenan cesedi bir çeşmenin yanına gömdüğünü söyler. O gece sarhoştur ve bütün tepeler birbirine benzer. Suçun yeri bulunamadıkça arama bir düzene dönüşür.
-> Adamlar kendi yüklerini de taşır. Komiser Naci'nin çocuğu hastadır, karısı ilaç için arar. Doktor Cemal odasında eski eşinin fotoğrafına bakar. Film cinayetin kendisini hiç göstermez, çözülmemiş hayatların arasında gezinir.
-### Sigara bile hak edilir
-> Cemal, Kenan'a sigara vermek ister. Naci izin vermez, onu hak etmesi gerektiğini söyler. Kenan daha sonra cinayetin nedenini anlatır ve sigarasını alır. Ölen Yaşar'ın oğlu Adem'in aslında kendi çocuğu olduğunu söylemiş, kavga bundan çıkmıştır.
-> Merhamet burada bir ödüle dönüşür, itiraf da onun bedeline. Kimin insan yerine konacağına, karşılığında ne verdiğine bakılarak karar verilir.
-### Lamba ışığı hesap sormaz
-> Köyde elektrik kesilir. Muhtarın kızı Cemile karanlıkta çay getirir, yüzü lambanın ışığındadır. Kenan bu güzelliğin karşısında ağlar. Bütün gece suçu sorulan adamın yüzünü açan, hesap sormadan uzatılan bir bardak çaydır.
-> PopMatters'taki yazı, bütün erkeklerin kadınlarla ilgili bir hikâyesi olduğunu belirtir. RogerEbert.com'daki yazıya göre muhtarın kızı da onları kederlendirir, çünkü burada hak ettiği hayatı bulamayacağını düşünürler. Erkekler kadınları anlatır, ama onları ne kadar anladıkları belirsiz kalır.
-### Savcı kendi dosyasını açar
-> Savcı Nusret, öleceği günü önceden söyleyen bir kadını anlatır. Kadın doğumdan aylar sonra o gün ölmüştür. Nusret için bu bir kalp krizidir. Cemal bir ilacın da kalp krizine yol açabileceğini söyler. Doktorun sakin merakı, savcının sormadığı soruyu ortaya koyar.
-> Konu sonra yeniden açılır. Nusret, kadının kocasının sadakatsizliği yüzünden kendini öldürmüş olabileceğini söyler. PopMatters, Nusret'in karısının da doğumdan beş ay sonra kalp krizinden öldüğünü yazar. Başkalarının ölümünü kayda geçiren adam, belki de kendi evindeki ölümü eksik anlatmıştır.
-### Ceset ikinci kez sığdırılır
-> Gün doğarken ceset bulunur. Arabaya sığsın diye bağlanmıştır. Görevliler ceset torbası getirmemiştir ve onu kendi bagajlarına zorla yerleştirir. Katilin yaptığını devletin görevlileri tekrarlar. Kötü niyet yoktur, ama özen de yoktur.
-> Şimşek, filmdeki kurumlarda biçimin eylemin önüne geçtiğini yazar. Tutanak tutulur, olayın kimin yetki alanına girdiği tartılır. Ölen adam ise bu işlerin arasında bir yüke dönüşür.
-### Bir satır rapora girmez
-> Kasabada Adem, Kenan'ın başına taş atar. Kenan yine ağlar. Otopside Yaşar'ın soluk yollarında toprak bulunur. Bu, onun diri gömüldüğünü gösterir. Cemal bulguyu rapora koymaz. Ceset açılırken yüzüne kan sıçrar.
-> RogerEbert.com'daki yazı, doktorun pencereden gördüğü bir şey yüzünden yalan söylediğini belirtir. MUBI'deki yazı ise son kararını belirsiz bulur. Sahne bir merhamet olarak okunabilir. Gülnaz ve oğlu, bu bilgiyle yaşamak zorunda kalmaz. Ama gerçeği savcıya hatırlatan adam, şimdi kendisi bir gerçeği saklamıştır. Yüzündeki kan, bu kararın ona da bulaştığını düşündürür.
-> Cemal ana oğulun, ölenin eşyalarıyla uzaklaşmasına bakar. Film onun haklı olup olmadığını söylemez. Bozkırda gömülü olan çıkarılmış, yenisi bir raporun boşluğuna gömülmüştür.
+### Parça parça gerçek
+- Film, gerçeğe bir bütün olarak ulaşılamadığını düşünür. Her ifade, far ışığı gibi küçük bir yeri aydınlatır.
+- Kenan cesedi gömdüğü yeri bulamaz. Gömdüğü sırada sarhoştur, tepeler de birbirine benzer. Suçu işleyen bile olanı tam bilmez.
+### Taşrada sıkışmak
+- Aynı yollar ve aynı çeşmeler, yerinde sayan hayatların görüntüsüdür.
+- Komiser Naci'nin çocuğu hastadır. Doktor Cemal, kasabaya dönünce odasında eski eşinin fotoğrafına bakar. Herkes bu işe kendi derdini de taşır.
+### Devlet ve ölü beden
+- Tutanak özenle yazdırılır, olayın kimin yetki alanına girdiği tartışılır. Biçim, işin kendisinin önüne geçer.
+- Ceset torbası getirilmemiştir. Katilin bagaja sığdırmak için bağladığı beden, bu kez görevlilerin bagajına sıkıştırılır.
+- Taşıyanlarda kötü niyet yoktur. Film, alışkanlığa dönüşen bir görevin insanı nasıl görünmez kıldığını gösterir.
+### Merhametin şartı
+- Cemal zanlıya sigara vermek ister, Naci bunu hak etmesi gerektiğini söyler. Kenan sigarasını ancak konuşunca alır. İnsanca davranış, itirafın karşılığı olur.
+- Muhtarın kızı Cemile ise lamba ışığında erkeklere tek tek çay verir. Kenan, onun yüzüne bakınca ağlar. Bu çay hiçbir şarta bağlı değildir.
+### Erkeklerin anlattığı kadınlar
+- Kadınlar filmde az görünür, ama erkeklerin konuşmalarında sık sık anılır. Ne yaşadıklarını çoğunlukla erkeklerden dinleriz.
+- Savcı Nusret, öleceği günü önceden söyleyen bir kadını anlatır ve ölümü kalp krizine bağlar. Cemal, bir ilacın da buna yol açabileceğini söyler.
+- Nusret'in kendi karısı da doğumdan beş ay sonra kalp krizinden ölmüştür. Sonunda, anlattığı kadının aldatıldığı için kendini öldürmüş olabileceğini savcı kendisi söyler. Belki o anda kendi evindeki ölümle de yüzleşir.
+### Son sahneler
+- Kenan, öldürdüğü adamın oğlu Adem'in kendi çocuğu olduğunu söylemiştir. Kasabada Adem ona taş atar. Taş, Kenan'ın hem suçuna hem babalığına değer.
+- Otopside Yaşar'ın soluk yollarında toprak bulunur: Diri gömülmüştür. Cemal bunu rapora yazdırmaz. Ölenin karısı ile oğlunu bu bilgiden koruyor olabilir.
+- Savcıyı gerçeğe zorlayan adam, şimdi kendisi bir gerçeği saklar. Yüzüne sıçrayan kan, karara onun da ortak olduğunu düşündürür.
+- Film bu kararı yargılamaz. Merhamet ile yalanın aynı cümlede buluşabildiğini gösterir ve vicdanın yükünü izleyiciye bırakır.
 ## Hatırla
 - Yönetmen: Nuri Bilge Ceylan, Türkiye, 2011
 - Oyuncular: Muhammet Uzuner (Doktor Cemal), Yılmaz Erdoğan (Komiser Naci), Taner Birsel (Savcı Nusret), Fırat Tanış (Kenan), Ahmet Mümtaz Taylan (Arap Ali), Ercan Kesal (muhtar), Cansu Demirci (Cemile), Nihan Okutucu (Gülnaz)

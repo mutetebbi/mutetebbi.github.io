@@ -1,5 +1,5 @@
 {
-"dosya": "bfa47ffe67e059519439a1c7cdd5d9a2f02129ffbe9b768222dd9c4e99a62734",
+"dosya": "709f820ab7045e6ba096c6e678c3f42e1318f706a579602ddba5d6b1d5b951c5",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -17,12 +17,12 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md",
-"kanit": "Yoksul boyacı Halil, çalıştığı villanın duvarındaki kadın fotoğrafına tutulur; villa Adalar'dadır"
+"kanit": "Yoksul boyacı Halil, Adalar'da çalıştığı villada duvardaki kadın fotoğrafına tutulur"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md",
-"kanit": "Meral gerçek bir ilişki ister"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
+"kanit": "Meral Halil'in aşkına karşılık vermek ister"
 },
 "6": {
 "tur": "olgu",
@@ -31,142 +31,154 @@
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Erksan toplumsal gerçekçiliğin öncülerinden; Gecelerin Ötesi (1960) ve Altın Ayı'lı Susuz Yaz (1963) anılır"
+"kaynak": "https://en.wikipedia.org/wiki/Metin_Erksan",
+"kanit": "1 Ocak 1929 Çanakkale, 4 Ağustos 2012; sanat tarihi; 1947'de sinema yazıları, 1952'de ilk filmler"
 },
 "8": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Temel temalar mülkiyet, suç, tutku, cinsellik; Susuz Yaz'da Osman Hasan'ı boğar"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Senaryo: Metin Erksan ve Kemal Demirel"
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Kişiler önce insani özellikler taşır; Osman tutkularının esiridir, kendince haklıdır"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "1965'te filmi sinemalara vermek istediğinde talip çıkmaz"
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Yılanların Öcü sansürden geçemez, Susuz Yaz da sansüre uğrar; MUBI: toplumsal gerçekçiliğin öncülerinden"
 },
 "11": {
-"tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Hakların alınmamasını öğütleyen yapımcı, baş kişiyi deli gibi görünen biri diye anar"
+"tur": "yorum"
 },
 "12": {
 "tur": "olgu",
 "kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Film yeni onarılmış olarak 2022'de MUBI'nin yeniden keşfedilenler dizisinde gösterilir"
+"kanit": "Neredeyse hiç durmayan yağmur pencereleri ve yüzleri bulanıklaştırır"
 },
 "13": {
-"tur": "yorum"
-},
-"14": {
-"tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Neredeyse hiç durmayan yağmurdan söz edilir"
-},
-"15": {
-"tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Yağmur pencereleri ve kişilerin yüz hatlarını bulanıklaştırır"
-},
-"16": {
 "tur": "olgu",
 "kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
 "kanit": "Kişiler aynı karede durur ama birbirine bakmamakta direnir"
 },
-"17": {
-"tur": "yorum"
+"14": {
+"tur": "olgu",
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Kişiler minyatür gibi iki boyutludur, yüz ifadeleri değişmez, anlatım masalsıdır"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Kamera için dikizci yaklaşan çekimlerden söz edilir"
+"kanit": "Planlar fotoğraf gibi kurgulanmıştır, su yansımaları ve ayna birlikte ele alınır"
+},
+"16": {
+"tur": "yorum"
+},
+"17": {
+"tur": "olgu",
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
+"kanit": "Halil resmin kendi dünyasına ait olduğunu söyler; Vikipedi: Meral yaklaşınca geri çekilir"
+},
+"18": {
+"tur": "yorum"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Meral pencere kenarlarından ve kapı boşluklarından izlenir, planlar fotoğraf gibi kurgulanmıştır"
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Erksan surete âşık olma gibi tasavvufi bir temayı kullanır; suret ve hakikat Keskin'in makalesinin konusudur"
 },
 "20": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Su yansımaları ve ayna metaforu birlikte ele alınır"
+"kanit": "Derviş Mustafa udi olarak çizilir, Halil büyülendiğinde ut çalar; ustalığı KÜRE'de, Leyla ile Mecnun benzetmesi MUBI'de"
 },
 "21": {
 "tur": "yorum"
 },
 "22": {
-"tur": "olgu",
-"kaynak": "https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md",
-"kanit": "Halil Adalar'da villa boyarken duvardaki fotoğrafı görür, her gün ona bakmaya gelir"
+"tur": "yorum"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Meral yakınlaşmak isteyince Halil geri çekilir"
+"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
+"kanit": "Meral'in aşkta yalnız ve cesur olmayı öğrendiğini söyleyen sözü alıntılanır; Keskin: Halil dünyasının yıkılacağını söyler"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Resmin sen değilsin ki, resim benim dünyama ait bir şey sözü Halil'indir"
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Meral varlıklı bir ailedendir, Halil kendini onu hak etmeyecek kadar yoksul sayar"
 },
 "25": {
 "tur": "yorum"
 },
 "26": {
-"tur": "yorum"
-},
-"27": {
-"tur": "yorum"
-},
-"28": {
-"tur": "yorum"
-},
-"29": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Halil Meral'e dünyasına girmeye kalkmamasını, onu merhametsizce yıkacağını söyler"
+"kanit": "Meral'in babası zengin ve Batılı tarafta, Halil Doğulu zanaatkâr olarak yer alır; Derviş Mustafa udidir"
+},
+"27": {
+"tur": "olgu",
+"kaynak": "https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf",
+"kanit": "Geleneksel Türk sanatından yararlanarak yerli bir dil oluşturma çabasının ilk örneklerinden sayılır; minyatür, masal ve tasavvuf anılır"
+},
+"28": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Meral zengin ve kaba Başar'la nişanlanır, onu sevmez; mülkiyet bağı yorumdur, tema Erksan makalesinde"
+},
+"29": {
+"tur": "yorum"
 },
 "30": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Halil geç kaldığını düşünür, gelinlikli mankeni kayığa alır"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
+"kanit": "Meral evlenmekten vazgeçer, mankeni kayıktan atıp yerini alır; Vikipedi: düğününden kaçar"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Meral'in aşkta yalnız ve cesur olmayı öğrendiğini söyleyen sözü alıntılanır"
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Başar iki sevgiliyi vurur, pişman olup ağlar"
 },
 "33": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Halil onu sevdiğini geç anlar; soru yorumdur"
 },
 "34": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Yönetmen Metin Erksan, Türkiye, 1965"
 },
 "35": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Tasavvuf makalenin ana tezidir"
+"kanit": "Kenter Halil, Özcan Meral, Tekcan Başar, Garan Derviş Mustafa, Uygur Meral'in babası"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Suret ve hakikat makalenin ana temalarıdır"
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Senaryo: Metin Erksan ve Kemal Demirel"
 },
 "37": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Derviş Mustafa udi olarak tasvir edilir, Halil büyülendiğinde fonda ut çalar; ustası olduğu KÜRE Ansiklopedi'de yazar"
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Görüntü yönetmeni Mengü Yeğin"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "Hüsrev ile Şirin ve Leyla ile Mecnun anılır, kendi seçilmiş ayrılıktan ve âşığın hayal gücünden söz edilir"
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Müzik Metin Bükey; ut ve piyano Keskin'in makalesinde"
 },
 "39": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
+"kanit": "Film İstanbul'un Adalar'ında geçer"
 },
 "40": {
 "tur": "yorum"
@@ -174,161 +186,33 @@
 "41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Meral varlıklı bir ailedendir, Halil villada çalışan yoksul bir boyacıdır"
+"kanit": "Fotoğrafa bakan Halil, kayık ve gelinlikli manken; yağmurlu camlar MUBI'de"
 },
 "42": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Halil onu hak etmeyecek kadar yoksul olduğunu düşünür"
+"tur": "yorum"
 },
 "43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "İlişkileri yakınlık ile uzaklık arasında gidip gelir"
+"tur": "yorum"
 },
 "44": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Sınıf ve Doğu-Batı çatışmasının filmin ana ekseninden kaymasına yol açtığı savunulur"
+"kanit": "Meral mankenin yerini alır, iki kişiyi Başar vurur"
 },
 "45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "yorum"
-},
-"47": {
-"tur": "yorum"
-},
-"48": {
-"tur": "yorum"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Meral İstanbul'a döner, sevmediği zengin ve kaba Başar'la nişanlanır"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Halil onu sevdiğini anlar ama geç kaldığını düşünür"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Gelinlikli bir manken çalar ve onunla kayığa biner"
-},
-"52": {
-"tur": "yorum"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Meral evlenmekten vazgeçip kayığa biner, mankeni atıp yerini alır; düğünden kaçtığı Vikipedi'de yazar"
-},
-"54": {
-"tur": "yorum"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Meral mankenin yerini alır"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Başar gelir ve iki sevgiliyi vurup öldürür"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Pişman olur, bir ağaca yığılıp ağlar"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Halil dünyasının merhametsizce yıkılacağını söyler"
-},
-"61": {
-"tur": "yorum"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Kayıkta birleşirler, ardından Başar onları vurur"
-},
-"63": {
-"tur": "yorum"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Yönetmen Metin Erksan, Türkiye, 1965"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Müşfik Kenter Halil, Sema Özcan Meral, Süleyman Tekcan Başar, Fadıl Garan Derviş Mustafa, Adnan Uygur Meral'in babası"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Senaryo: Metin Erksan ve Kemal Demirel"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Görüntü yönetmeni Mengü Yeğin"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Müzik Metin Bükey; ut ve piyano kullanımı Keskin'in makalesinde yazar"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "İstanbul'un Adalar'ı"
-},
-"70": {
-"tur": "yorum"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_to_Love_(1965_film)",
-"kanit": "Fotoğrafa bakan Halil, kayık, gelinlikli manken; yağmurlu camlar MUBI yazısında"
-},
-"72": {
-"tur": "yorum"
-},
-"73": {
-"tur": "yorum"
-},
-"74": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/744067",
-"kanit": "Meral mankenin yerini alır, iki sevgiliyi Başar vurur"
-},
-"75": {
 "tur": "olgu",
 "kaynak": "https://mubi.com/en/notebook/posts/isles-of-passion",
-"kanit": "1965'te talip çıkmaz, film sonradan onarılmış olarak gösterilir"
+"kanit": "1965'te filme sinemalarda talip çıkmaz, yıllar sonra onarılmış olarak gösterilir"
 }
 },
 "degisen": [
-"Replik doğru alana taşındı (sözcükler aynı, kaynakta doğrulandı)",
-"sinemalara ulaşacak bir dağıtımcı bulamaz -> filmi sinemalarda gösterecek kimseyi bulamaz (kaynak yalnızca talip çıkmadığını söyler)",
-"kamera bazen bir kişinin, bazen gizli gözlemcinin bakışını taklit eder -> yer yer gizli bir gözlemci gibi davranır (birinci yarısı doğrulanamadı)",
-"Halil'den öğrendiğini -> öğrendiğini (kime söylediği kaynakta doğrulanamadı)",
-"surete duyulan aşk sapma sayılmaz... -> suret ile hakikat arasındaki bağ (kaynağın doğrulanan kadarı)",
-"Derviş Mustafa'nın Halil üzerindeki etkisi -> udi oluşu, ustalığı ve fonda duyulan ut",
-"zengin bir fabrikatörün kızı -> varlıklı bir ailenin kızı (babanın mesleği doğrulanamadı)",
-"gerçek bir sevginin yıkılabileceğinden -> kendi dünyasının yıkılmasından (repliğe göre)"
+"Kişileri bütünüyle iyi ya da kötü değildir. Tutkularına yenilir, kendilerini haklı görürler. -> Kişileri bütünüyle iyi ya da kötü değildir. Susuz Yaz'ın Osman'ı gibileri tutkularına yenilir, kendilerini haklı görür. (kaynak bunu Osman için söylüyor)",
+"Meral'in çevresinde zenginlik ve gösteriş öne çıkar. -> Meral ise varlıklı ve Batılı bir çevreden gelir. (gösteriş kaynakta başka bir film için geçiyor)",
+"Meral'in nişanlısı Başar, onu kendisine ait bir şey gibi görür. Erksan'ın mülkiyet konusu burada aşka taşınır. -> Meral'in nişanlısı Başar zengin ve kabadır, Meral onu sevmez. Erksan'ın mülkiyet konusu burada aşka taşınmış gibidir: Sevdiğini kendine ait sayan, onun kararını kabul edemez. (Başar-mülkiyet bağı kaynakta yok, yorum olarak ayrıldı)",
+"Biri dokunmaktan kaçar, öteki elinde tutmak ister. İkisi de Meral'in ne istediğini sormakta gecikir. -> Biri yaklaşmaktan kaçar, öteki elinde tutmak ister. İkisinin dünyasında da Meral'in ne istediği geride kalır. ('sormakta gecikir' olgu gibi duruyordu)",
+"Resim, sınıf farkının ortadan kalktığı tek yerdir. -> Resim karşısında sınıf farkı silinir. ('tek' kesinliği)",
+"Film, saf duygunun dünyada yaşayacak bir yer bulup bulamayacağını sorar. Halil, Meral'i sevdiğini kabul etmekte geç kalmıştır. -> Halil, Meral'i sevdiğini anlamakta geç kalmıştır. Film, saf duygunun dünyada yaşayacak bir yer bulup bulamayacağını sorar. (bölüm filmin düşüncesiyle bitsin)",
+"İstanbul'un adaları -> İstanbul, Adalar (yazım)",
+"1965'te sinemalarda gösterilemez, yıllar -> 1965'te gösterecek sinema bulamaz, yıllar (kaynağın dediği kadarı)"
 ]
 }

@@ -6,33 +6,45 @@ replik: Guatemala: successful. Congo: successful. Bay of Pigs: less successful. 
 neden: Chris ülkelerin kaderini bir iş listesi gibi sayar. Şaka güldürür, listenin arkasındaki insanlar akla gelince gülüş yarıda kalır.
 soru: Yaptığı kötülüğü geç fark eden biri, onun hesabını verebilir mi?
 ozet: Yıl 1973. CIA görevlileri Chris ile Lee, Şili'de darbe yaklaşırken Paskalya Adası'na tatile gider. Chris ölümcül hastadır ve anılarını kaydetmektedir. Patronları, bu anılarda neler olabileceğinden korkar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Horse_Nine ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/?p=275344 ; Jessica Kiang, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/wild-horse-nine-martin-mcdonagh-deploys-his-trademark-irreverence-funny-sad-1970s-spy-caper
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Horse_Nine ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/?p=275344 ; Jessica Kiang, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/wild-horse-nine-martin-mcdonagh-deploys-his-trademark-irreverence-funny-sad-1970s-spy-caper ; The Film Stage, Martin McDonagh söyleşisi | https://thefilmstage.com/martin-mcdonagh-and-steve-buscemi-on-wild-horse-nine-the-jfk-conspiracy-and-watching-history-repeat-itself/ ; Wikipedia, Martin McDonagh | https://en.wikipedia.org/wiki/Martin_McDonagh
 
-## Yönetmen ve bağlam
-> Martin McDonagh'ın beşinci uzun filmidir, senaryosunu da kendisi yazar. Şili'deki 1973 darbesini ilk kez The Clash'in "Washington Bullets" şarkısından öğrendiğini söyler. Film, tarihin bu karanlık anına iki ajanın atışmaları arasından bakar.
-> Matt Zoller Seitz, erkekler arasındaki dostluğu McDonagh'ın çoğu işinin merkezinde görür ve buna sevgi de denebileceğini söyler. Pişmanlık, ölüm korkusu ve Katolik suçluluk duygusu da bu dostluğa eşlik eder. Burada suç kişisel olmakla kalmaz, bir devletin siyasetine uzanır.
+## Yönetmen: Martin McDonagh
+- 1970'te Londra'da, İrlandalı bir ailede doğar. Sinemadan önce oyun yazarı olarak tanınır.
+- Kara komedi yazar. Gülünç bir söz ile ağır bir şiddet aynı sahnede yan yana durur.
+- Çoğu işinin merkezinde erkekler arasındaki dostluk vardır. Bu filmde pişmanlık, ölüm korkusu ve Katolik suçluluk duygusu da bu dostluğa eşlik eder.
+- Yabancı bir yerde atışan iki adamı In Bruges'te de anlatır. Burada aynı ikiliyi siyasi bir hikâyeye taşır.
+- Milliyetçiliğe ve yurtseverliğe karşı olduğunu söyler. Bu filmde kişisel suçtan bir devletin suçuna geçer.
 ## Anlatım
-> Film sözle yürür. Chris yalnızca Lee ile konuşmaz, düşüncelerini cep diktafonuna da kaydeder. Seitz diyalogların ritmini, kasvetli komediler yazan Samuel Beckett'e yakın bulur.
-> Film, kişilerin geçmişini anlatırken gerçek vahşetlerin arşiv görüntülerini kullanır. Jessica Kiang burada bir sorun görür: Tarihsel olaylar şakaların çapraz ateşinde kalır. Güldüren cümle ile gösterilen görüntü arasındaki bu gerilim, filmin hem gücü hem riskidir.
+- Film konuşmayla ilerler. Bitmeyen atışmalar Beckett'i andırır: İki adam, ölümü beklerken laflar.
+- Chris düşüncelerini cep diktafonuna kaydeder. Şaka olarak başlayan söz, kayda girince ifadeye dönüşür.
+- Gerçek vahşetlerin arşiv görüntüleri araya girer. Gülüş ile görüntü çarpışır. Bu tercih, tarihsel acıyı şakaya malzeme yapma tehlikesini de taşır.
 ## Film analizi
-### Kötülük mesai gibi anlatılır
-> Chris ile Lee, Allende'nin devrilmesine yardım etmek için Santiago'dadır. Chris geçmiş görevlerini sonuçlarına göre sıralar, başarılı ve daha az başarılı der. Bir ülkenin yıkımı, onun dilinde bir çalışma raporuna sığar.
-> Bu dil suçu küçültür ve taşınabilir yapar. Seyirci iki adamı sevmeye başlar, çünkü komiktirler. Film bu sevgiyi rahat bırakmaz ve kime güldüğümüzü hatırlatır.
-### Güveler vicdanın ilk işaretidir
-> Chris evindeki güveleri öldürmeyi bırakır, onları yakalayıp dışarı taşır. Bazen Şili'nin güvelerini Şili'nin insanlarından çok düşündüğünü de söyler. Seitz bu inceliği yaklaşan bir hesaplaşmanın belirtisi sayar.
-> Bir güveye acımak kolaydır, çünkü geçmişi yoktur. İnsanlara acımak ise Chris'in kendi yaptıklarını hatırlamasını gerektirir. Merhamet önce en küçük canlıya yönelir, asıl borca henüz dokunmaz.
-### İsteği unutan ölür, hatırlayan taşır
-> Chris yolculuğun sonunda kendisini öldürmesini Lee'den istemiştir. Katolik inancındaki intihar yasağını böyle aşmayı umar. Ama bunama başlamıştır ve Chris bu isteği unutur.
-> Yük tek başına Lee'ye kalır. Üstelik patronları MJ de aynı ölümü emreder ve Lee'nin ailesini kaçırtır. Dostun istediği iyilik ile kurumun istediği cinayet aynı eylemde birleşir. Lee'nin neyi kimin için yapacağı, filmin asıl gerilimidir.
-### Ada, uzaklaşmaya yetmez
-> Paskalya Adası darbenin hazırlandığı şehirden uzaktır. Oysa Chris ile Lee havaalanında, Allende'den sevgiyle söz eden iki solcu öğrenciyle, Monica ve Alicia'yla tanışır. Kaçtıkları siyaset, iki genç yüz olarak karşılarına çıkar.
-> Chris, Monica'yı yaklaşan darbeye karşı uyarır, kaçmasını ve zorla bir arabaya bindirilirse direnmesini söyler. Yabancılara devlet sırrı anlatıp tepkilerini izleyen adam, bu kez bildiğini birini korumak için kullanır. Alicia'nın CIA ile çalıştığının ortaya çıkması ise bu yakınlığın içine de ihaneti yerleştirir.
-### Bir kişiyi kurtarmak ülkeyi geri vermez
-> MJ'nin adamları Monica'yı almaya kalkınca Chris onları öldürür. Kullandığı tüfek, filmin kurgusunda Kennedy'yi vuran tüfektir. Tarihi değiştiren silah, bu kez bir öğrenciyi kurtarmak için ateşlenir.
-> Bu bir kefaret denemesidir, ama Şili'nin kaderini değiştirmez. Kiang, Monica'nın daha çok Chris'in kefaretine hizmet ettiğini söyler. Eleştiri yerindedir: Kurtarılan kişiden çok, kurtaranın vicdanını izleriz.
-### Dostluk hüküm vermez, eşlik eder
-> Lee, Chris'i vurması beklenirken MJ'yi vurur. Chris ona ailesini kurtarmak için kullanabileceği Kennedy suikastının film makarasını verir, sonra aralarındaki parolayı söyler. Lee dostunu onun isteğiyle öldürür.
-> Seitz bu iki adamın kötülük için yaşadıklarını anladığını, ama yeterince pişman olmadığını düşünür. Kiang ise filmin en kötü adamlara duyduğu inatçı sevgiyi eleştirir. Film vedayı sevgiyle kurar, hesabı ise açık bırakır.
+### Kötülüğün dili
+- Chris eski görevlerini başarılı ve daha az başarılı diye sıralar. Bir ülkenin yıkımı, iş raporundaki bir satır olur.
+- Bu dil büyük suçu sıradan bir işe çevirir. Suçu işleyen, kendini görevini yapan bir memur gibi görebilir.
+- İki adam komiktir ve sevilir. İzleyici kime güldüğünü sonradan hatırlar.
+### İmparatorluğun belleği
+- Guatemala, Kongo ve Küba'dan sonra sıra Şili'dedir. Başka bir ülkenin yönetimini devirmek, burada tek bir olay olmaktan çıkar ve alışkanlığa dönüşür.
+- Chris'te bunama başlamıştır, yine de geçmişini kaydeder. Kayıt, unutmaya karşı tutulan bir tanıklıktır.
+- Patronu MJ bu anılara karşı çıkar, çünkü gizli bilgilerin ortaya çıkmasını istemez. Kurum için tehlikeli olan, suçun kayda geçmesidir.
+### Küçük merhamet
+- Chris evindeki güveleri artık öldürmez, yakalayıp dışarı taşır. Bazen onları Şili halkından çok düşündüğünü söyler.
+- Güveye acımak kolaydır, çünkü hesap sormaz. Merhamet en zararsız yerden başlar ve asıl borcun çevresinde dolaşır.
+### Dost elinden ölüm
+- Ölümcül hasta olan Chris, Lee'den kendisini öldürmesini ister. Böylece Katolik inancındaki intihar yasağını aşmayı umar. Ölümünde bile kuralın açığını arar.
+- Sonra bu isteği unutur, yük Lee'ye kalır. MJ de aynı ölümü emreder. Dostluğun istediği ile kurumun istediği tek bir eylemde birleşir.
+- Aynı eylem merhamet de olabilir, cinayet de. Aradaki farkı niyet belirler.
+### Ada ve kaçış
+- Paskalya Adası tatil yeri gibi görünür, ama Şili'ye bağlıdır. MJ de peşlerinden adaya gelir, kaçtıkları iş onları orada bulur.
+- Allende'den sevgiyle söz eden iki öğrenciyle tanışırlar. Soyut bir ülke, karşılarında bir yüz kazanır. Alicia'nın CIA ile çalıştığı anlaşılınca bu yakınlık da zehirlenir.
+### Bir kişiyi kurtarmak
+- Chris, Monica'yı darbeye karşı uyarır ve onu götürmek isteyen adamları vurur. Kullandığı silah, filmin kurgusunda Kennedy'yi vuran tüfektir.
+- Tarihe zarar veren araç bu kez bir insanı korur. Yine de bir hayat, bir ülkenin borcunu ödemez.
+- Monica'dan çok Chris'in vicdanını izleriz. Kurbanlar geri planda kalır ve film, failin pişmanlığına fazla yer vermekle eleştirilebilir.
+### Son sahneler
+- Lee, Chris yerine MJ'yi vurur. Kurumun emrine karşı çıkar, sonra dostunun isteğini yerine getirir.
+- Chris, ailesini kurtarabilsin diye ona Kennedy suikastının film makarasını verir, sonra aralarındaki parolayı söyler. Gerçek, kamuya açıklanacak bir bilgi olmadan önce bir pazarlık aracıdır.
+- Film iki adama şefkat gösterir, ama onları aklamaz. Geç gelen pişmanlık bir dostluğu kurtarabilir. Şili'nin hesabı ise açık kalır.
 ## Hatırla
 - Yönetmen: Martin McDonagh, Birleşik Krallık, ABD ve Şili ortak yapımı, 2026
 - Oyuncular: John Malkovich (Chris), Sam Rockwell (Lee), Steve Buscemi (MJ), Mariana di Girolamo (Monica), Ailín Salas (Alicia), Parker Posey (Marge), Tom Waits (Jim)

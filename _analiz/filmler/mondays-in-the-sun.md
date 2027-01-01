@@ -7,29 +7,44 @@ replik:  | Çocuklarınızın işten çıkarılmasını imzaladınız. | Santa
 neden: Santa'ya göre imza yalnızca atanı bağlamaz. Kapanan tersane, henüz çalışmaya başlamamış kuşağın işini de alıp götürür.
 soru: İşini kaybeden insan, kim olduğunu da kaybeder mi?
 ozet: Galiçya'nın Vigo kentinde tersane kapanır, işçileri işsiz kalır. Eski iş arkadaşları günlerini Rico'nun barında geçirir. Film, işsizliğin insanın evine, dostluğuna ve kendine bakışına ne yaptığını izler.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Mondays_in_the_Sun ; Andrés García Álvarez, Hokkaido Üniversitesi | https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf ; Alba Ambròs ve Ramon Breu, film rehberi | https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf ; Roger Ebert | https://www.rogerebert.com/reviews/mondays-in-the-sun-2003
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Mondays_in_the_Sun ; Andrés García Álvarez, Hokkaido Üniversitesi | https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf ; Alba Ambròs ve Ramon Breu, film rehberi | https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf ; Roger Ebert | https://www.rogerebert.com/reviews/mondays-in-the-sun-2003 ; Francisco Griñán Doblas, REJLSS | https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390 ; Wikipedia, León de Aranoa | https://en.wikipedia.org/wiki/Fernando_León_de_Aranoa
 
-## Yönetmen ve bağlam
-> Fernando León de Aranoa senaryoyu Ignacio del Moral'la birlikte yazar. León de Aranoa çıkış noktasını Vigo'da bulur. Filmin arkasında, sanayi dönüşümü sırasında işten çıkarılan çok sayıda işçi vardır. Yönetmen hazırlık sırasında derneklerle ve psikologlarla çalışır.
-> Başlığın izi Fransa'ya uzanır. Ad, oradaki işsizlerin eylem günlerinden gelir. Pazartesi güneşte oturmak kulağa tatil gibi gelir. Filmde ise herkes çalışırken dışarıda kalmanın adıdır.
+## Yönetmen: Fernando León de Aranoa
+- 1968 doğumlu, Madridli. Çocukken ressam olmak ister. Öykü ve televizyon senaryosu yazarak sinemaya geçer.
+- Filmlerinde insanları çoğu kez işleriyle ya da işsizlikleriyle tanırız. Güvencesiz çalışma, göç ve aile konularına döner.
+- Barrio'da yoksul mahalle gençlerini, Princesas'ta seks işçilerini anlatır. Kenarda kalanları hikâyenin merkezine alır.
+- Güneşli Pazartesiler işçinin hikâyesidir. Yıllar sonra çektiği El buen patrón aynı düzene patronun tarafından bakar.
 ## Anlatım
-> Film büyük olaylar yerine bekleyişi izler. García Álvarez, kameranın çoğunlukla orta ve yakın planda kaldığını yazar. Seyirci kalabalık bir davayı uzaktan görmez, birkaç yüzün yanında oturur.
-> Ambròs ile Breu'nun film rehberi, feribotta teknenin yanından çekilen görüntülere dikkat çeker. Adamlar hep aynı tekneye biner, hayatları ise yerinde sayar. Mizah da bu bekleyişin içinden çıkar. Kimseyi kurtarmaz, yalnızca günü taşınır kılar.
+- Film büyük olaylar yerine bekleyişi izler. İşsiz insanın bitmeyen boş zamanı, anlatının temposu olur.
+- Kamera çoğunlukla orta ve yakın plandadır. İşsizlik bir sayı olmaktan çıkar, belli yüzler kazanır.
+- Arkadaşlar hep aynı feribota biner. Tekne hareket eder, hayatları yerinde sayar.
+- Mizah bekleyişin içinden doğar. Çaresizliği silmez, günü taşınır kılar.
+- Başlık, Fransa'daki işsizlerin eylem günlerinden gelir. Güneşte oturmak tatili çağrıştırır, burada ise herkes çalışırken dışarıda kalmaktır.
 ## Film analizi
-### Bir lamba, bir ilke eder
-> Santa işten çıkarmalara karşı bir gösteride sokak lambası kırmış ve mahkemelik olmuştur. Avukatı cezayı ödemesini ister, para lambanın değerinden bile azdır. Santa direnir. García Álvarez, duruşmada hukuk dilinin gücü nasıl elinde tuttuğunu gösterir. Santa bu dile uymaz, mırıldanır ve söver.
-> Sonunda ödemeyi kabul eder. Sonra gidip onarılan lambayı yeniden kırar. Hesap kapanmıştır, ama o hesabı kabul etmemiştir. Mücadeleden elinde kalan, bu küçük itirazdır.
-### Masal kimin tarafında?
-> Santa bir çocuğa ağustos böceği ile karıncanın masalını okur. İş isteyip bulamayanların filminde bu masalın dersi yerini bulmaz. Çalışkanlığı öven masal, kapanan tersaneyi hesaba katmaz.
-### İşsizlik eve de girer
-> José'nin eşi Ana, balık fabrikasında gece vardiyasında çalışır, bacaklarında eklem hastalığı vardır. José ise onun çalışıp kendisinin çalışamamasına içerler. Bankada kredi isterken öfkelenir. Kaybettiği maaş, kendini ölçtüğü tek ölçü olmuştur.
-> Lino yaşını gizlemek için saçını boyar, bilgisayar öğrenmek ister. İş görüşmelerinde karşısına oğluyla yaşıt sayılacak adaylar çıkar. Aradığı iş, ondan bir başkası gibi görünmesini ister.
-### Dostluk her şeyi göremez
-> Amador karısının tatilde olduğunu söyler. Bir gece Santa onu evine götürür, akmayan suyu ve bakımsız odaları görür. Kadın onu terk etmiştir. Hep aynı barda buluşan insanlar bile birbirinin ne kadar yalnız olduğunu bilmeyebilir.
-> Amador penceresinden atlayarak ölür. Arkadaşları ona çalıntı çiçeklerle onurlu bir cenaze yapar. Ana gitmek için eşyasını toplamıştır, ama José ağlayıp özür dileyince kalır. José onun gitmek istediğini hiç öğrenmez. Sevgi burada büyük bir sözle değil, söylenmeyen bir cümleyle korunur.
-### Denizin ortasında bir gün
-> Arkadaşlar, Amador'un külleriyle denize açılmak için hep bindikleri feribotu alır. Yolun ortasında herkesin kabı bir başkasının getirdiğini sandığı anlaşılır. Külleri unutmuşlardır. Güldüren bu dalgınlık, dayanışmanın kusurunu da gösterir.
-> Geceyi teknede geçirirler, sabah kıyıda bir kalabalık onları izler. Santa'nın düşü Avustralya'dır, burada olanın tersinin yaşandığını hayal ettiği yer. Oraya varamazlar. Yine de güneşin altında konuşurken ilk kez beklemiyor gibidirler. İşleri geri gelmez, ama birbirlerinin yanındaki yerleri durur.
+### İş ve kimlik
+- İş, ücretin yanında günün düzenini ve insanın kendine saygısını da verir. Tersane kapanınca bunların hepsi sarsılır.
+- Lino yaşını gizlemek için saçını boyar. İş görüşmelerinde oğluna yakın yaştaki adaylarla birlikte sıra bekler. Piyasa ondan başka biri gibi görünmesini ister.
+- José, eşi Ana çalışırken kendisinin çalışamamasına içerler. Değerini eve getirdiği parayla ölçmeye alışmıştır.
+### Bir lambanın bedeli
+- Santa, işten çıkarmalara karşı gösteride kırdığı sokak lambası yüzünden yargılanır. Avukatı, lambanın değerinden az olan parayı ödemesini önerir. Ama ödemek, direnişin suç olduğunu kabul etmek demektir.
+- Mahkemede hukuk dili konuşulur, Santa mırıldanır ve söver. Yasa kırılan lambanın hesabını tutar, yitirilen işin hesabını sormaz.
+- Sonunda mahkemede ödemeyi kabul eder, ardından onarılan lambayı yeniden kırar. Borcu kabul eder, itirazı sürer.
+### Dağılan sınıf
+- Filmin arkasında, sanayi dönüşümü sırasında Vigo'da yaşanan toplu işten çıkarmalar vardır.
+- Santa, anlaşmayı imzalayanlara bununla çocuklarının da işten çıkarılmasını imzaladıklarını söyler. Tek tek kurtuluş gibi görünen şey, bir sonraki kuşağın kaybıdır.
+- Bir arkadaş grubunun dağılışı, işçi dayanışmasının çözülüşünü de anlatır. Film bu dayanışmanın önemini savunur.
+### Ağustos böceği ile karınca
+- Santa bir çocuğa bu masalı okur. Masal çalışkanı ödüllendirir, çalışmayanı cezalandırır. Çalışmak isteyip iş bulamayana ise söyleyecek sözü yoktur.
+- Film, yoksulluğu tembelliğin sonucu sayan ahlakı bu sahneyle sorgular.
+- Santa'nın düşlediği Avustralya, her şeyin buradakinin tersi olduğu yerdir. Uzak bir ülkeden çok, başka türlü bir düzenin adıdır.
+### Utanç ve yalnızlık
+- Amador, kendisini terk eden karısının tatilde olduğunu söyler. Santa onun susuz, bakımsız evini görünce yalanın altındaki utancı anlarız.
+- Amador canına kıyar. Aynı barda buluşan dostlar bile birinin ne kadar yalnız kaldığını zamanında göremez.
+- Ana evden ayrılmak için hazırlanır, sonra kalır. José bunu hiç öğrenmez. İşsizlik evliliğin içinde de sessizce ilerler.
+### Son sahneler
+- Arkadaşlar Amador'un küllerini dökmek için feribotla açılır, ama kabı getirmeyi unuturlar. Dayanışmaları kusurlu ve gülünçtür, yine de gerçektir.
+- Hep yolcusu oldukları tekneyi bu kez kendileri götürür. Kısa bir an için yönü onlar belirler.
+- Sabah güneşinde otururken kıyıda bir kalabalık onları izler. İş geri gelmez, film mutlu bir son vermez. İşini yitiren insanın onurunu, yanındakileri bırakmayarak koruyabileceğini söyler.
 ## Hatırla
 - Yönetmen: Fernando León de Aranoa, İspanya, 2002
 - Oyuncular: Javier Bardem (Santa), Luis Tosar (José), José Ángel Egido (Lino), Nieve de Medina (Ana), Celso Bugallo (Amador), Joaquín Climent (Rico)

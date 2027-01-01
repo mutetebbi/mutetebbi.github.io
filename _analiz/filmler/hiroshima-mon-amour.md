@@ -7,33 +7,45 @@ replik:  | Hiroşima'da hiçbir şey görmedin. | Japon mimar
 neden: Kadının gördüm dediği her şeye bu itiraz karşılık verir. Film, bir felakete bakmanın onu bilmeye yetip yetmediğini bu cümleyle sorar.
 soru: Başkasının acısını gerçekten bilebilir miyiz?
 ozet: Bir Fransız oyuncu, savaş karşıtı bir filmde oynamak için geldiği Hiroşima'da Japon bir mimarla tanışır. Ayrılmalarına çok az zaman vardır. Kadın bu kısa sürede, savaş yıllarında Nevers'de yaşadığı ve kocasına bile söylemediği bir aşkı anlatmaya başlar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Hiroshima_mon_amour ; Jake Cole, Slant Magazine | https://www.slantmagazine.com/dvd/review/hiroshima-mon-amour ; In Time: Emmanuelle Riva in Hiroshima mon amour, Criterion | https://www.criterion.com/current/posts/2657
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Hiroshima_mon_amour ; Jake Cole, Slant Magazine | https://www.slantmagazine.com/dvd/review/hiroshima-mon-amour ; In Time: Emmanuelle Riva in Hiroshima mon amour, Criterion | https://www.criterion.com/current/posts/2657 ; Wikipedia, Resnais | https://en.wikipedia.org/wiki/Alain_Resnais ; Senses of Cinema | https://www.sensesofcinema.com/2013/cteq/hiroshima-mon-amour/
 
-## Yönetmen ve bağlam
-> Alain Resnais'ye ilk olarak atom bombası üzerine kısa bir belgesel sipariş edilir. Resnais aylarca oyalanır, çünkü Nazi soykırımı üzerine çektiği Gece ve Sis'i yinelemek istemez. Sonunda yapımcısına, bu filmin ancak Marguerite Duras yazarsa çekilebileceğini şaka yollu söyler. Belgesel böylece bir aşk hikâyesine dönüşür.
-> Duras, Hiroşima'yı bir aşk hikâyesi olarak geri getirmeye çalıştıklarını anlatır. Birbirinden çok uzak iki insan orada ortak bir zemin bulacaktır. Film 1959'da Cannes'ın resmi seçkisine alınmaz. Nükleer konusu hassas bulunur, ABD hükümetini rahatsız etmekten de çekinilir.
+## Yönetmen: Alain Resnais
+- 1922 doğumlu, Fransız. Film kurgucusu olarak çalışır ve önce kısa belgeseller çeker. Gece ve Sis'te Nazi kamplarına bakar.
+- Adı bellek ve zamanla anılır. Kendisi "hayal gücü" ve "bilinç" demeyi yeğler, filmlerinde düşüncenin nasıl işlediğini göstermeye çalışır.
+- Senaryolar için edebiyatçılarla çalışır ve metne bağlı kalır. Duras, Robbe-Grillet ve Semprún bunlardandır.
+- Biçim onun için süs sayılmaz. Duygunun seyirciye ancak biçim yoluyla ulaşacağını düşünür.
+- Muriel'de Cezayir Savaşı'nı, La guerre est finie'de Franco karşıtlarını ele alır. İlk uzun filmi Hiroşima Sevgilim'de de bir kişinin anısını çağın yıkımına bağlar.
 ## Anlatım
-> Resnais filmi, görüntülerin metne karşı ses oluşturduğu bir şiir gibi tanımlar. Konuşma sürerken görüntü başka bir yere gidebilir. Çok kısa geriye dönüşler sahnelerin arasına girer ve bir anının ansızın parlamasını andırır.
-> Jake Cole, kurgunun birbirine bilerek uymayan çekimleri yan yana koyduğunu yazar. Bu düzensizlik ona göre gizli kalmış duyguları açığa çıkarır. Emmanuelle Riva'nın oyunu da böyle ilerler. Başta dengeli ve arzulu görünen kadın yavaş yavaş çözülür.
+- Söz ile görüntü birbirini doğrulamaz, birbirine karşı konuşur. Ses bir şeyi anlatırken görüntü başka bir yere gidebilir.
+- Nevers, çok kısa geriye dönüşlerle bugünün arasına girer. Geçmiş, şimdinin içinde birden belirir.
+- Haber filmi ve müze görüntüleri kurmacayla karışır. Belge, aşk hikâyesinin yanında kendi sınırını da gösterir.
+- Diyaloglar şiir gibi yinelenir. Konuşma bilgi vermekten çok, bir yaraya tekrar tekrar dönmeye benzer.
 ## Film analizi
-### Bakmak, bilmek için yetmez
-> Film birbirine sarılmış iki bedenle açılır. Üstlerine önce kül yağar, sonra ter belirir. Kadın bombanın ardından kalanları anlatır, erkek her seferinde onun hiçbir şey görmediğini söyler.
-> Kadın bir hastaneyi hatırlar, perdeye kalabalık koğuşlar gelir. Erkek itiraz edince görüntüye boş koridorlar gelir. Film böylece kendi görüntüsünden de kuşkulanır. Kadının anlattığı yalan sayılmaz, ama başkasının felaketi bir gezinin içine sığmaz.
-### Uyuyan bir el geçmişi çağırır
-> Sabah kadın uyuyan adamı izler. Adamın eli seğirir. Bu küçük hareket ona ilk aşkını hatırlatır, çünkü o da ölürken elini böyle oynatmıştır.
-> Bellek burada çağrılmadan gelir. Hiroşima'daki bir yatak ile Nevers'deki bir ölüm aynı anda var olur. Kadın o şehre bir daha dönmek istemediğini söyler. Oysa şehir ona dönmüştür.
-### İki yıkım yan yana durur, eşitlenmez
-> Kadının sevgilisi, işgalci ordudan bir Alman askeridir. Birlikte Bavyera'ya kaçmayı kurarlar. Asker, Nevers'in kurtulduğu gün kadını beklerken vurulur. Halkın sevinç günü, onun yas günüdür.
-> Kasabalılar kadının saçını kazır. Annesiyle babası onu kimi zaman odasına, kimi zaman bodruma kapatır. Erkek ise Pasifik'te savaşırken ailesini Hiroşima'da yitirmiştir. Biri düşmanı sevdiği için yasını gizlemiştir, öteki bütün bir şehrin yasını taşır. Film bu acıları tartmaz, aynı hikâyede konuşturur.
-### Anlatmak, sırrı paylaşmak ve yitirmektir
-> Kadın bu hikâyeyi bir çay evinde anlatır. Erkek, onun bunu kocasına hiç söylemediğini öğrenince sevinir. Bu sır ona yakınlığın kanıtı gibi görünür.
-> Kadın ise otel odasında suçluluk duyar. Yıllarca sakladığı aşk artık bir başkasına anlatılmış bir hikâyedir. Anlatmak acıyı taşınır kılar, ama onun tek sahibi olmayı da bitirir. Cole, erkeğin onu anladığını sandığını, oysa hiçbir zaman anlamadığını yazar.
-### Yeni aşk da unutulacaktır
-> Kadın ertesi gün uçağa binecekken Hiroşima'da kalmaya karar verir. İkisi şehirde kimi zaman birlikte, kimi zaman ayrı yürür. Hiroşima'nın görüntüleri Nevers'inkilerle karışır. Biten bir aşkın sokakları, başlayan aşkın sokaklarına eklenir.
-> Finalde kadın otel odasında adama onu şimdiden unuttuğunu haykırır. Bu haykırış bir korkuyu taşır. İlk aşkını unutabildiyse bunu da unutacaktır. Unutmak yaşamayı sağlar ve sevilene ihanet gibi gelir.
-### İnsan, yarasının adını alır
-> Kadın sakinleşir ve adama "Hiroşima" der. Adam da onun adının "Nevers" olduğunu söyler. Film boyunca kişisel adlarını hiç öğrenmeyiz.
-> Şehir adları ikisini birbirine tanıtır ve aralarındaki uzaklığı da korur. Kimse ötekinin yaşadığını yaşayamaz. Yine de onun nereden yaralandığını bilebilir ve bunu adıyla söyleyebilir.
+### Görmek ve bilmek
+- Kadın bombanın sonuçlarını gördüğünü söyler, hastane ve müze görüntüleri gelir. Adam Hiroşima'da hiçbir şey görmediğini yineler. Bir felaketin izlerine bakmak, onu yaşamış olmakla aynı şey sayılabilir mi?
+- Kadın kalabalık koğuşları anlatır. Adam karşı çıkınca koridorlar boş görünür. Film kendi görüntülerine de güvenmemizi istemez.
+- Kadın yalan söylemez. Ama tanıklık etme isteği, başkasının acısını sahiplenmeye dönüşebilir.
+### Felaketi anlatmak
+- Filmin çıkış noktası, atom bombası üzerine bir belgesel siparişidir. Resnais bunu yapamayacağını görür ve felakete bir aşkın içinden yaklaşır.
+- Açılışta sarılmış bedenlerin üstündeki kül tere dönüşür. Ölümün izi ile arzu aynı tende buluşur.
+- Binlerce ölüm bir sayı olarak kalabilir. Film, tek bir kişinin yasından yola çıkarak bu büyük yıkımı düşünmeyi dener.
+### Bedenin belleği
+- Uyuyan adamın eli seğirir ve kadın ölmekte olan ilk sevgilisinin elini hatırlar. Bellek iradeyle çağrılmaz, bir hareketle geri gelir.
+- Japon sevgilinin eli Alman askeri geri getirir. Kadın bugünkü aşkı eskisiyle birlikte yaşar.
+### Kurtuluşun dışında kalanlar
+- Alman asker, Nevers'in kurtulduğu gün vurulur. Kentin sevinç günü kadının yas günüdür.
+- Kasabalılar kadının saçını kazır, ailesi onu kapatır. Düşmanı sevmiş bir kadının acısına ulusal kurtuluş hikâyesinde yer yoktur.
+- Adam ise Hiroşima'da ailesini yitirmiştir. Film iki acıyı eşitlemez. Resmî tarihin yanında konuşulmayan yaslar da olduğunu hatırlatır.
+### Unutmanın dehşeti
+- Kadın Alman askeri unutmaktan korkar. Onu anlatmak bile ihanet gibi gelir, çünkü anlattıkça o daha da geçmişte kalır. Oysa unutmadan yeni bir hayat kurmak da zordur.
+- Aynı soru kentler için de geçerlidir. Yeniden kurulan Hiroşima yaşamak için ilerlemek, ölülerine bağlı kalmak için hatırlamak zorundadır.
+### Anlatmak da yitirmektir
+- Kadın, kocasından sakladığı aşkı çay evinde anlatır. Adam, kocasının bunu bilmediğini öğrenince sevinir. Paylaşılan sır, bir yakınlık gibi görünür.
+- Kadın sonra suçluluk duyar. Anlatılan acı hafifler, ama artık bir hikâyeye dönüşmüştür ve yalnızca ona ait değildir.
+### Son sahneler
+- Kadın adamı şimdiden unutmaya başladığını haykırır. Yeni aşk da başlarken belleğin kaderine bağlanmıştır.
+- Sonunda ona "Hiroşima" der, adam da ona "Nevers". İnsanlar, acı çektikleri yerin adını alır.
+- Adlandırmak bütünüyle anlamak demek değildir. Film, başkasının acısını sahiplenmeden tanımanın ve onunla birlikte hatırlamanın mümkün olup olmadığını sorarak biter.
 ## Hatırla
 - Yönetmen: Alain Resnais, Fransa, 1959
 - Oyuncular: Emmanuelle Riva (kadın), Eiji Okada (erkek), Bernard Fresson (Alman asker)

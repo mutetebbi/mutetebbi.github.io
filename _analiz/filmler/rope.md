@@ -8,33 +8,46 @@ replik: You've given my words a meaning that I never dreamed of! | Sözlerime hi
 neden: Rupert bu sözü eski öğrencisi Brandon'a söyler. Hem cinayeti reddeder hem de cinayette kendi sözlerinin payı olduğunu ele verir.
 soru: Bir fikri ortaya atan, o fikirle işlenen suçtan ne kadar sorumludur?
 ozet: Brandon ve Phillip, eski okul arkadaşları David'i öldürüp bedenini bir sandığa saklar. Sonra sandığın üstünde yemek sunar, David'in yakınlarını ve eski öğretmenleri Rupert'ı ağırlarlar. Film, bir düşüncenin suça nasıl dönüştüğünü tek bir evin içinde izler.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rope_(film) ; Chris Wisniewski, Reverse Shot | https://reverseshot.org/archive/entry/old/rope ; Wikiquote | https://en.wikiquote.org/wiki/Rope_(film) ; Filmsite | https://filmsite.org/rope.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rope_(film) ; Chris Wisniewski, Reverse Shot | https://reverseshot.org/archive/entry/old/rope ; Wikiquote | https://en.wikiquote.org/wiki/Rope_(film) ; Filmsite | https://filmsite.org/rope.html ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; Les Jones, Philosophy Now | https://philosophynow.org/issues/172/Rope
 
-## Yönetmen ve bağlam
-> Hitchcock'un ilk Technicolor filmidir. Patrick Hamilton'ın 1929 tarihli oyununu Hume Cronyn uyarlar, senaryoyu Arthur Laurents yazar. Hikâyenin Leopold ile Loeb'in 1924'te işlediği cinayetten esinlendiği söylenir.
-> Laurents ve oyuncu Farley Granger, iki gencin eşcinsel olduğunun kendileri için açık olduğunu anlatır. Film bunu adıyla söylemez. Chris Wisniewski bu alt metni, göz önünde saklanan bir şey olarak görür. Sandıktaki beden de aynı biçimde saklıdır.
+## Yönetmen: Alfred Hitchcock
+- 1899'da Londra'da doğar. Katolik bir ailede büyür, Cizvit okulunda okur ve korku duygusunu orada geliştirdiğini söyler.
+- Sinemaya sessiz film döneminde başlar, Almanya'da çalışır ve dışavurumculuktan etkilenir. Hikâyeyi sözden önce görüntüyle kurar. İlk Amerikan filmini 1940'ta yapar.
+- Suçluluk, gizlice bakmak, çift kişilik, sorunlu anne oğul ilişkisi ve haksız yere suçlanan insan sık döndüğü konulardır. Polise ve otoriteye güvenmez.
+- İzleyicinin dışarıda durup yargılamasına izin vermez. Onu bakışın, bazen de suçun ortağı yapar.
+- Ölüm Kararı bu ortaklığı düşünceye taşır. Suçu işleyenle birlikte, ona gerekçe veren sözün de payını sorar.
 ## Anlatım
-> Film, her biri en çok on dakika kadar süren uzun çekimlerden kurulur. Bazı kesmeler bir ceketin ya da mobilyanın arkasında gizlenir, bazıları açıkça yapılır. Kamera geçsin diye duvarlar kayar, mobilyalar taşınır.
-> Pencerenin ardında güneş batar, binaların ışıkları yanar. Zamanın aktığını konuşmalardan çok bu ışıktan anlarız. Uzun çekim seyirciye kaçış vermez. Sandık odadadır ve biz de odada kalırız.
+- Film, en uzunu on dakikaya varan çekimlerden kurulur. Bazı kesmeler bir ceketin ya da mobilyanın arkasına saklanır.
+- Kesintisiz akış izleyiciyi davetlilerle aynı odada tutar. Sandık hep yakındadır, unutmamıza izin verilmez.
+- Cinayeti baştan biliriz. Katil kim diye sormaz, her nezaket sözünün altındaki acımasızlığı duyarız.
+- Pencerenin ardında güneş batar, şehrin ışıkları yanar. Dışarıdaki hayat sürer, içeride hesap saati yaklaşır.
 ## Film analizi
-### Sofra, cinayetin üstüne kurulur
-> Brandon yemeği David'in bedenini saklayan sandığın üstünde sunar. Konuklar arasında David'in babası da vardır. David'in yokluğu konuşmalarda dolaşır, cevap ise önlerindedir.
-> Seyirci cinayeti baştan bilir. Bu yüzden katilin kim olduğunu sormaz, bir nezaket sözünün ne kadar acımasız olabileceğini duyar. Bilgi bizi üstün kılmaz, rahatsız eder.
-### Kibir, görülmek ister
-> Brandon öldürme gücünün yaratma gücü kadar doyurucu olabileceğini düşünür. Kusursuz saydığı bir suç işlemiştir, ama kusursuz bir suçu kimse alkışlayamaz. O da konuklardan Kenneth'a, David'in artık Janet için rakip olmadığını sezdirir. Cinayetin haklı görülebileceği üzerine şakalı bir konuşmaya da katılır.
-> David'in babasına verdiği kitapları cinayette kullandığı iple bağlar. Bu hem bir gizleme hem bir imzadır. Kendini sıradan insanların üstünde sayan Brandon, onların bakışına muhtaçtır.
-### Phillip'in bedeni sırrı taşıyamaz
-> Bayan Atwater, Phillip'e ellerinin ona ün getireceğini söyler. Piyanist için bu bir övgüdür, az önce adam boğmuş biri için suçlama gibi duyulur. Phillip tavuk boğduğunu da inkâr eder, oysa Rupert bunu görmüştür.
-> Phillip içtikçe dağılır. Brandon fikre tutunur, Phillip elleriyle baş başa kalır. Üstün insan düşüncesi konuşulurken kolaydır, onu yapan eller aynı kolaylıkla unutmaz.
-### Şaka, suça sözcük verir
-> Rupert davette cinayetin işsizliği, yoksulluğu ve tiyatro kuyruklarını çözeceğini söyleyerek eğlenir. Eskiden öğrencileriyle Nietzsche'nin üstün insanını da konuşmuştur. Onun için bunlar zekice bir oyundur.
-> Brandon ise oyunu ciddiye almıştır. Film, düşünceyi yasaklamayı savunmaz. Sözünün kimin elinde neye dönüşeceğini sormayan bir öğretmenin rahatlığını sorgular.
-### Bir şapka, soyut kurbana ad verir
-> Bayan Wilson, Rupert'a David'in şapkasını uzatır. Şapkada David'in adının baş harfleri vardır. O ana kadar cinayet genel bir konudur, şimdi belli bir insana aittir.
-> Rupert sigara tabakasını unuttuğunu öne sürerek geri döner ve sandığı açar. Brandon'a hangi hakla birini aşağı görüp öldürdüğünü sorar. Sorduğu soru, kendi eski derslerine de yönelir.
-### Silah sesi odayı şehre açar
-> Rupert insanın içinde yaşadığı topluma karşı yükümlü olduğunu söyler ve pencereden dışarı ateş eder. Kapalı bir çevrenin kendi kurduğu ahlak, dışarıdakilerin yargısına açılır.
-> Rupert sandığın yanına oturur, Phillip piyano çalar, Brandon içkisini içer, siren duyulur. Rupert suçluları ele verir, ama yeri yine sandığın yanıdır. Film onun payını hesaplamaz, onu bu soruyla oturtur.
+### Üstün insan
+- Brandon, Nietzsche'nin üstün insanından öldürme hakkı çıkarır. Bu, düşüncenin kaba bir çarpıtılmasıdır.
+- David için, onun gibilerin dünyada yalnızca yer kapladığını söyler. İnsanın değerini ölçmeye başlayan kişi, bazı hayatları harcanabilir sayar.
+- Ahlakın üstüne çıktığını sanır. Aslında kendi kibrinin altında kalır.
+### Savaştan sonra
+- Film 1948 yapımıdır ve İkinci Dünya Savaşı'na gönderme olarak da okunur. Üstün ve aşağı insan ayrımı, savaşın hemen ardından zararsız bir salon sohbeti gibi duyulmaz.
+- Aynı yıl kabul edilen İnsan Hakları Evrensel Bildirgesi, herkesin onur ve haklar bakımından eşit doğduğunu söyler. Sandığın başındaki tartışma da aynı eşitlik sorusuna dayanır.
+### Fikrin sorumluluğu
+- Rupert davette cinayetin işsizliği ve yoksulluğu çözeceğini söyleyip eğlenir. Öldürmeyi üstün kişilere ait bir sanat gibi anlatır.
+- Onun için zekâ oyunu olan şeyi eski öğrencisi uygular. Film düşünmeyi suçlamaz, sözünün nereye varacağını umursamayan aydını sorgular.
+- Brandon'ın zaten istediği bir şeye gerekçe aradığı da düşünülebilir. Fikir suçu doğurmasa bile ona dil verir.
+### Cesedin üstünde sofra
+- Yemek, David'in saklandığı sandığın üstünde sunulur. Babası da konuklar arasındadır.
+- Kitaplar, piyano ve kibar konuşmalar vahşeti örter. Kültürlü olmak insanı iyi yapmaz.
+- Sahne yamyamlığı çağrıştırır: Seçkinler, aşağı gördükleri insanın üstünden beslenir.
+### Kibir ve beden
+- Brandon kusursuz saydığı suçun fark edilmesini ister gibidir, konuklara imalarda bulunur. David'in babasına verdiği kitapları cinayette kullandığı iple bağlar.
+- Phillip ise dağılır. Bir konuk, piyano çalan ellerinin ona ün getireceğini söyler. O eller az önce bir cinayete karışmıştır.
+- Düşünce suçu soyut tutar, beden hatırlar.
+### Adı konmayan yakınlık
+- Senarist, iki gencin eşcinsel olduğunun kendisi için açık olduğunu anlatır. Film bunu söylemez, yalnızca sezdirir.
+- Sandık gibi bu da odanın ortasında duran ve adı konmayan bir şeydir. Bu sessizlik dönemin suskunluğunu düşündürür. Böyle bir sezdirmenin bir suç hikâyesiyle yan yana gelmesi ise tartışmaya açıktır.
+### Son sahneler
+- Rupert'a yanlışlıkla David'in şapkası verilir. İçindeki baş harfler, soyut kurbanı bir insana dönüştürür.
+- Sandığı açınca kendi düşüncelerinden utandığını söyler. Brandon'a, birini aşağı görme hakkını nereden aldığını sorar.
+- Pencereden ateş eder ve kapalı oda şehre açılır. Siren yaklaşırken sandığın yanında oturur. Suçluları toplum yargılayacaktır, kendi payını ise o tartmak zorundadır.
 ## Hatırla
 - Yönetmen: Alfred Hitchcock, ABD, 1948
 - Oyuncular: James Stewart (Rupert Cadell), John Dall (Brandon Shaw), Farley Granger (Phillip Morgan), Cedric Hardwicke (Bay Kentley), Constance Collier (Bayan Atwater), Edith Evanson (Bayan Wilson)

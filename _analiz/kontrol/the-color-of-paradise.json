@@ -1,5 +1,5 @@
 {
-"dosya": "67101123d1b90cc37a6203314d9cc8cd401bc6674d8be325deb98475eca0a1f4",
+"dosya": "7069787a2edf4feacbb526b1de9433a1a6e98b7545dc4e400efcb8cf3bb94b1b",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -15,12 +15,12 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Görme engelli Muhammed Tahran'daki özel okulundan yaz tatili için ayrılır, köye götürülür"
+"kanit": "Görme engelli Muhammed Tahran'daki özel okulundan yaz tatili için köye götürülür"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Büyükanne ve iki kız kardeş onu sever ve eve dönüşünü karşılar"
+"kanit": "Büyükanne ve iki kız kardeş onu sevgiyle karşılar"
 },
 "6": {
 "tur": "olgu",
@@ -29,49 +29,51 @@
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Yazan ve yöneten Majid Majidi"
+"kaynak": "https://en.wikipedia.org/wiki/Majid_Majidi",
+"kanit": "17 Nisan 1959; Tahran'da büyür; 14 yaşında amatör tiyatro; sonra filmlerde oyunculuk"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://christianitytoday.com/?p=98635",
-"kanit": "Rang-e Khoda sözcük anlamıyla Tanrı'nın rengi"
+"kaynak": "https://en.wikipedia.org/wiki/Majid_Majidi",
+"kanit": "Çocuk ve ergen kişiler, aile bağı, yoksulluk, dayanışma; Open söyleşisi: sıradan insanların hikâyeleri"
 },
 "9": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://openthemagazine.com/cinema/i-prefer-telling-stories-of-common-people-says-majid-majidi",
+"kanit": "İran'da gerçekçilik için oyuncu olmayanlarla çalıştıklarını söyler; Ebert söyleşisi: gizli siyasi yorum sorusuna hayır der, hikâyeler neyse odur"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Siyah perdede filmin Tanrı'nın yüceliğine adandığı yazar"
+"kaynak": "https://openthemagazine.com/cinema/i-prefer-telling-stories-of-common-people-says-majid-majidi",
+"kanit": "Filmlerinin her zorluğun ötesinde umut gösterdiğini söyler"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert okulda ödev başlarına yazılan JMJ harflerini hatırlar"
+"kaynak": "https://www.rogerebert.com/interviews/iran-director-picks-people-over-politics",
+"kanit": "Körler okuluna haftada birkaç kez gider, üç öğrenciyi Hazar'a götürür, yaprakları Braille gibi okurlar; yolculuk filmin temeli olur"
 },
 "12": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert, filmin bir Tanrı görüşünü ötekine karşı savunmadığını, yukarı baktığını yazar"
+"kanit": "Ses kuşağında ağaçkakan, kuş, böcek, insan sesi ve ayak sesi sayılır"
 },
 "13": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Children of Heaven önceki filmi olarak anılır, ikisi birlikte değerlendirilir"
+"tur": "yorum"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
+"kanit": "Açılışta filmin Tanrı'nın yüceliğine adandığı yazar"
 },
 "15": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ses kuşağında ağaçkakan, kuş, böcek, insan sesi ve ayak sesi sayılır"
+"kanit": "Oyunculuk hesapsız ve içten bulunur; kamera cümlesi yorumdur"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert görmeyen birinin de yerleri ve olayları iyi kavrayacağını yazar"
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Haşim oğlunu yük sayar, Muhammed doğanın ritim ve dokusunu okur; asıl körlük yorumdur"
 },
 "17": {
 "tur": "yorum"
@@ -79,291 +81,138 @@
 "18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Mohsen Ramezani Muhammed rolünde"
+"kanit": "Kız kardeşleriyle tepelerde gezer, doğanın ritim ve dokularını okur gibidir"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert oyunculuğu hesapsız ve içten bulur"
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Rang-e Khoda sözcük anlamıyla Tanrı'nın rengi"
 },
 "20": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
+"kanit": "Çocuk düşen yavruyu duyar, ağaca tırmanıp yuvaya koyar; Vikipedi: baba geç gelir"
 },
 "21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Yaz tatili başlar, baba geç gelir"
+"kanit": "Haşim müdürden oğlunu yaz boyunca tutmasını ister"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Çocuk düşen yavruyu duyar, ağaca tırmanıp yuvaya koyar"
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Körlüğü gizler, ailenin kötü alamet saymasından korkar; Ebert: dul, varlıklı aileye damat olmak ister"
 },
 "23": {
 "tur": "yorum"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert, serçenin düştüğünü fark eden Tanrı'ya bu kez görmeyen bir çocuğun yardım ettiğini yazar"
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Haşim ölen eşine, kör oğluna ve kaderine yakınır"
 },
 "25": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Haşim müdürden oğlunu yaz boyunca tutmasını ister, Ebert de tatil dönemi der"
+"kanit": "Kör marangozun yanında ağlar, daha çok sevseydi neden kör ettiğini sorar"
 },
 "26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Müdür reddeder"
+"kanit": "Öğretmeni Tanrı'nın her yerde olduğunu söylemiştir; Christianity Today görünmez sözünü aktarır"
 },
 "27": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://christianitytoday.com/?p=98635",
+"kanit": "Tanrı'yı parmak uçlarıyla görme sözü aktarılır; gerisi yorumdur"
 },
 "28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Kız kardeşleriyle tepelerde gezer, doğayı hisseder"
+"kanit": "Büyükanne gönderildiğini öğrenince çok üzülür ve evi terk eder"
 },
 "29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Doğanın ritim ve dokularını okur gibidir"
+"kanit": "Büyükanne ölür, gelinin ailesi kötü alamet sayar, düğün bozulur"
 },
 "30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Köy okulunda Braille ile okur, öğretmen ve öğrenciler hayret eder"
+"kanit": "Köprü çöker, çocuk suya kapılır, baba donar, yükünden kurtulma isteği arasında kalmış görünür, sonra atlar"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Kıyıda hareketsiz oğlunu kucaklayıp ağlar"
 },
 "32": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
+"kanit": "Güneş çıkar, parmaklar oynar; yaşama ya da ölümde Tanrı'ya dokunma olasılığı yazılır"
 },
 "33": {
-"tur": "olgu",
-"kaynak": "https://christianitytoday.com/?p=98635",
-"kanit": "Öğretmenine göre Tanrı parmak uçlarıyla görülür, çocuk bunu aktarır"
-},
-"34": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Haşim dul, varlıklı bir aileye damat olmak ister"
-},
-"35": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Kızın ailesine armağan götürür, onlar evliliği onaylar"
-},
-"36": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Körlüğü gizler, ailenin kötü alamet saymasından korkar"
-},
-"37": {
-"tur": "yorum"
-},
-"38": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Haşim kaderine, ölen eşine ve kör oğluna yakınır"
-},
-"39": {
-"tur": "yorum"
-},
-"40": {
-"tur": "yorum"
-},
-"41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Kör bir marangoz Muhammed'i çırak alır"
-},
-"42": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Muhammed marangozun yanında ağlar"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Tanrı daha çok sevseydi neden kör ettiğini sorar"
-},
-"44": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Öğretmeni Tanrı'nın her yerde olduğunu ve hissedilebileceğini öğretmiştir"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Marangoz katılır ve yürüyüp gider"
-},
-"47": {
-"tur": "yorum"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Marangozun kendisi de kördür"
-},
-"49": {
-"tur": "yorum"
-},
-"50": {
-"tur": "yorum"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Büyükanne gönderildiğini öğrenince çok üzülür ve evi terk eder"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Haşim kalması için yalvarır"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Yolda bayılıp suya düşer, Haşim onu eve taşır"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Büyükanne sonunda ölür"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Gelinin ailesi ölümü kötü alamet sayar, düğün bozulur"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Gizleme uğursuzluk korkusundandı, düğün yine uğursuzluk gerekçesiyle bozulur"
-},
-"57": {
-"tur": "yorum"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Haşim Muhammed'i marangozdan alır"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Küçük ahşap köprü çöker, çocuk hızlı akan nehre kapılır"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Baba bir an donakalır"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Oğlunu kurtarmakla yükünden kurtulmak arasında kalmış görünür"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Kurtarmaya karar verip suya atlar"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Hazar kıyısında uyanır, hareketsiz oğlunu kucaklayıp ağlar"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Ağaçkakan duyulur, güneş çıkar, parmaklar oynamaya başlar"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Sayfa hem sesi okuma hem ölümde Tanrı'ya dokunma olasılığını yazar"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Son belirsiz bırakılır"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
-"kanit": "Ebert göğün doğrudan karıştığını, sonun Batı ölçülerine göre yapay gelebileceğini yazar"
-},
-"68": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Majidi'nin 1999 tarihli İran filmi"
 },
-"69": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Oyuncu listesinde üç eşleşme de yazılı"
 },
-"70": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Senaryo Majidi'nin"
+"kanit": "Yazan ve yöneten Majid Majidi"
 },
-"71": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Görüntü Mohammad Davudi"
 },
-"72": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Müzik Alireza Kohandairy"
 },
-"73": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-color-of-paradise-2000",
 "kanit": "Ses kuşağında bu sesler sayılır"
 },
-"74": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Özgün adın sözcük anlamı Tanrı'nın Rengi"
 },
-"75": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
 "kanit": "Tahran'daki okul, köy, orman yolu ve Hazar kıyısı olay örgüsünde geçer"
 },
-"76": {
+"41": {
 "tur": "yorum"
 },
-"77": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Marangoz, köprü ve kıyı sahneleri olay örgüsünde, kuş sahnesi Ebert'te"
+"kanit": "Marangoz, köprü ve kıyı sahneleri olay örgüsünde; yavru kuş Ebert'in yazısında"
 },
-"78": {
+"43": {
 "tur": "yorum"
 },
-"79": {
+"44": {
 "tur": "yorum"
 },
-"80": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Color_of_Paradise",
-"kanit": "Parmaklar oynar, yaşadığı söylenmez"
+"kanit": "Parmaklar oynamaya başlar, son belirsiz bırakılır"
 }
 },
 "degisen": [
-"Mecid Mecidi -> Majid Majidi (TMDB kaydıyla aynı yazım)",
-"Silinen replik doğrulandı ve geri kondu: Tanrı görünmez. O her yerdedir. (Christianity Today)",
-"öteki çocuklar aileleriyle gider / Bu sırada -> çıkarıldı (açılan kaynaklarda bu ayrıntı görülmedi)",
-"Babanın isteği: Vikipedi ve Ebert ikisi de yaz/tatil dönemi diyor, çelişki yok, metin korundu"
+"Filmlerinin siyasi bir mesaj olarak okunmasını istemez, insanı öne koyar. -> Filmlerinde gizli bir siyasi yorum olup olmadığı sorulunca yok der, hikâyelerin göründükleri gibi olduğunu söyler. (söyleşideki söze daraltıldı)",
+"Çocuk evden gönderilince o da evi terk eder, sessizce karşı çıkar. -> Çocuk evden gönderilince o da evi terk eder. Bu gidiş, oğluna bir itirazdır. ('sessizce' kaynakta yok)"
 ]
 }

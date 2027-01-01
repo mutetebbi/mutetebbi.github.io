@@ -6,34 +6,45 @@ etiket: edebiyat uyarlaması
 kaynak: Eduardo Sacheri'nin "La pregunta de sus ojos" adlı romanı
 soru: Devlet adaleti yerine getirmezse, onu kim ve ne pahasına getirebilir?
 ozet: 1974'te Arjantin'de adliye görevlisi Benjamín Espósito, genç bir kadının öldürülmesini araştırır. Kadının kocasına katilin ömür boyu hapis yatacağına söz verir. Bu söz ve amiri Irene'ye açamadığı sevgisi, yirmi beş yıl peşini bırakmaz.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes ; Roger Ebert | https://www.rogerebert.com/reviews/the-secret-in-their-eyes-2010 ; Joseph Jon Lanthier, The Rumpus | https://therumpus.net/2010/04/13/the-rumpus-review-of-the-secret-in-their-eyes/ ; Michael W. Jackson, Sydney Üniversitesi | https://theory-practice.sydney.edu.au/?p=4360
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes ; Roger Ebert | https://www.rogerebert.com/reviews/the-secret-in-their-eyes-2010 ; Joseph Jon Lanthier, The Rumpus | https://therumpus.net/2010/04/13/the-rumpus-review-of-the-secret-in-their-eyes/ ; Michael W. Jackson, Sydney Üniversitesi | https://theory-practice.sydney.edu.au/?p=4360 ; Wikipedia, Juan José Campanella | https://en.wikipedia.org/wiki/Juan_José_Campanella ; Film Freak Central, Juan José Campanella söyleşisi | https://filmfreakcentral.net/?p=4521 ; Perfil, Juan José Campanella söyleşisi | https://noticias.perfil.com/noticias/personajes/juan-jose-campanella-en-el-cine-lloro-de-emocion-nunca-de-tristeza.phtml
 
-## Yönetmen ve bağlam
-> Juan José Campanella filmi yönetir, kurgular ve senaryoyu romanın yazarı Eduardo Sacheri ile birlikte yazar. Daha önce ABD'de House ve Law & Order: Special Victims Unit dizilerinin bölümlerini yönetmiştir. Polisiye düzenini bu filmde Arjantin'in yakın tarihine bağlar.
-> Cinayet 1974'te işlenir. Isabel Perón döneminde Triple A adlı ölüm mangası etkindir, 1976'da darbe gelir. Film, askerî yönetimden önce de hukukun içeriden çürüdüğünü gösterir.
+## Yönetmen: Juan José Campanella
+- 1959 doğumlu, Buenos Airesli. Mühendislik öğrenimini bırakır, sinemayı New York'ta okur. Arjantin'de uzun filmler çeker, ABD'de House ve Law & Order gibi dizilerin bölümlerini yönetir.
+- Ağır konuları mizah ve şefkatle işlemeyi sevdiğini söyler. En sevdiği filmlerde hayattan çok onur tehlikededir.
+- "El hijo de la novia" filminde hayatını yeniden tartması gereken kırk iki yaşında bir adamı anlatır. Belleği yitirmeyi en üzücü kayıp sayar, çünkü insanın elinde kalan odur.
+- Aynı insanlarla çalışmayı sever. Ricardo Darín dört filminde oynar.
+- Bu filmde de bir adam hatırlayarak hayatını tartar. Polisiye, aşk ve ülkenin yakın tarihi aynı dosyada buluşur.
 ## Anlatım
-> Hikâye 1970'ler ile yirmi beş yıl sonrası arasında kurulur. Emekli olan Espósito eski olayı yazmaya karar verir ve Irene'ye gider. Eleştirmen Joseph Jon Lanthier, onun yazdıklarını anıların ve anıların anılarının karışımı sayar. Baştaki gar vedasında yüzler ve ayrıntılar bulanıktır. Aradaki yıllar bir boşluk gibidir. Kişiler yaşlanır, ama 1974'te verilen söz eskimez.
-> Stadyum sahnesi yaklaşık beş dakikalık kesintisiz bir plan gibi akar. Kamera havadan yaklaşır, oynanan maçın üstünden geçer, tribünde Espósito'yu bulur ve kovalamacaya katılır. Sahne üç günde çekilir, çekim sonrası çalışma dokuz ay sürer. Ebert bu sahnenin nasıl çekildiğini çözemediğini yazar. Binlerce kişinin içinden tek bir yüze varmak, soruşturmanın kendisidir.
+- Hikâye 1970'ler ile yirmi beş yıl sonrası arasında gidip gelir. Emekli Espósito eski olayı yazmaya çalışır. Gördüklerimiz, onun hatırladıklarıyla kurduklarının karışımıdır.
+- Baştaki gar vedasında yüzler ve ayrıntılar bulanıktır. Bellek olayı saklar, kenarlarını siler.
+- Yakın planlar gözlerde durur. Kişilerin söyleyemediğini bakışları ele verir.
+- Stadyum sahnesi kesintisiz tek plan gibi akar. Kamera gökyüzünden iner ve binlerce insanın içinden tek bir yüze varır.
 ## Film analizi
-### Fotoğraftaki bakış konuşur
-> Romano iki işçiyi suçlar, itirafları işkenceyle alınmıştır. Espósito ise kocanın verdiği fotoğraflara bakar. Birçoğunda aynı adam, Isidoro Gómez, gözünü Liliana'dan ayırmaz.
-> Zorla alınan söz yalan söyler, kimsenin sormadığı bakış gerçeği taşır. Başlık bu yüzden yalnızca katille ilgili sayılmaz. Espósito da Irene'ye duyduğunu yıllarca söylemez. Sydney Üniversitesi'nin blogunda yazan Michael W. Jackson bu sözsüz aşkı, Gómez'in kurbanına duyduklarıyla karşılaştırır. Başkasının gözündeki sırrı okuyan adam, kendi sırrını saklar. Ebert de Irene'yi oynayan Soledad Villamil'in gözleri için seçildiğini, yakın planlarda bu gözlerin sır saklaması gerektiğini söyler.
-### Tutku insanı ele verir
-> Espósito ile Sandoval, Gómez'in annesinin evine gizlice girer ve oğlunun yazdığı mektupları alır. Sonra bir barda, bir tanıdık mektuplardaki adların Racing takımının futbolcuları olduğunu söyler. Aranan adam kaçarken bile takımından vazgeçmez.
-> Onu bir futbol maçında, stadyumda bulurlar. Liliana'nın kocası Morales de aynı inatla tren istasyonlarında katili aramıştır. Kaçanı da arayanı da vazgeçemediği şey yönetir.
-### Adalet, işe yarayan katili bırakır
-> Irene sorguda Gómez'in erkekliğini küçümser ve onu öfkeyle itirafa sürükler. Yöntem yasal değildir, ama sonuç gelir. Gómez hüküm giyer.
-> Kısa süre sonra Romano onu dışarı çıkarır. Hem Espósito'dan öç alır hem Peronist sağ kanat için bir tetikçi kazanır. Hukuk suçluyu tanır, siyaset onu işe alır. Artık itiraf vardır, adaleti isteyecek bir kurum yoktur. Jackson filmin en büyük gerilimini asansör sahnesinde bulur. Kimse konuşmaz, Irene güçlükle soluk alır, Espósito'nun yüzü solmuştur.
-### Küçümsenen adam bedeli öder
-> Sandoval çok içer. Ebert onu beceriksiz olabilen, ama işe yaramaz olmayan bir sarhoş diye anlatır. Jackson'a göre düğümü çözen sezgi, onun dosyaları durmadan incelemesinden doğar.
-> Bir gece bar kavgasından sonra Espósito onu kendi evine götürür, döndüğünde vurularak öldürülmüş bulur. Espósito'nun fotoğrafları ters çevrilmiştir. Espósito, arkadaşının kendisini korumak için onun yerine geçtiği sonucuna varır.
-> Bu fedakârlığı yalnızca eşyalar anlatır. Espósito on yıl Jujuy'da saklanır, döndüğünde Irene evlidir ve iki çocuğu vardır. Bir katilin serbest kalması, birçok insanın hayatından yıllar alır.
-### Müebbet iki kişiliktir
-> Espósito yirmi beş yıl sonra Morales'i ziyaret eder. Morales, Gómez'i yıllar önce öldürdüğünü söyler. Espósito ayrılır, sonra geri döner ve katili canlı bulur. Morales onu yirmi beş yıldır kapalı tutar ve onunla hiç konuşmaz.
-> Gómez, bir insanla temas kurabilmek için yalvarır. Morales, Espósito'ya ömür boyu hapis sözünü hatırlatır. Devletin tutmadığı sözü o tutmuştur, ama kendisi de o eve kapanmıştır. Bu adaletin bir gardiyana ihtiyacı vardır ve gardiyan da mahkûm kadar yalnızdır.
-### Kapı bu kez içeriden kapanır
-> Espósito önce Sandoval'ın mezarına gider. Bunu ilk kez yapar. Ardından Irene'nin odasına gider. Irene işin karmaşık olacağını söyler, ama gülümser ve ondan kapıyı kapatmasını ister.
-> Morales'in kapısı geçmişi içeride tutar. Irene'nin kapısı, geç kalmış bir konuşmaya yer açar. Espósito adaleti geri getiremez, ama kendi hayatını o dosyanın içinden çıkarabilir.
+### Bakışın itirafı
+- Romano iki işçiye işkenceyle suç yükler. Espósito ise eski fotoğraflarda Gómez'in Liliana'ya bakışını görür. Zorla alınan söz yalandır, gizlenemeyen bakış gerçektir.
+- Başlık katille sınırlı kalmaz. Espósito da Irene'ye duyduğunu yıllarca gözünde taşır.
+- Gómez'in takıntısı ile Espósito'nun suskun aşkı yan yana durur. Biri karşısındakini yok eder, öteki kendi hayatını bekletir.
+### Değişmeyen tutku
+- Gómez mektuplarında tuttuğu takımın futbolcularını anar ve bir stadyumda yakalanır. İnsan adresini ve hayatını değiştirebilir, tutkusundan kolay kaçamaz.
+- Aynı bağlılık herkeste vardır. Morales ölen karısına, Sandoval içkiye ve dostluğa, Espósito kapanmamış dosyaya tutunur.
+### Devletin suçu
+- Gómez suçunu itiraf eder ve hüküm giyer. Romano kısa süre sonra onu serbest bırakır ve siyasi tetikçi yapar. Devlet, katilin elindeki beceriyi işe yarar bulur.
+- Yıl 1974'tür. Isabel Perón döneminde Triple A adlı ölüm mangası etkindir, darbe 1976'da gelir. Film, hukukun askerlerden önce içeriden çürüdüğünü gösterir.
+- Asansörde kimse konuşmaz, Irene güçlükle soluk alır. Korku, tek bir tehdit sözü duyulmadan yayılır.
+### Sıradan insanın fedakârlığı
+- Sandoval içkisi yüzünden küçümsenir. Oysa düğümü çözen sezgi ondan gelir.
+- Espósito'nun evinde öldürülür, fotoğraflar ters çevrilmiştir. Espósito, arkadaşının kendisini korumak için onun yerine geçtiğini düşünür. Kurumların korumadığını bir dost korur.
+### Özel hapishane
+- Morales, Gómez'i yirmi beş yıl kapalı tutar ve onunla hiç konuşmaz. Devletin tutmadığı ömür boyu hapis sözünü kendi evinde yerine getirir.
+- Bu hem adalet hem intikamdır. Gardiyan da mahkûm kadar o eve bağlıdır, cezayı çektirirken kendi hayatını da harcar.
+- Film buradan ülkeye açılır. Cezasız bırakılan suç ortadan kalkmaz, insanların evlerinde ve belleğinde sürer.
+### Geçmişte kalmak
+- Espósito on yıl saklanır, döndüğünde Irene evlidir. Tek bir adaletsizlik birçok hayatı yolundan çıkarır.
+- Morales geçmişi kilit altında tutar, Espósito onu yazar. Yazmak, hatırlayıp yine de ilerlemenin yoludur.
+### Son sahneler
+- Espósito önce Sandoval'ın mezarına gider. Ertelediği yasla yüzleşmeden ertelediği aşka yaklaşamaz.
+- Irene işin karmaşık olacağını söyler, gülümser ve kapıyı kapatmasını ister. Morales'in kapısı bir hayatı içeri kapatır, bu kapı geciken bir konuşmayı başlatır.
+- Film adaletin yerini bulduğunu söylemez. Hesabı görülmeyen bir geçmiş insanı da ülkeyi de bekletir, ona bütün hayatını vermek de bir mahkûmiyettir.
 ## Hatırla
 - Yönetmen: Juan José Campanella, Arjantin, 2009
 - Oyuncular: Ricardo Darín (Benjamín Espósito), Soledad Villamil (Irene), Pablo Rago (Morales), Guillermo Francella (Sandoval), Javier Godino (Gómez), Mariano Argento (Romano)

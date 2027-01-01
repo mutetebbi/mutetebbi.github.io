@@ -1,15 +1,15 @@
 {
-"dosya": "c3285f179ef9eb346f9db8eab20f92a0847798b6a2528dbd0a3aba0fb45aa2d8",
+"dosya": "e39df4856be611cfd92d87c8f53d9e66f35213b89d5698b7a65350a551c71acc",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Angola'ya giden Sarmaşık gemisinde armatörün iflasıyla mürettebatın çoğu ayrılıyor"
+"kanit": "Angola'ya giden Sarmaşık gemisinde armatörün iflasıyla mürettebatın çoğu ayrılır"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Kalanlar Kaptan Beybaba ve beş gemici"
+"kanit": "Kalanlar Kaptan Beybaba ve beş gemicidir"
 },
 "3": {
 "tur": "olgu",
@@ -18,335 +18,207 @@
 },
 "4": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Yönetmen ve senarist Tolga Karaçelik"
+"kaynak": "https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885",
+"kanit": "Gişe Memuru, Sarmaşık ve Kelebekler anılır; bağımsız sinemanın desteklenmesi üzerine konuşur"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Karaçelik'in ikinci uzun filmi olarak anılıyor; önceki filmin Gişe Memuru olduğu Beyazperde yazısında"
+"kaynak": "https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885",
+"kanit": "Hep yalnız hissettiğini, anlattığı bir şeyin arkadaşınca anlaşılmaması üzerine yazmaya başladığını söyler; Sarmaşık cümlesi yorumdur"
 },
 "6": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
-"kanit": "Prömiyer 26 Ocak 2015, Sundance, World Cinema Dramatic Competition"
+"kaynak": "https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885",
+"kanit": "Kelebekler'deki karanlık konuları, izleyici empati kursun diye büyümemiş çocuksu kişilerle anlattığını söyler"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
-"kanit": "Antalya: en iyi film, yönetmen, senaryo (Karaçelik), erkek oyuncu (Sarıbacak)"
+"kaynak": "https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885",
+"kanit": "Kusursuz kayıtları mekanik bulur, dokunulamadığını söyler; eski filmleri kusursuz olmadıkları için daha çok sever"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Turgut gemiyi Türkiye'nin politik gündemine benzetiyor"
+"kaynak": "https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885",
+"kanit": "Kelebekler için inanç üzerine bir film der: baba ve kardeş sevgisine, Tanrı'ya, sevgiye inanmak; Sarmaşık cümlesi yorumdur"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Büyüktaş gemiyi ülke olarak okuyor, Gemide filmindeki ülke benzetmesini anıyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/2614285",
+"kanit": "Film üç bölümdür, her bölüm Yaşlı Gemici şiirinden dizelerle açılır"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Altı kişinin yalnızlığından ve ülkenin hâlinin yansımasından söz ediyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Film neredeyse tamamen dar koridorlar, kamaralar ve güvertede geçer"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Film Coleridge'in Yaşlı Gemici şiirinden bir alıntıyla başlıyor"
+"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
+"kanit": "Uzun çekimlerin gücü adamlar arasında kaydırdığı yazılır"
 },
 "12": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
+"kanit": "Diyaloglar gerçekçidir, üçüncü bölümde gerçeküstü metaforlar gelir"
 },
 "13": {
 "tur": "olgu",
 "kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "Gerilim ikinci bölümde artıyor, üçüncü bölümde gerçeküstü metaforlarla doruğa çıkıyor"
+"kanit": "Gemi Mısır açıklarında demirlidir, altı kişi bekler, birikmiş paralarını yeni sahibinden alacaklardır; Şener: haciz kalkana kadar kalmaları gerekir"
 },
 "14": {
 "tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Görüntü yönetmeni Gökhan Tiryaki"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Armatörün iflası gemiyi durdurur, mürettebat hukuken gemide kalmak zorundadır"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Olağanüstü uzun çekimlerin adamlar arasında gücü kaydırdığı yazılıyor, yazar Jeremy Elphick"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Geminin durmasıyla hiyerarşinin anlamını yitirdiği yazılır"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Sarıbacak filmi taşıyan en güçlü oyuncu, finalin becerilemediği yazıyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Otoritesi sarsılınca daha sert bir yönetime geçer; Film Eleştirisi: kusursuz itaat ister"
 },
 "17": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
+"kanit": "Beybaba önce İsmail ve Nadir üzerinden görünmeden denetim kurar"
 },
 "18": {
 "tur": "olgu",
 "kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "Armatör iflas ettiği için gemi Mısır açıklarında demirlemiş"
+"kanit": "İsmail beş vakit namaz kılan, işine bağlı usta gemicidir; Film Eleştirisi ikilemde duraksadığını yazar"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Haciz kalkana kadar altı kişinin gemide kalması gerekiyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/2614285",
+"kanit": "Gemi devlet olarak okunur; kişiler dindar muhafazakâr, işçi, isyankâr gibi kesimleri temsil eder. Film Eleştirisi de gemiyi ülke olarak okur"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "Çalışanların birikmiş paralarını geminin yeni sahibinden alacağı belirtiliyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/2614285",
+"kanit": "Cenk saklanan sucuğu bulup pişirir, Beybaba önüne geleni reddeder; Şener: otoritesini sarstığını düşünerek reddeder"
 },
 "21": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Geminin durmasıyla hiyerarşinin anlamını yitirdiği yazıyor"
+"tur": "yorum"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Beybaba kusursuz itaat istiyor ve otoritesini en katı biçimiyle sürdürüyor"
+"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
+"kanit": "Otoriteye karşı çıkan Cenk'tir, ilk kanı o akıtır; Şener: iktidara ilk tepkiyi veren odur"
 },
 "23": {
-"tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Kaptanın otoritesi zayıflıyor"
+"tur": "yorum"
 },
 "24": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/2614285",
+"kanit": "Filmde kadın kişi yoktur, yemeği Nadir yapar, Alper'e çocuk gibi davranılır; bianet: Nadir kamarottur"
 },
 "25": {
 "tur": "yorum"
 },
 "26": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Nadir maddi zorluk nedeniyle kalıyor; bianet yazısında kamarot olduğu ve evinin yıkıldığı var"
+"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
+"kanit": "Adı sorulunca Kürt der, film boyunca konuşmaz; öteki makale tek bir selamını anar ve kaybolduğunu yazar"
 },
 "27": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Alper gemiciliğe yabancı ve önceki hayatından kaçıyor; bianet yazısında eski taksici"
+"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
+"kanit": "Hayalete dönüşür, yaşayıp yaşamadığı belirsizdir; Şener onu toplumsal bir soruna işaret eden figür sayar"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "İsmail usta gemici, dini görevlerini aksatmıyor, işine bağlı"
+"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
+"kanit": "Cenk finalde İsmail'e Beybaba'nın odasının anahtarını sorar, İsmail cevap veremez"
 },
 "29": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Film neredeyse tamamen dar koridorlar, kamaralar ve güvertede geçiyor"
+"kanit": "İsmail'in yarılan kafasından sarmaşık çıkıp geminin her yerini sarar"
 },
 "30": {
 "tur": "olgu",
 "kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Şener mekânı Foucault'nun hapishane tipi kurum kavramıyla ilişkilendiriyor"
+"kanit": "Final izleyicinin yorumuna açık bırakılır; düşünce cümlesi yorumdur"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
+"kanit": "Yönetmen Tolga Karaçelik, Türkiye yapımı, 2015"
 },
 "32": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
+"kanit": "Altı oyuncu bu rollerle yer alır"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
-"kanit": "Erzak azalıp gerginlik arttıkça Beybaba yönetim gücünü yitiriyor"
+"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
+"kanit": "Görüntü yönetmeni Gökhan Tiryaki"
 },
 "34": {
 "tur": "olgu",
 "kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Aşçı Arif'in sonraya sakladığı sosisleri Cenk buluyor; Türkçe makalede sucuk olarak geçiyor"
+"kanit": "Geminin adı ve sarmaşığın gemiyi sarması"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
-"kanit": "Cenk finalde İsmail'e Beybaba'nın odasının anahtarının onda olup olmadığını soruyor; Şener de aynı soruyu aktarıyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Armatör iflası, haciz, gemide kalması gereken altı kişi"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
-"kanit": "İsmail cevap veremiyor"
+"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
+"kanit": "Coleridge'in şiirinden alıntıyla başlar"
 },
 "37": {
 "tur": "yorum"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
-"kanit": "Beybaba önce İsmail ve Nadir üzerinden görünmeden denetim kuruyor"
+"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
+"kanit": "Saklanan sosisler ve İsmail'in karanlıkta araması burada; sarmaşık ve anahtar sorusu Şener'de"
 },
 "39": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "İsmail ikilemle karşılaşınca duraksıyor"
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Salyangoz ve sarmaşık kaosu ve çözümsüzlüğü simgeler"
 },
 "40": {
 "tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Beybaba'nın verdiği otoriteyi yansıtamıyor"
+"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
+"kanit": "Beybaba'nın taktikleri Cenk'in isyanıyla işlevini yitirir"
 },
 "41": {
 "tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Cenk ilk isyan eden kişi; esrarkeş olduğu bianet yazısında"
+"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
+"kanit": "Gemi bir ülke olarak okunur"
 },
 "42": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
+"kanit": "Final izleyiciye açık bırakılır"
 },
 "43": {
-"tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "İlk kanı Cenk akıtıyor"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "yorum"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Yalnızca Kürt diye anılan içe kapanık dışlanmış kişi"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/",
-"kanit": "Büyük bedenli ve sessiz, kayboluyor"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "İsmail onu geminin kullanılmayan karanlık iç gövdesinde fenerle arıyor"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "İlerleyen sahnelerde hayalete dönüşüyor, yaşayıp yaşamadığı belirsiz"
-},
-"51": {
-"tur": "yorum"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Kürt karakterini güncel bir toplumsal soruna işaret eden figür olarak yorumluyor"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Elphick karakterin kullanılmadığını, bunun yönetmenin büyük eksiklerinden olduğunu yazıyor"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "Adı ve konuşması olmayan bir kişi"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Geminin adı Sarmaşık"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "İsmail'in kafasından sarmaşık çıkıyor; geminin sarmaşıkla sarılması Büyüktaş'ın yazısında"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Salyangoz ve sarmaşık kaosu ve çözümsüzlüğü simgeliyor"
-},
-"58": {
-"tur": "yorum"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "yorum"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Final izleyiciye açık bırakılıyor"
-},
-"62": {
-"tur": "yorum"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
-"kanit": "Yönetmen Tolga Karaçelik, Türkiye yapımı, 2015"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
-"kanit": "Sarıbacak Cenk, Alkaş Beybaba, Yıldırım Alper, Karsak Nadir, Çermik İsmail, Özdemir Kürt"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://fourthreefilm.com/2015/06/ivy/",
-"kanit": "Görüntü yönetmeni Gökhan Tiryaki"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Geminin adı ve sarmaşığın gemiyi sarıp yutması"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Armatör iflası, haciz, gemide kalması gereken altı kişi"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/",
-"kanit": "Coleridge'in 1798 tarihli şiirinden alıntıyla başlıyor"
-},
-"69": {
-"tur": "yorum"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Sosislerin bulunması ve İsmail'in fenerle araması burada; sarmaşık ve anahtar sorusu Şener'in makalesinde"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Salyangoz ve sarmaşık kaosu ve çözümsüzlüğü simgeliyor"
-},
-"72": {
-"tur": "olgu",
-"kaynak": "https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045",
-"kanit": "Beybaba'nın yönetme taktikleri Cenk'in isyanıyla işlevini yitiriyor"
-},
-"73": {
-"tur": "olgu",
-"kaynak": "https://www.filmelestirisi.com/en/elestiri/ivy",
-"kanit": "Gemi bir ülke olarak okunuyor"
-},
-"74": {
-"tur": "olgu",
-"kaynak": "https://dergipark.org.tr/tr/download/article-file/344796",
-"kanit": "Final izleyiciye açık bırakılıyor"
-},
-"75": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Ivy_(2015_film)",
 "kanit": "Sundance yarışması ve Antalya en iyi film ödülü"
 }
 },
 "degisen": [
-"Turgut'un filmi psikolojik gerilim olarak okuduğu ve 'gerçek yüzler' cümlesi -> çıkarıldı (sayfada görülmedi)",
-"Turgut görüntüyü över -> görüntü yönetmeni Gökhan Tiryaki ve Elphick'in uzun çekim gözlemi",
-"Gemi neden duruyor, haciz, birikmiş paralar, erzak, sucuk, anahtar sorusu, Kürt'ün kayboluşu, hayalet, sarmaşık ve salyangoz kaynaklarıyla eklendi",
-"Alper/Cem: beş kaynakta Alper, yalnızca Turgut'ta Cem -> Alper kaldı"
+"Yalnızlığı hayatı boyunca duyduğunu, yazmanın buna verdiği bir karşılık olduğunu söyler. -> Kendini hep yalnız hissettiğini, yazmaya da anlattığı bir şey anlaşılmayınca başladığını söyler. (söyleşideki söz)",
+"Karanlık konularda bile izleyicinin kişilere yakınlık duymasını ister. Kelebekler'deki yetişkinlerin çocuksu kalması da bu yakınlığı kurar. -> Kelebekler'de karanlık konuları büyümemiş, çocuksu yetişkinlerle anlatır. İzleyicinin onlara böyle yakınlık duymasını ister. (söz yalnızca Kelebekler için)",
+"Kusursuz ve mekanik bir sinemayı sevmez. Gerçekçi bir durumu gerçeküstüne doğru açabilir. -> Kusursuz olanı mekanik bulur, ona dokunulamadığını düşünür. Eski filmleri, kusursuz olmadıkları için daha çok sever. (gerçeküstü genellemesinin kaynağı yok)",
+"birikmiş paraları da buna bağlıdır. -> birikmiş paralarını da geminin yeni sahibinden alacaklardır. (kaynaktaki neden-sonuç)",
+"Kararı veren sermaye ortada yoktur. Bedelini, gemiden inemeyen çalışanlar öder. -> İflas eden sermaye gemide değildir. Bedelini, gemiden inemeyen çalışanlar öder. (armatörün hiç görünmediği doğrulanamadı)",
+"Erzak azaldıkça saklanan sucuklar bile kavga nedeni olur. Yokluk paylaşmayı öğretmez, ayrıcalığı görünür kılar. -> Erzak azalırken Cenk, saklanmış sucukları bulup pişirir ve kaptana da gönderir. Beybaba bunu otoritesine saldırı sayıp reddeder. Paylaşılan yemek bile bir iktidar sorununa dönüşür. (sucuk sahnesinde paylaşım var, reddeden kaptan)",
+"Ev işlerini kamarot Nadir üstlenir, toy Alper'e çocuk gibi davranılır. -> Yemeği kamarot Nadir yapar, toy Alper'e çocuk gibi davranılır. (kaynak yemekten söz ediyor)",
+"Konuşmaz, bir gün kaybolur. -> Neredeyse hiç konuşmaz, bir gün kaybolur. (bir iki sözü var)",
+"İktidarın kapısı önünde herkes kendi payını düşünür. -> Soru onu itaat ile isyan arasında bırakır. ('herkes' kaynakta yok, anlam bulanık)",
+"Sarmaşık gemiyi sarar, İsmail'in başından bile çıkar. -> Sarmaşık İsmail'in yarılan başından çıkar ve gemiyi sarar. (sıra ters)"
 ]
 }

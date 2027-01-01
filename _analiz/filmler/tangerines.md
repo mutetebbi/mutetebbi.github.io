@@ -4,33 +4,44 @@ ad: Mandalina Bahçesi
 tema: savaş, insanlık, düşman, misafirlik, toprak
 etiket: özgün senaryo, savaş
 soru: Düşmanımızı tanısak, onu öldürebilir miydik?
-ozet: Abhazya'da savaş sürerken köylerinden ayrılmayan iki Estonyalı, mandalina hasadını kurtarmaya çalışır. Kapılarının önündeki çatışmadan iki düşman asker yaralı çıkar. Yaşlı Ivo ikisini de evine alır ve onlardan tek bir söz ister.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Tangerines_(film) ; East European Film Bulletin | https://eefb.org/perspectives/zaza-urushadzes-tangerines-mandariinid-2013/ ; American University, World Cinema | https://edspace.american.edu/worldcinema/2019-collection/georgia-tangerines-%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%A0%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-2013/
+ozet: Abhazya'da savaş sürerken köylerinden ayrılmayan iki Estonyalı, mandalina hasadını kurtarmaya çalışır. Kapılarının önündeki çatışmadan iki düşman savaşçı yaralı çıkar. Yaşlı Ivo ikisini de evine alır ve onlardan tek bir söz ister.
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Tangerines_(film) ; East European Film Bulletin | https://eefb.org/perspectives/zaza-urushadzes-tangerines-mandariinid-2013/ ; American University, World Cinema | https://edspace.american.edu/worldcinema/2019-collection/georgia-tangerines-%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%A0%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-2013/ ; Wikipedia, Urushadze | https://en.wikipedia.org/wiki/Zaza_Urushadze ; Cinema Without Borders, Zaza Urushadze ile söyleşi | https://cinemawithoutborders.com/?p=14212 ; NPR | https://www.npr.org/2015/04/21/399422603/tangerines-enemies-on-neutral-territory-in-a-time-of-war
 
-## Yönetmen ve bağlam
-> Zaza Urushadze filmin hem yazarı hem yönetmenidir. Hikâye 1992'de başlayan Abhazya savaşında geçer. Abhazya, yeni bağımsız olmuş Gürcistan'ın içinde, Rusya'nın desteklediği ayrılıkçı bir bölgedir. Buradaki Estonyalı yerleşimlerin geçmişi 19. yüzyıla uzanır.
-> Savaş gelince köyün öteki Estonyalıları gider, yalnızca Ivo ile Margus kalır. İkisi de çatışan taraflardan birine ait değildir. Film savaşa bu kıyıdan bakar ve kimin haklı olduğunu sormak yerine, insanın insana ne borçlu olduğunu sorar.
+## Yönetmen: Zaza Urushadze
+- 1965'te Tiflis'te doğar, 2019'da ölür. Şota Rustaveli Tiyatro ve Sinema Üniversitesi'nde yönetmenlik okur. Filmlerinin bir bölümünü kendisi yazar.
+- Abhazya savaşında arkadaşlarını yitirir. Kurumların örgütlediği öldürmeyi kabul etmediğini ve sinemasıyla bir şeyi değiştirmek istediğini söyler.
+- Bütün insanları eşit görür, din ve milliyete göre ayrılmalarını gereksiz bulur. İnsani değerleri siyasetin önüne koyar.
+- Ivo'nun değerlerini kendi dedesininkilere benzetir. Nika'nın ardında da savaşa kimseye haber vermeden giden ünlü bir Gürcü oyuncu vardır.
+- Gösterişsiz ve klasik bir anlatım seçer. Kişileri uzak bir yerde bir araya getirir, ahlaki bir soruyu onların davranışlarıyla sınar.
 ## Anlatım
-> Film soğuk görünen bir ormanda, Ivo'nun atölyesinde başlar. Görüntü yönetmeni Rein Kotov'dur. Hikâyenin büyük bölümü Ivo'nun evinde geçer. Savaş dışarıda sürerken, iki düşmanın aynı çatı altındaki bakışları ve atışmaları asıl gerilim olur.
-> East European Film Bulletin yazısı, Lembit Ulfsak'ın Ivo'ya güven veren bir kalıcılık kattığını söyler. Giorgi Nakashidze'nin Ahmed'inde ise sert bir mizah bulur. Biri yerinden kıpırdamaz, öteki yavaş yavaş değişir. Filmin hareketi bu iki oyunculuğun arasındadır.
+- Hikâyenin büyük bölümü Ivo'nun evinde geçer. Savaş dışarıdadır, ama asıl gerilim aynı çatı altındaki iki düşman arasındadır.
+- Kamera çoğu planda hafifçe hareket eder. Bu sakin akış, kişileri yargılamadan izlemeye yarar.
+- Mandalinanın turuncusu savaşın karanlığıyla karşıtlık kurar. Renk, yaşamın orada sürdüğünü hatırlatır.
+- Ivo'nun sessiz kararlılığı ile Ahmed'in sert mizahı birlikte ilerler. Gülmek, iki düşmanın birbirini duymasını sağlar.
 ## Film analizi
-### Sandık yapmak yarına inanmaktır
-> Ivo tahta keserken Çeçen paralı askerler Ahmed ile Ibrahim gelir. Sorularına korkmadan cevap verir, yaptığı şey mandalina sandığıdır. Askerler onun verdiği ekmekle ayrılır. Ahmed, Ivo gibi cesur adamların yaşlanmasına üzüldüğünü söyler.
-> Margus hasattan sonra gitmeyi düşünür. Ivo ise köyünden kopmaz. Herkesin kaçtığı bir yerde meyve için sandık yapmak, savaşın takvimini kabul etmemektir. Ivo'nun neden kaldığı ise açık bir soru olarak durur.
-### Ev, kendi yasasını koyar
-> Margus'un evinin önündeki çatışmadan her taraftan bir kişi sağ çıkar: Ahmed ve Gürcü asker Nika. Ivo ikisini de evine alır, yaralarına bakar. Çatısının altında birbirlerinden öç almayacaklarına söz verdirir.
-> Ivo'nun bu yasayı uygulatacak bir ordusu yoktur. Gücü, baktığı insanlardan söz istemesinden gelir. Söz tutuldukça evin eşiği, cephe hattından daha gerçek bir sınır olur.
-### Düşman, çay masasında yüz kazanır
-> Ahmed ile Nika çay içerken birbirine laf atar. Öfke yavaş yavaş saygıya döner. Aynı masada oturan kişi bir bayrak olmaktan çıkar, huyu ve sesi olan birine dönüşür.
-> Abhaz askerler gelince Ahmed, Ivo'nun isteğiyle Nika'yı başındaki yara yüzünden konuşamayan bir Çeçen olarak tanıtır. Öç almak istediği adamı bir yalanla korur. Bir cümle, Nika'nın kimliğini ve kaderini değiştirmeye yeter.
-### Savaş, uğruna dövüşülen toprağı vurur
-> Askerler mandalinaları toplamaya yardım sözü verir, ama o gece bombardıman Margus'un mülkünü yok eder. Toprak için dövüşenler, toprağın verdiğini korumaz. Ahmed ona savaşta kazandığı parayı önerir. Margus böyle kazanılmış parayı almaz. Yıkılmış bir adamın elinde hâlâ bir ölçü vardır.
-### Kimliğe silahı tutan karar verir
-> Silahlı askerler eve gelir, Ahmed'i Gürcü olmakla suçlar ve öldürmeye hazırlanır. Nika evden ateş açar. Gürcü asker, Gürcü sanılan bir Çeçen'i kurtarmak için dövüşür. Çatışmada Margus ile Nika ölür.
-> Bu askerler Rus olarak da anılır. Urushadze ise kim olduklarının yoruma açık olduğunu söyler. Bu belirsizlik anlamlıdır. Ahmed ile Nika birbirini tanıyana kadar aynı körlükle bakmıştır.
-### Mezarlıkta taraf yoktur
-> Ivo ile Ahmed ölüleri gömer. Nika, Ivo'nun savaş başladığında ölen oğlunun yanında yatar. Ivo'nun neden gitmediği sorusu, bu mezarın başında bir cevaba yaklaşır. Ahmed'e, ölen o olsaydı onu da aynı yere gömeceğini söyler.
-> Ahmed, Nika'nın Gürcüce müzik kasetini dinleyerek Çeçenistan'a, evine doğru yola çıkar. Orayı da birkaç yıl içinde benzer bir savaş bekler. Bir evin barışı savaşı durdurmaz. Yine de düşmanın şarkısı artık Ahmed'in arabasında çalar.
+### Savaşın ortasında üçüncü yer
+- Abhazya, yeni bağımsız olan Gürcistan'ın içinde, Rusya'nın desteklediği ayrılıkçı bir bölgedir. 1992'de savaş çıkınca 19. yüzyıldan beri burada yaşayan Estonyalıların çoğu gider.
+- Ivo ile Margus iki tarafa da ait değildir. Bu konum onlara çatışmayı bayrakların dışından görme imkânı verir.
+- Yine de tarafsızlık onları korumaz. Savaş, kendisine katılmayanın bahçesini de yıkar.
+### Misafirlik yasası
+- Ivo yaralı Ahmed'i de Nika'yı da evine alır ve çatısının altında öç almayacaklarına söz verdirir.
+- Evin kuralı cephenin kuralını askıya alır. Misafir, kim olursa olsun korunur.
+- Ivo'nun otoritesi silahtan gelmez. Sözüne ağırlık veren şey, iki yaralıya da aynı özenle bakmasıdır.
+### Düşmanın yüzü
+- Uzaktaki düşman bir addır: Gürcü ya da Çeçen. Çay masasında ise huyu, sesi ve inadı olan bir insana dönüşür.
+- Ahmed başta Nika'dan öç almak ister. Abhaz askerler gelince, Ivo'nun isteğiyle onu konuşamayan bir Çeçen diye tanıtır ve hayatını kurtarır.
+- Tek bir yalan Nika'nın kimliğini değiştirmeye yeter. Uğruna ölünen milliyet, bir anda başka bir ada dönüşebilir.
+### Toprak ve meyve
+- Herkes toprak için savaşır, mandalinayı toplayacak kimse kalmaz. Film toprağa sahip olmak ile ona emek vermeyi ayırır.
+- Bombalar Margus'un mülkünü yok eder. Ahmed savaşta kazandığı parayı önerir, Margus almaz. Yıkımdan gelen para, yıkılanı onaramaz.
+- Sandık yapmak, yarına inanmaktır. Aynı eller sonunda ölüleri gömmek zorunda kalır.
+### İnsanlık ve siyaset
+- Film savaşın nedenlerini uzun uzun açıklamaz, ortak insanlığı öne çıkarır. Bu seçim barış çağrısını sadeleştirir, tarihsel sorumlulukları ise geride bırakır.
+- Yine de sonda gelen askerler, bu yerel çatışmanın arkasında daha büyük bir gücün bulunduğunu düşündürür.
+### Son sahneler
+- Gelen askerler Ahmed'i Gürcü sanıp öldürmek ister. Gürcü Nika onu kurtarmak için ateş açar. Yanlış kimlik ölüm getirir, dostluk ise kimliği aşar.
+- Margus ile Nika ölür. Ivo, Nika'yı savaşın başında ölen oğlunun yanına gömer. Ahmed ölseydi onu da oraya gömeceğini söyler. Yasını öfkeye çevirmez.
+- Ahmed, Nika'nın Gürcüce kasetini dinleyerek evine döner. Çeçenistan'ı da yakında savaş bekler. Bir evin barışı savaşı bitirmez, ama nefretin kaçınılmaz olmadığını kanıtlar.
 ## Hatırla
 - Yönetmen: Zaza Urushadze, Estonya ve Gürcistan ortak yapımı, 2013
 - Oyuncular: Lembit Ulfsak (Ivo), Elmo Nüganen (Margus), Giorgi Nakashidze (Ahmed), Mikheil Meskhi (Nika)

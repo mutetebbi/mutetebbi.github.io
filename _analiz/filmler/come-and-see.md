@@ -6,32 +6,45 @@ etiket: edebiyat uyarlaması, gerçek olay, savaş, çocuk gözünden
 kaynak: Ales Adamoviç'in "Hatın" romanı ve yakılan köylerden kurtulanların tanıklıklarını derleyen ortak kitabı
 soru: Korkunç olanı gören bir çocuk, çocuk kalabilir mi?
 ozet: Nazi işgalindeki Belarus'ta Florya adlı bir çocuk gömülü bir tüfek bulur ve partizanlara katılır. Savaşı bir macera gibi hayal eder. Film onun yanından ayrılmaz ve gördüklerini seyirciye de gösterir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Come_and_See ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-come-and-see-1985 ; Come and See: Orphans of the Storm, Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/7003-come-and-see-orphans-of-the-storm ; Jeremy Carr, Film International | https://filmint.nu/elem-klimovs-come-and-see-criterion-collection-jeremy-carr/ ; Klimov's Come & See as a Work of Cinematic Response, Laura Brubaker | https://www.bu.edu/writingprogram/journal/past-issues/issue-3/brubaker
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Come_and_See ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-come-and-see-1985 ; Come and See: Orphans of the Storm, Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/7003-come-and-see-orphans-of-the-storm ; Jeremy Carr, Film International | https://filmint.nu/elem-klimovs-come-and-see-criterion-collection-jeremy-carr/ ; Klimov's Come & See as a Work of Cinematic Response, Laura Brubaker | https://www.bu.edu/writingprogram/journal/past-issues/issue-3/brubaker ; Wikipedia, Klimov | https://en.wikipedia.org/wiki/Elem_Klimov
 
-## Yönetmen ve bağlam
-> Elem Klimov savaşı çocukken görür. 1933 doğumludur, Stalingrad'ın yıkımına tanık olur ve ailesiyle birlikte bir mavnayla kentten kaçar. Senaryoyu birlikte yazdığı Ales Adamoviç de ergenlik çağında Belarus partizanlarıyla savaşmıştır. Filmin çocuk kahramanı, iki yazarın da yabancısı olmadığı bir yerden konuşur.
-> Sovyet sinema kurumu Goskino projeyi sekiz yıl engeller, senaryoyu natüralist olmakla suçlar. Filmin ilk adı "Hitler'i Öldür"dür. Yeni ad Vahiy Kitabı'nın altıncı bölümünden gelir ve mahşerin dört atlısının getirdiği yıkımı görmeye çağırır. Öldürme buyruğunun yerini tanıklık çağrısı alır.
+## Yönetmen: Elem Klimov
+- 1933'te Stalingrad'da doğar. Kent yıkılırken annesi ve bebek kardeşiyle Volga'yı geçerek kaçar. Çocukken yaşadığı bu kaçış, son filminin kaynaklarından biridir.
+- İlk uzun filmleri güldürüdür, biri Sovyet bürokrasisiyle alay eder. Sansürle sık karşılaşır, Agony yıllarca gösterilemez.
+- Yönetmen olan eşi Larisa Şepitko 1979'da bir trafik kazasında ölür. Klimov bundan sonra yalnızca trajediler çeker.
+- Bürokrasinin baskısına, yetenekli insanın dışlanmasına, savaşın açtığı yaraya ve kayba döner.
+- Gel ve Gör son filmidir. Yıllar sonra, yapabileceği her şeyi yaptığını düşündüğü için film çekme isteğini yitirdiğini söyler.
 ## Anlatım
-> Aleksei Rodionov'un kamerası sık sık Steadicam'le hareket eder ve yüzlere çok yaklaşır. Mark Le Fanu, Criterion'daki denemesinde doğrudan karşıya yönelen bakışı filmin üslup imzası sayar. Bu bakış, seyirciyi olayların tanığı yapar.
-> Bombardımanda Florya'nın kulakları duymaz olur. Ses boğulur, geriye hafif bir çınlama kalır. Artık savaşı onun kulağından dinleriz. Yüzü de hikâyeyi taşır. Ebert onun başta yaşından küçük, sonlara doğru ise çok daha yaşlı göründüğünü yazar.
+- Kamera yüzlere çok yaklaşır, kişiler doğrudan bize bakar. İzleyici olayın tanığı yerine konur ve bu bakıştan kaçamaz.
+- Bombardımanda Florya sağırlaşır, ses boğulur ve geriye bir çınlama kalır. Savaşı onun kulağından duyarız.
+- Florya'nın yüzü giderek yaşlanır. Gördükleri bedenine yazılır, söze gerek kalmaz.
+- Köy yakılırken başka bir yere kesme yapılmaz. Kamera geride durup bakar, vahşeti heyecanlı bir gösteriye çevirmez.
 ## Film analizi
-### Oyun, tüfek bulununca biter
-> Çocuklar kumda savaştan kalma silah arar. Yaşlı bir köylü onlara bağırır, çünkü silah aramaları köyün başına misilleme getirebilir. Küçük bir oğlan sesini kalınlaştırıp onunla alay eder. Aynı silah çocuk için macera, yaşlı adam için felakettir.
-> Partizanlar, annesinin karşı çıkmasına rağmen Florya'yı götürür. Florya yeni ayakkabılarını bir savaşçının eskileriyle değiştirir. Birlik yola çıkınca komutan Kosaç onu geride bırakır. Florya ağlayarak uzaklaşır. Kahramanlık hayalinin altından bir çocuğun kırgınlığı çıkar.
-### Yağmurdaki dans, kaybedilecek olanı gösterir
-> Florya ile Glaşa ormanda baş başa kalır. Florya dallardan bir barınak kurar, bir kuş gagasını içeri uzatır. Yağmurda Glaşa ters duran bir bavulun üstünde dans eder. Savaş kısa bir an için geri çekilir ve iki genç kendi yaşlarına döner. Film neyin yok edileceğini önce böyle tanıtır.
-### Gerçeği görmek, onu söylemekten önce gelir
-> Florya'nın evi boştur, çorba tenceresi hâlâ sıcaktır. Florya ailesinin yakındaki bir adaya gittiğine inanmak ister. Glaşa üst üste yığılmış ölüleri görür ve bunu bataklıkta haykırır. Ebert çamurun yüzeyini canlı, kötücül bir deriye benzetir. Florya bu ağırlığın içinde hem ilerlemeye hem inanmamaya çalışır.
-> Köyün yaşlısı benzinle yakılmıştır. Ölümleri doğrular ve silah uyarısını hatırlatır. Kumdaki oyun bu anda suçluluğa dönüşür. Florya kendini bataklıkta boğmaya kalkar, Glaşa ile köylüler onu durdurur.
-### Katliam, kendine hatıra fotoğrafı ister
-> Perehodi'de askerler köylüleri tek bir yapıya doldurur. Florya onları uyarmaya çalışır, sonra o da içeri itilir. Dışarı çıkmayı başarır ve yapının yanışını izler. Ebert, sahneyi uzakta durup bakan kamerası için över. Seyirciye bakışını kaçıracağı bir yer bırakılmaz.
-> Bir Alman subayı, tabancasını Florya'nın başına dayayıp fotoğraf için poz verir. Çocuğun korkusu bir hatıra nesnesine çevrilir. Bu fotoğraf da bir kayıttır, ama bakış katilindir. Film kendi bakışını onun karşısına koyar.
-### Yakalananlar sorumluluğu birbirine atar
-> Partizanlar Almanları ve işbirlikçileri ele geçirir. Tutsaklar yalvarır, suçu fanatik bir subaya yükler. İçlerinden biri ötekilerin üstüne benzin döker, ardından partizanlar hepsini vurur. Köyü yok eden ateş, bu kez ceza olarak akla gelir.
-> Florya, tecavüze uğramış bir kadının kendinde olmadan yürüdüğünü görür. Kadın Glaşa'yı andırır. Ceza yerini bulsa da hiçbir şey onarılmaz.
-### Tarih geri sarılır, geri alınamaz
-> Florya, su birikintisindeki Hitler portresine defalarca ateş eder. Hitler'in hayatından görüntüler tersine akar. Annesinin kucağındaki bebeğe gelince Florya durur ve ağlar. Nefreti, bir çocuğun karşısında sınırına varır.
-> Ebert için bu bölüm umut vermez, çünkü olup biten hiçbir zaman silinemez. Kapanıştaki yazı, Belarus'ta 628 köyün halkıyla birlikte yakıldığını bildirir. Florya partizanlara yeniden katılır, Mozart'ın Lacrimosa'sı duyulur. İlk ad öldürmeyi buyuruyordu. Filmin son sorusu, öldürmenin neyi değiştirebileceğidir.
+### Oyunun sonu
+- Florya kumda bir tüfek bulur ve savaşı macera sanır. Köyün yaşlısı ise silah aramanın köye misilleme getirmesinden korkar.
+- Partizanlar onu annesine karşı çıkarak alır, sonra kampta bırakır. Kahramanlık hayalinin altından ağlayan bir çocuk çıkar.
+- Glaşa'nın yağmurda bir bavulun üstünde dans etmesi, iki gence kendi yaşlarını bir an için geri verir. Film neyin yok edileceğini burada gösterir.
+### Görmek ve inanmak
+- Evde çorba hâlâ sıcaktır, ama kimse yoktur. Florya ailesinin bir adaya gittiğine inanmak ister.
+- Glaşa üst üste yığılmış ölüleri görür ve bunu bataklıkta söyler. İnsan, taşıyamayacağı gerçeği görmemeyi seçebilir.
+- Filmin adı Vahiy Kitabı'ndan gelir, mahşerin yıkımına tanık olmaya çağırır. Görmek burada ahlaki bir yüktür.
+### Sağ kalanın suçu
+- Yanmış yaşlı adam, silah uyarısını Florya'ya hatırlatır. Çocuk ailesinin ölümünü kendi oyununa bağlar ve canına kıymaya kalkar.
+- Asıl suç köyü yok edenlerindir. Savaş, suçluluğu kurbanın içine yerleştirerek yıkımını sürdürür.
+### Katliamın düzeni
+- Perehodi'de köylüler tek bir yapıya doldurulur ve yakılır. Florya uyarmaya çalışır, içeri itilir ve dışarı çıkmayı başarır. Öldürme anlık bir öfkeden çıkmaz, düzenli bir iş gibi yürür.
+- Bir Alman subayı, Florya'nın başına tabanca dayayıp fotoğraf çektirir. Kurbanın korkusu, katilin hatırası olur.
+- Film de bir görüntüdür, ama tersini yapar. Katilin hatıra saydığı şeyi insanlığa karşı bir kanıta çevirir.
+### Soykırım ve tarih
+- Perehodi tek bir köyün hikâyesi olarak kalmaz. Kapanıştaki yazı, Belarus'ta 628 köyün bütün halkıyla yok edildiğini bildirir.
+- Senaryo, yakılan köylerden sağ kalanların tanıklıklarına da dayanır. Florya'nın yüzü bu tanıkların yüzünü temsil eder.
+### Öç ve adalet
+- Yakalananlar yalvarır, suçu fanatik bir subaya yükler. İçlerinden biri ötekilerin üstüne benzin döker, partizanlar hepsini vurur.
+- Ceza yerini bulur, ama hiçbir şey onarılmaz. Öç alanın da aynı ateşe yaklaşması rahatsız eder.
+### Son sahneler
+- Florya, Hitler'in portresine ateş eder. Her atışta Hitler'in hayatından görüntüler geriye doğru akar ve annesinin kucağındaki bebeğe kadar gelir.
+- Bebeğin önünde durur ve ağlar. Bir bebeği ileride yapacakları yüzünden vurmak, çocukları yok edenlerin mantığına katılmak olurdu. Florya her şeye karşın insan kalır.
+- Görüntüler geriye sarılır, ama ölüler geri gelmez. Florya partizanlara yetişir ve savaş sürer. Film tarihin geri alınamayacağını, geriye bakma ve hatırlama sorumluluğunun kaldığını söyler.
 ## Hatırla
 - Yönetmen: Elem Klimov, Sovyetler Birliği, 1985
 - Oyuncular: Aleksei Kravchenko (Florya), Olga Mironova (Glaşa), Liubomiras Laucevičius (Kosaç), Vladas Bagdonas (Rubej)

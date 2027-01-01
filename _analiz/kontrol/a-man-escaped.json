@@ -1,15 +1,15 @@
 {
-"dosya": "dea01995eb8af3e5c7e85fb830b37aa486f3563c691261427c710119136c554a",
+"dosya": "627a0866e1d7a97a0ebfe8a2d61ed9e769867076eace9861ddcd5ec99b13c099",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "André Devigny'nin anılarından uyarlama; Devigny Montluc'ta tutulan bir direnişçi"
+"kanit": "Direnişçi André Devigny'nin anılarından uyarlama, Montluc'tan kaçış"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Alt başlık 'Le Vent souffle où il veut', Yuhanna 3:8'e gönderme; İtalyanca Vikipedi de alt başlığı veriyor"
+"kanit": "Alt başlık 'Le Vent souffle où il veut', Yuhanna 3:8'e gönderme"
 },
 "3": {
 "tur": "yorum"
@@ -20,7 +20,7 @@
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Lyon, 1943, Montluc hapishanesi; Fontaine bir direnişçi"
+"kanit": "Lyon, 1943, Montluc; Fontaine bir direnişçi"
 },
 "6": {
 "tur": "olgu",
@@ -30,45 +30,47 @@
 "7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Hazırlığı elle yapıyor, duvara vurarak haberleşiyor, sonunda Jost'a güvenmeye karar veriyor"
+"kanit": "Elle hazırlık, duvara vurarak haberleşme, sonunda Jost'a güvenme kararı"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Bresson savaşta Almanlar tarafından savaş esiri olarak tutulmuş"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bresson/",
+"kanit": "25 Eylül 1901 doğumlu; önce ressam olmak ister; bir yıl kadar savaş esiri; 40 yılda 13 uzun film. İlk kısa filmi esirlikten önce, 1934'te"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Film, 1943'te Montluc'tan kaçan Devigny'nin anılarına dayanıyor"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bresson/",
+"kanit": "'Cinema'yı filme alınmış tiyatro sayıp reddeder; profesyonel olmayan 'modeller', tekdüze konuşma"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Devigny Bresson'un danışmanı; anlatısı 1954'te, anısı 1956'da yayımlanmış"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bresson/",
+"kanit": "Bütün figür yerine eller, ayaklar, kapı kolları; olaylar kadraj dışında bırakılır, ses taşır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Kahraman Teğmen Fontaine"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bresson/",
+"kanit": "Katolikliği kaderci Jansenizm biçimindedir; özgür irade ile belirlenim teması yinelenir"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Bresson'un düşündüğü ilk başlık 'Aide-toi'"
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bresson/",
+"kanit": "Hapishane hem iki filmin mekânı hem ruhsal bir motif; açıkça mutlu sonu olan tek film bu"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Başlık 'Heaven helps those who help themselves' sözünün parçası"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Başlık kaçışın gerçekleştiğini baştan söylüyor"
 },
 "14": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Alt başlık 'Le Vent souffle où il veut', Yuhanna 3:8'e gönderiyor"
+"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
+"kanit": "Düz, tonsuz dış ses; Ebert yazısında anlatının yalnızca olanı söylediği yazıyor"
 },
 "15": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
+"kanit": "Öldürmeler kadraj dışında, yalnızca sesle veriliyor"
 },
 "16": {
 "tur": "yorum"
@@ -76,56 +78,56 @@
 "17": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Neredeyse bütün oyuncular profesyonel değil"
+"kanit": "Düşünülen ilk başlık 'Aide-toi'; alt başlığın Yuhanna 3:8'den olduğu Vikipedi'de"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Leterrier o sırada Sorbonne'da felsefe öğrencisi"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Terry kelepçe için çengelli iğneyi sağlıyor, Orsini kancayı öğütlüyor, Jost hücreye sonradan veriliyor"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
-"kanit": "Bresson oyuncularına 'model' diyor"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Arabadan atlıyor ve hemen yakalanıyor"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
-"kanit": "Yönetmen 'acting' istemiyor, oyuncular bedensel eylemleri yerine getiriyor"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Kaşığı biliyor, haftalarca ek yerlerini oyuyor; ip çarşaf ve karyola telinden"
 },
 "21": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
-"kanit": "Anlatı yalnızca gerçekten olanı söylüyor; tonun düz olduğu Pipolo'da"
+"tur": "yorum"
 },
 "22": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
-"kanit": "Öldürmeler kadraj dışında, yalnızca sesle veriliyor"
+"tur": "yorum"
 },
 "23": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
+"kanit": "Duvara vuruşlar Blanchet'nin intihar girişimini kesiyor; Blanchet sonra ip için battaniyesini veriyor. Yaşlı olduğu Vikipedi'de"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Fontaine kaçmak için doğru anı bekliyor, kamera sol elinin kapı kolunu yokladığını gösteriyor"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Orsini'nin denemesi başarısız; idamı beklerken Fontaine'e kanca yapmasını söylüyor"
 },
 "25": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Arabadan atlıyor, hemen yakalanıyor, kelepçeleniyor ve dövülüyor"
+"tur": "yorum"
 },
 "26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Atladıktan hemen sonra yakalanıyor"
+"kanit": "İdam kararından sonra genç asker François Jost veriliyor; muhbir kuşkusu; birlikte kaçmazlarsa öldürmek zorunda"
 },
 "27": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Kuşkusuna karşın Jost'a güvenmeye karar veriyor"
 },
 "28": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Avluda bir Alman nöbetçiyi öldürüyor"
 },
 "29": {
 "tur": "yorum"
@@ -133,227 +135,83 @@
 "30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Ahşap kapı, daha yumuşak ağaçla birleştirilmiş kalın tahtalardan"
+"kanit": "İp iç ve dış duvar arasına geriliyor, Fontaine cesaretini yitirip saatlerce oturuyor"
 },
 "31": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Kaşığın ucunu biliyor ve ek yerlerini oyuyor"
+"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
+"kanit": "Gerçekte Devigny ve hücre arkadaşı yeniden yakalanıyor, Devigny ihanetten kuşkulanıp onu bırakıyor; filmde ikisi birlikte yürüyor"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "İş haftalar alıyor"
+"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
+"kanit": "Kyrie eşliğinde yürüyüş; Bresson'un görünmez el sözü. Kyrie eleison'un 'Rab, merhamet et' demek olduğu en.wikipedia.org/wiki/Kyrie sayfasında"
 },
 "33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Her talaşı yok ediyor, hasarı gizliyor"
+"kanit": "Robert Bresson, 1956, Fransız filmi"
 },
 "34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "İpi çarşaflarından ve karyola telinden yapıyor"
+"kanit": "Oyuncu listesi beş ismi bu rollerle veriyor"
 },
 "35": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Görüntü yönetmeni Léonce-Henri Burel"
 },
 "36": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Mozart, Do minör Büyük Ayin K. 427, Kyrie"
 },
 "37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Gözetimsiz dolaşabilen gruptan Terry mektupları taşıyor, kelepçe için çengelli iğneyi sağlıyor"
+"kanit": "Alt başlık Yuhanna 3:8'e gönderiyor; başlık kaçışı söylüyor"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Yan hücrenin dolu olup olmadığını anlamak için duvara vuruyor"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Kaynak Devigny'nin anıları"
 },
 "39": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Vuruşlar komşusu Blanchet'nin intihar girişimini o anda kesiyor; yaşlı olduğu Vikipedi'de"
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Devigny 1943'te Montluc'tan kaçtı"
 },
 "40": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Blanchet son ipler için battaniyesini veriyor"
+"kanit": "Profesyonel olmayan 'modeller' ve düz dış ses"
 },
 "41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Orsini planı fazla karmaşık buluyor, koşarak kaçmayı deniyor ve yakalanıyor"
+"tur": "yorum"
 },
 "42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "İdamı beklemek üzere hücresine döndürülüyor; Fontaine'e aydınlatma parçasından kanca yapmasını söylüyor"
+"kanit": "Kapının oyulması, Orsini'nin denemesi ve duvarlar arasındaki ip anlatılıyor"
 },
 "43": {
 "tur": "yorum"
 },
 "44": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
+"kanit": "Fontaine ile Jost birlikte uzaklaşıyor"
 },
 "45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Ölüme mahkûm edildiğini öğrendikten kısa süre sonra yanına genç asker François Jost veriliyor"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Jost firardan mahkûm edildiğini söylüyor"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Fontaine onun bilgi toplamak için yerleştirildiğinden kuşkulanıyor"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Birlikte kaçmazlarsa onu öldürmek zorunda kalacağını biliyor"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Ona güvenmeye ve birlikte kaçmaya karar veriyor"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956",
-"kanit": "Bir insana duyulan inanç, söylemek istediğinin merkezinde"
-},
-"51": {
-"tur": "yorum"
-},
-"52": {
-"tur": "yorum"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Gece çatı penceresinden çatıya çıkıyorlar, geçen trenlerin gürültüsünden yararlanıyorlar"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Avluya iniyorlar, Fontaine bir Alman nöbetçiyi öldürüyor"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "İp iç ve dış duvar arasına geriliyor, Fontaine cesaretini yitirip saatlerce oturuyor"
-},
-"57": {
-"tur": "yorum"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Fontaine ile Jost, Mozart'ın Do minör ayininden Kyrie eşliğinde özgürlüğe yürüyor; Lyon sokağına iniş Vikipedi'de"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Pipolo gerçek olayda sonucun farklı olduğunu anlatıyor"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Devigny ve hücre arkadaşı yeniden yakalanıyor, Devigny ihanetten kuşkulanıp onu bırakıyor"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Fontaine ve Jost fark edilmeden yürüyüp uzaklaşıyor"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Bresson: hapishanenin üzerinde olanları yöneten görünmez bir elin mucizesini göstermek"
-},
-"63": {
-"tur": "yorum"
-},
-"64": {
-"tur": "yorum"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Robert Bresson'un 1956 tarihli Fransız filmi"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Oyuncu listesi: Leterrier Fontaine, Le Clainche François Jost, Beerblock Blanchet, Ertaud Orsini, Treherne Terry"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Görüntü yönetmeni Léonce-Henri Burel"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Mozart, Do minör Büyük Ayin K. 427, Kyrie"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Alt başlık Yuhanna 3:8'e gönderiyor; başlık kaçışın gerçekleştiğini söylüyor"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Kaynak André Devigny'nin anıları"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Devigny 1943'te Lyon'daki Montluc'tan kaçtı"
-},
-"72": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson",
-"kanit": "Profesyonel olmayan 'modeller' ve tonsuz, düz dış ses"
-},
-"73": {
-"tur": "yorum"
-},
-"74": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Kapının oyulması, Orsini'nin başarısız denemesi ve duvarlar arasındaki ip anlatılıyor"
-},
-"75": {
-"tur": "yorum"
-},
-"76": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/A_Man_Escaped",
-"kanit": "Fontaine ve Jost birlikte Montluc'tan uzaklaşıyor"
-},
-"77": {
-"tur": "olgu",
-"kaynak": "https://it.wikipedia.org/wiki/Un_condannato_a_morte_%C3%A8_fuggito",
-"kanit": "Film 1957 Cannes'da en iyi yönetmen ödülünü aldı; İngilizce Vikipedi de aynı"
+"kanit": "1957 Cannes'da en iyi yönetmen ödülü"
 }
 },
 "degisen": [
-"İdamından önce -> İdamını beklerken (kaynak idamın gerçekleştiğini söylemiyor)",
-"lambanın çerçevesinden -> hücresindeki lambanın parçalarından (kaynak 'lighting fixture' diyor)",
-"Jost firardan hüküm giymiştir -> hüküm giydiğini söyler (bilgi Jost'un kendi sözü)",
-"Terry iğneyi bulur -> ulaştırır (nereden bulduğu yazmıyor)",
-"duygu göstermeleri değil, bir işi yapmaları -> rol yapmaları değil, bedensel bir işi yerine getirmeleri (Ebert'in sözü bu)",
-"Tehlike de çoğu kez kadrajın dışından gelir -> çıkarıldı (Ebert yalnızca öldürmeler için söylüyor)",
-"siyah beyaz etiketi -> çıkarıldı (açılan sayfaların hiçbirinde yazmıyor)"
+"Esirlikten sonra sinemaya yönelir -> çıkarıldı (ilk kısa filmi 1934'te, esirlikten önce)",
+"hücre arkadaşından ayrılır -> ihanetinden kuşkulandığı hücre arkadaşını bırakır (kaynağın sözü)",
+"insanın yönetemediğini -> insanın elinde olmayanı (anlatım)"
 ]
 }

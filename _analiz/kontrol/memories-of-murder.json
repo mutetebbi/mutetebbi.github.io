@@ -1,15 +1,15 @@
 {
-"dosya": "3a624c12e6b88d12c8ec192fc9a2fba1214a8637f99d73c5802cee2d1afb300c",
+"dosya": "63cb439ffaa7c738801c282991f17dd8647fc97081c12c8c3cbccac22aa1fd25",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Senaryo Kim Kwang-lim'in Come to See Me oyununa, olaylar gerçek Hwaseong cinayetlerine dayanıyor"
+"kanit": "Kim Kwang-lim'in Come to See Me oyunu ve gerçek Hwaseong cinayetleri"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Park adamın neye benzediğini sorunca kız \"Ordinary\" diyor"
+"kanit": "Park adamın neye benzediğini sorunca kız 'Ordinary' der"
 },
 "3": {
 "tur": "yorum"
@@ -17,331 +17,206 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Kızın tek sözcüklük tarifi \"Ordinary\"; Vikipedi de adamın topluma karışacak kadar sıradan göründüğünü aktarıyor"
+"kanit": "Kızın tarifi adamın sıradan olduğudur; Vikipedi de topluma karışacak kadar sıradan göründüğünü yazar"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "İlk iki kadın Ekim 1986'da öldürülüyor; Cho'nun yazısı da Seo'nun Seul'den kasabaya gönderildiğini söylüyor"
+"kanit": "Ekim 1986'da Hwaseong'da bir kasabanın dışında iki kadın öldürülür"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Seo Seul'den gönderilen dedektif ve \"documents never lie\" diyor; Vikipedi Park'ın zorla itiraf aldığını yazıyor"
+"kanit": "Seo Seul'den gönderilir ve belgelerin yalan söylemediğini söyler; Park'ın zorla itiraf aldığı Vikipedi'de"
 },
 "7": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+"kanit": "Bong katilden çok çağın ruhunu düşünmeye yöneldiğini söyler"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/7361-memories-of-murder-in-the-killing-jar",
-"kanit": "Yazı filmi Bong'un ikinci uzun filmi diye anıyor; Seongyong Cho da ikinci işi olduğunu söylüyor"
+"kaynak": "https://en.wikipedia.org/wiki/Bong_Joon-ho",
+"kanit": "1969 Daegu doğumlu, Yonsei'de sosyoloji okur, demokrasi hareketi döneminde öğrenci gösterilerine katılır, filmlerinde toplumsal temalar ve sınıf ağır basar"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Senaryo Bong ile Shim Sung-bo'nun, oyun Kim Kwang-lim'in 1996 tarihli eseri"
+"kaynak": "https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/",
+"kanit": "Tanıdık tür kalıplarını kullanıp beklentiyi tersine çevirir; kara güldürü ve ani ton değişimleri Vikipedi'deki Bong maddesinde"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Ekim 1986 ile Nisan 1991 arasında Hwaseong'da en az on benzer cinayet"
+"kaynak": "https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/",
+"kanit": "Yoksul, engelli, yaşlı ve hakları elinden alınmış kişilere döner; filmlerde baskıcı askerî yönetim ve dosyayı aceleyle kapatmak isteyen polis yer alır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "2012 tarihli yazı katilin hiç bulunmadığını söylüyor; Vikipedi 2019'da belirlendiğini yazıyor"
+"kaynak": "https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/",
+"kanit": "Parasite'in bodrumdakileri, The Host'un yaratığı ve Memories'in kurbanları alttan yüzeye çıkan şeyler olarak sayılır"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Eylül 2019'da DNA eşleşmesi, Ekim 2019'da itiraf; Lee baldızının cinayetinden müebbet yatıyordu"
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+"kanit": "Katilden çok çağın ruhunu düşündüğünü söyler. İkinci uzun filmi olduğu Vikipedi'deki Bong maddesinde"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/7361-memories-of-murder-in-the-killing-jar",
-"kanit": "Lee filmi hapiste gördüğünü ve izlerken bir şey hissetmediğini gazetecilere söylemiş"
+"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
+"kanit": "Olay yerinde çocuklar koşuşur, yoldaki delil bulunduktan yaklaşık iki dakika sonra yok olur"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
+"kanit": "Bong dehşetin güzel manzara ile ürkütücü cesetlerin çarpışmasından doğduğunu söyler"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Yazı filmi karanlık bir gerilim ile tuhaf komedi ve kara mizahın birleşimi olarak anlatıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
+"kanit": "Katil yağmurlu gecelerde kırmızı giyenleri seçer, her cinayet gecesi radyodan aynı şarkı istenir"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Olay yerinde insanlar ve çocuklar koşuşuyor, yoldaki delil bulunduktan yaklaşık iki dakika sonra yok oluyor"
+"kaynak": "https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/",
+"kanit": "Bong'un katilin kim olduğundan çok soruşturmanın ülkenin hastalığını açığa vurmasıyla ilgilendiği yazılır"
 },
 "17": {
-"tur": "yorum"
-},
-"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Bong dehşetin güzel manzara ile ürkütücü cesetlerin çarpışmasından doğduğunu söylüyor"
+"kanit": "Park ve Cho delil uydurur, şiddetle Baek'e itiraf ettirir"
+},
+"18": {
+"tur": "yorum"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Görüntü yönetmeni Kim Hyung-koo; Cho'nun yazısı pirinç tarlaları ve kır görüntülerini anlatıyor"
+"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
+"kanit": "Polis gücü Suwon'daki gösteridedir; takviyenin gelemediğini Seongyong Cho, askerî yönetimi Walker denemesi yazar"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Cinayetler yağmurlu gecelerde oluyor ve her birinde radyodan aynı şarkı isteniyor"
+"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
+"kanit": "Tatbikat gecesi kapılar kapalı, ışıklar sönüktür, radyoda şarkı duyulur"
 },
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+"kanit": "Bong toplumsal ve siyasal durumun en az bireyler kadar suçlu olduğunu söyler"
 },
 "22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Park ve Cho, Baek'e uydurma delil ve şiddetle itiraf ettiriyor; Cho'nun yazısı şüphelinin zihinsel engelli olduğunu belirtiyor"
+"kanit": "Dedektifler Baek'in bir cinayete tanık olduğunu sonradan anlar"
 },
 "23": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Olay yeri yakınında yakalanan madencinin zorla alınan itirafı suçun ayrıntılarına uymuyor"
+"kanit": "Tanık olan Baek bilişsel engellidir, sorgulanamadan ölür"
 },
 "24": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
+"kanit": "Lokantadaki kavgada Baek kaçıp trenin altında kalır, Cho'nun yarası tetanos olur ve bacağı kesilir; çizmeleri Gwangju News yazısında"
 },
 "25": {
 "tur": "yorum"
 },
 "26": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
+"kanit": "Seo silah zoruyla itiraf almaya çalışır, Amerika'dan gelen DNA sonucu kesin değildir. Belgelerin yalan söylemediği sözü Seongyong Cho'nun yazısında"
 },
 "27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Seo, Baek'in suçu işleyemeyeceği sonucuna varıyor"
+"kanit": "Başta delil uyduran Park, Seo'yu durdurur ve Hyeon-gyu'nun gitmesine izin verir"
 },
 "28": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Seo katilin yağmurlu gecelerde kırmızı giyen kadınlara yöneldiğini çıkarıyor"
+"tur": "yorum"
 },
 "29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Kwon her cinayet gecesi yerel radyodan aynı şarkının istendiğini fark ediyor"
+"kanit": "2003'te satıcı olan Park ilk cinayet yerine uğrar, kız orada gördüğü adamı sıradan diye anlatır"
 },
 "30": {
 "tur": "yorum"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
+"kanit": "Park kameraya bakar, Bong serbest katilin filmi izleyeceğini düşünmüştür; katilin 2019'da belirlendiği Vikipedi'de"
 },
 "32": {
 "tur": "yorum"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Yazı istenen takviyenin gelemediğini anlatıyor"
-},
-"34": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Polis gücü Suwon'daki gösteride; Seongyong Cho da yakın kentteki öğrenci gösterisini neden gösteriyor"
-},
-"35": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Tatbikat gecesi kapılar kapalı, ışıklar sönük, dedektifler radyoda şarkıyı duyuyor"
-},
-"36": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Yazı polisi askerî diktatörlüğün kılıçlarından biri sayıyor"
-},
-"37": {
-"tur": "yorum"
-},
-"38": {
-"tur": "yorum"
-},
-"39": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Park ile Seo, Baek'in bir cinayete tanık olduğunu sonradan anlıyor"
-},
-"40": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Baek'in babasının lokantasında sarhoş Cho kavga çıkarıyor"
-},
-"41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Baek panikle kaçıyor, trenin önüne düşüp ölüyor"
-},
-"42": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Baek cinayete tanık olmuş, sorulamadan ölüyor; itiraf ondan zorla alınmıştı"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Kavgadaki bakımsız yara tetanosa dönüşüyor, bacak kesiliyor"
-},
-"44": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Cho'nun her tıkanmada ilk işi çizmelerini kullanmak; bacağının kesildiği Vikipedi'de"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Seo, Hyeon-gyu'yu gözlerken uyukluyor ve onu kaybediyor; şarkıyı isteyen kişi Hyeon-gyu"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Bunun ardından bir öğrenci kız öldürülüyor"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Seo, Hyeon-gyu'ya saldırıyor ve silah zoruyla itiraf almaya çalışıyor"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac",
-"kanit": "Kore'de donanım olmadığı için inceleme ABD'den bekleniyor; sonucun belirsiz olduğu Vikipedi'de"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Park, Seo'nun ateş etmesini engelliyor"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Başta uydurma delil kullanan Park sonda Hyeon-gyu'yu bırakıyor; Gwangju News de \"aradığımız o değil\" dediğini aktarıyor"
-},
-"52": {
-"tur": "yorum"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "2003'te geçen son bölümde Park satıcı olarak çalışıyor"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Park ilk cinayetin yerine uğruyor"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Küçük kız orada bir adam gördüğünü söylüyor"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Park adamın neye benzediğini soruyor, kız \"Ordinary\" diyor"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Song Kang-ho dönüp doğrudan kameraya bakıyor"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Bong'un, serbest katilin filme geleceğine inandığı ve onu kaçmayan gözlerle karşılamak istediği aktarılıyor"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "yorum"
-},
-"61": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
 "kanit": "Yönetmen Bong Joon Ho, 2003 tarihli Güney Kore filmi"
 },
-"62": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Oyuncu listesi altı oyuncuyu da bu rollerle veriyor"
+"kanit": "Oyuncu listesi altı oyuncuyu da bu rollerle verir"
 },
-"63": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
 "kanit": "Görüntü yönetmeni Kim Hyung-koo"
 },
-"64": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
 "kanit": "Müzik Taro Iwashiro"
 },
-"65": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
 "kanit": "Come to See Me, Kim Kwang-lim, 1996"
 },
-"66": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Olaylar 1986'da başlıyor, son bölüm 2003; askerî diktatörlük Cho'nun yazısında geçiyor"
+"kanit": "Olaylar 1986'da başlar, son bölüm 2003'tedir; askerî yönetim Walker denemesinde"
 },
-"67": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Hwaseong seri cinayetleri, Lee Choon-jae 2019'da belirlendi"
+"kanit": "Hwaseong seri cinayetleri, Lee Choon-jae 2019'da belirlenir"
 },
-"68": {
+"40": {
 "tur": "yorum"
 },
-"69": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
 "kanit": "Karartma ve kameraya bakış bu yazıda, lokanta kavgası, tren ve silahlı sahne Vikipedi'de"
 },
-"70": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Yağmurlu gece, kırmızı giysi ve istenen şarkı cinayetlerin ortak yanı"
+"kanit": "Yağmurlu gece, kırmızı giysi ve istenen şarkı cinayetlerin ortak yanıdır"
 },
-"71": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/",
-"kanit": "Yazı Seo'nun şüpheli döven, Park'ın ise suçlamayan kişiye dönüştüğünü anlatıyor"
+"kanit": "Seo şüpheliyi döven, Park ise suçlamayan kişiye dönüşür"
 },
-"72": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Katil bulunamıyor, Park kameraya bakıyor"
+"kanit": "Katil bulunamaz, Park kameraya bakar"
 },
-"73": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Memories_of_Murder",
-"kanit": "Bong San Sebastián'da en iyi yönetmen ödülünü aldı"
+"kanit": "Bong San Sebastián'da en iyi yönetmen ödülünü alır"
 }
 },
 "degisen": [
-"\"Sıradan biriydi.\" -> \"Sıradan.\" (kaynaktaki söz tek sözcük: Ordinary)",
-"Eldeki tek tarif -> Küçük kızın verdiği tarif (sağ kalan kurban da yumuşak elleri anlatıyor)",
-"Tek tanık -> tanık (sağ kalan bir kurban daha var)",
-"İçgüdüsüne güvenen Park -> Zorla itiraf alan Park (içgüdü kaynakta doğrulanamadı; ozet, son paragraf ve karşıtlık satırı)",
-"Yağmurla ve traktörlerle yok olan deliller, sorguda kaba güldürü -> koşuşan çocuklar ve dakikalar içinde yok olan delil (kaynakta görülen kadarı)",
-"Şefin devriye istemesi -> takviye bulunamaması (isteyenin kim olduğu doğrulanamadı)",
-"Cho'nun yarayı Baek'ten alması -> kavgada aldığı yara",
-"O gece bir öğrenci kız öldürülür -> Ardından",
-"Küçük bir kasaba -> bir kasaba (küçük olduğu doğrulanamadı)",
-"Kanala eğilip bakması çıkarıldı (doğrulanamadı)",
-"Kaynakçaya Seongyong Cho'nun eleştirisi eklendi"
+"Bu birikim topluma bakışına da yansır. -> Filmlerinde toplumsal meseleler ağır basar.",
+"Kurumlar onları korumakta yetersiz kalır ya da yozlaşmıştır. -> Polis ve devlet gibi kurumlar bu insanlara çoğu kez güven vermez.",
+"Yöntem ve sezgi aynı yerde tıkanır. -> Belge de zor da aynı yerde tıkanır.",
+"aynı zamanda salondaki herkese sorar. Katil 2019'da belirlenir, ama o dönemin sorumluluğu sorusu açık kalır. -> aynı zamanda salondaki herkese döner. Katil 2019'da belirlenir, ama dönemin sorumluluğu açık bir soru olarak kalır."
 ]
 }

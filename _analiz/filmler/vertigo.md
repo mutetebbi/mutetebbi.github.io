@@ -5,36 +5,47 @@ tema: takıntı, kimlik, arzu, ölüm, yanılsama
 etiket: edebiyat uyarlaması
 kaynak: Pierre Boileau ve Thomas Narcejac'ın "D'entre les morts" adlı romanı
 replik: Only one is a wanderer. Two together are always going somewhere. | Tek kişi başıboş gezer. İki kişi hep bir yere gidiyordur. | Madeleine
-neden: Söz romantik görünür, ama Scottie'yi bir tuzağa yaklaştırır. İki kişinin birlikte gittiği yer bir uçurumdur.
+neden: Söz romantik görünür, ama Scottie'yi takıntısına biraz daha bağlar. İki kişinin birlikte gittiği yer bir uçurumdur.
 soru: Sevdiğimiz bir insan mıdır, ona yüklediğimiz görüntü mü?
 ozet: Yükseklik korkusu yüzünden polisliği bırakan Scottie, eski bir tanıdığının karısını izlemeyi kabul eder. Madeleine sanki geçmişten bir kadının etkisi altındadır. Scottie onu korumaya çalışırken kendi takıntısına kapılır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Vertigo_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-vertigo-1958 ; Filmsite, 2. bölüm | https://www.filmsite.org/vert2.html
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Vertigo_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-vertigo-1958 ; Filmsite, 2. bölüm | https://www.filmsite.org/vert2.html ; Filmsite, 1. bölüm | https://www.filmsite.org/vert.html ; UMBC, film özeti | https://userpages.umbc.edu/~landon/Film%20Summaries/Summary_Vertigo.htm ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock
 
-## Yönetmen ve bağlam
-> Alfred Hitchcock filmi, Boileau ile Narcejac'ın 1954 tarihli romanından uyarlar. Senaryoyu Alec Coppel ve Samuel Taylor yazar. Roger Ebert bunu Hitchcock'un en çok itiraf taşıyan filmi sayar. Ona göre film, yönetmenin kadınları nasıl kullandığını, onlardan nasıl korktuğunu ve onları nasıl yönetmek istediğini anlatır.
-> Film gösterime girdiğinde karışık tepkiler alır. Variety onu fazla uzun ve yavaş bulur. Zamanla değeri artar ve 2012'de Sight & Sound eleştirmen anketinde birinci olur.
+## Yönetmen: Alfred Hitchcock
+- 1899'da Londra'da doğar. Katolik bir ailede büyür, Cizvit okulunda okur ve korku duygusunu orada geliştirdiğini söyler.
+- Sinemaya sessiz film döneminde başlar, Almanya'da çalışır ve dışavurumculuktan etkilenir. Hikâyeyi sözden önce görüntüyle kurar. İlk Amerikan filmini 1940'ta yapar.
+- Suçluluk, gizlice bakmak, çift kişilik, sorunlu anne oğul ilişkisi ve haksız yere suçlanan insan sık döndüğü konulardır. Polise ve otoriteye güvenmez.
+- İzleyicinin dışarıda durup yargılamasına izin vermez. Onu bakışın, bazen de suçun ortağı yapar.
+- Ölüm Korkusu onun en kişisel filmlerinden sayılır. Bir kadını kendi hayaline göre biçimlendiren adamda, yönetmenin kendisi de görülür.
 ## Anlatım
-> Kulede objektif yaklaşırken kamera geri çekilir. Görüntü aynı anda hem yaklaşır hem uzaklaşır. Korku böylece bir duygu olarak anlatılmaz, görüntünün kendisine geçer. Saul Bass'ın jeneriğindeki sarmallar da aynı dönüşü başlatır.
-> Ebert, Bernard Herrmann'ın müziğinde huzursuz bir özlem duyar. Görüntüleri Robert Burks çeker, yeşil film boyunca simge olarak kullanılır. Kim Novak'ın oyunculuğu zamanında katı bulunur. Ebert ise seçimlerini doğru bulur. Novak, rol yapan bir kadını oynamaktadır.
+- Kulede objektif yaklaşırken kamera geri çekilir. Korkuyu anlatan bir söz gerekmez, baş dönmesini gözümüzle yaşarız.
+- Jenerikteki sarmallar hikâyenin biçimini haber verir. Scottie hep aynı noktaya döner: kule, düşüş, kayıp.
+- Takip bölümü neredeyse sessizdir. Scottie gibi biz de bir kadını tanımadan, yalnızca bakarak ona bağlanırız.
+- Sır, sondan önce bir geriye dönüşle açıklanır. Merak biter, yerini acıma ve gerilim alır. Artık Judy'nin bildiğini biliriz.
 ## Film analizi
-### Korku, bir borçla başlar
-> Scottie bir çatı kovalamacasında kayar ve onu kurtarmaya çalışan meslektaşı ölür. Yükseklik korkusu o andan sonra hayatını belirler. Bu korkunun içinde suçluluk da vardır. Biri onun için ölmüştür.
-> Yanında eski nişanlısı ve dostu Midge vardır. Midge gerçek ve yakındır, ama Scottie'yi çeken uzak olandır. Film onu bir gizemin peşine yollar.
-### Âşık olunan kadın bir roldür
-> Gavin Elster, karısı Madeleine'in izlenmesini ister. Scottie onu Carlotta Valdes'in mezarına ve portresinin bulunduğu müzeye kadar izler. Müze kitapçığındaki portrenin üstüne Madeleine'in profili biner. Yaşayan kadın ile resim birbirine karışır.
-> Scottie henüz konuşmadığı bir kadının görüntüsüne bağlanır. Onu körfezden kurtarınca izleyen adam kurtarıcı olur. Kendini hikâyenin dışında sanırken rolü ona çoktan verilmiştir.
-### Yeşil, yaşayanın da hayaletin de rengidir
-> Sekoya ormanında Scottie ağacın adını "hep yeşil, hep yaşayan" diye açıklar. Madeleine ise öleceğini bilmekten söz eder. Bir yanda yüzyılları aşan ağaçlar, öte yanda ölümü bekleyen bir kadın durur.
-> Yeşil daha sonra otel odasında geri döner. Judy, neon ışığının yaydığı yeşil bir sisin içinden Madeleine'e benzemiş olarak çıkar. Ebert bunu gerçek bir ışıktan çok düş etkisi sayar. Ölü bir kadın, Scottie'nin gözünde geri gelmiş gibidir.
-### Seyirci sırrı Scottie'den önce öğrenir
-> Madeleine çan kulesinden düşmüş, Scottie korkusu yüzünden ona yetişememiştir. Sonra Judy'yle karşılaşır. Film bir geriye dönüşle gerçeği açar: Judy, Gavin'in cinayeti için Madeleine rolünü oynamıştır. Judy bir itiraf mektubu yazar, sonra yırtar.
-> Bu andan sonra gizem çözülür, acı büyür. Scottie'nin bilmediğini artık Judy gibi biz de biliriz. Judy susar, çünkü onu sevmektedir. Kendisi olarak sevilmeyi umar.
-### Sevgi, silme işlemine dönüşür
-> Scottie, Judy'nin giysisini ve saçını Madeleine'inkine benzetir. Judy sevilmek için kendi yüzünden adım adım vazgeçer. Ebert bunu aşk uğruna bir fedakârlık olarak görür.
-> Ebert'e göre Gavin, Scottie'nin de yapmak istediğini yapmıştır. İkisi de bir kadını kendi istedikleri görüntüye sokar. Biri bunu cinayet için, öteki aşk için yapar. Sonuçta Judy her iki kez de ortadan kaybolur. İstediği görüntüye ulaşan Scottie, karşısındaki insanı görmez.
-### İyileşme ile kayıp aynı basamaktadır
-> Bir kolye her şeyi ele verir. Scottie onu Carlotta'nın portresinden tanır ve Judy'yi kuleye çıkarır. Ona, Gavin'in kendisine prova yaptırıp yaptırmadığını sorar. Öfkesinde aldatılmış olmak da vardır, görüntüyü ilk yaratanın başkası olması da.
-> Scottie tepeye ulaşır, korkusunu yener. O sırada beliren bir rahibe Judy'yi ürkütür ve Judy düşer. Rahibe çanı çalar. Ebert, Scottie'nin hem düşü hem gerçek kadını yitirdiğini yazar. Artık aşağı bakabilir, ama orada kurtaracağı kimse kalmamıştır.
+### Görüntüye âşık olmak
+- Scottie, Madeleine'i konuşmadan önce uzaktan izler. Sevdiği şey bir insandan çok, kendi gözünde kurduğu gizemdir.
+- Madeleine'in profili, müze kitapçığındaki Carlotta Valdes portresinin üstüne biner. Yaşayan kadın bir resme dönüşür.
+- Yanında dostu ve eski nişanlısı Midge vardır. Yakın ve gerçek olan, hayalin yanında sönük kalır.
+### Erkeğin kurduğu kadın
+- Gavin, cinayeti için Judy'yi Madeleine'e dönüştürür. Scottie de aşkı için aynısını yapar, giysisini ve saçını seçer.
+- Biri suçlu, öteki âşıktır, ama ikisi de aynı kadını kendi istediği kişiye çevirir.
+- Film, kadını erkeğin bakışına göre biçimlendiren bir düzeni gösterir. Sinema da bu düzenin parçasıdır.
+### Judy'nin sessizliği
+- Judy itiraf mektubunu yazar, sonra yırtar. Kendisi olarak sevilmeyi umar.
+- Scottie'yi yitirmemek için adım adım kendinden vazgeçer. Karşılığında yine başkası olarak sevilir.
+- Rol yapan ile rol aynı bedendedir. Scottie'nin Madeleine'de sevdiği şeylerin ne kadarının Judy'ye ait olduğunu bilemeyiz.
+### Ölümün çekimi
+- Romanın Fransızca adı "ölülerin arasından" demektir. Scottie, yitirdiği kadını ölümden geri getirmek ister.
+- Sekoyaların yanında Madeleine öleceğini bilmekten söz eder. Yüzyıllar yaşayan ağaçlar insan ömrünün kısalığını gösterir.
+- Judy otel odasında yeşil bir ışığın içinden Madeleine olarak çıkar. Yeşil hem canlılığın hem hayaletin rengidir.
+### Suçluluk ve baş dönmesi
+- Scottie'nin korkusu, onu kurtarmaya çalışan polisin düşüp ölmesiyle başlar. Scottie bu ölüm için kendini suçlar.
+- Madeleine kuleden düşerken yetişemez ve bu kez ruhça çöker.
+- Baş dönmesi, düşme korkusu ile kendini bırakma isteğinin karışımı olarak da okunabilir. Aşk da Scottie'yi aynı uçuruma çeker.
+### Son sahneler
+- Scottie gerçeği Carlotta'nın kolyesinden anlar. Judy'yi kuleye çıkarırken öfkesi yalnızca cinayete yönelmez. Hayalindeki kadını bir başkası yaratmıştır.
+- Korkusunu yener ve tepeye ulaşır. Merdivende bir rahibe belirir, Judy ürküp düşer.
+- Scottie artık aşağı bakabilir, ama iki kadını da yitirmiştir. Bir insanı hayale uydurmaya çalışan sevgi, sonunda insanı da hayali de yok eder.
 ## Hatırla
 - Yönetmen: Alfred Hitchcock, ABD, 1958
 - Oyuncular: James Stewart (Scottie), Kim Novak (Madeleine ve Judy), Barbara Bel Geddes (Midge), Tom Helmore (Gavin Elster)
@@ -48,4 +59,4 @@ kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Vertigo_(film) ; Roger Ebert
 - Simgeler: Sarmal = dönüp duran takıntı, kolye = ele veren gerçek, yeşil = hayalet ve arzu
 - Karşıtlık: Midge yanındadır, Madeleine bir hayaldir
 - Son: Scottie korkusunu yener, Judy kuleden düşer
-- Yeri: 2012 Sight & Sound eleştirmen anketinde birinci, 2022'de ikinci
+- Yeri: Tüm zamanların en iyi filmleri anketinde 2012'de birinci, 2022'de ikinci

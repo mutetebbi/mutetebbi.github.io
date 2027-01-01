@@ -8,31 +8,43 @@ replik: Have the lambs stopped screaming? | Kuzular çığlık atmayı kesti mi?
 neden: Lecter soruşturmayı bırakıp Clarice'in çocukluk yarasını sorar. Bir dava kapanabilir, bu soru kapanmaz.
 soru: Başkasını kurtarmak, kendi yaramızı iyileştirir mi?
 ozet: FBI öğrencisi Clarice Starling, bir seri katili bulmak için başka bir katilin, tutuklu psikiyatr Hannibal Lecter'ın yardımına başvurur. Lecter bildiklerini karşılıksız vermez. Clarice'ten en acı anılarını ister.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-silence-of-the-lambs-1991 ; Wikiquote | https://en.wikiquote.org/wiki/The_Silence_of_the_Lambs_(film) ; Wikipedia, roman | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(novel)
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-silence-of-the-lambs-1991 ; Wikiquote | https://en.wikiquote.org/wiki/The_Silence_of_the_Lambs_(film) ; Wikipedia, roman | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(novel) ; Senses of Cinema, Jonathan Demme | https://www.sensesofcinema.com/2004/great-directors/demme/ ; Wikipedia, Jonathan Demme | https://en.wikipedia.org/wiki/Jonathan_Demme ; The Film Stage | https://thefilmstage.com/features/the-silence-of-the-lambs-and-the-intuitive-feminism-of-jonathan-demme/
 
-## Yönetmen ve bağlam
-> Jonathan Demme, Thomas Harris'in romanındaki seri katil hikâyesini bir öğrencinin çevresinde kurar. Clarice henüz FBI ajanı olmamıştır. Hem katili bulmaya hem de erkeklerin yönettiği bir kurumda yer edinmeye çalışır.
-> Filmdeki kuyunun ve bodrumun tasarımı, Gary M. Heidnik'in gerçek suçlarından esinlenir. FBI, Quantico'da çekim yapılmasına izin verir. Anthony Hopkins ise Lecter için 2001'in bilgisayarı HAL 9000'den yararlanır. Canavarın sesi böylece öfkeli olmaktan çıkar, soğuk ve ölçülü olur.
+## Yönetmen: Jonathan Demme
+- 1944 doğumlu, Amerikalı. 2017'de ölür. Sinemaya Roger Corman'ın yapımcılığında, düşük bütçeli filmlerle başlar.
+- Kurmacanın yanında belgeseller ve konser filmleri çeker. Haiti'nin siyasetine ve AIDS'e dair filmler yapar.
+- Toplumun kenarında kalanlara insanca yaklaşır. Kötü kişilerine bile bir iç dünya verir.
+- Erkek düzenine direnen kadınlara yer verir. Yönettiği ilk film Caged Heat, kadın mahkûmları anlatır.
+- Önemli anlarda kişiler doğrudan kameraya bakar. Demme izleyiciyi karşısındakinin yerine böyle koyar.
 ## Anlatım
-> Görüntü yönetmeni Tak Fujimoto'dur. Ebert'e göre öznel kamera, Clarice'i süzen erkeklerin yerine geçer. Clarice tehlikeli bir yere girerken kamera onu izlemez, içeride bekler. Seyirci onun yanında olduğunu sanırken kendini onu gözleyenlerin yerinde bulur.
-> Film soluklarla, iç çekişlerle ve uzak uğultularla doludur. Howard Shore'un müziği bir yas havası taşır. Kurgu, yanlış evin dışını doğru evin içiyle iç içe geçirir. Tehlike beklenen yerden başka bir yerde belirir.
+- Yakın planlarda bakışlar çoğu kez doğrudan kameraya yönelir. Crawford gözünü dikip konuşur, Clarice ise sık sık yana bakar. İzleyici, süzülmenin ağırlığını onun yerinden duyar.
+- Clarice tehlikeli bir yere girerken kamera onu içeride bekler. Bu kez de onu gözleyenlerin tarafına geçeriz.
+- Soluklar, iç çekişler ve uğultular filme yayılır. Korku, görüntüden önce seste başlar.
+- Kurgu, Crawford'un ekibinin bastığı boş evle katilin bulunduğu evi iç içe geçirir. Kurumun gücü yanlış kapıdadır, Clarice doğru kapıda yalnızdır.
 ## Film analizi
-### Clarice bakarken de bakılır
-> Clarice, Lecter'la görüşmeye gönderilir. Müdür Chilton ona asılır, tutuklulardan Miggs üzerine menisini atar. Gözlemci olarak geldiği yerde kendisi seyredilen kişi olur.
-> Cenaze evinde ise merakla bakan şerif yardımcılarını odadan çıkarır. Ebert'e göre Clarice'in en cesur anı belki de budur. Rütbesi yoktur, ama odadaki bakışı yönetmeyi başarır. Film, onun gücünü silahtan önce burada gösterir.
-### Lecter bilgiyi anıyla takas eder
-> Clarice, Lecter'a sahte bir nakil teklifi götürür. Lecter ise kişisel sorular sorar ve her ipucunun karşılığını ister. Sorguyu yürüten kişi, sorgulanan kişiye dönüşür.
-> Ebert ikisi arasında bir yakınlık görür. İkisi de dışlanmıştır, ikisi de güçsüzlüğünü ikna yeteneğiyle aşmaya çalışır. Ama Clarice konuşarak bir hayata ulaşmak ister. Lecter konuşarak kendine bir kapı açar.
-### Kurtarılamayan kuzular bir görev bırakır
-> Clarice yetim kalmıştır. Montana'da kuzuların çığlığını duyduğunu ve onları kurtaramadığını anlatır. Lecter, onun karanlıkta uyanıp o sesi duyduğunu anlar.
-> Kaçırılan Catherine, bu yüzden bir dosyadan fazlasıdır. Clarice onu ararken çocukken yapamadığını yapmaya çalışır. Yarası onu hem yaralanır kılar hem de ileri iter.
-### Katil başkasının derisinde kendini arar
-> Buffalo Bill, kadınların derisinden bir giysi dikmektedir. Bir kurbanın boğazında bulunan güve, dönüşme isteğinin simgesi gibi durur. Lecter, insanın her gün gördüğü şeye göz diktiğini söyler. Bu söz Clarice'i ilk kurbanın çevresine yöneltir.
-> Lecter, Bill'in gerçek bir transseksüel olmadığını söyler. Film yine de LGBT bireyleri şiddetle ilişkilendirdiği için eleştirilir. Demme, Bill'i kendinden nefret eden bir adam olarak tanımlar. Yapımcı Edward Saxon ise sonradan yeterince duyarlı davranmadıklarını kabul eder.
-### Karanlıkta bakış üstünlüğünü yitirir
-> Bodrumda ışık yoktur. Katil Clarice'i gece görüş gözlüğüyle izler, Clarice hiçbir şey görmez. Film boyunca üzerinde duran bakış burada en uç hâlini alır. Katil tabancasının horozunu kaldırır ve Clarice ateş eder. Görülen kadın, göremediği bir anda kendini savunur.
-### Bir canavar düşer, öteki telefon eder
-> Clarice mezuniyet kutlamasındayken Lecter arar ve kuzuları sorar. Sonra eski bir dostla yemek yiyeceğini söyler ve Chilton'ın peşine düşer. Catherine kurtulmuştur, ama kötülük dünyadan eksilmemiştir. Clarice'in işi de yarası da bu telefonla açık kalır.
+### Bakılan kadın
+- Clarice araştırmak için gider, her yerde kendisi incelenir. Chilton ona asılır, tutuklu Miggs onu aşağılar.
+- Asansörde iri yapılı erkeklerin arasında küçücük kalır. Bu görüntü, erkeklerin kurduğu bir kurumda kadın olmanın özetidir.
+- Cenaze evinde kendisine bakan şerif yardımcılarını odadan çıkarır. Otoriteyi rütbesinden almaz, kendisi kurar.
+### Kadını nesneye çevirmek
+- Buffalo Bill kadınları deri olarak görür. Cinayetleri, filmde kadını bedene indirgeyen bütün bakışların en uç biçimidir.
+- Lecter, insanın her gün gördüğüne göz diktiğini söyler. Arzu, sahip olma isteğine dönüştüğünde karşısındakini yok eder.
+- Güve dönüşümün simgesidir. Bill başkasının derisiyle kendinden kurtulmak ister.
+- Lecter onun gerçek bir transseksüel olmadığını söyler. Film yine de LGBT bireyleri şiddetle yan yana getirdiği için eleştirilmiştir.
+### Bilginin bedeli
+- Lecter her ipucuna karşılık bir anı ister. Sorgulayan Clarice, sorgulanan kişi olur.
+- Bu alışveriş bir terapinin bozulmuş halidir. Lecter insanın yarasını bulmayı bilir, ama bu bilgiyi iyileştirmek için kullanmaz.
+- Yine de Clarice'i ciddiye alan ve dinleyen kişi bir katildir. Filmin en rahatsız edici yanı bu yakınlıktır.
+### Kuzuların çığlığı
+- Clarice babasını çocukken yitirir. Sonra bir çiftlikte kesilecek kuzuları kurtaramaz. O çığlık, çaresizliğin belleğidir.
+- Catherine'i kurtarmak, geçmişteki o geceyi onarma denemesidir. İnadı da korkusu da aynı yaradan gelir.
+### Uygar kötülük
+- Lecter kibar, bilgili ve ölçülüdür. Film, kültürün ve zekânın insanı iyi yapmaya yetmediğini gösterir.
+- Kurum bir katili yakalamak için ötekinin aklına başvurur. Kötülük dışarıdaki bir canavar olmaktan çıkar, düzenin işine yarayan bir bilgiye dönüşür.
+### Son sahneler
+- Bodrumda Bill, Clarice'i gece görüş gözlüğüyle izler, Clarice ise hiçbir şey görmez. Film boyunca süren tek yönlü bakış burada en uç noktasına varır. Clarice sese dönüp ateş eder.
+- Mezuniyet gününde Lecter telefon eder ve kuzuların susup susmadığını sorar. Catherine kurtulmuştur, ama soru cevapsız kalır.
+- Lecter kalabalığa karışır. Film, bir canavarı durdurmanın kötülüğü bitirmediğini, bir insanı kurtarmanın da eski yarayı kapatmaya yetmeyebileceğini düşündürür.
 ## Hatırla
 - Yönetmen: Jonathan Demme, ABD, 1991
 - Oyuncular: Jodie Foster (Clarice Starling), Anthony Hopkins (Hannibal Lecter), Scott Glenn (Jack Crawford), Ted Levine (Buffalo Bill), Anthony Heald (Chilton), Brooke Smith (Catherine)

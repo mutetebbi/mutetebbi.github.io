@@ -8,31 +8,43 @@ replik: But I tried, didn't I? Goddamn it. At least I did that. | Ama denedim, d
 neden: McMurphy çeşmeyi kaldıramaz, ama denemeyi bir yenilgi saymaz. Koğuşta eksik olan güçten önce bu denemedir.
 soru: Kimin deli olduğuna karar veren kimdir?
 ozet: McMurphy, çalışma cezasından kurtulmak için akıl hastası numarası yapar ve bir koğuşa gönderilir. Orada düzeni katı kurallarla yöneten Hemşire Ratched'la karşılaşır. Aralarındaki çekişme, öteki hastaların kendilerine bakışını da değiştirir.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/onef.html ; Filmsite, 2. bölüm | https://www.filmsite.org/onef2.html ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/onef.html ; Filmsite, 2. bölüm | https://www.filmsite.org/onef2.html ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975 ; Wikipedia, Forman | https://en.wikipedia.org/wiki/Milo%C5%A1_Forman ; BFI | https://www.bfi.org.uk/sight-and-sound/news/milos-forman-obituary-bohemian-who-conquered-hollywood ; William VanWert, Jump Cut | https://www.ejumpcut.org/archive/onlinessays/JC10-11folder/CuckooVanwert.html
 
-## Yönetmen ve bağlam
-> Miloš Forman Çekoslovakya'da doğar, Prag Baharı bastırıldıktan sonra Amerika'ya gider. Yıllar sonra kendi Hemşire Ratched'ının, ona neyi yapıp neyi yapamayacağını söyleyen Komünist Parti olduğunu yazar. Koğuş, onun gözünde tanıdık bir ülkedir.
-> Kesey'nin yazdığı senaryo olayları Şef'in ağzından anlatır, ama kullanılmaz. Film dışarıdan bakan bir anlatım seçer. Böylece Şef uzun süre herkesin gördüğü, kimsenin tanımadığı biri olarak kalır.
+## Yönetmen: Miloš Forman
+- 1932'de Çekoslovakya'da doğar. Annesi Auschwitz'te öldürülür. Hem Nazi işgalini hem komünist yönetimi yaşar.
+- Çek Yeni Dalgası'nın önde gelen adlarındandır. İtfaiyecilerin beceriksiz balosunu anlattığı film, rejimin yergisi sayılır ve 1968 işgalinden sonra yasaklanır.
+- İnsanların kusurlarına merakla bakar. Çek filmlerinde çoğunlukla amatör oyuncularla çalışır, gerçek konuşma ve davranışların peşindedir.
+- Amerika'da çektiği birkaç filmde aykırı kişileri anlatır. Kurallara sığmayan insanın çevresine ne gösterdiğini merak eder.
+- Komünist Parti'yi kendi Hemşire Ratched'ı sayar. Guguk Kuşu'ndaki koğuş onun için tanıdık bir ülkedir.
 ## Anlatım
-> Film gerçek bir akıl hastanesinde, Oregon Eyalet Hastanesi'nde çekilir. Oyuncuların her biri bir hastayı gözlemler, bazıları koğuşta uyur. Hastanenin yöneticisi Dean Brooks da Doktor Spivey'yi oynar. Kurmaca ile kurum aynı duvarların içindedir.
-> Grup terapisi aynı anda çalışan üç kamerayla çekilir. Bu yöntem konuşan kadar susanı da yakalar. Jack Nitzsche'nin müziğinde yayla çalınan bir testere ve şarap kadehleri duyulur. Alışılmış sesler, yerinden hafifçe kaymış gibidir.
+- Film gerçek bir akıl hastanesinde çekilir ve hastanenin müdürü Doktor Spivey'yi oynar. Kurmaca, kurumun kendi duvarlarına yaslanır.
+- Grup terapisi aynı anda üç kamerayla çekilir. Konuşan kadar dinleyenin ve susanın yüzü de görülür.
+- Romanı Şef anlatır, film ise dışarıdan bakar. Böylece biz de Şef'i ötekiler gibi sağır ve dilsiz sanırız.
+- Müzikte yayla çalınan bir testere ile şarap kadehleri duyulur. Tanıdık sesler biraz yabancılaşır.
 ## Film analizi
-### Baskı kural kılığına girer
-> McMurphy koğuştaki müziğin sesine itiraz eder. Ratched müziğin herkes için olduğunu söyler. İtirazı geri çevirir, ama bunu bir iyilik gibi sunar. Sigarayı ve kâğıt oyununu da kurallarla elinde tutar.
-> Hastalar Dünya Serisi maçlarını izlemek için oylama yapar. İlk oylamada yalnızca üç kişi el kaldırır. İkincisinde çoğunluğu Şef'in eli sağlar, ama Ratched toplantının bittiğini söyleyip bu oyu saymaz. Düzen itirazı yasaklamaz. Onu sayılmaz hâle getirir.
-### Karanlık ekranda maç vardır
-> Bunun üzerine McMurphy kapalı televizyonun karşısına geçip olmayan bir maçı anlatır. Ötekiler de coşkuyla katılır. Ratched yayını engellemiştir, ama birlikte hayal etmelerini engelleyemez.
-> Balık gezisinde tekneyi çalıp çalmadığı sorulunca McMurphy arkadaşlarını doktor diye tanıtır. Hepsi bir anda doktor gibi durur. Şaka ciddi bir şeyi yoklar. Doktor ile hastayı ayıran çizginin bir kısmı akılda, bir kısmı unvandadır. İnsan kendisine nasıl hitap edilirse biraz öyle görünür.
-### Kapıyı tutan korkudur
-> McMurphy kendisinin süresiz tutulabileceğini öğrenir. Hastaların çoğu ise oraya kendi isteğiyle gelmiştir. Gidebilirler, ama dışarıdan korkarlar.
-> Bu bilgi filmin yönünü değiştirir. Kilidi kırmak yetmeyecektir. Kurumun asıl gücü, insanı onsuz yaşayamayacağına inandırmasıdır. McMurphy'nin karşısındaki rakip artık yalnızca Ratched olamaz.
-### Bir cümle kekemeliği geri getirir
-> Billy geceyi Candy'yle geçirir. Yanlarına döndüğünde hastalar onu alkışlar. Ratched utanıp utanmadığını sorar, Billy kekelemeden utanmadığını söyler. Ratched annesinin bunu nasıl karşılayacağından söz edince kekemelik geri gelir. Billy kendini öldürür.
-> Ratched'a bildiği bir zayıflığı hatırlatmak yeter. McMurphy ise onun boğazına sarılır. İki şiddet arka arkaya gelir, ama kurum yalnızca birini şiddet sayar.
-### Pencereyi bir başkası kırar
-> McMurphy hidroterapi odasındaki ağır mermer çeşmeyi kaldırabileceğine bahse girmiş, başaramamıştı. O gün denemiş olmasıyla övünür. Sağır ve dilsiz sanılan Şef de sonradan ona konuşabildiğini açar. Susmak, onun kendini saklama biçimidir.
-> Lobotomiden sonra McMurphy'nin bedeni döner, kendisi dönmez. Şef onu yastıkla boğar. Filmsite bunu bir merhamet olarak okur. Sonra çeşmeyi yerinden söker, pencereden atar ve kaçar. Uyanan hastalar sevinçle bağırır.
-> Kurum bir insanı susturmayı başarır, ama onun denemesini geri alamaz. Kaçan McMurphy değil, ondan cesaret alan kişidir. Özgürlük burada elden ele geçen bir şeydir.
+### Kim normal?
+- McMurphy çalışma cezasından kaçmak için deli taklidi yapar. Delilik ile uyumsuzluk arasındaki sınırı kimin çizdiği baştan belirsizdir.
+- Balık gezisinde arkadaşlarını doktor diye tanıtır ve hepsi bir anda doktora benzer. İnsana bakışımızı aklından önce unvanı belirler.
+### İyilik adına iktidar
+- Ratched, müziğin kısılması isteğini herkesi düşündüğünü söyleyerek geri çevirir. Sigara ve kâğıt oyunu da onun elindedir.
+- Maç için yapılan oylamada Şef'in eliyle çoğunluk sağlanır, ama Ratched toplantının bittiğini söyleyip bu oyu saymaz. Demokrasi biçim olarak vardır, sonucu değiştiremez.
+- Koğuş, Foucault'nun anlattığı disiplin kurumları gibi de okunabilir. Denetim burada bakım ve tedavi adını alır.
+### Gönüllü tutsaklık
+- McMurphy, hastaların çoğunun kendi isteğiyle yattığını öğrenir. Gidebilirler, ama dışarıdan korkarlar.
+- Otorite en çok, insan kendi gardiyanına dönüştüğünde güçlüdür. Koğuş bu yönüyle küçük bir topluma benzer.
+### Denemek ve hayal etmek
+- McMurphy ağır mermer çeşmeyi kaldıramaz, ama denediğini söyler. Ötekilere, başka türlü davranmanın mümkün olduğunu gösterir.
+- Kapalı televizyonun karşısında olmayan bir maçı anlatır, ötekiler de coşkuyla katılır. Yayın yasaklanabilir, ortak hayal yasaklanamaz.
+### Utanç ve suçluluk
+- Billy, Candy'yle geçirdiği geceden sonra kekelemeden konuşur. Ratched annesini hatırlatınca kekemelik döner ve Billy canına kıyar.
+- Ratched hiç dokunmadan yıkar, McMurphy ise boğazına sarılır. Kurum yalnızca ikincisini şiddet sayar ve cezalandırır.
+### Tartışmalı bir karşıtlık
+- Baskının görünen yüzü bir kadın ile siyah görevlilerdir, özgürlüğü ise beyaz bir erkek temsil eder. Film bu yüzden, gücünü yitiren beyaz erkekliğin hikâyesi olarak da okunur.
+- Romanda Şef, yerli Amerikalıların sesini de taşır. Filmde Şef anlatıcı olmadığı için bu ses McMurphy'nin hikâyesinin yanında geride kalır.
+### Son sahneler
+- Lobotomi, uyumsuzluğa verilen son cevaptır. McMurphy'nin bedeni yaşar, itirazı susturulur.
+- Şef onu yastıkla boğar. Bu hem bir merhamettir hem de dostunu kurumun elinde ibret olarak bırakmamaktır.
+- Sonra çeşmeyi söküp pencereyi kırar ve kaçar. McMurphy'nin kaybettiği bahsi o kazanır. Film, bir insanın yenilebileceğini, ama verdiği cesaretin başkasında sürebileceğini söyler.
 ## Hatırla
 - Yönetmen: Miloš Forman, ABD, 1975
 - Oyuncular: Jack Nicholson (McMurphy), Louise Fletcher (Hemşire Ratched), Will Sampson (Şef Bromden), Brad Dourif (Billy), Sydney Lassick (Cheswick), Christopher Lloyd (Taber), Danny DeVito (Martini)

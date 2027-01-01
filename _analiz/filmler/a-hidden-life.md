@@ -8,30 +8,45 @@ replik: Do I have the right not to? | Yapmamaya hakkım var mı? | Franz Jägers
 neden: Bruno Ganz'ın oynadığı yargıç ona bunu yapmaya hakkı olup olmadığını sorar. Franz soruyu tersine çevirir ve vicdanı bir ayrıcalık olmaktan çıkarıp borca dönüştürür.
 soru: Kimse görmeyecekse, doğru olanı yapmanın anlamı nedir?
 ozet: Avusturyalı çiftçi Franz Jägerstätter, İkinci Dünya Savaşı'nda Hitler'e bağlılık yemini etmeyi reddeder. Karısı Fani ve üç kızı da köyde bu kararın bedelini öder. Film, sonucu değiştirmeyen bir doğruluğun neye yaradığını sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Hidden_Life_(2019_film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/a-hidden-life-movie-review-2019 ; Brian Eggert, Deep Focus Review | https://www.deepfocusreview.com/reviews/a-hidden-life/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Hidden_Life_(2019_film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/a-hidden-life-movie-review-2019 ; Brian Eggert, Deep Focus Review | https://www.deepfocusreview.com/reviews/a-hidden-life/ ; Plough | https://www.plough.com/en/topics/faith/witness/unto-death-malick-hidden-life-review ; Senses of Cinema, Malick | https://www.sensesofcinema.com/2002/great-directors/malick/
 
-## Yönetmen ve bağlam
-> Terrence Malick filmin senaryosunu da yazar. Franz Jägerstätter'in mektuplarını ve hapishane yazılarını toplayan, Erna Putz'un yayıma hazırladığı kitabın haklarını almıştır. Jägerstätter gerçekten yaşamış bir Avusturyalı çiftçidir. 9 Ağustos 1943'te idam edilir. Papalık onu 2007'de şehit ilan eder.
-> Malick bu filmde önceki işlerine göre daha düzenli bir anlatı kurduğunu, senaryosuz çalışmaktan uzaklaştığını söyler. Başlık George Eliot'ın Middlemarch romanından gelir. Eliot orada tarihe geçmeyen edimlerden ve gizli kalmış bir hayattan söz eder.
+## Yönetmen: Terrence Malick
+- 1943 doğumlu, Amerikalı. Sinemadan önce felsefe okur, Heidegger'den bir metin çevirir ve gazetecilik yapar.
+- Filmlerinde anlamı görüntü taşır. Kişilerin neden öyle davrandığı pek açıklanmaz.
+- Doğa, saygıyla bakılması gereken bir dünyadır. İnsanı hem besler hem dışarı iter.
+- İç ses sık kullanılır. Anı, hayal ve gerçek birbirine karışabilir. İzleyiciden açıklama beklemeden bakmasını ister.
+- Bu filmde, senaryosuz çalıştığı dönemin ardından daha düzenli bir anlatıya döner.
 ## Anlatım
-> Jörg Widmer'in kamerası geniş açılı merceklerle sürekli gezinir. Matt Zoller Seitz, çalışma sahnelerindeki uzun planlara dikkat çeker, bunlarda müzik yoktur, bazen kesme de yapılmaz. Tırpan sallayan bedenler, ağaçların arasından süzülen ışık ve uyuyan bir çocuğun sarkan bacakları aynı dikkatle izlenir. Günlük emek, filmin savunduğu hayatın kendisidir.
-> Konuşmalar İngilizce ile Almanca arasında gidip gelir. Nazilerin Almanca sözleri altyazısız bırakılır. Brian Eggert'e göre nefreti anlamak için çeviri gerekmez, beden dili yeter. Franz'ın dövüldüğü bir planda ise kamera onun gözünün yerine geçer.
+- Kamera geniş açılı merceklerle sürekli gezinir. İnsan, çevresindeki dünyanın küçük bir parçası olarak görünür.
+- Tarla işi uzun planlarla, müziksiz gösterilir. Günlük emek, Franz'ın korumak istediği hayatın kendisidir.
+- Değirmen, çan ve rüzgâr sesleri köyün huzurunu kurar. Uçakların uğultusu bu huzuru bozar.
+- Nazilerin Almanca sözleri altyazısız bırakılır. Seyirci nefreti sesten ve bedenden anlar.
+- Franz'ın dövüldüğü sahnede kamera onun gözünün yerine geçer. Seyirci de şiddetin hedefi olur.
 ## Film analizi
-### Kötülük köye tanıdık yüzlerle girer
-> Film Alman propaganda görüntüleriyle açılır: Hitler'in konuşmaları, yürüyen Naziler. Sonra Franz'ın köyünü görürüz. İnsanlar tarlada çalışır, birlikte dans eder, pazar günü kiliseye gider.
-> Zamanla şenlikler milliyetçi nutuklara döner. Belediye başkanı göçmenlere karşı konuşur. Eggert köylülerin bu düzene alıştığını yazar. Kötülük burada yabancı bir yüz taşımaz, komşunun sesiyle konuşur.
-### Yemin söz gibi görünür, eylemdir
-> Franz ilk çağrıldığında eğitime gider ve aylarca evden uzak kalır. Askerdeyken, öteki askerlerin vahşet görüntülerini alkışladığını görür. Köye savaşa vicdanıyla karşı çıkan biri olarak döner ve Hitler'e bağlılık yemini etmeyi reddeder. Belediye başkanı, komşuları ve Linz piskoposu onu vazgeçirmeye çalışır.
-> Bir avukat başka bir yerden sorar. Franz tüfek taşımasa bile askerlerin ayakkabılarını parlatıyorsa, bunun ne farkı vardır? Soru keskindir, çünkü temiz kalmanın mümkün olup olmadığını yoklar. Franz dünyayı temizleyemez, yalnızca kendi sözünü geri tutabilir.
-### Hoş bir İsa resmi kimseyi rahatsız etmez
-> Bir ressam, kiliseye gelenlere cennette hoş bir İsa göstermek istediğini itiraf eder. Korktuğu için gerçeği dile getiremez. Piskopos da Franz'a zamanı kabullenmesini öğütler.
-> İki sahne aynı boşluğu gösterir. İnanç bir resme ya da kuruma dönüştüğünde rahatlatır, ama bir şey istemez. Franz'ın inancı ise ondan her şeyini ister.
-### Kararın bedelini bir aile öder
-> Franz karısına kötülüğe karşı durmaları gerektiğini söyler. Fani onunla konuşmayı keser. Köyün düşmanlığı Franz'la sınırlı kalmaz, Fani'ye ve kızlara da yönelir.
-> Aralarında mektuplar gidip gelir, Fani onu görmek için Berlin'e kadar gider. Böylece direniş iki kişilik olur. Biri hücrede dayanır, öteki kendisini dışlayan insanların arasında.
-### Unutulma tehdidi onu döndürmez
-> Görevliler Franz'a onu kimsenin hatırlamayacağını söyler. Bir imza hayatını kurtarabilir, ona silahsız bir görev de önerilir. Yine reddeder. Hapiste dua ederken Tanrı'ya sitem eder, onun hiçbir şey yapmadığını söyler. Demek ki kararı bir cevap aldığı için sürmez, cevap gelmediği hâlde sürer.
-> Bir görüntüde gözleri bağlı Franz, çimenli bir yamaçta ailesiyle saklambaç oynar. Oyunda tahta bir kaşık ve metal bir kap da vardır. Eggert bunu insanın vicdanının yerini aramasına benzetir. Seitz'e göre Malick büyük sorulara cevap vermez. Eliot'ın sözleri de bir zafer duyurmaz, yalnızca görünmeyen iyiliğin izini sürer.
+### Bozulan cennet
+- Köy, toprağa, aileye ve kiliseye bağlı bir düzendir. Film onu yitirilmek üzere olan bir cennet gibi gösterir.
+- Açılışta Hitler'in propaganda görüntüleri, ardından köy vardır. İki dünya birbirine sanıldığı kadar uzak değildir.
+- Belediye başkanı göçmenlere karşı konuşur, şenlikler milliyetçi nutuklara döner, köylüler buna alışır. Kötülük tanıdık yüzlerle yerleşir.
+### Yemin ve vicdan
+- Franz'a silahsız bir görev önerilir, yine reddeder. Film, Hitler'e bağlılık yeminini vicdanın başkasına teslim edilmesi olarak düşündürür.
+- Bir avukat sorar: Tüfek taşımayıp askerlerin ayakkabısını parlatıyorsa ne fark eder? Soru, kötü bir düzende temiz kalmanın mümkün olup olmadığını yoklar.
+- Köyün papazı, Tanrı'nın yalnızca kalpte olana baktığını söyler. Franz ise içinden inandığı ile dışarıda yaptığını ayıramaz.
+### Rahat inanç, zor inanç
+- Bir ressam, kiliseye gelenlere hoş bir İsa göstermek istediğini itiraf eder. Korkusu, gerçeği kabul etmesini engeller. Yalnızca avutan bir inanç kimseden bir şey istemez.
+- Piskopos, Franz'a zamanı kabullenmesini öğütler. Film, diktatörlük karşısında uyum gösteren kiliseyi de sorgular.
+- Franz'ın yolu İsa'nın çilesini andırır. Dışlanır, hapsedilir, son ekmeğini verir ve ölüme giden mahkûmları avutur.
+### Tanrı'nın suskunluğu
+- Franz hapiste dua ederken Tanrı'nın hiçbir şey yapmadığını söyler. Yine de kararı değişmez. İnanç burada kuşkuyla birlikte yaşar.
+- Görevliler onu kimsenin hatırlamayacağını söyler. Film ahlakın eski bir sorusuna gelir: Sonucu değiştirmeyen bir iyilik yine de iyilik midir?
+- Franz sonucu hesaplamaz. Hiçbir şeyi değiştirmeyecek olsa da doğru bildiğini yapar.
+- Bir sahnede gözleri bağlı Franz, çimenli bir yamaçta ailesiyle saklambaç oynar. Görüntü inancın simgesi gibi okunabilir: İnsan görmeden arar.
+### Ortak bedel
+- Karar Franz'ındır, bedeli bütün aile öder. Köy, Fani'ye ve kızlara da düşman olur.
+- Fani önce onu vazgeçirmeye çalışır, bir ara onunla konuşmaz. Mektuplar ve Berlin'deki görüşme, direnişi iki kişinin ortak yükü yapar.
+- Film zor soruyu açık bırakır: İnsan, vicdanı uğruna sevdiklerinin acı çekmesini göze alabilir mi?
+### Son sahneler
+- Franz idam edilir, savaş sürer. Yaptığının görünür bir sonucu yoktur.
+- Başlık George Eliot'ın Middlemarch romanından gelir. Eliot, dünyadaki iyiliği tarihe geçmeyen işlere ve gizli yaşanmış hayatlara da bağlar. Film de kötülüğün alışarak büyüdüğünü, ona uymayan tek bir insanın ise iyiliği ayakta tuttuğunu söyler.
 ## Hatırla
 - Yönetmen: Terrence Malick, ABD, 2019
 - Oyuncular: August Diehl (Franz), Valerie Pachner (Fani), Maria Simon (Resie), Bruno Ganz (yargıç Lueben), Michael Nyqvist (piskopos), Karl Markovics (belediye başkanı)

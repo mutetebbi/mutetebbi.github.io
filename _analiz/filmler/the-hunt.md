@@ -5,33 +5,42 @@ tema: iftira, topluluk, güven, şiddet, dışlanma
 etiket: özgün senaryo
 soru: Bir topluluk yanıldığını kabul edebilir mi?
 ozet: Lucas küçük bir Danimarka köyünde, anaokulunda çalışır. Dostu Theo'nun kızı Klara'nın bir sözü üzerine çocuk istismarıyla suçlanır. Seyirci onun suçsuz olduğunu bilir, köy ise bilmek istemez.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Hunt_(2012_film) ; BFI, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/film-week-hunt ; Reverse Shot | https://reverseshot.org/reviews/entry/1154/hunt
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Hunt_(2012_film) ; BFI, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/film-week-hunt ; Reverse Shot | https://reverseshot.org/reviews/entry/1154/hunt ; BFI, Vinterberg | https://www.bfi.org.uk/features/where-begin-with-thomas-vinterberg ; Danish Film Institute, Vinterberg söyleşisi | https://www.dfi.dk/en/english/sticking-reality ; Wikipedia, Vinterberg | https://en.wikipedia.org/wiki/Thomas_Vinterberg
 
-## Yönetmen ve bağlam
-> Thomas Vinterberg senaryoyu Tobias Lindholm ile yazar. Yönetmen çocuk istismarı konusuna daha önce The Celebration ile girmiştir. Orada bir aile babasının suçu gizlidir ve bir kutlamada ortaya çıkar. Burada suçlama erkenden herkesin önündedir, ama suç yoktur. Sight and Sound yazarı Geoffrey Macnab bu filmi öncekinin eşi ya da ona verilmiş bir karşılık gibi okur.
-> Mads Mikkelsen bu rolle Cannes'da en iyi erkek oyuncu seçilir. Macnab onun çoğu kez güçlü erkekleri oynadığını hatırlatır ve Lucas'ta kendine acımaya yer bırakmadığını söyler.
+## Yönetmen: Thomas Vinterberg
+- 1969 doğumlu, Danimarkalı. 1995'te Lars von Trier ve iki yönetmenle birlikte, film yapımını yalınlaştıran kurallar koyan Dogma 95'i kurar.
+- Bir grubun içine bakmayı sever: aile, komün, arkadaş çevresi, kasaba. Dışarıdan uyumlu görünen topluluk, çıkarlar ve arzular yüzünden çatlar.
+- Konuşulmayan konulara, tabulara yönelir. Aileye ve yakın çevreye güvenle bakmaz.
+- İlk Dogma filmi The Celebration'da bir babanın gizli suçu aile kutlamasında ortaya çıkar. Onur Savaşı bu hikâyeyi tersine çevirir: Ortada suç yoktur, ama köyün çoğu suçun işlendiğine inanır.
 ## Anlatım
-> Macnab elde taşınan kamerayı ve doğal ışığı The Celebration'a bağlar. Charlotte Bruus Christensen'in görüntüleri sonbaharın sıcaklığından karlı bir soğuğa geçer. Mevsim, köyün Lucas'a davranışıyla birlikte değişir.
-> Reverse Shot yazarı Ashley Clark, Lucas'ın kadrajda sık sık yalnız bırakıldığını ve yaklaşan merceğin bir tüfek nişangâhını andırdığını yazar. Bir planda yüzü, duvara asılı iki geyik başının arasındadır. Avcı olan adam, görüntüde av gibidir.
+- Elde taşınan kamera ve doğal ışık, seyirciyi olayların tanığı yapar.
+- Görüntü sonbaharın sıcaklığından karlı bir soğuğa geçer. Mevsim, köyün Lucas'a davranışıyla birlikte değişir.
+- Lucas kadrajda sık sık yalnızdır, yaklaşan mercek tüfek nişangâhını andırır. Bir planda yüzü iki geyik başının arasındadır. Avcı olan adam ava dönüşür.
+- Seyirci gerçeği baştan bilir. Merak suçluyu bulmaya yönelmez, yalanın nasıl gerçek sayıldığını izler.
 ## Film analizi
-### Dostluk, avın hazırlığıdır
-> Film, eski arkadaşların suya girip şakalaşmasıyla başlar. Birlikte içer, birlikte ava çıkarlar. Lucas bu çevrenin içindedir ve onu tanıyanların sayısı çoktur.
-> Bu yakınlık onu korumaz. Aynı insanlar kısa sürede ona sırt çevirir. Film bir yabancının dışlanmasını anlatmaz. Bir topluluğun, kendinden saydığı birini nasıl gözden çıkardığını sorar.
-### Yalanı büyükler tamamlar
-> Klara, anne babası evde tartışırken tek başına dolaşmaya çıkar. Lucas'a bağlanır, onu dudağından öper ve küçük bir armağan verir. Lucas bunu nazikçe geri çevirir. Klara kırılır ve daha önce kendisine gösterilen pornografik bir görüntüden kalan ayrıntılarla konuşur.
-> Müdür Grethe çocukların böyle bir konuda yalan söylemeyeceğine inanır. Çağırdığı tanıdık, cevabı içinde taşıyan sorular sorar ve Klara başını sallar. Klara sonra sözünden döner, büyükler bunu inkâr sayar. Artık her cevap suçlamayı doğrular.
-### Olmayan bodrum bile yetmez
-> Birçok çocuk Lucas'ın evindeki bodrumu anlatır. Evin bodrumu yoktur. Lucas'ın suçsuzluğuna inanan ve oğlu Marcus'u yanına alan Bruun, davanın düşeceğini umar. Lucas serbest kalır.
-> Ama köy hükmünü çoktan vermiştir. Camına taş atılır, köpeği Fanny öldürülür. Marcus da markette istenmez. Hukuk bir insanı bırakabilir, topluluk bırakmaz. İftira, suçlananın sevdiği herkese yayılır.
-### Marketten eve dönmek bir onur işidir
-> Market çalışanları Lucas'ı döver ve dışarı atar. Lucas geri girer, kasaba kafa atar ve alışverişinin parasını sayıp öder. Şiddete şiddetle karşılık verir, ama hakkı olmayan bir şeyi almaz.
-> Seyirci bu öfkeye kolayca ortak olur, filmin tartışmaya açık yeri de budur. Clark'a göre Vinterberg oyunu hileli kurar, köylüleri yalancı telaşçılar gibi çizer ve seyirciye ahlaki bir kesinlik sunar.
-### Bakmak, inanmaktan zordur
-> Lucas Noel arifesinde sendeleyerek kiliseye girer. Ayin sırasında Theo'nun üstüne yürür ve gözlerinde yalan aramasını ister. Theo bir zamanlar onun yalanını her zaman anladığını söylemiştir. Şimdi bildiği şeyle yüzleşmek zorundadır.
-> O gece Klara, Lucas'ın kötü bir şey yapmadığını söyler. Theo, Lucas'a yiyecek ve içki götürür, ikisi oturup konuşur. Köyün büyük kanaati, bir babanın kızını gerçekten dinlemesiyle çözülür.
-### Son kurşun sahipsizdir
-> Ertesi sonbaharda her şey düzelmiş görünür. Marcus ilk tüfeğini alır, Lucas Klara'yı çizgilere basmasın diye kucağında taşır. Sonra ormanda bir kurşun Lucas'ın yanından geçip bir ağaca saplanır.
-> Ateş eden, güneşin önünde bir karaltıdır. Yeniden nişan alır, sonra kaçar. Kim olduğu bilinmez, bu yüzden herkes olabilir. Köy selam vermeyi yeniden öğrenmiştir, ama kuşku ormanda beklemektedir. Suçsuzluğun ortaya çıkması, herkesin ona inandığı anlamına gelmez.
+### Topluluk ve kurban
+- Av ve içki, erkekler arasındaki dostluğun törenleridir. Lucas bu çevrenin içindedir.
+- Dışlanan kişi bir yabancı değildir. Topluluk kendi içinden birini gözden çıkarır.
+- Lucas bir günah keçisine dönüşür. Ortak korku tek kişiye yüklenince, geri kalanlar kendini temiz ve birlik içinde hisseder.
+### Büyüklerin tamamladığı yalan
+- Klara, Lucas kendisini nazikçe geri çevirince kırılır. Kendisine gösterilen pornografik bir resimden kalan ayrıntılarla konuşur. Ne söylediğinin ağırlığını bilmez.
+- Müdürün çağırdığı bir tanıdık, cevabı içinde taşıyan sorular sorar, Klara başını sallar. Çocuk, büyüklerin duymak istediğini onaylar.
+- Sonra sözünden döner, bu da inkâr sayılır. Artık her cevap suçlamayı doğrular. Klara da bu düzenin kurbanıdır.
+### İyi niyetin körlüğü
+- Müdür, çocukların böyle bir konuda yalan söylemeyeceğine inanır. Köyde hemen herkes doğru olanı yaptığını düşünür. Haksızlığı durdurmayı zorlaştıran da budur.
+- Çocuklar Lucas'ın evindeki bodrumu anlatır, oysa evde bodrum yoktur. Kanıt çürür, inanç sürer.
+- Film, korumak isteyen bir toplumun kuşkuyu ne zaman kesin bilgi saydığını sorar.
+### Damga
+- Lucas daha tutuklanmadan oğluyla birlikte markette istenmez. Gözaltından bırakılınca da köyün hükmü değişmez: Köpeği öldürülür, camına taş atılır.
+- Topluluk ona bir damga vurur ve onu artık yalnızca bu damgayla tanır. Medyada hızla verilen ahlaki yargılar da aynı biçimde işler.
+### Onur ve şiddet
+- Lucas sıcak, yardımsever ve uysal bir erkektir. Böyle birinin şiddete başvurmadan onurunu nasıl koruyacağı, filmin sorularından biridir.
+- Marketten dövülerek atılır, geri döner, market kasabına kafa atar ve alışverişinin parasını öder. Herkes gibi alışveriş etme hakkını geri ister.
+- Seyirci bu öfkeye kolayca katılır. Böylece haklı olduğuna inanan kalabalığın duygusunu kendinde de görebilir.
+### Son sahneler
+- Noel ayininde Lucas, Theo'dan gözlerine bakmasını ister. Theo, Lucas yalan söylediğinde bunu her zaman anladığını söylemiş olan dostudur. Şimdi bildiği ile duyduğu arasında seçim yapmak zorundadır.
+- Ertesi sonbahar köy barışmış görünür ve Marcus ilk tüfeğini alır. Ormanda Lucas'a bir el ateş edilir, güneşin önündeki karaltının kim olduğu seçilmez.
+- Kimliği bilinmediği için ateş eden herkes olabilir. Film, suçsuzluğu anlaşılan birinin üzerinde bile kuşkunun kalabileceğini, topluluğun verdiği hükmü bütünüyle geri alamadığını söyler.
 ## Hatırla
 - Yönetmen: Thomas Vinterberg, Danimarka, 2012
 - Oyuncular: Mads Mikkelsen (Lucas), Thomas Bo Larsen (Theo), Annika Wedderkopp (Klara), Lasse Fogelstrøm (Marcus), Susse Wold (Grethe), Alexandra Rapaport (Nadja), Lars Ranthe (Bruun)
