@@ -38,7 +38,7 @@ class Tahmin:
             puan = json.load(f)
         with open("veri/tmdb.json", encoding="utf-8") as f:
             bilgi = json.load(f)
-        rows = [(x[1], bilgi[x[4]], x[2]) for x in puan if x[4] in bilgi and bilgi[x[4]].get("q") != 9]
+        rows = [(x[1], bilgi[x[4]], x[2]) for x in puan if x[2] and x[4] in bilgi and bilgi[x[4]].get("q") != 9]
         X = [ozellik(y, t) for y, t, _ in rows]
         n = len(X[0])
         A = [[sum(r[i] * r[j] for r in X) + (lam if i == j and i else 0) for j in range(n)] for i in range(n)]

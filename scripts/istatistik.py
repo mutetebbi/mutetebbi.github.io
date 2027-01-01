@@ -94,12 +94,12 @@ def puanlama(V):
     sik, mx = max(H, key=H.get), max(H.values())
     ust = lambda k: round(100 * sum(x["r"] >= k for x in V.R) / n)
     kac, bes = round(n / H[sik]), sorted((x for x in V.R if x["r"] == 5), key=lambda x: (x["y"], x["n"]))
-    hist = "".join(f'<div class="{"g" if k / 2 == sik else "r" if k == 10 else ""}"><b>{H[k / 2]}</b><i style="height:{216 * H[k / 2] / mx:.0f}px"></i>{bir(k / 2)}</div>' for k in range(1, 11))
+    hist = "".join(f'<div class="{"g" if k / 2 == sik else "r" if k == 10 else ""}"><b>{H[k / 2]}</b><i style="height:{216 * H[k / 2] / mx:.0f}px"></i>{bir(k / 2)}</div>' for k in range(0, 11))
     orta = " 3,5 ise ortanın hemen üstü: en iyi %{}.".format(ust(3.5)) if 45 <= ust(3.5) <= 50 else " 3,5 için %{}.".format(ust(3.5))
     V.sik = sik
     sakla = V.eger(len(bes) / n < .02, "puanlama: tam puanı saklıyor", ", 5'i saklıyor")
     a = f'''<section id="puanlama" class="w"><div class="hd"><h2>Puanlama: {kisa(sik)} veriyor{sakla}</h2><p>Her {TAM.get(kac, kac)} filmden biri {kisa(sik)} alıyor. Tam puan ise {round(n / len(bes))} filmde bir geliyor.</p></div>
-<div class="two"><div><h3>Puan dağılımı ve yüzdelik dilim</h3><div class="hist">{hist}</div><p>4 alan bir film, izlediklerinin en iyi <b>%{ust(4)}</b> dilimine giriyor. 4,5 için bu oran <b>%{ust(4.5)}</b>, 5 için <b>%{ust(5)}</b>.{orta}</p></div>
+<div class="two"><div><h3>Puan dağılımı ve yüzdelik dilim</h3><div class="hist" style="grid-template-columns:repeat(11,minmax(0,1fr))">{hist}</div><p>4 alan bir film, izlediklerinin en iyi <b>%{ust(4)}</b> dilimine giriyor. 4,5 için bu oran <b>%{ust(4.5)}</b>, 5 için <b>%{ust(5)}</b>.{orta}</p></div>
 <div><h3>Tam puan alan {len(bes)} film</h3><ul class="tam">{"".join(f'<li><a href="{e(V.bag(x))}">{e(x["n"])}</a><span>{x["y"]}</span></li>' for x in bes)}</ul></div></div></section>'''
     # aykiri: genel puandan beklenen puana gore en buyuk farklar
     W = [x for x in V.R if x["t"]["k"] == "movie" and x["t"]["vc"] >= 100]
@@ -142,7 +142,7 @@ def donemler(V):
     P = []
     for p, q in don:
         v = [g for y in range(p, q + 1) for g in Y[y]]
-        rr = [g["r"] for g in v if g["r"]]
+        rr = [g["r"] for g in v if g["r"] is not None]
         P.append((f"{p}–{q}" if p != q else str(p), len(rr), 100 * sum(r >= 4 for r in rr) / len(rr), 100 * sum(g["y"] < 1980 for g in v) / len(v)))
     oran = [round(p[2]) for p in P]
     yuk = V.eger(oran == sorted(oran), "değişim: film seçme isabeti artıyor", True, False)
@@ -237,7 +237,7 @@ def temalar(V):
     p1 = V.eger(min(x["r"] for x in an) >= 2.5 and len(an) < 40, "tema: animasyon güçlü yan", "<p><b>Animasyon beklenmedik bir güçlü yan.</b> Az izliyor ama hiçbirini kötü bulmamış. Miyazaki ve Takahata başı çekiyor.</p>")
     p2 = V.eger(abs(sum(x["r"] - don[x["y"] // 10 * 10] for x in kara) / len(kara)) < .12 and ort(kara) > V.OM + .1, "tema: kara film sevgisi dönem sevgisi", "<p><b>Kara film sevgisi aslında dönem sevgisi.</b> Ortalaması yüksek, ama aynı yılların diğer filmlerinden farkı yok.</p>")
     # 31 Aralik 2026 sonrasinda puanlanan ve temasina henuz bakilmamis filmler
-    eski = {x[4] for x in load("veri/puanlar.json", [])} | set(S["bakilan"])
+    eski = {x[4] for x in load("veri/puanlar.json", []) if x[2]} | set(S["bakilan"])
     V.temasiz = [[x["s"], x["n"], x["y"], ", ".join(x["t"]["d"][:2])] for x in V.R if x["s"] not in eski]
     return f'''<section id="temalar" class="w"><div class="hd"><h2>Temalar: {kucuk}</h2><p>Bu konudaki filmlere verdiği ortalama puan.</p></div>
 <div class="two"><div><h3>Daha çok seviyor</h3>{cubuk(V, up)}</div><div><h3>Daha az seviyor</h3>{cubuk(V, dn)}</div></div>
@@ -284,7 +284,7 @@ def kartlar(V):
     don = [d for d in sorted(V.donem) if len(V.donem[d]) >= 10]
     ul = [k for k in sorted(V.ulke, key=lambda k: -ort(V.ulke[k])) if len(V.ulke[k]) >= 10][:2]
     O = "Çubuklar: ortalama puan"
-    K = [("puan", "Puanlama", f"En sık {kisa(V.sik)} veriyor, tam puanı saklıyor.", dik([H[k / 2] for k in range(1, 11)], max(H.values()), [int(V.sik * 2) - 1]) + uc("0,5", "5"), "Hangi puanı kaç kez verdi"),
+    K = [("puan", "Puanlama", f"En sık {kisa(V.sik)} veriyor, tam puanı saklıyor.", dik([H[k / 2] for k in range(0, 11)], max(H.values()), [int(V.sik * 2)]) + uc("0", "5"), "Hangi puanı kaç kez verdi"),
          ("donem", "Dönem", "Film eskidikçe beğenisi artıyor." if V.artan else "Her döneme verdiği ortalama puan.", dik([ort(V.donem[d]) for d in don], 4) + uc(onyil(don[0]), onyil(don[-1])), O),
          ("isimler", "Yönetmenler ve ülkeler", f"{V.iki_yon} zirvede, {V.uc[0]} ve {V.uc[1]} önde.", yat([(ULKE[k], V.ulke[k]) for k in dict.fromkeys([*ul, "US", "TR"])]), O),
          ("turler", "Temalar ve türler", f"{V.uctema} hikâyeleri onu daha çok etkiliyor.", yat([(k.split(" ")[0], v) for k, v in V.up[:3]] + [("Aksiyon", V.tur["Action"])]), O),
@@ -312,7 +312,7 @@ def yil(V, B):
     if not n:
         ust = "<p>Yılın ilk filmi henüz günlüğe girmedi. Girdiğinde bu bölüm kendiliğinden dolacak.</p></div>"
     else:
-        r = [g["r"] for g in V.Y[y] if g["r"]]
+        r = [g["r"] for g in V.Y[y] if g["r"] is not None]
         b = [x[0] for x in sorted(B.values(), key=lambda x: x[1]) if x[1][:4] == str(y)]
         b = list(dict.fromkeys(b))
         t = f"{n} film izledi" + (f", ortalama puanı {iki(sum(r) / len(r))}." if len(r) > 1 else ".")

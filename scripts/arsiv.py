@@ -50,7 +50,7 @@ def main():
     opt = lambda v, t: f'<option value="{v}">{e(t)}</option>'
     page = open("_arsiv/sablon.html", encoding="utf-8").read()
     son = lambda d: "'" + {0: "lar", 1: "ler"}[(d % 100) in (20, 50, 70, 80) or d == 2000]
-    for mark, text in (("<!--PUANLAR-->", "".join(opt(f"{i / 2:g}", f"{i / 2:.1f}".replace(".", ",")) for i in range(10, 0, -1))),
+    for mark, text in (("<!--PUANLAR-->", "".join(opt(f"{i / 2:g}", f"{i / 2:.1f}".replace(".", ",")) for i in range(10, -1, -1))),
                        ("<!--DONEMLER-->", "".join(opt(d, f"{d}{son(d)}") for d in sorted(donem, reverse=True))),
                        ("<!--ULKELER-->", "".join(opt(u, ULKE[u]) for u in sorted(ulke, key=lambda u: [SIRA.get(h, -1) for h in ULKE[u].replace("I", "ı").replace("İ", "i").lower()]))),
                        ("/*VERI*/[]", json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))):
