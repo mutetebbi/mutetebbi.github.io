@@ -86,7 +86,8 @@ def collect(films, out):
     todo = [f for f in films if f[4] not in known and f[4] not in fix]
     for f in films:
         want = fix.get(f[4])
-        if want and ([known.get(f[4], {}).get(k) for k in ("k", "id")] != want[:2] or known[f[4]]["q"]):
+        if want and ([known.get(f[4], {}).get(k) for k in ("k", "id")] != want[:2] or known[f[4]]["q"]
+                     or len(want) > 2 and known[f[4]]["c"] != want[2]):
             known[f[4]] = {**detail(*want[:2])[0], **({"c": want[2]} if len(want) > 2 else {}), "q": 0}
     with ThreadPoolExecutor(8) as pool:
         for slug, info in pool.map(look, todo):
