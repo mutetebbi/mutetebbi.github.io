@@ -70,12 +70,24 @@ def suggest(rated, info, watch):
             **{"vote_count.gte": 150, "primary_release_date.gte": f"{start}-01-01", "primary_release_date.lte": f"{end}-12-31"},
         ).get("results", [])]
 
+    def essential(film):
+        """Film akimlarinin temel filmleri (veri/akim_ek.json: [ad, yil, yonetmen])."""
+        title, year, director = film
+        for h in get("/search/movie", query=title, primary_release_year=year).get("results", [])[:5]:
+            crew = get(f"/movie/{h['id']}/credits").get("crew", [])
+            if any(c.get("job") == "Director" and c["name"].split()[-1] == director.split()[-1] for c in crew):
+                return [h["id"]]
+        print("akim filmi bulunamadi:", title, year)
+        return []
+
     eras = [(1920, 1949), (1950, 1959), (1960, 1969), (1970, 1979), (1980, 1989), (1990, 1999), (2000, 2009), (2010, 2019), (2020, 2029)]
     with ThreadPoolExecutor(8) as pool:
         for ids in pool.map(filmography, loved):
             pool_ids.update(ids)
         for ids in pool.map(acclaimed, [(a, b, p) for a, b in eras for p in range(1, 6)]):
             pool_ids.update(ids)
+        for found in pool.map(essential, load("veri/akim_ek.json", [])):
+            pool_ids.update(found)
         details = list(pool.map(lambda i: detail("movie", i)[0], sorted(pool_ids - seen)))
     details = [d for d in details if d["m"] >= 60]
     save("veri/oneri.json", details)
