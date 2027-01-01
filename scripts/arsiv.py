@@ -40,6 +40,7 @@ def main():
         donem.add(yil // 10 * 10)
         o, tr, dil = (adlar.get(k) or ["", "", ""])[:3] if t else ("", "", "")
         o, tr = AD_DUZELT.get(o, o), AD_DUZELT.get(tr, tr)
+        o = tr if "TR" in c and norm(o) == norm(x[0]) else o
         yerli = o if "TR" in c and (dil == "tr" or c == ["TR"]) and norm(o) and norm(o) != norm(x[0]) else ""
         oteki = " ".join(dict.fromkeys(a for a in (o, tr) if a and a not in (x[0], yerli)))
         yon = ", ".join(t.get("d", [])[:3]) if t.get("k") != "tv" else "Dizi"

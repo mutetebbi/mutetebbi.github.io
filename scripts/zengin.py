@@ -20,6 +20,7 @@ AD = {
     "Ozgur Dogan": "Özgür Doğan",
     "Sedat Yilmaz": "Sedat Yılmaz",
     "Tufan Tastan": "Tufan Taştan",
+    "Mustafa Kenan Aybasti": "Mustafa Kenan Aybastı",
     "Tunç Sahin": "Tunç Şahin",
     "Çagla Zencirci": "Çağla Zencirci",
     "Michael Onder": "Michael Önder"
