@@ -1,8 +1,13 @@
-"""Puanlanan butun filmlerden arsiv.html sayfasini uretir (_arsiv/sablon.html). Ag baglantisi ve anahtar gerekmez."""
+"""Puanlanan butun filmlerden arsiv.html sayfasini uretir (_arsiv/sablon.html). Ag baglantisi ve anahtar gerekmez.
+
+Tema ve etiketler: analizi olan filmde _analiz/filmler/*.md, digerlerinde elle hazirlanan _arsiv/konular.json
+({anahtar: [temalar, etiketler]}). Orada olmayan yeni filmde istatistik temalari ve veri/konu.json kullanilir.
+"""
 import collections
+import glob
 import json
 
-from analiz import e, load, norm, veri
+from analiz import e, load, norm, oku, veri
 
 ULKE = {"US": "ABD", "TR": "Türkiye", "FR": "Fransa", "GB": "Britanya", "DE": "Almanya", "IT": "İtalya", "ES": "İspanya", "BE": "Belçika", "SE": "İsveç", "JP": "Japonya",
         "CA": "Kanada", "GR": "Yunanistan", "IR": "İran", "DK": "Danimarka", "PL": "Polonya", "CH": "İsviçre", "FI": "Finlandiya", "AR": "Arjantin", "NL": "Hollanda", "IN": "Hindistan",
@@ -17,6 +22,14 @@ ULKE = {"US": "ABD", "TR": "Türkiye", "FR": "Fransa", "GB": "Britanya", "DE": "
 # Letterboxd'da adas bir kayda puan verilmis diziler (site sahibi dogruladi): yil ve baglanti dizinin kendisinden.
 ADAS = {"g9rm": (2011, "https://www.themoviedb.org/tv/42009"), "xMgQ": (2020, "https://www.themoviedb.org/tv/100897")}
 AD_DUZELT = {"Üç maymun": "Üç Maymun"}
+# Analizlerdeki etiketlerden butun arsivde guvenle bilinenler, sonra arsive ozgu olanlar
+ETIKET = ["edebiyat uyarlaması", "tiyatro uyarlaması", "televizyon uyarlaması", "çizgi roman uyarlaması", "anı uyarlaması", "gerçek olay", "çocuk gözünden", "yol filmi", "tek mekân",
+          "savaş", "hapishane filmi", "mahkeme filmi", "kara film", "komedi", "romantik komedi", "animasyon", "belgesel", "siyah beyaz"]
+TUR = {"Comedy": "komedi", "Animation": "animasyon", "Documentary": "belgesel"}
+KELIME = {"based on novel or book": "edebiyat uyarlaması", "based on short story": "edebiyat uyarlaması", "based on play or musical": "tiyatro uyarlaması", "based on tv series": "televizyon uyarlaması",
+          "based on comic": "çizgi roman uyarlaması", "based on manga": "çizgi roman uyarlaması", "based on memoir or autobiography": "anı uyarlaması", "based on true story": "gerçek olay",
+          "biography": "gerçek olay", "road movie": "yol filmi", "road trip": "yol filmi", "courtroom drama": "mahkeme filmi", "film noir": "kara film", "neo-noir": "kara film", "black and white": "siyah beyaz"}
+ESKI_TEMA = {"Savaş ve yıkım": "Savaş ve tarih", "Suç ve kara film": "Suç ve adalet"}  # istatistikteki ad -> analizlerdeki ad
 SIRA = {c: i for i, c in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}
 
 
@@ -26,8 +39,35 @@ def ulkeler(t, dil):
     return ["TR"] if "TR" in c and dil == "tr" else c
 
 
+def konular(puan, bilgi):
+    """Her filmin tema ve etiket numaralari: ("0 4", "5 12")."""
+    sozluk, elle, konu = load("_analiz/temalar.json", {}), load("_arsiv/konular.json", {}), load("veri/konu.json", {})
+    tema, ist, md = list(sozluk["temalar"]), load("_istatistik/temalar.json", {"temalar": {}})["temalar"], {}
+    for path in glob.glob("_analiz/filmler/*.md"):
+        d, _ = oku(path, puan, bilgi, sozluk["temalar"], sozluk["etiketler"])
+        if d:
+            md[d["s"]] = ([tema[i] for i in d["g"]], d["etiket"])
+    out = {}
+    for k in puan:
+        if k in md:
+            t, et = md[k]
+        elif k in elle:
+            t, et = elle[k]
+        else:
+            t = [ESKI_TEMA.get(n, n) for n, v in ist.items() if k in v]
+            et = [KELIME[a] for a in konu.get(k, {}).get("a", []) if a in KELIME]
+        et = {*et, *(TUR[g] for g in bilgi.get(k, {}).get("g", []) if g in TUR and (k, g) != ("hpbw", "Documentary"))}
+        if k in ist.get("Romantik komedi", []):
+            et.add("romantik komedi")
+        if "belgesel" in et:
+            et.discard("gerçek olay")
+        out[k] = [" ".join(str(i) for i, n in enumerate(liste) if n in var) for liste, var in ((tema, t), (ETIKET, et))]
+    return out, tema
+
+
 def main():
     puan, bilgi, _, link = veri()
+    konu, tema = konular(puan, bilgi)
     adlar, analiz = load("veri/adlar.json", {}), {(a, y): i for a, y, i in load("veri/analizler.json", [])}
     rows, ulke, donem, eksik = [], collections.Counter(), set(), set()
     for k, x in puan.items():
@@ -44,7 +84,7 @@ def main():
         yerli = o if "TR" in c and (dil == "tr" or c == ["TR"]) and norm(o) and norm(o) != norm(x[0]) else ""
         oteki = " ".join(dict.fromkeys(a for a in (o, tr) if a and a not in (x[0], yerli)))
         yon = ", ".join(t.get("d", [])[:3]) if t.get("k") != "tv" else "Dizi"
-        rows.append([x[0], yil, x[2], adres, yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki])
+        rows.append([x[0], yil, x[2], adres, yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki, *konu[k]])
     if eksik:
         print("UYARI, adı bilinmeyen ülke kodu:", ", ".join(sorted(eksik)))
     rows.sort(key=lambda r: (-r[2], r[0]))
@@ -54,12 +94,14 @@ def main():
     for mark, text in (("<!--PUANLAR-->", "".join(opt(f"{i / 2:g}", f"{i / 2:.1f}".replace(".", ",")) for i in range(10, -1, -1))),
                        ("<!--DONEMLER-->", "".join(opt(d, f"{d}{son(d)}") for d in sorted(donem, reverse=True))),
                        ("<!--ULKELER-->", "".join(opt(u, ULKE[u]) for u in sorted(ulke, key=lambda u: [SIRA.get(h, -1) for h in ULKE[u].replace("I", "ı").replace("İ", "i").lower()]))),
+                       ("<!--TEMALAR-->", "".join(opt(i, t) for i, t in enumerate(tema))),
+                       ("<!--ETIKETLER-->", "".join(opt(i, ("İ" if t[0] == "i" else t[0].upper()) + t[1:]) for i, t in enumerate(ETIKET))),
                        ("/*VERI*/[]", json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))):
         assert page.count(mark) == 1, mark
         page = page.replace(mark, text)
     with open("arsiv.html", "w", encoding="utf-8") as f:
         f.write(page)
-    print(f"arsiv.html: {len(rows)} film, {len(ulke)} ülke")
+    print(f"arsiv.html: {len(rows)} film, {len(ulke)} ülke, temasız {sum(not r[10] for r in rows)}")
 
 
 if __name__ == "__main__":

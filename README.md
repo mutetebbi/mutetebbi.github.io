@@ -8,4 +8,6 @@ mutetebbi'nin film haritası.
 
 İstatistikler ve yıl bölümü: `scripts/istatistik.py` her gün yeniler. `istatistik.html` elle değiştirilmez, kalıbı `_istatistik/sablon.html`, yazıları betiğin içindedir. Yeni filmlerin temaları `_istatistik/temalar.json` dosyasına elle yazılır, bakılması gerekenler `veri/gozden.json` dosyasında birikir.
 
+Puan arşivindeki tema ve etiketler: analizi olan filmlerde `_analiz/filmler/`, diğerlerinde `_arsiv/konular.json` (`anahtar: [temalar, etiketler]`, adlar `_analiz/temalar.json` ve `scripts/arsiv.py` içindeki listelerle aynı yazılır). Dosyada olmayan yeni filmin etiketleri TMDB'den kendiliğinden gelir.
+
 Ana ekran uygulaması: `manifest.webmanifest`, `uygulama.js` (alt menü, yalnızca uygulama olarak açılınca), `uygulama.css`, `sw.js` (internetsiz okuma), `ikon-*.png`. Saklanan dosya düzeni değişirse `sw.js` içindeki `sayfa-1` adını artırın.

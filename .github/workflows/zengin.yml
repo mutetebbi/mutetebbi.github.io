@@ -23,7 +23,7 @@ jobs:
         run: |
           python3 scripts/zengin.py
           python3 scripts/adlar.py
-          OZET=1 python3 scripts/konu.py
+          python3 scripts/konu.py
       - name: Değişiklik varsa kaydet
         run: |
           git add veri
