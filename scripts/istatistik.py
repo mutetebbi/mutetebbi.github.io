@@ -24,7 +24,6 @@ bir = lambda v: f"{v:.1f}".replace(".", ",")
 kisa = lambda v: f"{v:g}".replace(".", ",")
 tarih = lambda d: f"{int(d[8:])} {AY[int(d[5:7]) - 1]} {d[:4]}"
 onyil = lambda d: f"{d}'" + ("ler" if d == 2000 or d % 100 in (20, 50, 70, 80) else "lar")
-afis = lambda x, w=342: f'<img class="po" loading="lazy" alt="{e(x["n"])} afişi" src="https://image.tmdb.org/t/p/w{w}{x["t"]["p"]}">' if x["t"].get("p") else '<span class="po"></span>'
 
 
 def ve(adlar):
@@ -99,19 +98,7 @@ def puanlama(V):
     a = f'''<section id="puanlama" class="w"><div class="hd"><h2>Puanlama: {kisa(sik)} veriyor{sakla}</h2><p>Her {TAM.get(kac, kac)} filmden biri {kisa(sik)} alıyor. Tam puan ise {round(n / len(bes))} filmde bir geliyor.</p></div>
 <div class="two"><div><h3>Puan dağılımı ve yüzdelik dilim</h3><div class="hist" style="grid-template-columns:repeat(11,minmax(0,1fr))">{hist}</div><p>4 alan bir film, izlediklerinin en iyi <b>%{ust(4)}</b> dilimine giriyor. 4,5 için bu oran <b>%{ust(4.5)}</b>, 5 için <b>%{ust(5)}</b>.{orta}</p></div>
 <div><h3>Tam puan alan {len(bes)} film</h3><ul class="tam">{"".join(f'<li><a href="{e(V.bag(x))}">{e(x["n"])}</a><span>{x["y"]}</span></li>' for x in bes)}</ul></div></div></section>'''
-    # aykiri: genel puandan beklenen puana gore en buyuk farklar
-    W = [x for x in V.R if x["t"]["k"] == "movie" and x["t"]["vc"] >= 100]
-    ma, mb = sum(x["t"]["va"] for x in W) / len(W), ort(W)
-    egim = sum((x["t"]["va"] - ma) * (x["r"] - mb) for x in W) / sum((x["t"]["va"] - ma) ** 2 for x in W)
-    z = lambda x: x["r"] - mb - egim * (x["t"]["va"] - ma)
-    sira = lambda L: '<ul class="pg6">' + "".join(f'<li><a href="{e(x["u"])}">{afis(x)}<b>{e(x["n"])}</b><small><b>{bir(x["r"])}</b>, TMDB {iki(x["t"]["va"] / 2)}</small></a></li>' for x in L) + "</ul>"
-    fark = ma / 2 - mb
-    sert = "yarım puan daha sert" if .35 <= fark <= .65 else f"{bir(fark)} puan daha sert" if fark > 0 else f"{bir(-fark)} puan daha cömert"
-    b = f'''<section id="aykiri" class="w tint"><div class="hd"><h2>Aykırı puanlar: genel beğeniyle arası</h2><p>Genel izleyiciden {sert}, ama çoğunlukla aynı yöne bakıyorlar. Aşağıda yolların en çok ayrıldığı filmler var.</p></div>
-<h3>Herkes sevdi, o sevmedi</h3>{sira(sorted((x for x in W if x["t"]["vc"] >= 300), key=z)[:6])}
-<h3>Onda karşılığı çok daha büyük</h3>{sira(sorted(W, key=lambda x: -z(x))[:6])}
-<small>Genel puan TMDB'den, 5 üzerinden gösteriliyor.</small></section>'''
-    return a + b
+    return a
 
 
 def donemler(V):
@@ -266,7 +253,7 @@ def sayfa(V):
     (yon, cog), tema, sur = isimler(V), temalar(V), sure(V)
     govde = f'''<header class="w" style="grid-template-columns:minmax(0,1fr);padding-block:32px;border-bottom:8px solid #cf2527"><div style="gap:10px"><div class="by"><a href="./">← Mütetebbi</a> · Son kayıt: {tarih(V.son)}</div><h1>İstatistikler</h1><p>Neyi, ne kadar ve hangi dönemden seviyor? Beş başlıkta ayrıntılı döküm.</p></div></header>
 <nav class="w" aria-label="Bölümler"><a href="./">Ana sayfa</a><a href="#puan">Puanlama</a><a href="#donem">Dönem</a><a href="#isimler">Yönetmenler ve ülkeler</a><a href="#turler">Temalar ve türler</a><a href="#aliskanlik">Süre</a></nav>''' + (
-        bas("puan", "Puanlama", "Ne kadar sert, genel beğeniden nerede ayrılıyor?") + puan
+        bas("puan", "Puanlama", "Hangi puanı ne sıklıkta veriyor, tam puanı hangi filmler aldı?") + puan
         + bas("donem", "Dönem", "Hangi yılların filmlerini seviyor, izleme alışkanlığı nasıl değişti?") + don
         + bas("isimler", "Yönetmenler ve ülkeler", "Kimleri ve nereleri takip ediyor?") + yon + cog
         + bas("turler", "Temalar ve türler", "Hangi hikâyeleri daha çok, hangilerini daha az seviyor?") + tema
