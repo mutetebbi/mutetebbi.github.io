@@ -1,6 +1,6 @@
 {
  "temalar": {
-  "Aile ve kuşaklar": [
+  "Aile ve kayıp": [
    "aile",
    "baba",
    "anne",
@@ -8,7 +8,36 @@
    "annelik",
    "evlilik",
    "onarım",
-   "kök"
+   "kök",
+   "yas",
+   "kayıp"
+  ],
+  "İnanç ve varoluş": [
+   "inanç",
+   "vicdan",
+   "ahlak",
+   "suçluluk",
+   "günah",
+   "lütuf",
+   "fedakârlık",
+   "bağışlama",
+   "bağışlanma",
+   "iyilik",
+   "onur",
+   "sorumluluk",
+   "sessiz kahramanlık",
+   "irade",
+   "varoluş",
+   "ölüm",
+   "kader"
+  ],
+  "Emek ve yoksulluk": [
+   "emek",
+   "işsizlik",
+   "yoksulluk",
+   "sömürü",
+   "dayanışma",
+   "makineleşme"
   ],
   "Savaş ve tarih": [
    "savaş",
@@ -60,35 +89,14 @@
   "İktidar ve sınıf": [
    "iktidar",
    "sınıf",
-   "sömürü",
-   "emek",
-   "işsizlik",
-   "yoksulluk",
    "otorite",
    "devlet",
    "gözetim",
    "itaat",
    "isyan",
-   "makineleşme",
    "direniş",
    "medya",
    "kapalı mekân"
-  ],
-  "İnanç ve vicdan": [
-   "inanç",
-   "vicdan",
-   "ahlak",
-   "suçluluk",
-   "günah",
-   "lütuf",
-   "fedakârlık",
-   "bağışlama",
-   "bağışlanma",
-   "iyilik",
-   "onur",
-   "sorumluluk",
-   "sessiz kahramanlık",
-   "irade"
   ],
   "Çocukluk ve büyüme": [
    "çocukluk",
