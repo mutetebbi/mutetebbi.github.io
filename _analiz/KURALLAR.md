@@ -45,7 +45,8 @@ Filmle ilgili bilinmesi gereken bilgiler, anahtar sözcüklerle. 10-13 satır, c
 - Türkçe, sade, üçüncü kişi, kısa cümleler. Sayı, ödül listesi ve övgü sıfatı yığılmaz.
 - "X değil, Y" kalıbı bir metinde en çok bir kez kullanılır. Uzun tire ve üç nokta kullanılmaz.
 - Olay özeti yazılmaz, çözümleme yazılır. Başka yazılardan cümle alınmaz ya da çevrilmez.
-- Eleştirmenin ya da yönetmenin görüşü adıyla verilir ve yalnızca o yazı gerçekten okunduysa.
+- Eleştirmen, araştırmacı ve yayın adı metinde geçmez. Okunan yorum filmin bilgisi olarak verilir: "Film, bölünmüş bir İspanya'nın metaforudur." Adlar yalnızca `kaynakca` alanında kalır. Kişisel beğeni ("şu sahneyi zayıf bulur") hiç yazılmaz.
+- Yönetmenin, senaristin ya da oyuncunun kendi sözü adıyla verilebilir, yalnızca o söyleşi gerçekten okunduysa. Düşünür ve sanatçı adı (Adorno, Caravaggio) bir fikri açıklıyorsa kalabilir.
 
 ## Kaynaklar
 

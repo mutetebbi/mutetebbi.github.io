@@ -11,6 +11,7 @@ Kontrolü, metni yazmamış ayrı bir ajan yapar. Görevi metni savunmak değil,
    - **yorum**: anlam, değerlendirme, soru. Kaynak istemez ama bir olgu içeriyorsa olgudur. Kaynaklarla çelişen yorum da hatadır.
 4. Kaynakta yanlış çıkan cümleyi kaynağa göre düzelt. Kaynakta bulunamayan olguyu çıkar ya da kaynağın söylediği kadarına indir. "Muhtemelen doğru" yeterli değildir. Paragrafın akışını koru, yeni olgu ekleme.
 5. Özellikle bak: kim kime ne yaptı, sahnelerin sırası, karakter ve oyuncu eşleşmesi, tarih ve ödüller, uyarlamanın kaynağı, siyah beyaz ya da renkli olması, repliğin sözcükleri ve söyleyeni, özetin sonu açık edip etmediği, Türkçe yazım.
+   Metinde eleştirmen, araştırmacı ya da yayın adı kalmışsa çıkar, yorumun kendisini koru.
 6. Metin değiştiyse listeyi yeniden al, sonra raporu yaz ve onayla:
    `python3 scripts/kontrol.py onay DOSYA.md RAPOR.json`
 
