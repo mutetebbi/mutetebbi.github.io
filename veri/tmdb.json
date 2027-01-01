@@ -405,8 +405,8 @@
 "TR"
 ],
 "d": [
-"Orhan Eskik\u00f6y",
-"\u00d6zg\u00fcr Do\u011fan"
+"Orhan Eskiköy",
+"Özgür Doğan"
 ],
 "g": [
 "Documentary",
@@ -2950,7 +2950,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Comedy",
@@ -5090,7 +5090,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama",
@@ -5518,7 +5518,7 @@
 "TR"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Documentary",
@@ -5929,24 +5929,29 @@
 },
 "1w20": {
 "c": [
-"FR"
+"US",
+"GB"
 ],
 "d": [
-"Hervé Joseph Lebrun"
+"Sally Potter"
 ],
-"g": [],
-"id": 976795,
+"g": [
+"Drama",
+"Romance"
+],
+"id": 25312,
 "k": "movie",
-"m": 6,
-"p": "/aQWU5bafctMRqlfuRWG9VZ5qgFB.jpg",
+"m": 100,
+"p": "/70PQCYF3ExuKHqyieJhYV0GJg9H.jpg",
 "pc": [
-"FR"
+"GB",
+"US"
 ],
 "q": 0,
 "t": "Yes",
-"va": 3.3,
-"vc": 3,
-"y": 2004
+"va": 5.9,
+"vc": 38,
+"y": 2005
 },
 "1w9q": {
 "c": [
@@ -7945,7 +7950,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Adventure",
@@ -8446,7 +8451,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama"
@@ -9619,26 +9624,27 @@
 },
 "28q0": {
 "c": [
-"AU"
+"US"
 ],
 "d": [
-"David Moore"
+"Paul Haggis"
 ],
 "g": [
 "Drama"
 ],
-"id": 1353802,
+"id": 1640,
 "k": "movie",
-"m": 5,
-"p": "",
+"m": 112,
+"p": "/86BdPC6RDX88NC880pLidKn2LCj.jpg",
 "pc": [
-"AU"
+"US",
+"DE"
 ],
 "q": 0,
 "t": "Crash",
-"va": 7.0,
-"vc": 3,
-"y": 2004
+"va": 7.221,
+"vc": 4171,
+"y": 2005
 },
 "28va": {
 "c": [
@@ -13891,7 +13897,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Crime",
@@ -14088,7 +14094,7 @@
 "TR"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama",
@@ -15978,7 +15984,7 @@
 "TR"
 ],
 "d": [
-"Sedat Y\u0131lmaz"
+"Sedat Yılmaz"
 ],
 "g": [
 "Drama",
@@ -16523,21 +16529,28 @@
 "y": 2013
 },
 "561I": {
-"c": [],
-"d": [
-"Barbara Hammer"
+"c": [
+"TR"
 ],
-"g": [],
-"id": 536746,
+"d": [
+"Yılmaz Güney"
+],
+"g": [
+"Drama",
+"Crime"
+],
+"id": 163855,
 "k": "movie",
-"m": 4,
-"p": "/biUYQjaEdJNPNjuFnpH1G7i8eMD.jpg",
-"pc": [],
-"q": 9,
+"m": 76,
+"p": "/r4aiWzUW7Ke0w5RkC16CYVMSnX4.jpg",
+"pc": [
+"TR"
+],
+"q": 0,
 "t": "Elegy",
-"va": 0,
-"vc": 0,
-"y": 1970
+"va": 6.1,
+"vc": 15,
+"y": 1972
 },
 "561S": {
 "c": [
@@ -16877,20 +16890,31 @@
 },
 "5xtO": {
 "c": [
-"IN"
+"CA",
+"FR",
+"ES"
 ],
-"d": [],
-"g": [],
-"id": 522815,
+"d": [
+"Denis Villeneuve"
+],
+"g": [
+"Thriller",
+"Mystery"
+],
+"id": 181886,
 "k": "movie",
-"m": 130,
-"p": "/uRliduDz4zOiN8POcQsQI13Zlff.jpg",
-"pc": [],
+"m": 91,
+"p": "/vf40tyDRKZsBmaLsYeopzfFLzLx.jpg",
+"pc": [
+"CA",
+"FR",
+"ES"
+],
 "q": 0,
 "t": "Enemy",
-"va": 7.636,
-"vc": 11,
-"y": 2013
+"va": 6.8,
+"vc": 6795,
+"y": 2014
 },
 "62Ee": {
 "c": [
@@ -17360,26 +17384,26 @@
 },
 "71SG": {
 "c": [
-"JP"
+"TR"
 ],
 "d": [
-"Yukinari Hanawa"
+"Nihat Durak"
 ],
 "g": [
-"Crime",
-"Drama"
+"Drama",
+"Comedy"
 ],
-"id": 33984,
+"id": 238802,
 "k": "movie",
-"m": 114,
-"p": "/b7Iwdev18JvZzYmfVFEOWx5cxCo.jpg",
+"m": 116,
+"p": "/cix28JKk6TAfKePG5iiJaTRAWEz.jpg",
 "pc": [
-"JP"
+"TR"
 ],
 "q": 0,
 "t": "First Love",
-"va": 6.667,
-"vc": 18,
+"va": 5.5,
+"vc": 15,
 "y": 2006
 },
 "71Y": {
@@ -17928,7 +17952,7 @@
 "JO"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "History",
@@ -19618,23 +19642,24 @@
 "US"
 ],
 "d": [
-"Simone Hile-Bassett"
+"Ron Howard"
 ],
 "g": [
-"Science Fiction"
+"History",
+"Thriller"
 ],
-"id": 1294438,
+"id": 1042834,
 "k": "movie",
-"m": 10,
-"p": "/nOiwSpX5giobCXhRHnYojs7Yava.jpg",
+"m": 129,
+"p": "/jbFEESMVbpJU8IjZBjiWGJdEsxR.jpg",
 "pc": [
 "US"
 ],
 "q": 0,
 "t": "Eden",
-"va": 8.5,
-"vc": 2,
-"y": 2024
+"va": 6.651,
+"vc": 820,
+"y": 2025
 },
 "Dwfu": {
 "c": [
@@ -20479,25 +20504,26 @@
 },
 "JkIG": {
 "c": [
-"US"
+"TR"
 ],
 "d": [
-"Asif Kapadia"
+"Çağan Irmak"
 ],
 "g": [
-"Drama"
+"Drama",
+"Sci-Fi & Fantasy"
 ],
-"id": 1018950,
-"k": "movie",
-"m": 88,
-"p": "/cafFmraIemWVesOpMW0fOujsCoI.jpg",
+"id": 214081,
+"k": "tv",
+"m": 0,
+"p": "/7rAH06i8bX88GkQWLfxkownyJMe.jpg",
 "pc": [
-"GB"
+"TR"
 ],
 "q": 0,
 "t": "Creature",
-"va": 5.6,
-"vc": 5,
+"va": 7.2,
+"vc": 57,
 "y": 2023
 },
 "Jpu": {
@@ -20777,22 +20803,28 @@
 },
 "KwPQ": {
 "c": [
+"PT",
 "GB"
 ],
 "d": [
-"Antonia Luxem"
+"Laura Carreira"
 ],
-"g": [],
-"id": 1244697,
+"g": [
+"Drama"
+],
+"id": 1225624,
 "k": "movie",
-"m": 16,
-"p": "/rQloh2L4y1iXZKrwFai5Iyn64IA.jpg",
-"pc": [],
+"m": 104,
+"p": "/kBnNDABP0rIkXdxJV3OcyOlTLT3.jpg",
+"pc": [
+"PT",
+"GB"
+],
 "q": 0,
 "t": "On Falling",
-"va": 0,
-"vc": 0,
-"y": 2024
+"va": 6.93,
+"vc": 50,
+"y": 2025
 },
 "LCFY": {
 "c": [
@@ -20987,34 +21019,35 @@
 "pc": [
 "SU"
 ],
-"q": 9,
+"q": 0,
 "t": "Ballad of a Soldier",
-"va": 8.0,
-"vc": 236,
+"va": 7.983,
+"vc": 237,
 "y": 1959
 },
 "MgU": {
 "c": [
-"ES"
+"SU"
 ],
 "d": [
-"Santiago Álvarez"
+"Arvo Kruusement"
 ],
 "g": [
-"Documentary"
+"Drama",
+"Comedy"
 ],
-"id": 146346,
+"id": 46809,
 "k": "movie",
-"m": 25,
-"p": "/ylEs8xYFBW6NkDvkrC8NA9BD1dd.jpg",
+"m": 84,
+"p": "/miB1rYhgp7FUalSLeRAWyMYeNvc.jpg",
 "pc": [
-"CU"
+"SU"
 ],
-"q": 9,
-"t": "79 Springs",
-"va": 6.179,
-"vc": 28,
-"y": 1969
+"q": 0,
+"t": "Spring",
+"va": 6.5,
+"vc": 35,
+"y": 1970
 },
 "Mk8": {
 "c": [
@@ -21045,7 +21078,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama",
@@ -21749,7 +21782,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Romance",
@@ -23484,7 +23517,7 @@
 "TR"
 ],
 "d": [
-"\u0130nan Temelkuran"
+"İnan Temelkuran"
 ],
 "g": [
 "Drama"
@@ -23933,7 +23966,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama",
@@ -24143,7 +24176,7 @@
 "DE"
 ],
 "d": [
-"Fatih Ak\u0131n"
+"Fatih Akın"
 ],
 "g": [
 "Drama",
@@ -24217,26 +24250,29 @@
 },
 "ewK8": {
 "c": [
-"FR"
+"TR"
 ],
 "d": [
-"Alain Bidard"
+"Yeşim Ustaoğlu"
 ],
 "g": [
-"Animation"
+"Drama"
 ],
-"id": 531526,
+"id": 412200,
 "k": "movie",
-"m": 4,
-"p": "/4XuwnBcehG9CCO0d1fO44EF71k5.jpg",
+"m": 100,
+"p": "/um5XZsYoKCB2gt6I6dk7z1Yf01n.jpg",
 "pc": [
-"FR"
+"FR",
+"DE",
+"PL",
+"TR"
 ],
 "q": 0,
 "t": "Clair Obscur",
-"va": 6.0,
-"vc": 1,
-"y": 2016
+"va": 5.62,
+"vc": 46,
+"y": 2017
 },
 "f69M": {
 "c": [
@@ -25297,7 +25333,7 @@
 "pc": [
 "TR"
 ],
-"q": 9,
+"q": 0,
 "t": "The Sacrifice",
 "va": 8.0,
 "vc": 5,
@@ -25465,7 +25501,7 @@
 "TR"
 ],
 "d": [
-"Michael \u00d6nder"
+"Michael Önder"
 ],
 "g": [
 "Drama",
@@ -26770,22 +26806,28 @@
 },
 "nBOM": {
 "c": [
-"DE"
+"TR"
 ],
 "d": [
-"Anna Bergmann"
+"Onur Saylak"
 ],
-"g": [],
-"id": 1270793,
-"k": "movie",
+"g": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"id": 77994,
+"k": "tv",
 "m": 0,
-"p": "/6mjsTlWr0dFPeBo4f8lzGPAaWLq.jpg",
-"pc": [],
-"q": 1,
+"p": "/OjvNOeB55tVymgybfWZOD7yXAF.jpg",
+"pc": [
+"TR"
+],
+"q": 0,
 "t": "Persona",
-"va": 4.0,
-"vc": 1,
-"y": 2019
+"va": 8.077,
+"vc": 209,
+"y": 2018
 },
 "nBk8": {
 "c": [
@@ -26910,29 +26952,32 @@
 },
 "nlig": {
 "c": [
-"NO"
+"MA",
+"GB",
+"US",
+"BE",
+"HU"
 ],
 "d": [
-"Jens Jonsson"
+"Gideon Raff"
 ],
 "g": [
-"Thriller",
-"Drama",
-"History"
+"Drama"
 ],
-"id": 616558,
-"k": "movie",
-"m": 110,
-"p": "/cJdrqRggDs6t5iKTsmg7XwViWE0.jpg",
+"id": 91725,
+"k": "tv",
+"m": 0,
+"p": "/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
 "pc": [
 "BE",
-"NO",
-"SE"
+"FR",
+"GB",
+"US"
 ],
 "q": 0,
 "t": "The Spy",
-"va": 6.091,
-"vc": 93,
+"va": 7.388,
+"vc": 384,
 "y": 2019
 },
 "nppU": {
@@ -27191,7 +27236,7 @@
 ],
 "d": [
 "Ömer Faruk Sorak",
-"\u0130pek Sorak"
+"İpek Sorak"
 ],
 "g": [
 "Romance",
@@ -27511,28 +27556,29 @@
 },
 "qlki": {
 "c": [
-"ES"
+"TR"
 ],
 "d": [
-"Iva Radivojević"
+"Emin Alper"
 ],
 "g": [
-"Documentary"
+"Crime",
+"Drama",
+"Mystery",
+"Action & Adventure"
 ],
-"id": 812942,
-"k": "movie",
-"m": 91,
-"p": "/d3wL7lkSTz5UFJLKCXLQkxJqjdb.jpg",
+"id": 99815,
+"k": "tv",
+"m": 0,
+"p": "/k8kkhYmrbg8Mw6CWGfZmZwYQF3J.jpg",
 "pc": [
-"HR",
-"QA",
-"US"
+"TR"
 ],
-"q": 1,
+"q": 0,
 "t": "Aleph",
-"va": 7.2,
-"vc": 4,
-"y": 2021
+"va": 7.4,
+"vc": 38,
+"y": 2020
 },
 "qpig": {
 "c": [
@@ -27749,24 +27795,27 @@
 },
 "sJVQ": {
 "c": [
-"US"
+"TR"
 ],
 "d": [
-"Jay Worsley"
+"Berkun Oya"
 ],
-"g": [],
-"id": 537567,
-"k": "movie",
-"m": 3,
-"p": "/zJTbvxblmpjE9vie3ideT1XOlfR.jpg",
+"g": [
+"Drama",
+"Mystery"
+],
+"id": 112745,
+"k": "tv",
+"m": 0,
+"p": "/80xsUbpereUwUGaaMwcM9e2QLCq.jpg",
 "pc": [
-"US"
+"TR"
 ],
-"q": 2,
+"q": 0,
 "t": "Ethos",
-"va": 0,
-"vc": 0,
-"y": 2018
+"va": 7.8,
+"vc": 143,
+"y": 2020
 },
 "sKc8": {
 "c": [
@@ -27998,7 +28047,7 @@
 "TR"
 ],
 "d": [
-"Tufan Ta\u015ftan"
+"Tufan Taştan"
 ],
 "g": [
 "Drama",
@@ -28543,26 +28592,27 @@
 },
 "ySIS": {
 "c": [
-"BR"
+"TR"
 ],
 "d": [
-"Hércio Medeiros",
-"Matheus Andrade"
+"Serkan Keskin"
 ],
 "g": [
-"Drama",
-"Thriller"
+"Mystery",
+"Drama"
 ],
-"id": 1156760,
-"k": "movie",
-"m": 14,
-"p": "/ewVvWpMzTmfD0AAiY8y4ZVPF4yI.jpg",
-"pc": [],
-"q": 2,
+"id": 122632,
+"k": "tv",
+"m": 0,
+"p": "/nGSwRrtM3eAxDp4jRXYHEvCiAv2.jpg",
+"pc": [
+"TR"
+],
+"q": 0,
 "t": "Method",
-"va": 0,
-"vc": 0,
-"y": 2019
+"va": 8.0,
+"vc": 10,
+"y": 2021
 },
 "yShC": {
 "c": [
@@ -28684,28 +28734,26 @@
 },
 "zC4": {
 "c": [
-"BY",
-"RU"
+"TR"
 ],
 "d": [
-"Dmitriy Astrakhan"
+"Zeki Demirkubuz"
 ],
 "g": [
-"Family"
+"Drama"
 ],
-"id": 119152,
-"k": "tv",
-"m": 0,
-"p": "/mcVvGLH6gsFllMOc8fKEEnbTNHP.jpg",
+"id": 52188,
+"k": "movie",
+"m": 92,
+"p": "/hAmYBv1YN3JxB004i8DlExnOd2k.jpg",
 "pc": [
-"BY",
-"RU"
+"TR"
 ],
-"q": 5,
+"q": 0,
 "t": "The Waiting Room",
-"va": 7.7,
-"vc": 3,
-"y": 1998
+"va": 6.1,
+"vc": 39,
+"y": 2004
 },
 "zCe": {
 "c": [
