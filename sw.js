@@ -1,5 +1,5 @@
 // Sayfalar: önce internet, olmazsa son kopya. Afişler: bir kez indirilen saklanır (en çok 400).
-const S = 'sayfa-2', A = 'afis-1', ILK = ['./', 'arsiv.html', 'analiz.html', 'istatistik.html', 'izleme.html', 'oneriler.html', 'veri/izleme.js', 'veri/eklenen.json', 'veri/analizler.json', 'uygulama.js', 'uygulama.css', 'son.json', 'afisler.json'];
+const S = 'sayfa-3', A = 'afis-1', ILK = ['./', 'arsiv.html', 'analiz.html', 'istatistik.html', 'izleme.html', 'veri/izleme.js', 'veri/eklenen.json', 'veri/analizler.json', 'uygulama.js', 'uygulama.css', 'son.json', 'afisler.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(S).then(c => Promise.allSettled(ILK.map(u => c.add(u)))).then(() => skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== S && x !== A).map(x => caches.delete(x)))).then(() => clients.claim())));
 const sayfa = async r => {

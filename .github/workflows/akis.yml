@@ -35,7 +35,7 @@ jobs:
           python3 scripts/adlar.py || true
           python3 scripts/konu.py || true
           python3 scripts/arsiv.py
-      - name: İstatistikleri ve yıl bölümünü yenile
+      - name: İstatistikleri yenile
         if: ${{ !cancelled() }}
         run: python3 scripts/istatistik.py
       - name: Değişiklik varsa kaydet ve siteyi yenile

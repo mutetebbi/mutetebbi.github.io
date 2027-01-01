@@ -5,3 +5,4 @@
 .altm a[aria-current]{color:var(--blue);border-color:#cf2527;font-weight:700}
 .altm svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .uyg nav:not(.altm) a[href="./"]{display:none}.uyg nav:not(.altm):has(>a[href="./"]:only-child){display:none}
+.uyg nav[data-ana] a:nth-child(n+3){display:none}

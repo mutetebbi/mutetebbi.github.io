@@ -1,8 +1,7 @@
 """Istatistikleri guncel puanlarla yeniler. Ag baglantisi ve anahtar gerekmez.
 
   istatistik.html   _istatistik/sablon.html sablonundan butunuyle uretilir, elle degistirilmez
-  index.html        yalnizca "istatistik" kartlari ve "yil" bolumu yenilenir
-  veri/biten.json   izleme listelerinden izlenip biten filmler (listeden silinse de sayilsin diye birikir)
+  index.html        yalnizca "istatistik" kartlari yenilenir
   veri/gozden.json  elle bakilmasi gerekenler: temasi atanmamis yeni filmler ve artik dogru olmayan yorumlar
 
 Yorum cumleleri bir kosula baglidir: kosul bozulursa cumle sayfadan kendiliginden duser ve gozden.json dosyasina yazilir.
@@ -298,40 +297,6 @@ def kartlar(V):
             + '</div><a class="all" href="istatistik.html">Tüm istatistikleri aç</a></section>')
 
 
-def bitenler(V):
-    """Izleme listelerindeki filmlerden izlenenler: gunluk kaydi -> [ad, tarih]"""
-    F = [(x[0], x[1]) for x in json.loads(re.search(r"const F=(\[.*\]);", open("veri/izleme.js", encoding="utf-8").read(), re.S)[1])] + [(x["f"][0], x["f"][1]) for x in load("veri/eklenen.json", {"ekle": []})["ekle"]]
-    B = load("veri/biten.json", {})
-    for g in V.G:
-        if g.get("g") and g["d"] > "2026-12-31" and g["g"] not in B and any(norm(n) == norm(g["n"]) and abs(y - g["y"]) <= 1 for n, y in F):
-            B[g["g"]] = [g["n"], g["d"]]
-    var = {g.get("g") for g in V.G}
-    return {k: v for k, v in B.items() if k in var}
-
-
-def yil(V, B):
-    y, once = V.yil, V.yil - 1
-    film = lambda x: f'<li><a href="{e(V.bag(x))}">{afis(x)}<b>{e(x["n"])}</b><small><b>{bir(x["r"])}</b></small></a></li>'
-    n = len(V.Y[y])
-    if not n:
-        ust = "<p>Yılın ilk filmi henüz günlüğe girmedi. Girdiğinde bu bölüm kendiliğinden dolacak.</p></div>"
-    else:
-        r = [g["r"] for g in V.Y[y] if g["r"] is not None]
-        b = [x[0] for x in sorted(B.values(), key=lambda x: x[1]) if x[1][:4] == str(y)]
-        b = list(dict.fromkeys(b))
-        t = f"{n} film izledi" + (f", ortalama puanı {iki(sum(r) / len(r))}." if len(r) > 1 else ".")
-        if b:
-            t += f" İzleme listelerinden {len(b)} film bitirdi: {ve(map(e, b))}." if len(b) <= 6 else f" İzleme listelerinden {len(b)} film bitirdi, son üçü {ve(map(e, b[-3:]))}."
-        en = enler(V, y, 3.5)[:6]
-        ust = f"<p>{t}</p></div>" + (f'<h3>{"Yılın en iyileri" if n >= 10 else "Şimdilik en iyileri"}</h3><ul class="pg6">{"".join(map(film, en))}</ul>' if en else "")
-    en = enler(V, once, 4.5)[:9]
-    dort = sum(x["r"] == 4.5 for x in enler(V, once, 4.5))
-    SAYI = dict(enumerate("sıfır bir iki üç dört beş altı yedi sekiz dokuz on".split()))
-    alt = yil_ozeti(V, once, False) + (f" 4,5 alan {SAYI.get(dort, dort)} film daha var." if dort and enler(V, once, 5) else "")
-    return (f'<section id="yil" class="w"><div class="hd"><h2>{y}{DE[str(y)[-1]]} izledikleri</h2>{ust}'
-            + (f'<div class="hd"><h3>{once}{IN[str(once)[-1]]} en iyileri</h3><p>{alt}</p></div><ul class="pg6 pg9">{"".join(map(film, en))}</ul>' if en else "") + "</section>")
-
-
 def degistir(page, kalip, yeni):
     page, n = re.subn(kalip, lambda _: yeni, page, count=1, flags=re.S)
     assert n == 1, kalip
@@ -348,13 +313,9 @@ def main():
     V = Veri(datetime.date.fromisoformat(bugun) if bugun else None)
     stat = sayfa(V)
     page = open("index.html", encoding="utf-8").read()
-    B = bitenler(V)
     page = degistir(page, r'<section id="istatistik" .*?</section>', kartlar(V))
-    page = degistir(page, r'<section id="yil" .*?</section>', yil(V, B))
-    page = degistir(page, r'<a href="#yil">\d+</a>', f'<a href="#yil">{V.yil}</a>')
     yaz("istatistik.html", stat)
     yaz("index.html", page)
-    yaz("veri/biten.json", json.dumps(B, ensure_ascii=False, indent=0))
     yaz("veri/gozden.json", json.dumps({"temasiz": V.temasiz, "yorum": V.yorum}, ensure_ascii=False, indent=0))
     print(f"istatistik: {len(V.R)} puan, ortalama {iki(V.OM)}, {V.yil} yılında {len(V.Y[V.yil])} film. Temasız: {len(V.temasiz)}. Düşen yorum: " + ("; ".join(V.yorum) or "yok"))
 
