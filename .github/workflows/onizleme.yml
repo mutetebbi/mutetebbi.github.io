@@ -1,0 +1,34 @@
+name: Önizleme görseli
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [_onizleme/**, scripts/onizleme.py, .github/workflows/onizleme.yml]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: onizleme
+
+jobs:
+  onizleme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: python3 scripts/onizleme.py
+      - name: Değişiklik varsa kaydet ve siteyi yenile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add onizleme.png
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Önizleme görselini yenile"
+          git pull --rebase origin main
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages kendiliğinden yenilenecek."
