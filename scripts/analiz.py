@@ -197,7 +197,7 @@ def main():
         a = lambda k, n: f'<a href="#{ids[k]}">{e(n)}</a>' if k in ids else f'<a href="{e(link.get(k) or liste[k]["u"])}">{e(n)}</a>'
         out = f'<div class="oy"><h3>{e(" ve ".join(bilgi[s]["d"][:2]))} filmleri</h3>'
         if seen:
-            out += "<p>mutetebbi'nin puanladıkları: " + ", ".join(f"{a(x[4], x[0])} ({f'{x[2]:g}'.replace('.', ',')})" for x in seen) + ".</p>"
+            out += "<p>Mütetebbi'nin puanladıkları: " + ", ".join(f"{a(x[4], x[0])} ({f'{x[2]:g}'.replace('.', ',')})" for x in seen) + ".</p>"
         if wait:
             out += "<p>İzleme listesinde: " + ", ".join(a(k, n) for _, n, k in wait) + ".</p>"
         return out + "</div>"

@@ -1,7 +1,7 @@
 {
-  "name": "mutetebbi'nin film haritası",
-  "short_name": "Film Haritası",
-  "description": "Sevdiği filmler, temalar ve sıradakiler",
+  "name": "Mütetebbi",
+  "short_name": "Mütetebbi",
+  "description": "İzledikleri, sevdikleri ve sıradakiler",
   "lang": "tr",
   "id": "/",
   "start_url": "./",

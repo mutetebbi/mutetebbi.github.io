@@ -264,7 +264,7 @@ def sayfa(V):
     bas = lambda i, n, q: f'<div class="grp w" id="{i}"><h2>{n}</h2><p>{q}</p></div>'
     puan, don = puanlama(V), donemler(V)
     (yon, cog), tema, sur = isimler(V), temalar(V), sure(V)
-    govde = f'''<header class="w" style="grid-template-columns:minmax(0,1fr);padding-block:32px;border-bottom:8px solid #cf2527"><div style="gap:10px"><div class="by"><a href="./">← Film haritası</a> · Son kayıt: {tarih(V.son)}</div><h1>İstatistikler</h1><p>Neyi, ne kadar ve hangi dönemden seviyor? Beş başlıkta ayrıntılı döküm.</p></div></header>
+    govde = f'''<header class="w" style="grid-template-columns:minmax(0,1fr);padding-block:32px;border-bottom:8px solid #cf2527"><div style="gap:10px"><div class="by"><a href="./">← Mütetebbi</a> · Son kayıt: {tarih(V.son)}</div><h1>İstatistikler</h1><p>Neyi, ne kadar ve hangi dönemden seviyor? Beş başlıkta ayrıntılı döküm.</p></div></header>
 <nav class="w" aria-label="Bölümler"><a href="./">Ana sayfa</a><a href="#puan">Puanlama</a><a href="#donem">Dönem</a><a href="#isimler">Yönetmenler ve ülkeler</a><a href="#turler">Temalar ve türler</a><a href="#aliskanlik">Süre</a></nav>''' + (
         bas("puan", "Puanlama", "Ne kadar sert, genel beğeniden nerede ayrılıyor?") + puan
         + bas("donem", "Dönem", "Hangi yılların filmlerini seviyor, izleme alışkanlığı nasıl değişti?") + don
