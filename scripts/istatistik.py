@@ -1,7 +1,6 @@
 """Istatistikleri guncel puanlarla yeniler. Ag baglantisi ve anahtar gerekmez.
 
   istatistik.html   _istatistik/sablon.html sablonundan butunuyle uretilir, elle degistirilmez
-  index.html        yalnizca "istatistik" kartlari yenilenir
   veri/gozden.json  elle bakilmasi gerekenler: temasi atanmamis yeni filmler ve artik dogru olmayan yorumlar
 
 Yorum cumleleri bir kosula baglidir: kosul bozulursa cumle sayfadan kendiliginden duser ve gozden.json dosyasina yazilir.
@@ -279,30 +278,6 @@ def sayfa(V):
     return t
 
 
-def kartlar(V):
-    H = collections.Counter(x["r"] for x in V.R)
-    dik = lambda L, mx, hi=None: '<div class="mk">' + "".join(f'<i{" class=p" if hi and j not in hi else ""} style="height:{max(3, 100 * v / mx):.0f}%"></i>' for j, v in enumerate(L)) + "</div>"
-    yat = lambda L: '<div class="mb">' + "".join(f'<span>{n}</span><i><u{" class=r" if ort(v) < V.OM else ""} style="width:{20 * ort(v):.0f}%"></u></i>' for n, v in L) + "</div>"
-    uc = lambda a, b: f'<div class="yx"><span>{a}</span><span>{b}</span></div>'
-    don = [d for d in sorted(V.donem) if len(V.donem[d]) >= 10]
-    ul = [k for k in sorted(V.ulke, key=lambda k: -ort(V.ulke[k])) if len(V.ulke[k]) >= 10][:2]
-    O = "Çubuklar: ortalama puan"
-    K = [("puan", "Puanlama", f"En sık {kisa(V.sik)} veriyor, tam puanı saklıyor.", dik([H[k / 2] for k in range(0, 11)], max(H.values()), [int(V.sik * 2)]) + uc("0", "5"), "Hangi puanı kaç kez verdi"),
-         ("donem", "Dönem", "Film eskidikçe beğenisi artıyor." if V.artan else "Her döneme verdiği ortalama puan.", dik([ort(V.donem[d]) for d in don], 4) + uc(onyil(don[0]), onyil(don[-1])), O),
-         ("isimler", "Yönetmenler ve ülkeler", f"{V.iki_yon} zirvede, {V.uc[0]} ve {V.uc[1]} önde.", yat([(ULKE[k], V.ulke[k]) for k in dict.fromkeys([*ul, "US", "TR"])]), O),
-         ("turler", "Temalar ve türler", f"{V.uctema} hikâyeleri onu daha çok etkiliyor.", yat([(k.split(" ")[0], v) for k, v in V.up[:3]] + [("Aksiyon", V.tur["Action"])]), O),
-         ("aliskanlik", "Süre", "İki saati aşan filmleri daha çok seviyor." if V.sabir else "Film uzunluğuna göre ortalama puanı.", dik([ort(v) for _, v in V.SB], 4, [3, 4]) + uc("Kısa", "Uzun"), O)]
-    return ('<section id="istatistik" class="w tint"><div class="hd"><h2>İstatistikler: bir bakışta</h2><p>Her başlığın tek cümlelik özeti. Ayrıntı için karta dokunun.</p></div><div class="cards">'
-            + "".join(f'<a href="istatistik.html#{i}"><h3>{h}</h3><p>{p}</p><div class="mc" aria-hidden="true">{g}</div><small>{s}</small></a>' for i, h, p, g, s in K)
-            + '</div><a class="all" href="istatistik.html">Tüm istatistikleri aç</a></section>')
-
-
-def degistir(page, kalip, yeni):
-    page, n = re.subn(kalip, lambda _: yeni, page, count=1, flags=re.S)
-    assert n == 1, kalip
-    return page
-
-
 def yaz(path, text):
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -312,10 +287,7 @@ def main():
     bugun = os.environ.get("BUGUN")
     V = Veri(datetime.date.fromisoformat(bugun) if bugun else None)
     stat = sayfa(V)
-    page = open("index.html", encoding="utf-8").read()
-    page = degistir(page, r'<section id="istatistik" .*?</section>', kartlar(V))
     yaz("istatistik.html", stat)
-    yaz("index.html", page)
     yaz("veri/gozden.json", json.dumps({"temasiz": V.temasiz, "yorum": V.yorum}, ensure_ascii=False, indent=0))
     print(f"istatistik: {len(V.R)} puan, ortalama {iki(V.OM)}, {V.yil} yılında {len(V.Y[V.yil])} film. Temasız: {len(V.temasiz)}. Düşen yorum: " + ("; ".join(V.yorum) or "yok"))
 
