@@ -6,7 +6,7 @@ mutetebbi'nin film haritası.
 - **Film analizleri**: `_analiz/filmler/` içindeki dosyalardan üretilir. Kurallar: `_analiz/KURALLAR.md`.
 - **Listeyi baştan sona eşitlemek için**: Letterboxd'dan indirilen liste dosyası (`.csv`) `_gelen/` klasörüne yüklenir.
 
-İstatistikler ve yıl bölümü: `scripts/istatistik.py` her gün yeniler. `istatistik.html` elle değiştirilmez, kalıbı `_istatistik/sablon.html`, yazıları betiğin içindedir. Yeni filmlerin temaları `_istatistik/temalar.json` dosyasına elle yazılır, bakılması gerekenler `veri/gozden.json` dosyasında birikir.
+İstatistikler ve yıl bölümü: `scripts/istatistik.py` her gün yeniler. `istatistik.html` elle değiştirilmez, kalıbı `_istatistik/sablon.html`, yazıları betiğin içindedir. Temalar puan arşiviyle aynı kaynaktan gelir, bakılması gerekenler `veri/gozden.json` dosyasında birikir.
 
 Puan arşivindeki tema ve etiketler: analizi olan filmlerde `_analiz/filmler/`, diğerlerinde `_arsiv/konular.json` (`anahtar: [temalar, etiketler]`, adlar `_analiz/temalar.json` ve `scripts/arsiv.py` içindeki listelerle aynı yazılır). Dosyada olmayan yeni filmin etiketleri TMDB'den kendiliğinden gelir.
 

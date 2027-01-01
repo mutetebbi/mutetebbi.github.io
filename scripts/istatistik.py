@@ -14,7 +14,7 @@ import os
 import re
 
 from analiz import e, load, norm, veri
-from arsiv import ADAS, ULKE, ulkeler
+from arsiv import ADAS, ULKE, konular, ulkeler
 
 AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 TAM = {3: "üç", 4: "dört", 5: "beş", 6: "altı"}
@@ -220,29 +220,33 @@ def isimler(V):
 
 
 def temalar(V):
-    S = load("_istatistik/temalar.json", {"temalar": {}, "bakilan": []})
-    T = {k: [V.by[s] for s in v if s in V.by] for k, v in S["temalar"].items()}
-    up = sorted(((k, T[k]) for k in ("İnanç ve varoluş", "Emek ve yoksulluk", "Aile ve kayıp", "Savaş ve yıkım", "Çocukluk ve büyüme")), key=lambda a: -ort(a[1]))
-    dn = sorted((("Romantik komedi", T["Romantik komedi"]), ("Komedi", V.tur["Comedy"]), ("Aksiyon", V.tur["Action"]), ("Bilimkurgu", V.tur["Science Fiction"])), key=lambda a: ort(a[1]))
-    for L, iyi in ((up, True), (dn, False)):
-        for k, v in list(L):
-            if (ort(v) > V.OM) != iyi:
-                V.yorum.append(f"tema: {k} artık bu sütuna uymuyor")
-                L.remove((k, v))
-    V.up, V.uctema = up, ve(k.split(" ")[0] for k, _ in up[:3])
-    V.uctema = V.uctema[0] + V.uctema[1:].replace("Emek", "emek").replace("Aile", "aile").replace("İnanç", "inanç").replace("Savaş", "savaş").replace("Çocukluk", "çocukluk")
-    kucuk = {"İ": "i", "E": "e", "A": "a", "S": "s", "Ç": "ç"}[V.uctema[0]] + V.uctema[1:]
-    an, kara = V.tur["Animation"], T["Suç ve kara film"]
+    puan, bilgi, *_ = veri()
+    konu, adlar, bakilmamis = konular(puan, bilgi)
+    T = {n: [x for x in V.R if n in konu[x["s"]][0]] for n in adlar}
+    etiket = lambda n: [x for x in V.R if n in konu[x["s"]][1]]
+    ust = sorted(((k, v) for k, v in T.items() if ort(v) >= V.OM), key=lambda a: -ort(a[1]))
+    up, orta = ust[:5], [k for k, _ in ust[5:]]
+    dn = [(k, v) for k, v in T.items() if ort(v) < V.OM]
+    for k, v in (("Romantik komedi", etiket("romantik komedi")), ("Komedi", V.tur["Comedy"]), ("Aksiyon", V.tur["Action"]), ("Bilimkurgu", V.tur["Science Fiction"])):
+        if ort(v) < V.OM:
+            dn.append((k, v))
+        else:
+            V.yorum.append(f"tema: {k} artık bu sütuna uymuyor")
+    dn.sort(key=lambda a: ort(a[1]))
+    kucult = lambda t: {"İ": "i", "I": "ı"}.get(t[0], t[0].lower()) + t[1:]
+    kucuk = ve(kucult(k.split(" ")[0]) for k, _ in up[:3])
+    V.up, V.uctema = up, up[0][0][0] + kucuk[1:]
+    arada = f"<p>{ve(f'“{k}”' for k in orta)} {'temaları' if len(orta) > 1 else 'teması'} genel ortalamasının biraz üstünde kalıyor.</p>" if orta else ""
+    an, kara = V.tur["Animation"], etiket("kara film")
     don = {d: ort(v) for d, v in V.donem.items()}
     p1 = V.eger(min(x["r"] for x in an) >= 2.5 and len(an) < 40, "tema: animasyon güçlü yan", "<p><b>Animasyon beklenmedik bir güçlü yan.</b> Az izliyor ama hiçbirini kötü bulmamış. Miyazaki ve Takahata başı çekiyor.</p>")
     p2 = V.eger(abs(sum(x["r"] - don[x["y"] // 10 * 10] for x in kara) / len(kara)) < .12 and ort(kara) > V.OM + .1, "tema: kara film sevgisi dönem sevgisi", "<p><b>Kara film sevgisi aslında dönem sevgisi.</b> Ortalaması yüksek, ama aynı yılların diğer filmlerinden farkı yok.</p>")
-    # 31 Aralik 2026 sonrasinda puanlanan ve temasina henuz bakilmamis filmler
-    eski = {x[4] for x in load("veri/puanlar.json", []) if x[2]} | set(S["bakilan"])
-    V.temasiz = [[x["s"], x["n"], x["y"], ", ".join(x["t"]["d"][:2])] for x in V.R if x["s"] not in eski]
+    V.temasiz = [[x["s"], x["n"], x["y"], ", ".join(x["t"]["d"][:2])] for x in V.R if x["s"] in bakilmamis]
     return f'''<section id="temalar" class="w"><div class="hd"><h2>Temalar: {kucuk}</h2><p>Bu konudaki filmlere verdiği ortalama puan.</p></div>
 <div class="two"><div><h3>Daha çok seviyor</h3>{cubuk(V, up)}</div><div><h3>Daha az seviyor</h3>{cubuk(V, dn)}</div></div>
+{arada}
 <div class="two">{p1}{p2}</div>
-<small>{V.NOT} Bir film birden çok temada yer alabilir. Temalar elle atandı, türler TMDB'den.</small></section>'''
+<small>{V.NOT} Bir film birden çok temada yer alabilir. Temalar elle atandı, türler TMDB'den. Filmleri görmek için <a href="arsiv.html">puan arşivinde</a> tema seçin.</small></section>'''
 
 
 def sure(V):

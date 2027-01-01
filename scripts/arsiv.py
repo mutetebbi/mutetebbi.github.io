@@ -1,7 +1,8 @@
 """Puanlanan butun filmlerden arsiv.html sayfasini uretir (_arsiv/sablon.html). Ag baglantisi ve anahtar gerekmez.
 
 Tema ve etiketler: analizi olan filmde _analiz/filmler/*.md, digerlerinde elle hazirlanan _arsiv/konular.json
-({anahtar: [temalar, etiketler]}). Orada olmayan yeni filmde istatistik temalari ve veri/konu.json kullanilir.
+({anahtar: [temalar, etiketler]}). Orada olmayan yeni filmin temasi bos kalir, etiketleri veri/konu.json kelimelerinden gelir.
+Istatistikler de ayni listeyi kullanir.
 """
 import collections
 import glob
@@ -29,7 +30,6 @@ TUR = {"Comedy": "komedi", "Animation": "animasyon", "Documentary": "belgesel"}
 KELIME = {"based on novel or book": "edebiyat uyarlaması", "based on short story": "edebiyat uyarlaması", "based on play or musical": "tiyatro uyarlaması", "based on tv series": "televizyon uyarlaması",
           "based on comic": "çizgi roman uyarlaması", "based on manga": "çizgi roman uyarlaması", "based on memoir or autobiography": "anı uyarlaması", "based on true story": "gerçek olay",
           "biography": "gerçek olay", "road movie": "yol filmi", "road trip": "yol filmi", "courtroom drama": "mahkeme filmi", "film noir": "kara film", "neo-noir": "kara film", "black and white": "siyah beyaz"}
-ESKI_TEMA = {"Savaş ve yıkım": "Savaş ve tarih", "Suç ve kara film": "Suç ve adalet"}  # istatistikteki ad -> analizlerdeki ad
 SIRA = {c: i for i, c in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}
 
 
@@ -40,9 +40,11 @@ def ulkeler(t, dil):
 
 
 def konular(puan, bilgi):
-    """Her filmin tema ve etiket numaralari: ("0 4", "5 12")."""
+    """Her filmin tema ve etiketleri: anahtar -> (temalar, etiketler), sira listelerdeki gibi. Ikinci deger tema adlari, ucuncusu bakilmamis filmler."""
     sozluk, elle, konu = load("_analiz/temalar.json", {}), load("_arsiv/konular.json", {}), load("veri/konu.json", {})
-    tema, ist, md = list(sozluk["temalar"]), load("_istatistik/temalar.json", {"temalar": {}})["temalar"], {}
+    tema, md = list(sozluk["temalar"]), {}
+    yanlis = {n for t, et in elle.values() for n in [*(set(t) - set(tema)), *(set(et) - set(ETIKET))]}
+    assert not yanlis, f"_arsiv/konular.json içinde listede olmayan ad: {yanlis}"
     for path in glob.glob("_analiz/filmler/*.md"):
         d, _ = oku(path, puan, bilgi, sozluk["temalar"], sozluk["etiketler"])
         if d:
@@ -54,20 +56,18 @@ def konular(puan, bilgi):
         elif k in elle:
             t, et = elle[k]
         else:
-            t = [ESKI_TEMA.get(n, n) for n, v in ist.items() if k in v]
-            et = [KELIME[a] for a in konu.get(k, {}).get("a", []) if a in KELIME]
+            t, et = [], [KELIME[a] for a in konu.get(k, {}).get("a", []) if a in KELIME]
         et = {*et, *(TUR[g] for g in bilgi.get(k, {}).get("g", []) if g in TUR and (k, g) != ("hpbw", "Documentary"))}
-        if k in ist.get("Romantik komedi", []):
-            et.add("romantik komedi")
         if "belgesel" in et:
             et.discard("gerçek olay")
-        out[k] = [" ".join(str(i) for i, n in enumerate(liste) if n in var) for liste, var in ((tema, t), (ETIKET, et))]
-    return out, tema
+        out[k] = [[n for n in liste if n in var] for liste, var in ((tema, t), (ETIKET, et))]
+    return out, tema, [k for k in puan if k not in md and k not in elle]
 
 
 def main():
     puan, bilgi, _, link = veri()
-    konu, tema = konular(puan, bilgi)
+    konu, tema, _ = konular(puan, bilgi)
+    sayi = lambda liste, var: " ".join(str(liste.index(n)) for n in var)
     adlar, analiz = load("veri/adlar.json", {}), {(a, y): i for a, y, i in load("veri/analizler.json", [])}
     rows, ulke, donem, eksik = [], collections.Counter(), set(), set()
     for k, x in puan.items():
@@ -84,7 +84,7 @@ def main():
         yerli = o if "TR" in c and (dil == "tr" or c == ["TR"]) and norm(o) and norm(o) != norm(x[0]) else ""
         oteki = " ".join(dict.fromkeys(a for a in (o, tr) if a and a not in (x[0], yerli)))
         yon = ", ".join(t.get("d", [])[:3]) if t.get("k") != "tv" else "Dizi"
-        rows.append([x[0], yil, x[2], adres, yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki, *konu[k]])
+        rows.append([x[0], yil, x[2], adres, yon, " ".join(c), t.get("p", ""), analiz.get((x[0], x[1]), ""), yerli, oteki, sayi(tema, konu[k][0]), sayi(ETIKET, konu[k][1])])
     if eksik:
         print("UYARI, adı bilinmeyen ülke kodu:", ", ".join(sorted(eksik)))
     rows.sort(key=lambda r: (-r[2], r[0]))
