@@ -58,3 +58,4 @@ Filmle ilgili bilinmesi gereken bilgiler, anahtar sözcüklerle. 10-13 satır, c
 - Filmin mesajını taşıyan ya da filmle özdeşleşmiş tek kısa cümle, en çok 14 kelime.
 - İngilizce filmde özgün cümle ve çevirisi, başka dildeki filmde yalnızca Türkçe çeviri (`replik:  | çeviri | söyleyen`).
 - Sözcükleri ve söyleyeni bir kaynakta doğrulanamıyorsa `replik` ve `neden` satırları hiç yazılmaz.
+- Replik filmin sonunu ya da sürprizini açık ediyorsa filmin kısa adı temalar.json içindeki `replik_uyaridan_sonra` listesine eklenir, replik uyarının altında gösterilir.

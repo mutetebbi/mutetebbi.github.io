@@ -207,6 +207,7 @@ def main():
         alt = f'<p class="src">{src} <a href="{e(link[s])}">Letterboxd sayfası</a></p></div>'
         if d.get("duzen") != "yeni":
             return replik(d) + f'<div class="ft">{d["govde"]}{soru}<h3>Özet</h3><p>{e(d["ozet"])}</p>{end}{alt}'
+        sonra = ids[s] in sozluk.get('replik_uyaridan_sonra', [])  # sonu acik eden replik uyarinin altina iner
         # Hatirla: "anahtar: bilgi" maddeleri iki sutunlu karta donusur
         once, _, kart = d["govde"].partition("<h3>Hatırla</h3><ul>")
         govde = once + '<h3>Hatırla</h3><dl class="hatir">' + re.sub(r"<li>([^:<]+): (.*?)</li>", r"<div><dt>\1</dt><dd>\2</dd></div>", kart).replace("</ul>", "</dl>", 1)
@@ -214,8 +215,8 @@ def main():
         kay = [x.split(" | ") for x in d.get("kaynakca", "").split(" ; ") if x]
         kaynak = '<p class="src">Yararlanılan kaynaklar: ' + ", ".join(f'<a href="{e(u.strip())}">{e(t.strip())}</a>' for t, u in kay) + ".</p>" if kay else ""
         puan_ = f'<div class="np"><h3>Neden {puan[s][2]:g} yıldız?</h3><p>{e(d["puan"])}</p></div>'.replace("4.5", "4,5") if d.get("puan") else ""
-        return (f'<div class="ft gi"><p>{e(d["ozet"])}</p>{soru}</div>' + replik(d) + puan_
-                + f'<div class="ft uz"><p class="sp"><b>Buradan sonrası filmin sonunu açık eder.</b></p>{govde}{end}{kaynak}{alt}')
+        return (f'<div class="ft gi"><p>{e(d["ozet"])}</p>{soru}</div>' + ("" if sonra else replik(d)) + puan_
+                + f'<div class="ft uz"><p class="sp"><b>Buradan sonrası filmin sonunu açık eder.</b></p>' + (replik(d) if sonra else "") + f'{govde}{end}{kaynak}{alt}')
 
     def makale(i, s):
         d, p, n = an[s], order[i - 1], order[(i + 1) % len(order)]
