@@ -20,6 +20,12 @@ AD_DUZELT = {"Üç maymun": "Üç Maymun"}
 SIRA = {c: i for i, c in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}
 
 
+def ulkeler(t, dil):
+    """Filmin sayildigi ulkeler. Turkce cekilmis ortak yapim yalnizca Turkiye'de sayilir, digerleri her ulkede."""
+    c = list(dict.fromkeys("RU" if u == "SU" else u for u in t.get("c", [])))
+    return ["TR"] if "TR" in c and dil == "tr" else c
+
+
 def main():
     puan, bilgi, _, link = veri()
     adlar, analiz = load("veri/adlar.json", {}), {(a, y): i for a, y, i in load("veri/analizler.json", [])}
@@ -27,7 +33,7 @@ def main():
     for k, x in puan.items():
         t = bilgi.get(k, {})
         yil, adres = ADAS.get(k, (x[1], link[k]))
-        c = list(dict.fromkeys("RU" if u == "SU" else u for u in t.get("c", [])))
+        c = ulkeler(t, (adlar.get(k) or ["", "", ""])[2])
         eksik |= {u for u in c if u not in ULKE}
         c = [u for u in c if u in ULKE]
         ulke.update(c)

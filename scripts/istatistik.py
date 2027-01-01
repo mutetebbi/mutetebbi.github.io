@@ -14,7 +14,7 @@ import os
 import re
 
 from analiz import e, load, norm, veri
-from arsiv import ADAS, ULKE
+from arsiv import ADAS, ULKE, ulkeler
 
 AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 TAM = {3: "üç", 4: "dört", 5: "beş", 6: "altı"}
@@ -45,8 +45,9 @@ class Veri:
         self.yorum = []  # kosulu bozulan yorumlar
         self.gunluk(bugun)
         self.ulke, self.tur, self.yon, self.donem = (collections.defaultdict(list) for _ in range(4))
+        adlar = load("veri/adlar.json", {})
         for x in self.R:
-            for c in dict.fromkeys("RU" if c == "SU" else c for c in x["t"]["c"]):
+            for c in ulkeler(x["t"], (adlar.get(x["s"]) or ["", "", ""])[2]):
                 self.ulke[c].append(x)
             for g in x["t"]["g"]:
                 self.tur[g].append(x)
@@ -214,7 +215,7 @@ def isimler(V):
     b = f'''<section id="cografya" class="w tint"><div class="hd"><h2>Ülkeler: {ve(V.uc)} önde</h2><p>En az on filmini izlediği ülkelere verdiği ortalama puan.</p></div>
 {cubuk(V, ul)}
 <div class="two"><div>{sol}</div><div><h3>Yerli sinemada zirve</h3><p>{"Ortalaması düşük, ama " if ort(tr) < V.OM else ""}{ve(e(x["n"]) for x in yerli)} en sevdiği filmler arasında.</p></div></div>
-<small>{V.NOT} Ortak yapımlar her ülkede ayrı sayılır.</small></section>'''
+<small>{V.NOT} Türkçe ortak yapımlar yalnızca Türkiye'de, diğer ortak yapımlar her ülkede ayrı sayılır.</small></section>'''
     return a, b
 
 
