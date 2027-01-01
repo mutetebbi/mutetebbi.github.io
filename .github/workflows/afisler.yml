@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [index.html, scripts/afisler.py, .github/workflows/afisler.yml]
+    paths: [veri/izleme.js, scripts/afisler.py, .github/workflows/afisler.yml]
 
 permissions:
   contents: write

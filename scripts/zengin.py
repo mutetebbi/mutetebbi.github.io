@@ -105,8 +105,8 @@ def main():
         sys.exit("TMDB_API_KEY bulunamadi.")
     with open("veri/puanlar.json", encoding="utf-8") as f:
         collect(json.load(f), OUT)
-    with open("index.html", encoding="utf-8") as f:
-        watch = json.loads(re.search(r"const F=(\[.*?\]),DM=", f.read(), re.S)[1])
+    with open("veri/izleme.js", encoding="utf-8") as f:
+        watch = json.loads(re.search(r"const F=(\[.*\]);", f.read(), re.S)[1])
     collect([[x[0], x[1], None, 0, x[10], x[2]] for x in watch], "veri/liste.json")
 
 

@@ -112,8 +112,7 @@ def satir(title, slug, url, no, t, tahmin):
 
 class Listeler:
     def __init__(self):
-        page = open("index.html", encoding="utf-8").read()
-        self.ana = json.loads(re.search(r"const F=(\[.*?\]),DM=", page, re.S)[1])
+        self.ana = json.loads(re.search(r"const F=(\[.*\]);", open("veri/izleme.js", encoding="utf-8").read(), re.S)[1])
         self.durum = load("veri/listeler.json", {"adlar": ["Watchlist", "mrt_wl_01", "mrt_wl_02"], "listeler": {}, "belirsiz": []})
         self.ek = load("veri/eklenen.json", {"adlar": [], "ekle": [], "cikar": [], "tasi": {}})
         self.ortak = self.durum.setdefault("ortak", {})  # ad -> birden fazla listede olan filmler

@@ -1,4 +1,4 @@
-"""index.html icindeki film listesini okur, TMDB'den afis ve sure bulur, afisler.json yazar.
+"""veri/izleme.js icindeki film listesini okur, TMDB'den afis ve sure bulur, afisler.json yazar.
 
 Anahtar yalnizca TMDB_API_KEY ortam degiskeninden okunur; dosyalara veya kayda yazilmaz.
 """
@@ -70,8 +70,7 @@ def find(title, year, director):
 def main():
     if not KEY:
         sys.exit("TMDB_API_KEY bulunamadi. Settings > Secrets and variables > Actions altina ekleyin.")
-    page = open("index.html", encoding="utf-8").read()
-    films = json.loads(re.search(r"const F=(\[.*?\]),DM=", page, re.S)[1])
+    films = json.loads(re.search(r"const F=(\[.*\]);", open("veri/izleme.js", encoding="utf-8").read(), re.S)[1])
     try:
         known = json.load(open("afisler.json", encoding="utf-8"))
     except FileNotFoundError:

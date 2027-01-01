@@ -6,6 +6,7 @@ if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
     'arsiv.html': ['Arşiv', '<circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/>'],
     'analiz.html': ['Analizler', '<path d="M12 7c-2-1.6-4.6-2-8-2v13c3.4 0 6 .4 8 2 2-1.6 4.6-2 8-2V5c-3.4 0-6 .4-8 2zm0 0v13"/>'],
     'istatistik.html': ['İstatistikler', '<path d="M5 20v-7M12 20V5M19 20v-10"/>'],
+    'izleme.html': ['İzleme', '<path d="M7 4h10v16l-5-4-5 4z"/>'],
   };
   const yer = location.pathname.split('/').pop().replace('index.html', '');
   const m = document.createElement('nav');

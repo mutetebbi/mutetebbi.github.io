@@ -10,4 +10,6 @@ mutetebbi'nin film haritası.
 
 Puan arşivindeki tema ve etiketler: analizi olan filmlerde `_analiz/filmler/`, diğerlerinde `_arsiv/konular.json` (`anahtar: [temalar, etiketler]`, adlar `_analiz/temalar.json` ve `scripts/arsiv.py` içindeki listelerle aynı yazılır). Dosyada olmayan yeni filmin etiketleri TMDB'den kendiliğinden gelir.
 
-Ana ekran uygulaması: `manifest.webmanifest`, `uygulama.js` (alt menü, yalnızca uygulama olarak açılınca), `uygulama.css`, `sw.js` (internetsiz okuma), `ikon-*.png`. Saklanan dosya düzeni değişirse `sw.js` içindeki `sayfa-1` adını artırın.
+Ana sayfa her bölümün özetini gösterir, ayrıntılar `istatistik.html`, `arsiv.html`, `analiz.html`, `izleme.html` ve `oneriler.html` sayfalarındadır. İzleme listesinin ilk hali `veri/izleme.js`, sonraki değişiklikler `veri/eklenen.json` içindedir.
+
+Ana ekran uygulaması: `manifest.webmanifest`, `uygulama.js` (alt menü, yalnızca uygulama olarak açılınca), `uygulama.css`, `sw.js` (internetsiz okuma), `ikon-*.png`. Saklanan dosya düzeni değişirse `sw.js` içindeki `sayfa-2` adını artırın.

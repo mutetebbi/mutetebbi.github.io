@@ -291,12 +291,12 @@ def kartlar(V):
          ("aliskanlik", "Süre", "İki saati aşan filmleri daha çok seviyor." if V.sabir else "Film uzunluğuna göre ortalama puanı.", dik([ort(v) for _, v in V.SB], 4, [3, 4]) + uc("Kısa", "Uzun"), O)]
     return ('<section id="istatistik" class="w tint"><div class="hd"><h2>İstatistikler: bir bakışta</h2><p>Her başlığın tek cümlelik özeti. Ayrıntı için karta dokunun.</p></div><div class="cards">'
             + "".join(f'<a href="istatistik.html#{i}"><h3>{h}</h3><p>{p}</p><div class="mc" aria-hidden="true">{g}</div><small>{s}</small></a>' for i, h, p, g, s in K)
-            + '</div><div class="act"><a class="all" href="istatistik.html">Tüm istatistikleri aç</a><a href="arsiv.html">Puanladığı bütün filmler</a></div></section>')
+            + '</div><a class="all" href="istatistik.html">Tüm istatistikleri aç</a></section>')
 
 
-def bitenler(V, page):
+def bitenler(V):
     """Izleme listelerindeki filmlerden izlenenler: gunluk kaydi -> [ad, tarih]"""
-    F = [(x[0], x[1]) for x in json.loads(re.search(r"const F=(\[.*?\]),DM=", page, re.S)[1])] + [(x["f"][0], x["f"][1]) for x in load("veri/eklenen.json", {"ekle": []})["ekle"]]
+    F = [(x[0], x[1]) for x in json.loads(re.search(r"const F=(\[.*\]);", open("veri/izleme.js", encoding="utf-8").read(), re.S)[1])] + [(x["f"][0], x["f"][1]) for x in load("veri/eklenen.json", {"ekle": []})["ekle"]]
     B = load("veri/biten.json", {})
     for g in V.G:
         if g.get("g") and g["d"] > "2026-12-31" and g["g"] not in B and any(norm(n) == norm(g["n"]) and abs(y - g["y"]) <= 1 for n, y in F):
@@ -344,7 +344,7 @@ def main():
     V = Veri(datetime.date.fromisoformat(bugun) if bugun else None)
     stat = sayfa(V)
     page = open("index.html", encoding="utf-8").read()
-    B = bitenler(V, page)
+    B = bitenler(V)
     page = degistir(page, r'<section id="istatistik" .*?</section>', kartlar(V))
     page = degistir(page, r'<section id="yil" .*?</section>', yil(V, B))
     page = degistir(page, r'<a href="#yil">\d+</a>', f'<a href="#yil">{V.yil}</a>')
