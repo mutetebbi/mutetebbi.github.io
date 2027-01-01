@@ -4,7 +4,6 @@ ad: Leylekler Uçarken
 tema: savaş, bekleyiş, sadakat, suçluluk, kayıp
 etiket: tiyatro uyarlaması, savaş, siyah beyaz
 kaynak: Viktor Rozov'un oyunu
-soru: Savaş bittiğinde, beklediği dönmeyen için barış ne demektir?
 ozet: Veronika ile Boris, Moskova'da gün doğarken gökte uçan turnaları izler. Aynı gün Almanya'nın saldırdığı haberi gelir ve Boris gönüllü olarak cepheye gider. Film, savaşı geride kalan kadının bekleyişi ve suçluluğu üzerinden anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Cranes_Are_Flying ; Humanising the Soviet Subject, Senses of Cinema | https://www.sensesofcinema.com/2017/soviet-cinema/the-cranes-are-flying-soviet-cinema/ ; Wikipedia, Kalatozov | https://en.wikipedia.org/wiki/Mikhail_Kalatozov ; Klassiki, From Cranes to Cuba | https://klassiki.online/?p=15860 ; Criterion, A Free Camera | https://www.criterion.com/current/posts/200-the-cranes-are-flying-a-free-camera
 

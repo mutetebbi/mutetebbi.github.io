@@ -1,13 +1,15 @@
 {
-"dosya": "76edf99d3c48b67d80a2a98c368aaa304e0dde0b9bbd6aa5b71c973817319f31",
+"dosya": "71ddfae818f522b8fab89a1f5ef73f8fe5d6e273b70e3982a8a7d5a2162e1851",
 "cumleler": {
 "1": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection",
-"kanit": "Julie'nin sözü: eşya, anı, dost, aşk istemiyorum; bunların hepsi tuzak"
+"kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
+"kanit": "Julie eşini ve kızını öldüren araba kazasından sağ kurtulur"
 },
 "2": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
+"kanit": "Kimseye haber vermeden Paris'te bir daireye taşınır"
 },
 "3": {
 "tur": "yorum"
@@ -15,207 +17,194 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
-"kanit": "Julie eşini ve kızını öldüren araba kazasından sağ kurtulur"
-},
-"5": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
-"kanit": "Kimseye haber vermeden Paris'te bir daireye taşınır"
-},
-"6": {
-"tur": "yorum"
-},
-"7": {
-"tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "1941 Varşova doğumlu; okul bitirme işi bir belgesel; komünist dünyanın ülkeyi olduğu gibi değil olması gerektiği gibi anlattığını söyler"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Polis Railway Station'ın (1980) ham çekimlerine el koyar; işinin insanları ele verebileceği düşüncesi belgeseli bırakma kararını kesinleştirir"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "No End (1985) avukat Piesiewicz'le ilk ortak senaryo, ortaklık kariyerin sonuna dek sürer; Preisner No End'den başlayarak besteci"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Blind Chance'te rastlantı, filmlerde ahlaki ikilem; Véronique ve Kırmızı yabancıları rastlantıyla bağlar"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Personnel ve Véronique'in sonları belirsiz ya da yoruma açık diye nitelenir; Mavi cümlesi yorumdur"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Birçok sahne mavi süzgeç ya da mavi ışıkla çekilmiştir"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Kararma ve yeniden açılmalar; Kieślowski'ye göre zaman Julie için hem geçer hem durur"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Müzik önemli anlarda gelir ve Julie'yi mavi ışığa boğar"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Binoche'un oyunculuğu minimalist diye nitelenir"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Üçlemenin özgürlük filmi; konu siyasi anlamdan çok duygusal özgürlük"
 },
-"17": {
+"14": {
 "tur": "yorum"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Evi boşaltır, bitmemiş besteyi yok eder, kimseye söylemeden Paris'e taşınır"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/?p=47756",
 "kanit": "Film anti-trajedi diye adlandırılır; eşini ve çocuğunu yitirdikten sonraki özgürlük anlatılır"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Hastanede haplarla intihara kalkışır ama hapları yutamaz"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Tek hatırası mavi boncuklu asma süstür; kızına ait olduğu sezdirilir"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Müzik geri gelir, suyun altında nefesini tutması bile onu bastırmaz; havuz Vikipedi'de"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Annesi Alzheimer hastasıdır, zihni Julie'yi silmiştir"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Lucille babasının çalıştığı kulübe gelmesiyle paniğe kapılır ve Julie'yi çağırır; kazanın tanığı Antoine'dır. Haç kolyeyi getirmesi Vikipedi'de"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Yavrulu fareler bulur ve komşudan kedi ödünç alır"
 },
-"26": {
+"23": {
 "tur": "yorum"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Sandrine Patrice'in metresidir ve ondan hamiledir"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Evin Sandrine'e verilmesini ayarlar; başta evi boşaltmıştı"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Beste, Soğuk Savaş sonrası Avrupa birliğini kutlar"
 },
-"30": {
+"27": {
 "tur": "yorum"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Olivier, Julie'nin payı belirtilmeden eseri kendisinin diye sunmaz; Julie'nin asıl besteci olabileceği Criterion'da"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Koro sözleri Pavlus'un Korintlilere mektubundan, sevgi üzerinedir"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Son bölümde Antoine, Lucille ve Julie'nin annesi gösterilir"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Julie gözyaşları içindedir, son anda ağzının köşeleri hafifçe yukarı kalkar"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Yönetmen Krzysztof Kieślowski, 1993"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Binoche Julie, Régent Olivier, Véry Lucille, Pernel Sandrine, Riva Julie'nin annesi"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Idziak; mavi süzgeçler ve mavi ışık"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Müzik Zbigniew Preisner"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Üçlemenin özgürlük halkası"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Beste Avrupa birliğini kutlar"
 },
-"41": {
+"38": {
 "tur": "yorum"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Suyun altında müzikten kaçış, fareler ve kedi, korolu son"
 },
-"43": {
+"40": {
 "tur": "yorum"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2066-blue-bare-necessities",
 "kanit": "Annenin zihni Julie'yi silmiştir, müzik Julie'yi bırakmaz"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Julie, Karol ile Dominique'in boşanma duruşmasına girer"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Beste Olivier ile tamamlanır, Julie ağlar ve yavaşça gülümser"
 },
-"47": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Blue",
 "kanit": "Altın Aslan ve Binoche'a Volpi Kupası"
@@ -226,6 +215,7 @@
 "Julie kimseyi aramaz, herkes cevap ister -> yalnız kalmak ister, başkaları karşılık bekler (kesinlik kaynağı aşıyordu)",
 "Kaçtığı insanlar buluşur -> uzak durmaya çalıştığı hayat bir araya gelir",
 "Julie Beyaz'ın çiftini görür -> duruşmalarına girer",
-"Orada acı azalmış -> çıkarıldı (kaynakta yok)"
+"Orada acı azalmış -> çıkarıldı (kaynakta yok)",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

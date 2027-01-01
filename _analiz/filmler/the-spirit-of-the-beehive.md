@@ -3,9 +3,7 @@ duzen: yeni
 ad: Arı Kovanının Ruhu
 tema: çocukluk, sessizlik, diktatörlük, savaş sonrası, hayal gücü, ölüm
 etiket: özgün senaryo, ilk film, çocuk gözünden
-replik:  | Benim, Ana. | Ana
-neden: Herkesin ayrı ayrı sustuğu bir evde Ana kendi adıyla seslenir. Söz hem bir tanışma hem bir çağrıdır.
-soru: Büyüklerin konuşmadığı şeyi bir çocuk nasıl anlar?
+replik: [es] Soy Ana. | Benim, Ana. | Ana
 ozet: 1940'ta, iç savaşın hemen ardından, bir İspanyol köyüne gezici sinema gelir. Küçük Ana, Frankenstein'ı izler ve canavarın gerçekten yaşadığına inanır. Onu aramaya başladığında karşısına büyüklerin sustuğu dünya çıkar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Spirit_of_the_Beehive ; Spanish Lessons, Criterion | https://www.criterion.com/current/posts/447-the-spirit-of-the-beehive-spanish-lessons ; TCM | https://www.tcm.com/articles/138067/the-spirit-of-the-beehive ; Senses of Cinema | https://www.sensesofcinema.com/2003/great-directors/erice/ ; BFI | https://bfi.org.uk/features/where-begin-with-victor-erice
 

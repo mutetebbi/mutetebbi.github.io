@@ -3,9 +3,6 @@ duzen: yeni
 ad: Yağmurdan Önce
 tema: nefret döngüsü, savaş, tarafsızlık, aşk, zaman
 etiket: özgün senaryo, ilk film, savaş
-replik:  | Öldürdüm. Kameram bir adamı öldürdü. | Fotoğrafçı Aleksandar
-neden: Aleksandar yalnızca bakan biri olduğunu sanırken bir ölüme yol açar. Film, şiddetin karşısında tarafsız bir yer bulunmadığını bu itirafla söyler.
-soru: Nefretin döngüsünden çıkmak için bir kişinin durması yeter mi?
 ozet: Makedonya'da susma yemini etmiş genç bir keşiş, hücresinde saklanan Arnavut bir kız bulur. Londra'da bir fotoğraf editörü evliliği ile sevdiği adam arasında kalır. Bir savaş fotoğrafçısı da yıllar sonra köyüne döner. Üç bölüm birbirine bağlanır, ama bağın düğümü tam kapanmaz.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Before_the_Rain_(1994_film) ; Orestes in Skopje, David F. Elmer | https://www-current.chs.harvard.edu/qp-david-f-elmer-orestes-in-skopje-the-macedonian-oresteia-of-milcho-manchevski ; Roger Ebert | https://www.rogerebert.com/reviews/before-the-rain-1995 ; Before the Rain: Never-Ending Story, Ian Christie, Criterion | https://www.criterion.com/current/posts/662-before-the-rain-never-ending-story ; Wikipedia, Milcho Manchevski | https://en.wikipedia.org/wiki/Milcho_Manchevski
 

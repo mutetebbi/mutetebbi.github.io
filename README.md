@@ -12,4 +12,4 @@ Puan arşivindeki tema ve etiketler: analizi olan filmlerde `_analiz/filmler/`, 
 
 Ana sayfada yalnızca profil özeti ve son izlenenler (`#son`) vardır. Diğer bölümler `istatistik.html`, `arsiv.html`, `analiz.html`, `izleme.html` sayfalarındadır (öneriler `izleme.html` içinde bir sekmedir). İzleme listesinin ilk hali `veri/izleme.js`, sonraki değişiklikler `veri/eklenen.json` içindedir.
 
-Ana ekran uygulaması: `manifest.webmanifest`, `uygulama.js` (alt menü, yalnızca uygulama olarak açılınca), `uygulama.css`, `sw.js` (internetsiz okuma), `ikon-*.png`. Saklanan dosya düzeni değişirse `sw.js` içindeki `sayfa-5` adını artırın.
+Ana ekran uygulaması: `manifest.webmanifest`, `uygulama.js` (alt menü, yalnızca uygulama olarak açılınca), `uygulama.css`, `sw.js` (internetsiz okuma), `ikon-*.png`. Saklanan dosya düzeni değişirse `sw.js` içindeki `sayfa-6` adını artırın.

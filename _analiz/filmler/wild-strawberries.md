@@ -3,9 +3,6 @@ duzen: yeni
 ad: Yaban Çilekleri
 tema: yaşlılık, yalnızlık, bellek, pişmanlık, bağışlama
 etiket: özgün senaryo, yol filmi, siyah beyaz
-replik:  | Bu dünyada yaşamak saçma, ona yeni zavallılar katmak daha da saçma. | Evald
-neden: Sözü Isak'ın oğlu söyler. Babanın soğukluğu, oğlunda hayata karşı bir düşünceye dönüşmüştür.
-soru: Hayatın sonunda dönüp bakınca kendimizi bağışlayabilir miyiz?
 ozet: Yaşlı profesör Isak Borg, onur doktorası almak için Stockholm'den Lund'a arabayla gider. Yanında onu pek sevmeyen gelini Marianne vardır. Yol boyunca rüyalar, anılar ve karşılaştığı insanlar ona nasıl bir hayat yaşadığını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Strawberries_(film) ; Ingmar Bergman Vakfı | https://www.ingmarbergman.se/en/node/2408 ; Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek ; David Pountain, Vague Visages | https://vaguevisages.com/2018/01/04/retreat-self-introspection-egoism-ingmar-bergmans-wild-strawberries/ ; Senses of Cinema, Ingmar Bergman | https://www.sensesofcinema.com/2002/great-directors/bergman/ ; Ingmar Bergman Vakfı, yönetmenliği | https://ingmarbergman.se/en/node/69
 

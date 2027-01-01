@@ -3,7 +3,6 @@ duzen: yeni
 ad: Dönüş
 tema: baba, otorite, büyüme, sır, yas
 etiket: özgün senaryo, ilk film, yol filmi, çocuk gözünden
-soru: Kendini açıklamayan bir baba sonradan anlaşılabilir mi?
 ozet: Andrey ile İvan babasız büyümüş iki kardeştir. On iki yıl sonra baba eve döner ve onları bir yolculuğa çıkarır. Yokluğunu açıklamaz, çocuklar bu yabancıya nasıl davranacaklarını bilemez.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Return_(2003_film) ; Roger Ebert | https://www.rogerebert.com/reviews/the-return-2004 ; Denys Kondyuk, Religions | https://www.mdpi.com/2077-1444/7/7/82 ; Deep Focus Review | https://www.deepfocusreview.com/reviews/the-return/ ; Tony Wood, New Left Review | https://newleftreview.org/issues/ii100/articles/tony-wood-dark-mirrors ; Deep Focus Review, Andrey Zvyagintsev | https://deepfocusreview.com/?p=17820 ; Meduza, Andrey Zvyagintsev | https://meduza.io/en/feature/2026/11/03/the-new-yorker-profiles-andrey-zvyagintsev-the-exiled-russian-director-of-the-cannes-grand-prix-winning-film-minotaur
 

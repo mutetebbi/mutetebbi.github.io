@@ -3,9 +3,6 @@ duzen: yeni
 ad: Yedi Samuray
 tema: onur, dayanışma, sınıf, fedakârlık, savaş
 etiket: özgün senaryo, savaş, siyah beyaz
-replik:  | Yine yenildik. Köylüler kazandı, biz değil. | Kambei
-neden: Savaş kazanıldıktan sonra, mezarların önünde söylenir. Köylü toprağına döner, onu koruyan samurayın dönecek bir yeri yoktur.
-soru: Başkası için savaşan, savaş bitince nereye ait olur?
 ozet: Haydutların tehdit ettiği bir dağ köyü, kendini korumak için samuray arar. Verebileceği tek karşılık yemektir. Yedi savaşçı köye gelir ve iki sınıf, birbirinden korkarak yan yana durmayı öğrenir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Seven_Samurai ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-seven-samurai-1954 ; Shmoop | https://shmoop.com/study-guides/seven-samurai/defeat-quotes-4.html ; Wikipedia, Kurosawa | https://en.wikipedia.org/wiki/Akira_Kurosawa ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kurosawa/ ; Criterion, A Time of Honor | https://www.criterion.com/current/posts/443-a-time-of-honor-seven-samurai-and-sixteenth-century-japan
 

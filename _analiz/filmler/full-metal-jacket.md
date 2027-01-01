@@ -5,8 +5,6 @@ tema: savaş, insansızlaştırma, dil, erkeklik, ikilik
 etiket: edebiyat uyarlaması, savaş
 kaynak: Gustav Hasford'un "The Short-Timers" adlı romanı
 replik: The duality of man. The Jungian thing, sir. | İnsanın ikiliği efendim. Şu Jung meselesi. | Joker
-neden: Joker miğferindeki yazı ile yeleğindeki barış simgesini böyle açıklar. Film de öldürme isteği ile insan kalma isteğini aynı kişide arar.
-soru: Asker olmak için insandan ne çıkarılır?
 ozet: Bir grup genç, 1967'de deniz piyadesi olmak için Parris Island'a gelir. Eğitim çavuşu Hartman onları birer silaha çevirmeye çalışır. Film acemi Joker'in peşinden Vietnam'a gider ve bu eğitimin savaşta neye dönüştüğüne bakar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Full_Metal_Jacket ; Roger Ebert | https://www.rogerebert.com/reviews/full-metal-jacket-1987 ; Wikiquote | https://en.wikiquote.org/wiki/Full_Metal_Jacket ; Wikipedia, Stanley Kubrick | https://en.wikipedia.org/wiki/Stanley_Kubrick ; Keith Uhlich, Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kubrick/ ; Susan White, Arizona Quarterly | https://scrapsfromtheloft.com/?p=2540
 

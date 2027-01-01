@@ -3,7 +3,6 @@ duzen: yeni
 ad: Mandalina Bahçesi
 tema: savaş, insanlık, düşman, misafirlik, toprak
 etiket: özgün senaryo, savaş
-soru: Düşmanımızı tanısak, onu öldürebilir miydik?
 ozet: Abhazya'da savaş sürerken köylerinden ayrılmayan iki Estonyalı, mandalina hasadını kurtarmaya çalışır. Kapılarının önündeki çatışmadan iki düşman savaşçı yaralı çıkar. Yaşlı Ivo ikisini de evine alır ve onlardan tek bir söz ister.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Tangerines_(film) ; East European Film Bulletin | https://eefb.org/perspectives/zaza-urushadzes-tangerines-mandariinid-2013/ ; American University, World Cinema | https://edspace.american.edu/worldcinema/2019-collection/georgia-tangerines-%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%A0%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-2013/ ; Wikipedia, Urushadze | https://en.wikipedia.org/wiki/Zaza_Urushadze ; Cinema Without Borders, Zaza Urushadze ile söyleşi | https://cinemawithoutborders.com/?p=14212 ; NPR | https://www.npr.org/2015/04/21/399422603/tangerines-enemies-on-neutral-territory-in-a-time-of-war
 

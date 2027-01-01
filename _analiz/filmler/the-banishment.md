@@ -4,7 +4,6 @@ ad: Sürgün
 tema: evlilik, sessizlik, iletişimsizlik, suçluluk, inanç
 etiket: edebiyat uyarlaması
 kaynak: William Saroyan'ın "The Laughing Matter" adlı romanı
-soru: Yan yana yaşayıp birbirini duymayan iki insan ne kadar evlidir?
 ozet: Aleks, karısı Vera'yı ve iki çocuğunu çocukluğunun geçtiği kır evine götürür. Vera orada hamile olduğunu ve çocuğun ondan olmadığını söyler. Film, sorulmayan bir sorunun bir aileyi nereye sürüklediğini izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Banishment ; Birgit Beumers, KinoKultura | https://az-film.com/en/Publications/32-The-Banishment-Movie-Review-By-Birgit-Beumers-2007.html ; Deep Focus Review | https://www.deepfocusreview.com/reviews/the-banishment/ ; Tony Wood, New Left Review | https://newleftreview.org/issues/ii100/articles/tony-wood-dark-mirrors ; Deep Focus Review, Andrey Zvyagintsev | https://deepfocusreview.com/?p=17820 ; Meduza, Andrey Zvyagintsev | https://meduza.io/en/feature/2026/11/03/the-new-yorker-profiles-andrey-zvyagintsev-the-exiled-russian-director-of-the-cannes-grand-prix-winning-film-minotaur
 

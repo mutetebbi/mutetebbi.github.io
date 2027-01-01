@@ -4,9 +4,6 @@ ad: Cinayet Günlüğü
 tema: suç, belirsizlik, devlet, şiddet, başarısızlık
 etiket: tiyatro uyarlaması, gerçek olay
 kaynak: Kim Kwang-lim'in "Come to See Me" adlı oyunu ve Hwaseong cinayetleri
-replik:  | Sıradan. | Küçük kız, son sahnede
-neden: Bütün film bir katilin yüzünü arar. Küçük kızın verdiği tarif, o yüzün herkese ait olabileceğini söyler.
-soru: Gerçeğe ulaşamadığımızda, ona benzeyen bir şeye razı olur muyuz?
 ozet: 1986'da Güney Kore'nin bir kasabasında kadınlar öldürülmeye başlar. Zorla itiraf alan yerel dedektif Park ile Seul'den gelen, belgelere güvenen Seo aynı katili arar. Film, bir suçlunun olduğu kadar onu arayan bir dönemin de portresidir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Memories_of_Murder ; Farrukh Anique, Gwangju News | https://gwangjunewsgic.com/arts-culture/memories-of-murder-the-search-for-an-ordinary-face/ ; Criterion | https://www.criterion.com/current/posts/7361-memories-of-murder-in-the-killing-jar ; Seongyong Cho, RogerEbert.com | https://www.rogerebert.com/far-flung-correspondents/a-south-korean-zodiac ; Wikipedia, Bong | https://en.wikipedia.org/wiki/Bong_Joon-ho ; Sight and Sound, Bong Joon Ho ile söyleşi | https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough ; Walker Art Center, Bong Joon Ho's Darwinian Gaze | https://walkerart.org/reader/bong-joon-hos-darwinian-gaze/
 

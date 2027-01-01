@@ -5,8 +5,6 @@ tema: savaş, iktidar, adaletsizlik, sınıf, vicdan
 etiket: edebiyat uyarlaması, gerçek olay, savaş, mahkeme filmi, siyah beyaz
 kaynak: Humphrey Cobb'un aynı adlı romanı (1935)
 replik: One way to maintain discipline is to shoot a man now and then. | Disiplini korumanın bir yolu, arada bir adam vurmaktır. | General Broulard
-neden: İdam burada bir suçun karşılığı olmaktan çıkar, bir yönetim aracına dönüşür. Filmin karşı çıktığı mantık bu sakin cümlededir.
-soru: Emre uymak, insanı sorumluluktan kurtarır mı?
 ozet: 1916'da bir Fransız alayına, alınması neredeyse imkânsız bir tepeye saldırma emri verilir. Saldırı başarısız olunca generaller suçu askerlerde arar. Albay Dax, mahkemeye çıkarılan üç adamı savunmayı üstlenir.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957 ; Wikipedia | https://en.wikipedia.org/wiki/Paths_of_Glory ; Deep Focus Review | https://www.deepfocusreview.com/definitives/paths-of-glory/ ; Wikipedia, Stanley Kubrick | https://en.wikipedia.org/wiki/Stanley_Kubrick ; Keith Uhlich, Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kubrick/
 

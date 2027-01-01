@@ -4,8 +4,6 @@ ad: Yurttaş Kane
 tema: iktidar, yalnızlık, bellek, medya, kayıp
 etiket: özgün senaryo, ilk film, siyah beyaz
 replik: I don't think any word can explain a man's life. | Bir insanın hayatını tek bir sözcüğün açıklayabileceğini sanmıyorum. | Gazeteci Thompson
-neden: Film bir sözcüğün peşinde başlar ve bu arayışın sınırını gazetecinin ağzından kabul eder.
-soru: Bir insanı, ondan geriye kalanlara bakarak tanıyabilir miyiz?
 ozet: Basın patronu Charles Foster Kane, dev malikânesinde tek bir sözcük söyleyerek ölür: "Rosebud". Bir gazeteci bu sözcüğün anlamını bulmak için onu tanıyanların kapısını çalar. Her biri başka bir Kane anlatır.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-citizen-kane-1941 ; Wikiquote | https://en.wikiquote.org/wiki/Citizen_Kane ; Wikipedia | https://en.wikipedia.org/wiki/Citizen_Kane ; William Johnson, Film Quarterly | https://scrapsfromtheloft.com/movies/orson-welles-of-time-and-loss/ ; Wikipedia, Orson Welles | https://en.wikipedia.org/wiki/Orson_Welles ; Jaime N. Christley, Senses of Cinema | https://www.sensesofcinema.com/2003/great-directors/welles/
 

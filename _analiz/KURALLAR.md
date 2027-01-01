@@ -15,9 +15,7 @@ ad: Türkçe adı (bilinmiyorsa satır yazılmaz)
 tema: 4-6 kelime, virgülle. En az biri temalar.json içindeki kelimelerden
 etiket: yalnızca temalar.json içindeki etiketler ("5 yıldız" yazılmaz, kendiliğinden eklenir)
 kaynak: uyarlamaysa kaynak eser ve yazarı, değilse satır yazılmaz
-replik: özgün cümle | Türkçe çevirisi | söyleyen
-neden: repliğin filmin mesajıyla ilişkisi, 1-2 cümle
-soru: filmin izleyiciye sorduğu tek soru
+replik: özgün cümle | Türkçe çevirisi | söyleyen (İngilizce değilse başında dil kodu: [fr] ...)
 ozet: 2-3 cümlelik giriş. Filmin sonunu ve sürprizlerini açık etmez
 kaynakca: Kaynağın adı | https://adres ; Kaynağın adı | https://adres
 
@@ -61,7 +59,8 @@ Filmle ilgili bilinmesi gereken bilgiler, anahtar sözcüklerle. 10-13 satır, c
 
 ## Replik
 
-- Filmin mesajını taşıyan ya da filmle özdeşleşmiş tek kısa cümle, en çok 14 kelime.
-- İngilizce filmde özgün cümle ve çevirisi, başka dildeki filmde yalnızca Türkçe çeviri (`replik:  | çeviri | söyleyen`).
-- Sözcükleri ve söyleyeni bir kaynakta doğrulanamıyorsa `replik` ve `neden` satırları hiç yazılmaz.
-- Replik filmin sonunu ya da sürprizini açık ediyorsa filmin kısa adı temalar.json içindeki `replik_uyaridan_sonra` listesine eklenir, replik uyarının altında gösterilir.
+- Replik ancak iki şart birden sağlanırsa yazılır, yoksa `replik` satırı hiç yazılmaz:
+  1. Filmin özgün dilindeki sözcükleri güvenilir bir kaynakta görülmüştür ve söyleyeni bellidir. İngilizce altyazıdan Türkçeye çevirmek yetmez.
+  2. Filmle özdeşleşmiş ya da filmin ana düşüncesini taşıyan, önemli bir sözdür. Filmin adı, alt başlığı ya da hoş bir şaka replik sayılmaz.
+- Tek kısa cümle, en çok 14 kelime. Biçimi `özgün | çeviri | söyleyen`. Özgün cümle İngilizce değilse başına dil kodu yazılır: `[fr] Tu n'as rien vu à Hiroshima. | ...`. Türkçe filmde ilk bölüm boş kalır.
+- Replik son sahnelerdense ya da filmin sonunu, sürprizini açık ediyorsa filmin kısa adı temalar.json içindeki `replik_uyaridan_sonra` listesine eklenir, replik uyarının altında gösterilir.

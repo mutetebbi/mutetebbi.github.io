@@ -4,7 +4,6 @@ ad: Aşk Üzerine Kısa Bir Film
 tema: aşk, bakış, yalnızlık, utanç, masumiyet
 etiket: televizyon uyarlaması
 kaynak: Kieślowski'nin Dekalog dizisinin altıncı bölümü
-soru: Birini uzaktan görmek ile gerçekten görmek arasındaki fark nedir?
 ozet: Genç bir postane memuru, karşı binada yaşayan Magda'yı teleskopla izler. Bir gün bunu ona kendisi söyler. Film, bakmanın hangi noktada sevmeye, hangi noktada incitmeye dönüştüğünü sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Short_Film_About_Love ; Eric Hynes, Reverse Shot | https://reverseshot.org/symposiums/entry/914/a_short_film_about_love ; Carlota Larrea, Senses of Cinema | https://www.sensesofcinema.com/2013/cteq/the-decalogue-6/ ; Senses of Cinema, Kieślowski | https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 

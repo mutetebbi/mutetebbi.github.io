@@ -1,217 +1,204 @@
 {
-"dosya": "c3786a4eb1dbe25e877a4507cc3dded30e26195fe9aa671b89471655d5616195",
+"dosya": "15f5bdf61ba40a81664c63b7220e310fa918cc64d28816e03541d19c49e668d6",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
-"kanit": "Singer'dan alıntıda 'the hopeless dream of being' geçer; aynı söz doktorun Elisabet'in durumunu tanımlaması olarak da verilir"
+"kanit": "Sahne oyuncusu Elisabet Elektra'yı oynarken susar ve konuşmayı bırakır"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
-"kanit": "Elisabet'in durumunu doktorun bu sözle tanımladığı yazar"
+"kanit": "Genç hemşire Alma, doktorun önerisiyle deniz kıyısındaki evde ona bakar"
 },
 "3": {
 "tur": "yorum"
 },
 "4": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
-"kanit": "Sahne oyuncusu Elisabet Elektra'yı oynarken susar ve konuşmayı bırakır"
-},
-"5": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
-"kanit": "Genç hemşire Alma, doktorun önerisiyle deniz kıyısındaki evde ona bakar"
-},
-"6": {
-"tur": "yorum"
-},
-"7": {
-"tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-seventh-seal-1957",
 "kanit": "Bergman'ın 1918'de Uppsala'da doğduğu ve Lutherci bir papazın oğlu olduğu yazar; Vakıf sayfası (node/69) kapsamlı tiyatro çalışmasını, Senses of Cinema 1963'te Kraliyet Dram Tiyatrosu yöneticiliğini verir"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Yazı Elisabet'in suskunluğunu Tanrı'nın Sessizliği temasına ve onu tamamlayan iletişim gereksinimine bağlar; Vakıf sayfası yinelenen Tanrı kuşkularını ve sessizlik üçlemesini, Ebert filmlerinde Tanrı'nın yokluğu sorusunun yinelendiğini yazar"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/bergman/",
 "kanit": "Filmleri anlatılırken evlilik, aile, aşağılanma, sanatçı, bellek ve ölüm konuları geçer; evlilik ve sanatçının rolü Vakıf sayfasında da yinelenen tema"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://ingmarbergman.se/en/node/69",
 "kanit": "Yakın planın ödünsüz kullanımı ve tekrar tekrar çalıştığı oyuncular anılır; Senses of Cinema ısrarlı yüz yakın planını yapıtının anahtarı sayar"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/bergman/",
 "kanit": "En zorlu yapıtlarının bizi kim olduğumuzu ve başkalarıyla nasıl yaşadığımızı sormaya zorladığı yazar; son cümle bu filme bağlayan yorum"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Projektör lambası yanar, sonda ışık söner ve film biter; ortada film yırtılır ve yanar gibi olur. Projektörün durması Vikipedi'de"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Projektör çarmıha germe, örümcek ve öldürülen kuzu görüntülerini gösterir; Bergman filmin anlaşılmasından çok hissedilmesini umdu"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Yüzlerin kameraya çok yakın, arka planın çoğu kez belirsiz ya da bulanık olduğu yazar; Ebert biri cepheden biri profilden iki yüzü anar"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Neredeyse bütün konuşma Andersson'dadır; Ullmann'ın titreyen dudakları ve bakışları anılır"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(psychology)",
 "kanit": "Jung'un personayı bireyin dünyaya sunduğu toplumsal yüz, bir maske olarak tanımladığı yazar; filmin Vikipedi maddesi Latince maske anlamını ve Bergman'ın Jung kuramının bu filme iyi uyduğunu söylediğini verir"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Elisabet Elektra'yı oynarken susar; doktorlar suskunluğun bedensel ya da ruhsal hastalıktan değil iradeden geldiğini saptar"
 },
-"18": {
+"15": {
 "tur": "yorum"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Kendi seçtiği suskunluğun Elisabet'e bir rahatlama verdiği, aynı zamanda silaha dönüştüğü yazar; Alma'nın nişanlısını, kumsalı ve kürtajı anlatması Vikipedi'de"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Elisabet film boyunca yalnızca 14 sözcük söyler"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Alma mektubu okur: Elisabet onu incelediğini, kumsal ile kürtaj olayını yazmıştır. Vampir okuması Vikipedi'de ve Criterion yazısında vardır"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "İki kadın arasında sınıf ve konum farkı olduğu, güç dengesinin birkaç kez değiştiği yazar"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Alma kırık cam parçasını Elisabet'in yürüyebileceği yerde bırakır, Elisabet ayağını keser, film yırtılır ve yanar gibi olur"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Varşova Gettosu'nda ellerini kaldırmış çocuğun fotoğrafı anılır; Vietnam savaşı sırasında kendini yakan kişi ve sıra Vikipedi'de, Budist keşiş olduğu Ebert'te"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Ebert dehşetin suskunluğa yol açıp açmadığını sorar, filmin bunu söylemediğini belirtir"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Elisabet oğlunun fotoğrafını yırtar, getto fotoğrafına daha sonra bakar"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Alma, Elisabet'in annelik isteğini, başarısız düşürme girişimini ve hor gördüğü oğlunu anlatır"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Konuşma önce kamera Elisabet'teyken, sonra sözcüğü sözcüğüne kamera Alma'dayken verilir; Alma'nın kürtajı Vikipedi'de"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Bay Vogler Alma'ya Elisabet diye seslenir; Andersson iki kadının aynı kişiliğin iki yanı olduğunu söylemiştir. Yarım yüzlerin birleşmesi Ebert'te"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Elisabet'in bağırışı 'No, don't!' olarak verilir ve acı çekmek istememek diye yorumlanır; kaynar su tehdidi Vikipedi'de de var"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Elisabet 'hiçbir şey' sözünü söylemeye yönlendirilir; Alma evden ayrılır, ekip çekim yapar, projektör durur. Sözü Wikiquote da verir"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Maske ile perde, deri ile film şeridi arasında denklik kurulduğu yazar; geri kalanı yorum"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "1966 tarihli İsveç filmi, yönetmen Ingmar Bergman"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Oyuncu listesi bu beş adı bu rollerle verir"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Nykvist'in görüntüleri ve biri cepheden biri profilden iki yüz; siyah beyaz Vikipedi'de"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Besteci Lars Johan Werle"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Latince maske ve Jung'un persona kuramı"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Zatürreden iyileşme dönemi ve iki oyuncunun fotoğraflardaki benzerliği"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Çekimler Fårö'de ve Stockholm'deki Råsunda stüdyolarında yapıldı"
 },
-"40": {
+"37": {
 "tur": "yorum"
 },
-"41": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Kumsal anlatısı, cam parçası, yanan film, iki kez anlatılan hikâye ve birleşen yüz yazıda geçer"
 },
-"42": {
+"39": {
 "tur": "yorum"
 },
-"43": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-persona-1966",
 "kanit": "Neredeyse bütün konuşmayı Alma yapar, Elisabet susar"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Alma gider, ekip çekim yapar, projektör durur"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persona_(1966_film)",
 "kanit": "Sight & Sound: 1972'de 5., 2012'de 17., 2022'de 18. sıra"
@@ -220,6 +207,7 @@
 "degisen": [
 "Tanrı'nın suskunluğu, filmlerinde insanların birbirine susmasıyla iç içedir. -> Filmlerinde Tanrı'nın suskunluğu ile insanların birbirine ulaşamaması yan yana durur.",
 "ölüm en çok döndüğü konulardır. -> ölüm sık döndüğü konulardır.",
-"yakın plan sinemasının temel aracıdır. -> yakın plan sinemasının temel araçlarındandır."
+"yakın plan sinemasının temel aracıdır. -> yakın plan sinemasının temel araçlarındandır.",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

@@ -3,9 +3,7 @@ duzen: yeni
 ad: Hiroşima Sevgilim
 tema: bellek, unutma, savaş, aşk, tanıklık
 etiket: özgün senaryo, savaş, siyah beyaz
-replik:  | Hiroşima'da hiçbir şey görmedin. | Japon mimar
-neden: Kadının gördüm dediği her şeye bu itiraz karşılık verir. Film, bir felakete bakmanın onu bilmeye yetip yetmediğini bu cümleyle sorar.
-soru: Başkasının acısını gerçekten bilebilir miyiz?
+replik: [fr] Tu n'as rien vu à Hiroshima. | Hiroşima'da hiçbir şey görmedin. | Japon mimar
 ozet: Bir Fransız oyuncu, savaş karşıtı bir filmde oynamak için geldiği Hiroşima'da Japon bir mimarla tanışır. Ayrılmalarına çok az zaman vardır. Kadın bu kısa sürede, savaş yıllarında Nevers'de yaşadığı ve kocasına bile söylemediği bir aşkı anlatmaya başlar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Hiroshima_mon_amour ; Jake Cole, Slant Magazine | https://www.slantmagazine.com/dvd/review/hiroshima-mon-amour ; In Time: Emmanuelle Riva in Hiroshima mon amour, Criterion | https://www.criterion.com/current/posts/2657 ; Wikipedia, Resnais | https://en.wikipedia.org/wiki/Alain_Resnais ; Senses of Cinema | https://www.sensesofcinema.com/2013/cteq/hiroshima-mon-amour/
 

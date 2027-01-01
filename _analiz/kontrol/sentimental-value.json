@@ -1,216 +1,203 @@
 {
-"dosya": "300f293d5548857b242f9326778cd5316a53f18ce7f3666353d2f929f4fa6d2e",
+"dosya": "c7b828a38ca83cff4e28f60a7f4ec3307f60ad2abd417914e82325984f36c784",
 "cumleler": {
 "1": {
 "tur": "olgu",
-"kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
-"kanit": "Agnes kardeşine \"Because I had you\" der"
+"kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
+"kanit": "Sissel ölünce Gustav aile evine döner"
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
-"kanit": "Nora, Agnes'in nasıl görece yarasız kaldığını merak eder"
+"kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
+"kanit": "Nora'nın oynamasını ister, Nora senaryoyu okumayı reddeder"
 },
 "3": {
 "tur": "yorum"
 },
 "4": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
-"kanit": "Sissel ölünce Gustav aile evine döner"
-},
-"5": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
-"kanit": "Nora'nın oynamasını ister, Nora senaryoyu okumayı reddeder"
-},
-"6": {
-"tur": "yorum"
-},
-"7": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Joachim_Trier",
 "kanit": "1974 Kopenhag, Oslo'da büyür, gençken kaykay şampiyonu, kendi videoları, dedesi yönetmen Erik Løchen"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Joachim_Trier",
 "kanit": "Aşk, hırs, bellek ve kimlik üzerine hüzünlü filmler diye tanımlanır"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Joachim_Trier",
 "kanit": "Reprise iki yazar adayını, Oslo, August 31st iyileşmekte olan bir bağımlıyı anlatır, üçleme The Worst Person in the World ile biter"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value",
 "kanit": "Trier filmi geçmiş ile bugünün konuşması olarak görür"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value",
 "kanit": "Kendisi savaştan sonraki üçüncü kuşaktır, travma konuşulmadan kuşaklar boyunca geçer"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Ağırlıkla 35 mm, 1920'ler ve 1930'lar için 16 mm"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value",
 "kanit": "Evi yirminci yüzyılı yaşamış gibi düşünür, tarihi duvarlarında göstermek ister"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Orkestra havası ile Amerikan pop şarkıları dönüşümlüdür, hüzünlü ile oyunbaz arasında geçilir"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value",
 "kanit": "İki insanın buluşamadığı sessiz alanı araştırmak istediğini söyler"
 },
-"16": {
+"13": {
 "tur": "yorum"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Çocukluk ödevinde dünyayı bir nesnenin gözünden anlatmak için evi seçer"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Evdeki yarığın içten çöküşe işaret ettiği yazılır"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Karin işgalde işkence görür, Gustav yedi yaşındayken aile evinde intihar eder"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value",
 "kanit": "Konuşulmadan geçen miras, Gustav ile çocukları arasındaki uzaklığı açıklar"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Agnes, Ulusal Arşiv'den büyükannesinin işkence ifadesini edinir"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Oyuncu ve ekibini ailesi yapmış, kendi ailesini neredeyse bırakmıştır"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Kariyerini küçümser, tiyatroyu sevmediği için oyununa gitmez"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Agnes'in oğlu Erik'e izin almadan rol verir, Agnes öfkelenir"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Nora ağır sahne korkusu yaşayan tiyatro oyuncusudur"
 },
-"26": {
+"23": {
 "tur": "yorum"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Rachel rolle boğuşur, Nora için yazıldığını anlar; yapımdan ayrıldığı Vikipedi'de"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Nora'nın sorusuna Agnes'in cevabı: çünkü sen vardın"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
 "kanit": "Nora kendi çılgınlığına karşı Agnes'in yarasız kalmasını merak eder, Agnes onun varlığıyla açıklar"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Senaryo, Gustav'ın hiç bilmediği intihar girişimine çarpıcı biçimde benzer"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Filmi finanse etmek için evi satar, çekim evin stüdyodaki kopyasında yapılır"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Nora sahneyi Erik oğlu rolündeyken oynar"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Son çekimden sonra Nora ile babası anlayışlı bir bakış paylaşır"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Joachim Trier'in 2025 tarihli Norveç filmi"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Oyuncu listesinde beş ad da bu rollerle yer alır"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Senaryo Trier ve Vogt"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Kasper Tuxen, ağırlıkla 35 mm, geçmiş için 16 mm"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Hania Rani'nin ilk film müziği"
 },
-"39": {
+"36": {
 "tur": "yorum"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/9170-sentimental-value-between-trauma-and-the-sublime",
 "kanit": "Grini adı burada geçer; işgal ve direniş Vikipedi'de"
+},
+"38": {
+"tur": "yorum"
+},
+"39": {
+"tur": "olgu",
+"kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
+"kanit": "Kulisteki tokat ve kardeşlerin konuşması; tek planlık çekim Criterion yazısında"
+},
+"40": {
+"tur": "yorum"
 },
 "41": {
 "tur": "yorum"
 },
 "42": {
 "tur": "olgu",
-"kaynak": "https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value",
-"kanit": "Kulisteki tokat ve kardeşlerin konuşması; tek planlık çekim Criterion yazısında"
-},
-"43": {
-"tur": "yorum"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Ev satılır, Nora stüdyoda oynar, babasıyla bakışır"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Sentimental_Value",
 "kanit": "Cannes Grand Prix, En İyi Uluslararası Film Oscar'ı"
@@ -220,6 +207,7 @@
 "Gustav'ın annesi Karin, Nazi işgalinde işkence görür. Gustav yedi yaşındayken evde canına kıyar. -> Gustav'ın annesi Karin, Nazi işgalinde işkence görür. Karin, Gustav yedi yaşındayken bu evde canına kıyar. (canına kıyan Karin'dir, cümle Gustav gibi okunuyordu)",
 "Gustav bu acıyı kızlarına anlatmaz, uzaklık olarak aktarır. -> Bu acı konuşulmadan aktarılır ve Gustav ile kızları arasındaki uzaklığa dönüşür. (kızlarına anlatmadığı kaynakta açık değil, söyleşinin söylediği kadarına indirildi)",
 "Nora'ya başrolü önerirken onun tiyatrosunu küçümser. Uzattığı el, aynı anda yaralar. -> Nora'ya başrolü önerirken onun tiyatrosunu küçümser. Yaklaşmaya çalışırken onu kırar. (afili cümle sadeleşti)",
-"Uzak duran baba, kızının karanlığını sezmiştir. -> Bundan haberi olmayan baba, kızının karanlığını sezmiş gibidir. (Gustav girişimi bilmez, sezgi yorum olarak yumuşatıldı)"
+"Uzak duran baba, kızının karanlığını sezmiştir. -> Bundan haberi olmayan baba, kızının karanlığını sezmiş gibidir. (Gustav girişimi bilmez, sezgi yorum olarak yumuşatıldı)",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

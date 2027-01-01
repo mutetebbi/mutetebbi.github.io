@@ -3,9 +3,6 @@ duzen: yeni
 ad: Alice Kentlerde
 tema: yol, yabancılaşma, görüntü, yalnızlık, dostluk
 etiket: özgün senaryo, yol filmi, siyah beyaz
-replik:  | Bütün programlar reklama dönüşür, var olan düzenin reklamına. | Philip Winter, Amerikan televizyonu için
-neden: Philip'in öfkesi, bakışı yöneten görüntülere karşıdır. Film de aracısız görmenin yolunu arar.
-soru: Dünyayı kaydetmek, onu görmenin yerini tutar mı?
 ozet: Alman yazar Philip Winter, Amerika üzerine bir yazı yazmak için yola çıkar, ama elinde yalnızca Polaroid fotoğraflar kalır. Dönüş yolunda, annesinin ona bıraktığı küçük Alice'le baş başa kalır. İkisi, Alice'in adresini hatırlamadığı bir büyükannenin evini arar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Alice_in_the_Cities ; David Heslin, Senses of Cinema | https://www.sensesofcinema.com/2014/cteq/the-end-is-a-transition-wim-wenders-alice-in-den-stadten/ ; Sascha Westphal, bpb | https://www.bpb.de/lernen/filmbildung/filmkanon/43599/alice-in-den-staedten/?p=0 ; Senses of Cinema, Wenders | https://www.sensesofcinema.com/2003/great-directors/wenders/ ; frieze | https://frieze.com/article/instant-wonder
 

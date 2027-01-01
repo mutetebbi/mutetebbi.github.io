@@ -3,9 +3,6 @@ duzen: yeni
 ad: Geçmişi Olmayan Adam
 tema: kimlik, yoksulluk, dayanışma, yeniden başlama, aşk
 etiket: özgün senaryo, komedi
-replik:  | Beni yol kenarında yüzüstü bulursan sırtüstü çevir. | Elektrikçi
-neden: M, elektriğini bağlayan adama borcunu ödemek ister ve bu karşılığı alır. Yoksullar arasında yardımın bedeli, gün gelince aynı yardımı göstermektir.
-soru: Adını ve geçmişini yitiren insandan geriye ne kalır?
 ozet: Helsinki'ye trenle gelen bir adam, bir parkta dövülür ve belleğini yitirir. Adı da işi de yoktur. Limanda konteynerlerde yaşayan yoksullar ona yer açar, o da orada yeni bir hayat kurmaya girişir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Man_Without_a_Past ; Roger Ebert | https://www.rogerebert.com/reviews/the-man-without-a-past-2003 ; Lawrence D. Smith, Scandinavian-Canadian Studies | https://hcmc.uvic.ca/~scancan/smith_1_19.htm ; Reids on Film | https://reidsonfilm.substack.com/p/the-man-without-a-past ; Senses of Cinema, Kaurismäki | https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/
 

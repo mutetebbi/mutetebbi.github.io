@@ -4,8 +4,6 @@ ad: Sevmek Zamanı
 tema: suret, platonik aşk, sınıf, yalnızlık, saf duygu
 etiket: özgün senaryo, siyah beyaz
 replik:  | Resmin sen değilsin ki, resim benim dünyama ait bir şey. | Halil
-neden: Halil, sevdiği görüntü ile karşısındaki insanı birbirinden ayırır. Filmin bütün gerilimi bu ayrımdan doğar.
-soru: Birini mi severiz, onun zihnimizdeki resmini mi?
 ozet: Yoksul bir boyacı olan Halil, çalıştığı ada evinde bir kadının resmine âşık olur. Resmin sahibi Meral bu aşka karşılık vermek ister. Halil ise resmi sevmeyi, resimdeki insanı sevmeye yeğler.
 kaynakca: Suphi Keskin, FSM İlmî Araştırmalar | https://dergipark.org.tr/tr/download/article-file/744067 ; Kutlukhan Kutlu, MUBI Notebook | https://mubi.com/en/notebook/posts/isles-of-passion ; Wikipedia | https://en.wikipedia.org/wiki/Time_to_Love_(1965_film) ; KÜRE Ansiklopedi | https://kureansiklopedi.com/en/detay/time-to-love-film-e9cc8.md ; Auteur Kuramı ve Metin Erksan Sineması | https://arastirmax.com/tr/system/files/dergiler/79201/makaleler/30/1/arastirmax-auteur-kurami-metin-erksan-sinemasi.pdf ; Wikipedia, Metin Erksan | https://en.wikipedia.org/wiki/Metin_Erksan
 

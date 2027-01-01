@@ -3,9 +3,6 @@ duzen: yeni
 ad: Üç Renk: Mavi
 tema: yas, özgürlük, bellek, yalnızlık, müzik
 etiket: özgün senaryo
-replik:  | Ne eşya istiyorum ne anı, ne dost ne de aşk. Bunların hepsi tuzak. | Julie
-neden: Julie bağları birer tuzak sayar ve özgürlüğü onlardan kaçmakta arar. Film bu düşünceyi sınar ve kaçtığı bağların ona geri geldiğini gösterir.
-soru: Hiçbir bağı kalmayan insan özgür müdür?
 ozet: Julie bir trafik kazasında eşini ve kızını yitirir. Geçmişini geride bırakıp Paris'te kimsenin tanımadığı biri olarak yaşamaya karar verir. Film, acıdan kurtulmak için her şeyden vazgeçmenin özgürlük sayılıp sayılmayacağını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Blue ; Blue: Bare Necessities, Criterion | https://www.criterion.com/current/posts/2066-blue-bare-necessities ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection ; Senses of Cinema, Kieślowski | https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 

@@ -1,5 +1,5 @@
 {
-"dosya": "13d6031f06723361e8050cb278c8abcb6698ec3ed6bbd09c29e311007234a3f1",
+"dosya": "f405b6fa11f03a679d772800168f106656a161c0438411e4196d10e09d361ca6",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -8,205 +8,194 @@
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://filmsite.org/anatomyofamurder.html",
-"kanit": "Biegler Laura'ya: \"...until this trial's over, you're gonna be a meek little housewife with horn-rimmed spectacles\""
+"kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
+"kanit": "Teğmen Manion hancı Barney Quill'i öldürdüğünü kabul eder, Quill'in karısına tecavüz ettiğini söyler"
 },
 "3": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
+"kanit": "Eski savcı, küçük kasaba avukatı Paul Biegler davayı alır"
 },
 "4": {
 "tur": "yorum"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
-"kanit": "Teğmen Manion hancı Barney Quill'i öldürdüğünü kabul eder, Quill'in karısına tecavüz ettiğini söyler"
-},
-"6": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
-"kanit": "Eski savcı, küçük kasaba avukatı Paul Biegler davayı alır"
-},
-"7": {
-"tur": "yorum"
-},
-"8": {
-"tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Viyana doğumlu; babası savcı; hukuk okur, 17 yaşında Max Reinhardt'ın topluluğuna girer, 1936'da Hollywood'a gider"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Kendini mesafeli, kişisellikten uzak ve nesnel sunar; farklı görüşler yarışır; filmler kuşkuya ve bilmeceye yönelir"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Uzun planları ve akıcı kamera hareketleri anlatılır; tek çekimde yapılabileni iki çekimde yapmama ilkesi aktarılır"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Kişileri, onları koruyan ve bazen gizleyen toplumsal ve kurumsal yapılarla tanımlar"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "The Moon Is Blue ve The Man with the Golden Arm ile sansüre karşı çıkar; Duruşmada tecavüz, muayene ve iç çamaşırı üzerine açık sorular ve doktor ifadeleri aktarılır [https://filmsite.org/anatomyofamurder.html]"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Roman, Voelker'ın savunma avukatı olduğu 1952 davasına dayanır; Leavitt'in derin odaklı görüntüsü, Yukarı Yarımada'daki gerçek suç mekânlarında çekim [https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder]"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Film bir duruşmaya dönüşür, izleyiciyi söylenenlerin doğruluğuna karar vermeye çağırır; her söz öncekilere göre konum alır"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
 "kanit": "Bass'ın başlık tasarımında parçalanmış beden vardır; Gerçek, Bass'ın tasarımındaki kırık beden gibi yeniden birleşmez"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Caz müziği Duke Ellington ve Billy Strayhorn'un"
 },
-"17": {
+"14": {
 "tur": "yorum"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Biegler, savunmayı Manion'a neredeyse açıkça sezdirir; Manion \"I must have been crazy\" der, Biegler akıl hastalığı savunmasını görür [https://filmsite.org/anatomyofamurder.html]; Savunma karşı konulmaz dürtüye dayanır"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Manion'ın akıl hastalığını uydurduğu güçlü biçimde ima edilir"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/anatomyofamurder.html",
 "kanit": "Biegler, dava bitene kadar uysal bir ev kadını olmasını söyler; Biegler, Bayan Manion'ın köpeğini yalnızca jüriyi eğlendirmek için duruşmaya getirtir [https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder]"
+},
+"18": {
+"tur": "yorum"
+},
+"19": {
+"tur": "olgu",
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
+"kanit": "Taşkın ve uygunsuz sözler resmî tutanağın dışında kalır, ama jüri hepsini duyar ve anlar"
+},
+"20": {
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
+"kanit": "Dancer sorar: \"Do you always wear panties, Mrs. Manion?\"; Dancer Laura'nın davranışlarını ve barda tek başına bulunmasını hedef alır [https://en.wikipedia.org/wiki/Anatomy_of_a_Murder]"
 },
 "21": {
 "tur": "yorum"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
-"kanit": "Taşkın ve uygunsuz sözler resmî tutanağın dışında kalır, ama jüri hepsini duyar ve anlar"
-},
-"23": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
-"kanit": "Dancer sorar: \"Do you always wear panties, Mrs. Manion?\"; Dancer Laura'nın davranışlarını ve barda tek başına bulunmasını hedef alır [https://en.wikipedia.org/wiki/Anatomy_of_a_Murder]"
-},
-"24": {
-"tur": "yorum"
-},
-"25": {
-"tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
 "kanit": "Laura'nın başına gelenin ve bütünüyle rızası dışında olup olmadığının sonunda belirsiz kaldığını yazar"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/anatomyofamurder.html",
 "kanit": "Han yöneticisi Mary Pilant yırtık çamaşırı handa bulduğunu anlatır; Dancer, Pilant'ın Quill'in metresi olduğunu öne sürer [https://en.wikipedia.org/wiki/Anatomy_of_a_Murder]; Pilant, Quill'in babası olduğunu açıklar [https://en.wikipedia.org/wiki/Anatomy_of_a_Murder]"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Dancer, Pilant'ın Quill'in metresi olduğunu öne sürer; Pilant, Quill'in babası olduğunu açıklar"
 },
-"28": {
+"25": {
 "tur": "yorum"
 },
-"29": {
+"26": {
 "tur": "yorum"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
 "kanit": "Karar hukuk sisteminin işleyişini gösterir, adil sonuca ulaşılıp ulaşılmadığı kapalı kalır"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Manion geçici akıl hastalığı nedeniyle suçsuz bulunur; Karavan boşaltılmıştır, Manion'lar gitmiştir; Not, kaçışı \"an irresistible impulse\" olarak açıklar"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/anatomyofamurder.html",
 "kanit": "Çöp bidonundaki kanıt, Manion'ın çok içtiğini ve gitmeden önce Laura'yı dövdüğünü düşündürür"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/preminger/",
 "kanit": "Son çekimde kamera aşağıya, bir çöp bidonuna bakar; Karar hukuk sisteminin işleyişini gösterir, adil sonuca ulaşılıp ulaşılmadığı kapalı kalır [https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder]"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Otto Preminger, ABD, 1959"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Oyuncu listesi yedi ismi ve rollerini bu eşleşmeyle verir"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Senaryo Wendell Mayes"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
 "kanit": "Sam Leavitt'in derin odaklı görüntüsü, siyah beyaz olduğu Vikipedi'de de yazar"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Duke Ellington ve Billy Strayhorn'un caz müziği"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder",
 "kanit": "Saul Bass'ın başlık tasarımında kırık beden"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Robert Traver takma adıyla John D. Voelker, 1958"
 },
-"41": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "1952 Big Bay, Michigan cinayeti, savunma avukatı Voelker"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Karşı konulmaz dürtü savunması, geçici akıl hastalığı nedeniyle beraat"
 },
-"43": {
+"40": {
 "tur": "yorum"
 },
-"44": {
+"41": {
 "tur": "yorum"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "Suçsuz bulunur, not bırakıp kaçar"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Anatomy_of_a_Murder",
 "kanit": "En iyi film ve erkek oyuncu dahil Oscar adaylıkları, müziğe 1959 Grammy ödülleri"
@@ -226,6 +215,7 @@
 "Film Laura'nın başına geleni belirsiz bırakır. Ondan kuşkulanan izleyici, Dancer'ın bakışına ortak olduğunu fark eder. -> Film, Laura'nın başına tam olarak ne geldiğini belirsiz bırakır. Ondan kuşkulanan izleyici, Dancer'ın bakışına ortak olabilir. (kesinlik yumuşatıldı)",
 "Geride kalanlar, Manion'ın Laura'yı dövdüğünü düşündürür. -> Geride kalan çöpler, Manion'ın Laura'yı dövmüş olabileceğini düşündürür. (olasılık olarak verildi)",
 "Hukuk işlemiş, dava kapanmıştır, gerçek ise çöpte kalan birkaç işarettir. Film adil bir yargılamanın bile adaleti güvence altına almadığını söyler. -> Hukuk işlemiş, dava kapanmıştır. Gerçekten geriye birkaç işaret kalır. Film, kurallara uygun bir yargılamanın da adaleti güvence altına almayabileceğini düşündürür. (kesinlik yumuşatıldı)",
-"Gerçekten geriye birkaç işaret kalır. -> Geriye gerçeğin birkaç izi kalır. (çift anlamlı sözcük)"
+"Gerçekten geriye birkaç işaret kalır. -> Geriye gerçeğin birkaç izi kalır. (çift anlamlı sözcük)",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

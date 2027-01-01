@@ -1,5 +1,5 @@
 {
-"dosya": "ad996555906d62d24a39c98a880fb9114561a2dc56b3a64852778dd6a8ed64d7",
+"dosya": "d51e042817c1d7d66db30558562eeefad13de941abe750d3b3dee8262f583e4f",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -12,226 +12,220 @@
 "kanit": "Broulard bu cümleyi aynı sözcüklerle söyler"
 },
 "3": {
-"tur": "yorum"
-},
-"4": {
-"tur": "yorum"
-},
-"5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "1916'da 701. alaya iyi savunulan tepeye saldırı görevi verilir"
 },
-"6": {
+"4": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
 "kanit": "Saldırı başarısız olunca askerler korkaklıktan yargılanır"
 },
-"7": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Dax üç askeri savunur"
 },
-"8": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
 "kanit": "1928 doğumlu Amerikalı, Look fotoğrafçısı, 1961'de İngiltere'ye yerleşir; Lolita, Shining, Spartacus, Barry Lyndon gibi filmlerinin uyarlama olduğu tek tek belirtilir"
 },
-"9": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Kurşuna dizmeyi askeri sayıya indiren, insanlıktan çıkaran bir bürokrasi aracı diye anlatır; sonraki filmlerinin de toplumsal kurumları eleştirdiğini yazar"
 },
-"10": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
 "kanit": "Zafer Yolları savaş karşıtı, Full Metal Jacket Vietnam Savaşı filmi diye geçer; yorumlarda insandan umutsuz bakış ve duygusallıktan uzak üslup öne çıkar"
 },
-"11": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/kubrick/",
 "kanit": "Görüntü üzerindeki denetimini 'poz' diye adlandırır, kayan kamerayı ve uzaktan bakışı örnekler; Vikipedi tek noktalı perspektifi ve simetrik kadrajı anar"
 },
-"12": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
 "kanit": "Kubrick dramatik biçimin özünü, fikrin açıkça söylenmeden ulaşması diye anlatır; savaşın sınıf çatışmasının gerisinde kaldığı Deep Focus Review'dadır"
 },
-"13": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Krause görüntüyü savaş dönemi haber filmlerine benzetmeye çalışır"
 },
-"14": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
 "kanit": "Siperlerde ve saldırıda uzun kaydırmalı çekimler vardır, siperin sürekliliğini ve yıkımı duyurur"
 },
-"15": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Malikâne geniş, siperler sıkışık çekimlerle verilir"
 },
-"16": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Askerî davullar öne çıkar, trampet başta ve sonda duyulur"
 },
-"17": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
 "kanit": "Yüzde 55 kayıp öngörülür ve kabul edilir"
 },
-"18": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Mireau önce başarının imkânsız olduğunu söyler, terfi sözünden sonra kendini inandırır"
 },
-"19": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Mireau ve Broulard sayı üzerinde pazarlık eder, istek yüz kişiden başlar, öneri ve karşı öneriyle iner"
 },
-"20": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Fransız-Alman çarpışması, Fransız komutası içindeki sınıf çatışmasının gerisinde kalır"
 },
-"21": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
 "kanit": "Mireau kendi askerlerine ateş emri verir, batarya komutanı yazılı emir ister"
 },
-"22": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Topçu komutanı yazılı onay olmadan ateş açmaz"
 },
-"23": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Subaylar büyük tablolarla süslü bir malikânede toplanır"
 },
-"24": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Paris tanıklık etmesin diye, Ferol istenmeyen sayıldığı için, iki nişanlı Arnaud kurayla seçilir"
 },
-"25": {
+"23": {
 "tur": "yorum"
 },
-"26": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Yazılı iddianame ve tutanak yoktur, aklayıcı kanıt reddedilir"
 },
-"27": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Kareli zeminde sanıkları gerçek bir satranç tahtasındaki insan taşlara benzetir"
 },
-"28": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Mireau bunun tek kanıtının askerlerin cesetleri olacağını söyler"
 },
-"29": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Dax seçilecek askerlerin yerine kendini önerir, topçu emrini Broulard'a götürür, idam yine gerçekleşir"
 },
-"30": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Dax A Bölüğü'nü saldırıya götürür"
 },
-"31": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Broulard Dax'ın amacının komutanlık olduğunu varsayıp ona bu görevi önerir"
 },
-"32": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Dax vatanseverliğin alçağın son sığınağı olduğu sözünü Samuel Johnson'dan aktarır"
 },
-"33": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Souain'de 1915'te idam edilen askerler 1934'te aklanır; film Fransa'da 1970'lerde gösterilir"
 },
-"34": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
 "kanit": "Askerler korkmuş Alman kıza sataşır, o söyleyince bazıları mırıldanarak katılır"
 },
-"35": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Alayın dönmesi emredilir, Dax askerlere biraz daha zaman tanır"
 },
-"36": {
+"34": {
 "tur": "yorum"
 },
-"37": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Stanley Kubrick'in 1957 tarihli Amerikan filmi"
 },
-"38": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Altı oyuncu aynı rollerle sayılır"
 },
-"39": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Georg Krause, haber filmi görünümü"
 },
-"40": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Gerald Fried, ağırlıkla askerî davul"
 },
-"41": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Cobb'un 1935 tarihli romanı"
 },
-"42": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Ad Gray'in şiirindeki zafer yollarının mezara çıktığını söyleyen dizeden gelir"
 },
-"43": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "1915'te idam edilen askerler 1934'te aklanır"
 },
-"44": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Birinci Dünya Savaşı, Fransa, 1916"
 },
-"45": {
+"43": {
 "tur": "yorum"
 },
-"46": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
 "kanit": "Siper çekimleri, mahkeme, idam ve Alman kızın şarkısı anlatılır"
 },
-"47": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Malikâne geniş, siper dar çekilir"
 },
-"48": {
+"46": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Üç asker kurşuna dizilir, alaya dönüş emri gelir"
 },
-"49": {
+"47": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
 "kanit": "Fransa'da 1970'lerde gösterilir, İsviçre'de yasak 1970'e kadar sürer"

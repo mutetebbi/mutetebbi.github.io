@@ -4,9 +4,6 @@ ad: Yedinci Mühür
 tema: inanç, ölüm, sessizlik, varoluş, iyilik
 etiket: tiyatro uyarlaması, yol filmi, siyah beyaz
 kaynak: Bergman'ın kendi tek perdelik oyunu "Ahşap Üzerine Resim"
-replik:  | Bu süreyi tek bir anlamlı iş için kullanmak istiyorum. | Antonius Block, günah çıkarırken
-neden: Satrancın asıl nedenini açıklar. Block'un korktuğu şey ölmekten çok, boşuna yaşamış olmaktır.
-soru: Tanrı susuyorsa, anlamı nerede bulabiliriz?
 ozet: Haçlı Seferi'nden dönen bir şövalye, vebanın sardığı ülkesinde Ölüm'le satranca oturur. Kazandığı sürede Tanrı'dan bir işaret arar. Film bu ağır soruyu masal kadar açık görüntülerle ve beklenmedik bir mizahla sorar.
 kaynakca: Ingmar Bergman Vakfı | https://www.ingmarbergman.se/en/node/2338 ; Gary Giddins, Criterion | https://www.criterion.com/current/posts/1171-the-seventh-seal-there-go-the-clowns ; Darragh O'Donoghue, Senses of Cinema | https://www.sensesofcinema.com/2009/cteq/seventh-seal/ ; Steven Greydanus, Decent Films | https://decentfilms.com/reviews/seventhseal ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-seventh-seal-1957 ; Cinephilia & Beyond | https://cinephiliabeyond.org/seventh-seal-enthralling-philosophical-work-art-made-one-truly-greatest/ ; Wikipedia | https://en.wikipedia.org/wiki/The_Seventh_Seal ; Senses of Cinema, Ingmar Bergman | https://www.sensesofcinema.com/2002/great-directors/bergman/ ; Ingmar Bergman Vakfı, yönetmenliği | https://ingmarbergman.se/en/node/69
 

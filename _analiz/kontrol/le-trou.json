@@ -1,5 +1,5 @@
 {
-"dosya": "f814b03a7db2fb718521b31437329cf02fea1a463437d43ac3b9958e77dff442",
+"dosya": "31047afd62dd2939f5dac11ab1c1fb9100cee0075bf055f9491f3b858e7d96fc",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -8,209 +8,196 @@
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://filmsite.org/trou1960.html",
-"kanit": "Gaspard dizilmiş mahkûmların önünden geçerken Roland 'Poor Gaspard' diyor"
+"kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
+"kanit": "La Santé'de ağır ceza bekleyen dört mahkûmun zemini kazma planı var"
 },
 "3": {
 "tur": "olgu",
-"kaynak": "https://filmsite.org/trou1960.html",
-"kanit": "Kaçış önleniyor, Roland'ın sözü Gaspard'a yönelik"
+"kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
+"kanit": "Çok kibar Gaspard, planı hazır olan dört kişinin hücresine veriliyor"
 },
 "4": {
 "tur": "yorum"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
-"kanit": "La Santé'de ağır ceza bekleyen dört mahkûmun zemini kazma planı var"
-},
-"6": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
-"kanit": "Çok kibar Gaspard, planı hazır olan dört kişinin hücresine veriliyor"
-},
-"7": {
-"tur": "yorum"
-},
-"8": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Jacques_Becker",
 "kanit": "1906 doğumlu; 1930'larda Renoir'ın dokuz filminde asistan; bir yıl kadar esir kampı"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Jacques_Becker",
 "kanit": "Kişi olaydan önce geliyor; önemsiz görünen anlara, jestlere ve ayrıntılara dikkat"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Jacques_Becker",
 "kanit": "Köy, moda evi, Paris'teki gençler ve gangster filmleri; türler çok değişiyor"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Becker kendini sık sık entomolog diye anlatıyor"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Becker çekimlerden birkaç hafta sonra ölüyor; son filmi olduğu Becker sayfasında"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Kapanış yazıları dışında müzik yok; soluk ve vuruş sesleri Senses yazısında"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "İlk yarıda uzun çekim ve gerçek süre; sonra kurgu belirginleşiyor, işler özetleniyor, bilgi saklanıyor"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Başlıca roller çoğunlukla oyuncu olmayanlarda; 1947 girişimindeki Keraudy filmi tanıtıyor ve Roland'ı oynuyor"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Yalnızca Gaspard'a toplumsal ve psikolojik geçmiş veriliyor"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Roland aletleri uyduruyor; kalın beton zeminin kırılması Filmsite'ta"
 },
-"18": {
+"15": {
 "tur": "yorum"
 },
-"19": {
+"16": {
 "tur": "yorum"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Zamanı ölçmek için küçük bir kum saati yapılıyor"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Gözetleme deliği, yiyecek paketlerinin karıştırılması, Foucault'nun 'görünürlük tuzaktır' sözü"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Ayna parçası, diş fırçası ve ipten periskop, gardiyanları izlemek için"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Periskop gardiyanları izlemek için yapılıyor; ele verenin Gaspard olduğu Filmsite'ta"
 },
-"24": {
+"21": {
 "tur": "yorum"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "İki kişi duvar dışındaki rögara ulaşıyor ve hücreye dönüyor; Paris sokağı Senses'ta"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Geo kaçışa katılmamaya karar veriyor"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Alışılmış toplumsal geçmişi verilen tek kişi Gaspard, hücreye son gelen de o; kibarlığı Vikipedi'de"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2006/cteq/trou/",
 "kanit": "Film çoğu yerde hücreye son gelen Gaspard'ın bakışını benimsiyor"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Müdür, karısının suçlamayı geri çektiğini ve yakında bırakılacağını söylüyor"
 },
-"30": {
+"27": {
 "tur": "yorum"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/trou1960.html",
 "kanit": "Periskop hücreyi saran gardiyanları gösteriyor; yapılan anlaşmanın belirsiz bırakıldığı Vikipedi'de"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Dördü soyulup tek kişilik hücreye, Gaspard ayrı hücreye gönderiliyor; Roland'ın sözü Filmsite'ta"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Dördü kaçamadan yakalanıyor; Gaspard'ın bırakılıp bırakılmayacağı belirsiz"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Jacques Becker, 1960, Fransız filmi"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Oyuncu listesi beş ismi bu rollerle veriyor"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Ghislain Cloquet, siyah beyaz; uzun çekimler Senses'ta"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Müzik yalnızca kapanış yazılarında"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/trou1960.html",
 "kanit": "Hücrenin beton zemininde açılan delik"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Giovanni'nin romanı, 1957"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "1947, La Santé, beş mahkûm"
 },
-"41": {
+"38": {
 "tur": "yorum"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/trou1960.html",
 "kanit": "Betonun kırılması ve periskoptaki gardiyanlar; rögar kapağı Senses'ta"
 },
-"43": {
+"40": {
 "tur": "yorum"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Dördü tünelden kaçacak, Gaspard'a bırakılacağı söyleniyor"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "Gardiyanlar yetişiyor; dördü hücre cezasına, Gaspard başka hücreye"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Le_Trou",
 "kanit": "1960 Cannes Film Festivali'ne katıldı; son film olduğu Becker sayfasında"
@@ -222,6 +209,7 @@
 "Rollerin çoğunda -> Başlıca rollerin çoğunda (kaynak)",
 "bazı şeyleri atlar -> bazı bilgiler seyirciden saklanır (kaynak)",
 "özgürlüğünü kaybeder -> özgürlüğe kavuşamaz (zaten tutuklular)",
-"yönetici -> hapishane müdürü"
+"yönetici -> hapishane müdürü",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

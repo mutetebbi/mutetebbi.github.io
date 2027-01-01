@@ -3,7 +3,6 @@ duzen: yeni
 tema: uygarlık, doğa, iletişimsizlik, büyüme, sömürgecilik
 etiket: edebiyat uyarlaması, yol filmi
 kaynak: James Vance Marshall'ın "Walkabout" adlı romanı
-soru: Aynı yolda yürüyen iki insan neden birbirine ulaşamaz?
 ozet: Avustralya çölünde yalnız kalan bir genç kız ile küçük kardeşi, tek başına yolculuk eden bir Aborjin gençle karşılaşır. Üçü birlikte yürür. Yol onları birbirine yaklaştırır, ama aynı dili kurmaları kolay olmaz.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Walkabout_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-walkabout-1971 ; Norman N. Holland, A Sharper Focus | https://www.asharperfocus.com/Walkabout.html ; Senses of Cinema, Nicolas Roeg | https://www.sensesofcinema.com/2002/great-directors/roeg/ ; Wikipedia, Nicolas Roeg | https://en.wikipedia.org/wiki/Nicolas_Roeg ; NEW: Emerging Scholars in Australian Indigenous Studies, Walkabout üzerine makale | https://epress.lib.uts.edu.au/student-journals/index.php/NESAIS/article/view/1480/1562
 

@@ -4,9 +4,6 @@ ad: Dehşet Yolcuları
 tema: sömürü, işsizlik, varoluş, korku, erkeklik, umutsuzluk
 etiket: edebiyat uyarlaması, yol filmi, siyah beyaz
 kaynak: Georges Arnaud'nun aynı adlı romanı
-replik:  | O serserilerin ne sendikası var ne ailesi. | Ustabaşı O'Brien
-neden: Şirketin hesabı bu cümlededir. Ölümü sorun çıkarmayacak insan, en tehlikeli işe uygun sayılır.
-soru: Kaybedecek bir şeyi olmayan insan özgür müdür, yoksa en kolay sömürülen midir?
 ozet: Güney Amerika'da çıkışı olmayan bir kasabada parasız yabancılar oyalanır. Bir petrol yangınını söndürmek için iki kamyon nitrogliserin taşınacaktır. Dört adam, en küçük sarsıntının ölüm demek olduğu bu yolculuğa para için çıkar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Wages_of_Fear ; Deep Focus Review | https://www.deepfocusreview.com/definitives/the-wages-of-fear/ ; Filmsite | https://ftp.filmsite.org/wagesoffear.html ; Wikipedia, Clouzot | https://en.wikipedia.org/wiki/Henri-Georges_Clouzot ; The Wages of Fear: No Exit, Criterion | https://www.criterion.com/current/posts/392-the-wages-of-fear-i-no-exit
 

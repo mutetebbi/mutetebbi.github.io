@@ -4,9 +4,6 @@ ad: Bisiklet Hırsızları
 tema: yoksulluk, baba, onur, işsizlik, çocukluk
 etiket: edebiyat uyarlaması, siyah beyaz
 kaynak: Luigi Bartolini'nin aynı adlı romanı (1946), çok serbest bir uyarlama
-replik:  | Yaşarsın ve acı çekersin. | Antonio, oğlu Bruno'ya
-neden: Antonio bu sözün hemen ardından derdi boş verir ve oğluna pizza yemeyi önerir. Film de acı ile küçük bir sevinci hep böyle yan yana tutar.
-soru: Dürüst kalmak, yalnızca karnı tok olanların hakkı mıdır?
 ozet: Savaş sonrası Roma'da işsiz bir baba afiş asma işi bulur ve bisikletini rehinden kurtarır. Bisiklet daha ilk iş gününde çalınır. Antonio ile küçük oğlu Bruno'nun arayışı, bir kentin yoksul bir insana ne kadar yer açtığını gösterir.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949 ; Norman N. Holland, A Sharper Focus | https://asharperfocus.com/bicycle.html ; Wikipedia | https://en.wikipedia.org/wiki/Bicycle_Thieves ; Wikipedia (İtalyanca) | https://it.wikipedia.org/wiki/Ladri_di_biciclette ; Senses of Cinema, De Sica | https://www.sensesofcinema.com/?p=6872 ; Wikipedia, De Sica | https://en.wikipedia.org/wiki/Vittorio_De_Sica ; A Passionate Commitment to the Real, Criterion | https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real
 

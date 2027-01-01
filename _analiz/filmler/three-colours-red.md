@@ -3,9 +3,6 @@ duzen: yeni
 ad: Üç Renk: Kırmızı
 tema: dostluk, yalnızlık, kader, vicdan, gözetim
 etiket: özgün senaryo
-replik:  | Neyin gerçek olup olmadığına karar vermek artık bana alçakgönüllülük eksikliği gibi geliyor. | Yargıç Joseph Kern
-neden: Ömrünü hüküm vererek geçirmiş bir adam, hüküm verme hakkından kuşku duyar. Yargının geri çekildiği yerde kardeşliğe yer açılır.
-soru: Yanımızdan geçen yabancılara ne borçluyuz?
 ozet: Cenevre'de yaşayan öğrenci ve model Valentine, arabasıyla bir köpeğe çarpar. Köpeğin sahibi, komşularının telefonlarını dinleyen emekli bir yargıçtır. Aralarında doğan yakınlık, insanın bir yabancıya karşı neyle yükümlü olduğunu sordurur.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Red ; Red: A Fraternity of Strangers, Criterion | https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection ; Three Colours trilogy, Wikipedia | https://en.wikipedia.org/wiki/Three_Colours_trilogy ; Three Colours: Red, the m0vie blog | https://them0vieblog.com/2011/12/01/non-review-review-three-colours-red/ ; Senses of Cinema, Kieślowski | https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 

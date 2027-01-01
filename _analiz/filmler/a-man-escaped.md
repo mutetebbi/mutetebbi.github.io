@@ -4,9 +4,6 @@ ad: Bir İdam Mahkûmu Kaçtı
 tema: irade, inanç, özgürlük, sabır, direniş
 etiket: anı uyarlaması, gerçek olay, hapishane filmi
 kaynak: Direnişçi André Devigny'nin Montluc hapishanesinden kaçışını anlattığı anılar
-replik:  | Rüzgâr dilediği yere eser. | Filmin alt başlığı, Yuhanna İncili 3:8'e gönderme
-neden: Kaçışta insan emeğinin yanında, insanın yönetemediği bir şeyin de payı olduğunu düşündürür. Rüzgâr bu görünmez payın adıdır.
-soru: Kurtuluşu getiren insanın çabası mıdır, lütuf mu?
 ozet: 1943'te Lyon'da direnişçi Fontaine, Montluc hapishanesine kapatılır. Bir kaşıkla, çarşaflarla ve yatak teliyle kaçış hazırlığına başlar. Film onun ellerini, duyduğu sesleri ve başkalarına güvenmeyi öğrenmesini izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Man_Escaped ; Tony Pipolo, Criterion | https://www.criterion.com/current/posts/2628-a-man-escaped-quintessential-bresson ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-a-man-escaped-1956 ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/bresson/
 

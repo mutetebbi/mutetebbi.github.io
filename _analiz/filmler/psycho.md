@@ -5,8 +5,6 @@ tema: suçluluk, bölünmüş benlik, röntgencilik, anne, şiddet
 etiket: edebiyat uyarlaması, siyah beyaz
 kaynak: Robert Bloch'un aynı adlı romanı
 replik: We all go a little mad sometimes. | Hepimiz bazen biraz deliririz. | Norman Bates
-neden: Norman bunu annesinden söz ederken söyler ve delilikle olağan hayat arasındaki sınırı siler. Marion da kendi suçunu düşünerek ona hak verir.
-soru: Bir suçu izlerken neden suçlunun yakalanmasından korkarız?
 ozet: Marion Crane, sevgilisiyle evlenebilmek için çalıştığı yerin parasını alıp kaçar. Yolu Norman Bates'in işlettiği bir motele düşer. Film, seyircinin kime güvendiğini ve kimin yanında durduğunu adım adım değiştirir.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-psycho-1960 ; Wikipedia | https://en.wikipedia.org/wiki/Psycho_(1960_film) ; Wikiquote | https://en.wikiquote.org/wiki/Psycho_(1960_film) ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; Ken Mogg, Senses of Cinema | https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/
 

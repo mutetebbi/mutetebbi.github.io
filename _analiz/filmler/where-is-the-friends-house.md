@@ -3,9 +3,6 @@ duzen: yeni
 ad: Arkadaşımın Evi Nerede?
 tema: çocukluk, sorumluluk, vicdan, otorite, arkadaşlık
 etiket: özgün senaryo, çocuk gözünden
-replik:  | Dostun evi nerede? | Filmin adı, Sohrab Sepehri'nin bir şiirinden
-neden: Soru bir adres arar gibi başlar. Film ilerledikçe birine dost olmanın ne istediğini sormaya döner.
-soru: Doğru olanı yapmak için söz dinlememek gerektiğinde ne yaparız?
 ozet: Sekiz yaşındaki Ahmed, sınıf arkadaşının defterini yanlışlıkla eve getirir. Öğretmen bu arkadaşı, ödevini bir kez daha eksik getirirse okuldan atmakla tehdit etmiştir. Ahmed, evini bilmediği arkadaşını bulmak için komşu köye gider.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F ; Sandra E. Lim, Senses of Cinema | https://www.sensesofcinema.com/2020/cteq/where-is-the-friends-house-abbas-kiarostami-1987/ ; Zachary Zahos, UW Cinematheque | https://cinema.wisc.edu/2019/09/25/behind-blue-door-kiarostamis-where-friends-house/ ; Arun Kumar, High On Films | https://www.highonfilms.com/friends-home-multi-layered-parable/ ; Robin Wood, Film International | https://filmint.nu/?p=1574 ; Wikipedia, Abbas Kiarostami | https://en.wikipedia.org/wiki/Abbas_Kiarostami ; Senses of Cinema, Abbas Kiarostami | https://www.sensesofcinema.com/2002/great-directors/kiarostami/
 

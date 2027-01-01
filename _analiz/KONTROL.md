@@ -20,7 +20,7 @@ Kontrolü, metni yazmamış ayrı bir ajan yapar. Görevi metni savunmak değil,
 - WebFetch sayfanın tamamını değil, sorduğun şeye göre bir özetini verir. Bir olguyu "kaynakta yok" diye çıkarmadan önce aynı sayfayı o olguyu adıyla sorarak bir kez daha aç ya da ikinci bir kaynağa bak. Web çağrın yetmiyorsa çıkar.
 - Senaryo metni ile filmi anlatan kaynak ayrılırsa film esastır.
 - Kaynaklar birbiriyle çelişiyorsa o ayrıntı yazılmaz.
-- Replik: sözcükleri bir kaynakta görmelisin (Wikiquote, Vikipedi, senaryo metni, eleştiri). Türkçe çevirinin anlamı kaynaktaki sözle aynı olmalı. Yazarın sildiği replik için aday verildiyse onu da ara, doğrulanırsa `replik` ve `neden` satırlarını geri koy.
+- Replik: özgün dildeki sözcükleri bir kaynakta görmelisin (Wikiquote, Vikipedi, senaryo metni, eleştiri). Yalnızca İngilizce çevirisi bulunan ya da önemli olmayan replik çıkarılır. Türkçe çevirinin anlamı özgün sözle aynı olmalı.
 - `hazirlik:` satırı olan dosya site sahibinin kendi notudur. Notlarındaki cümleler, kaynakla çelişmedikçe `"tur": "not"` olarak işaretlenir ve değiştirilmez.
 
 ## Rapor

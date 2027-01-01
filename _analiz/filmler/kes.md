@@ -4,7 +4,6 @@ ad: Kerkenez
 tema: çocukluk, sınıf, eğitim, yoksulluk, özgürlük
 etiket: edebiyat uyarlaması, çocuk gözünden
 kaynak: Barry Hines'ın "A Kestrel for a Knave" adlı romanı
-soru: Bir çocuğun yeteneğini görmeyen kurumların suçu nasıl ölçülür?
 ozet: Billy Casper, Güney Yorkshire'da yoksul bir maden kasabasında büyüyen on beş yaşında bir çocuktur. Okulu bitmek üzeredir ve ondan madene girmesi beklenir. Bir çiftlikteki yuvadan aldığı kerkenezi eğitmeye başlayınca, kimsenin onda aramadığı bir yetenek ortaya çıkar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Kes_(film) ; David Buckingham, Growing Up Modern | https://davidbuckingham.net/growing-up-modern/what-can-a-poor-boy-do/kes/ ; Graham Fuller, Criterion | https://www.criterion.com/current/posts/1822-kes-winged-hope ; Senses of Cinema, Ken Loach | https://www.sensesofcinema.com/2003/great-directors/loach/
 

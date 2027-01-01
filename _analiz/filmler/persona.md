@@ -3,9 +3,6 @@ duzen: yeni
 ad: Persona
 tema: kimlik, sessizlik, maske, annelik, sinemanın kendisi
 etiket: özgün senaryo, siyah beyaz
-replik:  | Umutsuz var olma düşü. | Doktor
-neden: Doktor, Elisabet'in durumunu bu sözle tanımlar. Film de rol yapmadan var olmanın mümkün olup olmadığını sorar.
-soru: Bütün rolleri bıraksak geriye bir "ben" kalır mı?
 ozet: Oyuncu Elisabet Vogler sahnede birden susar, sonra da konuşmayı bırakır. Genç hemşire Alma ona deniz kıyısındaki bir evde bakar. Biri susup öteki konuştukça iki kadının arasındaki sınır incelir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Persona_(1966_film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-persona-1966 ; Wikiquote | https://en.wikiquote.org/wiki/Persona_(1966_film) ; Thomas Elsaesser, Criterion | https://www.criterion.com/current/posts/3116-the-persistence-of-persona ; Senses of Cinema, Ingmar Bergman | https://www.sensesofcinema.com/2002/great-directors/bergman/ ; Ingmar Bergman Vakfı, yönetmenliği | https://ingmarbergman.se/en/node/69
 

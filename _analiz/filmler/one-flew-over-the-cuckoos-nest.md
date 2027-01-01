@@ -5,8 +5,6 @@ tema: özgürlük, iktidar, normallik, isyan, itaat, kapalı mekân
 etiket: edebiyat uyarlaması
 kaynak: Ken Kesey'nin 1962 tarihli aynı adlı romanı
 replik: But I tried, didn't I? Goddamn it. At least I did that. | Ama denedim, değil mi? Lanet olsun. En azından bunu yaptım. | McMurphy
-neden: McMurphy çeşmeyi kaldıramaz, ama denemeyi bir yenilgi saymaz. Koğuşta eksik olan güçten önce bu denemedir.
-soru: Kimin deli olduğuna karar veren kimdir?
 ozet: McMurphy, çalışma cezasından kurtulmak için akıl hastası numarası yapar ve bir koğuşa gönderilir. Orada düzeni katı kurallarla yöneten Hemşire Ratched'la karşılaşır. Aralarındaki çekişme, öteki hastaların kendilerine bakışını da değiştirir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/onef.html ; Filmsite, 2. bölüm | https://www.filmsite.org/onef2.html ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-one-flew-over-the-cuckoos-nest-1975 ; Wikipedia, Forman | https://en.wikipedia.org/wiki/Milo%C5%A1_Forman ; BFI | https://www.bfi.org.uk/sight-and-sound/news/milos-forman-obituary-bohemian-who-conquered-hollywood ; William VanWert, Jump Cut | https://www.ejumpcut.org/archive/onlinessays/JC10-11folder/CuckooVanwert.html
 

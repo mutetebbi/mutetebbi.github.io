@@ -4,8 +4,6 @@ ad: Modern Zamanlar
 tema: emek, makineleşme, işsizlik, dayanışma, umut
 etiket: özgün senaryo, siyah beyaz, komedi
 replik: Buck up - never say die. We'll get along! | Neşelen, asla pes etme. Biz idare ederiz! | Şarlo
-neden: Düzen ikisine de yer vermemiştir. Şarlo bir çözüm bulduğunu söylemez, yalnızca yola birlikte devam edeceklerini söyler.
-soru: İnsanı kendi hızına uyduran bir düzende insan kalmak mümkün mü?
 ozet: Büyük Buhran yıllarında bir fabrika işçisi, üretim bandının hızına dayanamaz ve hastaneye düşer. Ekmek çaldığı için kaçan yetim bir kızla karşılaşır. İkisi, kendilerine yer açmayan bir şehirde iş ve yuva arar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Modern_Times_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/mode.html ; Filmsite, 2. bölüm | https://www.filmsite.org/mode2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/mode3.html ; Vikipedi (Fransızca) | https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film) ; Wikipedia, Charlie Chaplin | https://en.wikipedia.org/wiki/Charlie_Chaplin
 

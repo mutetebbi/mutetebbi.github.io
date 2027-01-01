@@ -5,8 +5,6 @@ tema: adalet, önyargı, vicdan, sorumluluk, sınıf
 etiket: televizyon uyarlaması, ilk film, mahkeme filmi, tek mekân, siyah beyaz
 kaynak: Reginald Rose'un 1954 tarihli televizyon oyunu
 replik: I don't really know what the truth is. | Gerçeğin ne olduğunu aslında bilmiyorum. | 8 numaralı jüri üyesi
-neden: Film kesinliği değil, şüpheyi savunur. 8 numara gerçeği bildiğini hiç ileri sürmez, yalnızca bilmeden ölüm kararı vermeye karşı çıkar.
-soru: Emin olduğumuz şeylerin ne kadarı bilgi, ne kadarı alışkanlıktır?
 ozet: Yılın en sıcak gününde on iki jüri üyesi, babasını öldürmekle suçlanan bir gencin kaderini belirlemek için bir odaya kapanır. On biri karardan emindir, biri konuşmak ister. Film bu küçük itirazdan bir adalet tartışması çıkarır.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957 ; Filmsite, 1. bölüm | https://www.filmsite.org/twelve.html ; Filmsite, 4. bölüm | https://www.filmsite.org/twelve4.html ; Wikipedia | https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film) ; Wikipedia, Sidney Lumet | https://en.wikipedia.org/wiki/Sidney_Lumet
 

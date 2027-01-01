@@ -4,9 +4,6 @@ ad: Jean de Florette
 tema: açgözlülük, su, toprak, umut, köy
 etiket: edebiyat uyarlaması
 kaynak: Marcel Pagnol'un iki ciltlik "L'Eau des collines" romanının ilk cildi
-replik:  | Ağlayan ben değilim, gözlerim. | Ugolin
-neden: Ugolin üzüntüsünü bedenine bırakır, kendisine kondurmaz. Film de suçunu hisseden ama üstlenmeyen insanı anlatır.
-soru: Bilip de söylememek, yapmak kadar suç mudur?
 ozet: Şehirdeki vergi memurluğunu bırakan Jean, miras kalan çiftliğe yerleşip ailesiyle yeni bir hayat kurmak ister. Komşuları César ile yeğeni Ugolin'in gözü ise bu topraktadır. Arazide bir su kaynağı olduğunu bilirler ve bunu Jean'dan gizlerler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Jean_de_Florette ; Jean de Florette and Manon of the Spring: Eternal Springs, Criterion | https://www.criterion.com/current/posts/8781-jean-de-florette-and-manon-of-the-spring-eternal-springs ; Wikipedia, Berri | https://en.wikipedia.org/wiki/Claude_Berri ; Christian Science Monitor | https://www.csmonitor.com/1987/0703/lberri.html ; First Things | https://firstthings.com/jean-de-florette/
 

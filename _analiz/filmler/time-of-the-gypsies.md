@@ -3,9 +3,6 @@ duzen: yeni
 ad: Çingeneler Zamanı
 tema: masumiyet, suç, aile, büyü, kök
 etiket: özgün senaryo, gerçek olay
-replik:  | Kan sırdır, kan güçtür. | Khatidža
-neden: Büyükannenin sözü kan bağını hem giz hem güç sayar. Filmde aile, yoksulluğu da olağanüstü güçleri de kuşaktan kuşağa taşır.
-soru: Yoksulluk bir insanın iyiliğini ne kadar sınayabilir?
 ozet: Perhan, büyükannesiyle yaşayan ve eşyayı dokunmadan oynatabilen bir gençtir. Kız kardeşinin bacağını tedavi ettirmek için yola çıkar ve kendini İtalya'da bir suç düzeninin içinde bulur. Film, iyi bir çocuğun değişmesini masalla gerçeğin arasında anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Time_of_the_Gypsies ; Ian Hancock, Patrin | https://www.oocities.org/~patrin/timeofthegypsies.htm ; Roger Ebert | https://www.rogerebert.com/reviews/time-of-the-gypsies-1990 ; The Arts Desk | https://theartsdesk.com/node/70022/view ; Wikipedia, Kusturica | https://en.wikipedia.org/wiki/Emir_Kusturica ; Metro Times | https://www.metrotimes.com/arts/balkan-visionary-2256329/ ; Encyclopædia Universalis | https://www.universalis.fr/encyclopedie/emir-kusturica/ ; HKIFF Cine Fan | https://cinefan.hkiff.org.hk/en/programme/emir-kusturica-the-magical-surrealist
 

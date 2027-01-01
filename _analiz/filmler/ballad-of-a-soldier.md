@@ -3,7 +3,6 @@ duzen: yeni
 ad: Askerin Türküsü
 tema: savaş, iyilik, gençlik, anne, yolculuk
 etiket: özgün senaryo, savaş, yol filmi, siyah beyaz
-soru: Yarım kalmış bir hayattan geriye ne kalır?
 ozet: 1942'de genç asker Alyoşa iki tankı durdurur ve ödül yerine izin ister. Annesini görüp evin çatısını onarmak için altı günü vardır. Yolda karşılaştığı insanlar bu süreyi azar azar paylaşır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Ballad_of_a_Soldier ; Criterion | https://www.criterion.com/current/posts/201-ballad-of-a-soldier ; Wikipedia, Chukhray | https://en.wikipedia.org/wiki/Grigory_Chukhray ; Pittsburgh Üniversitesi, The Forty-First | https://neweastcinema.pitt.edu/?p=1628
 

@@ -5,8 +5,6 @@ tema: umutsuzluk, medya, öfke, aşk, kimlik
 etiket: gerçek olay
 kaynak: P. F. Kluge ve Thomas Moore'un Life dergisindeki "The Boys in the Bank" yazısı
 replik: Attica! Attica! | Attica! Attica! | Sonny
-neden: Sonny tek bir adla kendi kuşatmasını bir hapishane isyanına bağlar. Kalabalık da soyguncunun yerinde polise kafa tutan birini görür.
-soru: Kalabalık bir insanı mı destekler, izlediği hikâyeyi mi?
 ozet: Sonny ve Sal sıcak bir ağustos günü Brooklyn'de bir banka soymaya kalkar. İş ters gider, çalışanlar rehin alınır, sokak polis ve kamerayla dolar. Çaresiz bir adam birkaç saat içinde televizyon yıldızına dönüşür.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Dog_Day_Afternoon ; Roger Ebert | https://www.rogerebert.com/reviews/dog-day-afternoon-1975 ; Wikiquote | https://en.wikiquote.org/wiki/Dog_Day_Afternoon ; Wikipedia, Sidney Lumet | https://en.wikipedia.org/wiki/Sidney_Lumet ; Brian Eggert, Deep Focus Review | https://www.deepfocusreview.com/definitives/dog-day-afternoon ; Brian Brems, Vague Visages | https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/
 

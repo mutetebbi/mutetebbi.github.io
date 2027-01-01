@@ -3,7 +3,6 @@ duzen: yeni
 ad: Sarmaşık
 tema: iktidar, kapalı mekân, erkeklik, delilik, hayatta kalma
 etiket: özgün senaryo, tek mekân
-soru: Aynı gemideysek, neden önce birbirimize saldırırız?
 ozet: Angola'ya giden Sarmaşık adlı geminin armatörü iflas eder ve mürettebatın çoğu ayrılır. Geride kaptan Beybaba ile beş gemici kalır. Eski düzen anlamını yitirirken, kimin kime neden itaat edeceği belirsizleşir.
 kaynakca: Alper Turgut, Beyazperde | https://www.beyazperde.com/filmler/film-232790/elestiriler-beyazperde/ ; Nuray Gönülşen, bianet | https://bianet.org/yazi/sarmasik-bir-cenk-hikayesi-170045 ; Mehmet Şener, Mimarlık ve Yaşam Dergisi | https://dergipark.org.tr/tr/download/article-file/344796 ; Erdal Büyüktaş, Film Eleştirisi | https://www.filmelestirisi.com/en/elestiri/ivy ; Berna Stera Değirmen, Cineritüel | https://www.cinerituel.com/sarmasik-2015-sahi-bu-gemide-kalmak-zorundaysak-salyangozlarla-dans-etmek-guzel-olmaz-mi/ ; Jeremy Elphick, 4:3 | https://fourthreefilm.com/2015/06/ivy/ ; Wikipedia | https://en.wikipedia.org/wiki/Ivy_(2015_film) ; Muhammed Göktuğ Sezgin, Sarmaşık üzerine makale | https://dergipark.org.tr/tr/download/article-file/2614285 ; bianet, Tolga Karaçelik söyleşisi | https://bianet.org/yazi/tolga-karacelik-sette-sudaki-penguenler-kadar-mutluyum-195885
 

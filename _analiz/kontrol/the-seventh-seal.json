@@ -1,5 +1,5 @@
 {
-"dosya": "32e267a89201a0e1240a72c73def3ad8818e99645af6bdc82bb4a590def0664b",
+"dosya": "cb39ed692fb6fe3d8c2927a559d85d7db79d91fbaad9a7c62e0172c68cd6a00e",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -8,211 +8,200 @@
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
-"kanit": "Şövalye günah çıkarırken kazandığı süreyi tek bir anlamlı iş için kullanacağını söyler"
+"kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+"kanit": "Block ve Jöns Haçlı Seferi'nden vebalı ülkeye döner, Block Ölüm'e satranç önerir"
 },
 "3": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+"kanit": "Block oyun sürerken Tanrı'yı sormak için suçlanan kadından Şeytan'ı çağırmasını ister"
 },
 "4": {
 "tur": "yorum"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
-"kanit": "Block ve Jöns Haçlı Seferi'nden vebalı ülkeye döner, Block Ölüm'e satranç önerir"
-},
-"6": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
-"kanit": "Block oyun sürerken Tanrı'yı sormak için suçlanan kadından Şeytan'ı çağırmasını ister"
-},
-"7": {
-"tur": "yorum"
-},
-"8": {
-"tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-seventh-seal-1957",
 "kanit": "Bergman'ın 1918'de Uppsala'da doğduğu ve Lutherci bir papazın oğlu olduğu yazar; Vakıf sayfası (node/69) kapsamlı tiyatro çalışmasını, Senses of Cinema 1963'te Kraliyet Dram Tiyatrosu yöneticiliğini verir"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
 "kanit": "Yazı Elisabet'in suskunluğunu Tanrı'nın Sessizliği temasına ve onu tamamlayan iletişim gereksinimine bağlar; Vakıf sayfası yinelenen Tanrı kuşkularını ve sessizlik üçlemesini, Ebert filmlerinde Tanrı'nın yokluğu sorusunun yinelendiğini yazar"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/bergman/",
 "kanit": "Filmleri anlatılırken evlilik, aile, aşağılanma, sanatçı, bellek ve ölüm konuları geçer; evlilik ve sanatçının rolü Vakıf sayfasında da yinelenen tema"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://ingmarbergman.se/en/node/69",
 "kanit": "Yakın planın ödünsüz kullanımı ve tekrar tekrar çalıştığı oyuncular anılır; Senses of Cinema ısrarlı yüz yakın planını yapıtının anahtarı sayar"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2002/great-directors/bergman/",
 "kanit": "En zorlu yapıtlarının bizi kim olduğumuzu ve başkalarıyla nasıl yaşadığımızı sormaya zorladığı yazar; son cümle bu filme bağlayan yorum"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/cteq/seventh-seal/",
 "kanit": "Film canlanmış bir ortaçağ tahta baskısına, figürler tahtadan oyulmuşa benzetilir; yüksek kontrast Criterion yazısında"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2338",
 "kanit": "Fischer iki oyuncunun her birinin arkasına bir lamba koymuş, kendisine iki güneş sorulmuştur"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Skat uyumak için ağaca çıkar, Ölüm gövdeyi testereyle keser, sözleşmesinin bittiğini söyler; mizahı Criterion yazısı vurgular"
 },
-"16": {
+"13": {
 "tur": "yorum"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Ad Vahiy 8:1'den, yedinci mühür açılınca gökte olan sessizlikten gelir"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Şövalye bilgi istediğini, içindeki Tanrı'yı neden öldüremediğini söyler"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Block papazla konuştuğunu sanır, onun Ölüm olduğunu anlar; senaryoda Ölüm sırrı olmadığını söyler"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Block kaderini geciktirmek için satranç önerir, günah çıkarırken tek bir anlamlı iş yapmak istediğini söyler"
 },
-"21": {
+"18": {
 "tur": "yorum"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Jöns dilsiz kızı Raval'dan kurtarır, handa Raval'ın yüzünü keserek Jof'a yapılanı durdurur"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Jöns kızı öpmeye çalışır, sonra ev işlerine bakacak birine gereksinimi olduğunu ve kızın ona can borcu bulunduğunu söyler"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-seventh-seal-1957",
 "kanit": "Şövalye kızın gözlerinde yalnızca dehşet, silahtar boşluk görür; Vikipedi Block'un kıza acısını azaltacak ot verdiğini yazar"
 },
-"25": {
+"22": {
 "tur": "yorum"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/cteq/seventh-seal/",
 "kanit": "Jof masada ayı gibi oynatılır, kalabalık bardaklarla tempo tutar; alayın gösteriyi bölmesi ve kızın yakılması Vikipedi'de, kalabalığın diz çökmesi senaryoda"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/1171-the-seventh-seal-there-go-the-clowns",
 "kanit": "Bergman, ortaçağ görüsü ile yüzyıl ortasının atom yıkımı korkusu arasındaki bağı kabul etmiştir"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://decentfilms.com/reviews/seventhseal",
 "kanit": "Block süt kâsesini ayin kadehi gibi kaldırır; çilek ve sütü Mia'nın getirmesi, Jof'un lir çalması, bebeğin uyuması senaryoda"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://decentfilms.com/reviews/seventhseal",
 "kanit": "Sofrada komünyon çağrışımı vardır; ekmek ve şarap insan emeğiyken çilek ve süt işlenmemiştir"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Şövalye bu anın yeterli bir işaret olacağını ve ona yeteceğini söyler"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Şövalye taşları paltosuyla devirir, Ölüm yeniden dizer, bu sırada Jof ailesiyle kaçar; anlamlı işin yapıldığını Vikipedi doğrular"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Bergman,%20Seventh%20Seal.pdf",
 "kanit": "Şövalye merhamet diler, Jöns itiraz ederek susacağını söyler; dilsiz kızın çarmıhtaki söze gönderme yapan cümlesini Vikipedi de verir"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/1171-the-seventh-seal-there-go-the-clowns",
 "kanit": "Ölüm dansını yalnızca Jof görür; sabah gördüğü ölüm dansını Vikipedi de anlatır. Son cümleler yorum"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Yazan ve yöneten Ingmar Bergman, İsveç gösterimi 16 Şubat 1957"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Oyuncu listesi bu beş oyuncuyu bu rollerle verir"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Görüntü yönetmeni Gunnar Fischer; Senses of Cinema siyah beyaz olduğunu yazar"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Ad Vahiy 8:1'den, yedinci mühür ve gökteki sessizlikten gelir"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Şövalye Haçlı Seferi'nden vebalı ülkeye döner"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/1171-the-seventh-seal-there-go-the-clowns",
 "kanit": "Atom yıkımı korkusuyla bağ kabul edilmiştir; Bergman'ın ölüm korkusunu Cinephilia & Beyond söyleşisi aktarır"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Wood Painting oyunu ve Albertus Pictor'un Täby kilisesindeki resmi köken olarak verilir"
 },
-"41": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Tanrı'nın sessizliği filmin teması olarak ele alınır"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2338",
 "kanit": "Satranç Hovs hallar sahilinde, son dans da orada çekilmiştir; çilek ve süt sofrasını Vikipedi anlatır"
 },
-"43": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://decentfilms.com/reviews/seventhseal",
 "kanit": "Jof ve Mia, Yusuf ve Meryem adlarının küçültmeleridir; süt kâsesi kadehi andırır"
 },
-"44": {
+"41": {
 "tur": "yorum"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "Jof'un ailesi kaçar, Ölüm şatodakileri alır"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
 "kanit": "1957 Cannes Film Festivali Jüri Özel Ödülü"
@@ -221,6 +210,7 @@
 "degisen": [
 "Tanrı'nın suskunluğu, filmlerinde insanların birbirine susmasıyla iç içedir. -> Filmlerinde Tanrı'nın suskunluğu ile insanların birbirine ulaşamaması yan yana durur.",
 "ölüm en çok döndüğü konulardır. -> ölüm sık döndüğü konulardır.",
-"yakın plan sinemasının temel aracıdır. -> yakın plan sinemasının temel araçlarındandır."
+"yakın plan sinemasının temel aracıdır. -> yakın plan sinemasının temel araçlarındandır.",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

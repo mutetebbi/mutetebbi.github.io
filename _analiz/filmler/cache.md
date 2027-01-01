@@ -3,7 +3,6 @@ duzen: yeni
 ad: Saklı
 tema: gerçek ve kurgu, bastırılan geçmiş, kolektif suç, medya, öteki
 etiket: özgün senaryo
-soru: Kurgu ile gerçeği ayırt edebiliyor muyuz? Bastırdığımız gerçeklerle nasıl yüzleşiyoruz?
 ozet: Televizyonda kitap programı sunan Georges ile eşi Anne'a, evlerini dışarıdan gösteren video kasetler gelir. Kaseti kimin gönderdiğini arayan Georges, çocukluğundan kalma bir sırra yaklaşır. Film, bir insanın ve bir ülkenin sakladıklarıyla nasıl yaşadığını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Caché_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-cache-2005
 bitis: Gerçeklik, siz ona inanmayı bıraktığınızda orada durmaya devam eden şeydir. | Philip K. Dick

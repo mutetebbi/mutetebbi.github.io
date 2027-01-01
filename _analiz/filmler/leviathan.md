@@ -3,9 +3,7 @@ duzen: yeni
 ad: Leviathan
 tema: devlet, yozlaşma, inanç, adaletsizlik, ev
 etiket: özgün senaryo
-replik:  | Her iktidar Tanrı'dandır. | Piskopos, belediye başkanına
-neden: Söz, zorbalığa kutsallık verir. Başkan bundan sonra yapacağı kötülük için izin almış gibi davranır.
-soru: Eyüp sabrının karşılığını alır, Kolya'nınkini kim verecek?
+replik: [ru] Всякая власть от Бога. | Her iktidar Tanrı'dandır. | Piskopos, belediye başkanına
 ozet: Kolya, Rusya'nın kuzey kıyısında karısı Lilya ve oğlu Romka ile yaşar. Belediye başkanı evinin bulunduğu araziyi elinden almak ister. Moskova'dan gelen Dima mahkemede onun hakkını savunur, ama karşılarında tek bir adamdan büyük bir güç vardır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Leviathan_(2014_film) ; Julia Vassilieva, Senses of Cinema | https://www.sensesofcinema.com/2017/soviet-cinema/2014-leviathan-andrey-zvyagintsev/ ; Cambridge University Press, Leviathan makalesi | https://www.cambridge.org/core/product/A095AE0897DEB1F8B43BBC7262F6D6F1/core-reader ; Denys Kondyuk, Religions | https://www.mdpi.com/2077-1444/7/7/82 ; Tony Wood, New Left Review | https://newleftreview.org/issues/ii100/articles/tony-wood-dark-mirrors ; Deep Focus Review, Andrey Zvyagintsev | https://deepfocusreview.com/?p=17820 ; Meduza, Andrey Zvyagintsev | https://meduza.io/en/feature/2026/11/03/the-new-yorker-profiles-andrey-zvyagintsev-the-exiled-russian-director-of-the-cannes-grand-prix-winning-film-minotaur
 

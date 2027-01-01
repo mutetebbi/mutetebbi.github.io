@@ -4,9 +4,6 @@ ad: Delik
 tema: güven, ihanet, emek, kapalı mekân, özgürlük
 etiket: edebiyat uyarlaması, gerçek olay, hapishane filmi, tek mekân, siyah beyaz
 kaynak: José Giovanni'nin 1957 tarihli romanı, 1947'deki La Santé kaçış girişiminden
-replik:  | Zavallı Gaspard. | Roland
-neden: Kaçış boşa gitmiştir, ama Roland kendine acımaz. Film asıl kaybın özgürlük kadar güven olduğunu iki sözcükle söyler.
-soru: Güven, özgürlükten daha mı kırılgandır?
 ozet: Paris'teki La Santé hapishanesinde uzun ceza bekleyen dört mahkûm, hücrenin zeminini kırıp kaçmayı planlar. Plan hazırken yanlarına Gaspard adında kibar bir yabancı verilir. Artık betonu kırmak kadar, ona güvenip güvenmemek de zordur.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Le_Trou ; Senses of Cinema | https://www.sensesofcinema.com/2006/cteq/trou/ ; Filmsite | https://filmsite.org/trou1960.html ; Wikipedia, Becker | https://en.wikipedia.org/wiki/Jacques_Becker
 

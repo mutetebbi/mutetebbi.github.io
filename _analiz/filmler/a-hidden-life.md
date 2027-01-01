@@ -5,8 +5,6 @@ tema: vicdan, inanç, direniş, evlilik, sessiz kahramanlık
 etiket: gerçek olay, savaş
 kaynak: Franz Jägerstätter'in mektupları ve hapishane yazıları, yayıma hazırlayan Erna Putz
 replik: Do I have the right not to? | Yapmamaya hakkım var mı? | Franz Jägerstätter
-neden: Bruno Ganz'ın oynadığı yargıç ona bunu yapmaya hakkı olup olmadığını sorar. Franz soruyu tersine çevirir ve vicdanı bir ayrıcalık olmaktan çıkarıp borca dönüştürür.
-soru: Kimse görmeyecekse, doğru olanı yapmanın anlamı nedir?
 ozet: Avusturyalı çiftçi Franz Jägerstätter, İkinci Dünya Savaşı'nda Hitler'e bağlılık yemini etmeyi reddeder. Karısı Fani ve üç kızı da köyde bu kararın bedelini öder. Film, sonucu değiştirmeyen bir doğruluğun neye yaradığını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Hidden_Life_(2019_film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/a-hidden-life-movie-review-2019 ; Brian Eggert, Deep Focus Review | https://www.deepfocusreview.com/reviews/a-hidden-life/ ; Plough | https://www.plough.com/en/topics/faith/witness/unto-death-malick-hidden-life-review ; Senses of Cinema, Malick | https://www.sensesofcinema.com/2002/great-directors/malick/
 

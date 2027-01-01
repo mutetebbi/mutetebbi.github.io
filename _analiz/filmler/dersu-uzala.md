@@ -4,9 +4,6 @@ ad: Dersu Uzala
 tema: doğa, dostluk, bilgelik, uygarlık, yaşlanma
 etiket: anı uyarlaması, gerçek olay
 kaynak: Kâşif Vladimir Arsenyev'in 1923 tarihli anı kitabı
-replik:  | Ateş insandır. Ateş öfkelenince tayga günlerce yanar. | Dersu
-neden: Dersu doğayı saygı gösterilecek bir komşu sayar. Filmin uygarlığa yönelttiği eleştiri bu bakıştan doğar.
-soru: İlerleme dediğimiz şey, hangi bilgiyi unutturuyor?
 ozet: Yüzbaşı Arsenyev, Rusya'nın Uzak Doğusu'nda ölçüm yaparken avcı Dersu ile karşılaşır ve onunla birlikte yol alır. Aralarında, dünyaya bambaşka bakan iki insanın dostluğu kurulur. Film, ormanı ev bilen bir adamın değişen dünyada nereye sığacağını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Dersu_Uzala_(1975_film) ; Steven Reid, Reids on Film | https://reidsonfilm.substack.com/p/dersu-is-built-different ; Educar la mirada, Murcia Üniversitesi | https://um.es/educarlamirada/?p=14441 ; Matthew Cooper, VoegelinView | https://voegelinview.com/dersu-uzala-man-is-small-before-the-face-of-nature/ ; Wikipedia, Kurosawa | https://en.wikipedia.org/wiki/Akira_Kurosawa ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kurosawa/
 

@@ -4,7 +4,6 @@ ad: Gözlerindeki Sır
 tema: adalet, tutku, bellek, takıntı, geç kalan aşk
 etiket: edebiyat uyarlaması
 kaynak: Eduardo Sacheri'nin "La pregunta de sus ojos" adlı romanı
-soru: Devlet adaleti yerine getirmezse, onu kim ve ne pahasına getirebilir?
 ozet: 1974'te Arjantin'de adliye görevlisi Benjamín Espósito, genç bir kadının öldürülmesini araştırır. Kadının kocasına katilin ömür boyu hapis yatacağına söz verir. Bu söz ve amiri Irene'ye açamadığı sevgisi, yirmi beş yıl peşini bırakmaz.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes ; Roger Ebert | https://www.rogerebert.com/reviews/the-secret-in-their-eyes-2010 ; Joseph Jon Lanthier, The Rumpus | https://therumpus.net/2010/04/13/the-rumpus-review-of-the-secret-in-their-eyes/ ; Michael W. Jackson, Sydney Üniversitesi | https://theory-practice.sydney.edu.au/?p=4360 ; Wikipedia, Juan José Campanella | https://en.wikipedia.org/wiki/Juan_José_Campanella ; Film Freak Central, Juan José Campanella söyleşisi | https://filmfreakcentral.net/?p=4521 ; Perfil, Juan José Campanella söyleşisi | https://noticias.perfil.com/noticias/personajes/juan-jose-campanella-en-el-cine-lloro-de-emocion-nunca-de-tristeza.phtml
 

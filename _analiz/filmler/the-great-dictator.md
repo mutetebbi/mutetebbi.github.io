@@ -4,8 +4,6 @@ ad: Büyük Diktatör
 tema: faşizm, insanlık, iktidar, öteki, umut
 etiket: özgün senaryo, komedi, savaş, siyah beyaz
 replik: We think too much and feel too little. | Çok düşünüyor, çok az hissediyoruz. | Yahudi berber, son konuşma
-neden: Konuşmanın özünü taşır. Hemen ardından berber, makineden çok insanlığa, zekâdan çok iyiliğe ihtiyaç duyulduğunu söyler.
-soru: Kötülüğe gülmek onu küçültür mü, yoksa hafife almak mıdır?
 ozet: Tomainia'yı diktatör Hynkel yönetir, gettoda ise ona tıpatıp benzeyen Yahudi bir berber yaşar. Chaplin ikisini de kendisi oynar. Film, aynı yüzden nefretin de insanlığın da konuşabileceğini gösteren bir komedidir.
 kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940 ; Charlie Chaplin resmî sitesi | https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator- ; Wikipedia | https://en.wikipedia.org/wiki/The_Great_Dictator ; Wikipedia (Fransızca) | https://fr.wikipedia.org/wiki/Le_Dictateur ; Wikipedia, Charlie Chaplin | https://en.wikipedia.org/wiki/Charlie_Chaplin
 

@@ -4,7 +4,6 @@ ad: Gel ve Gör
 tema: savaş, soykırım, çocukluk, tanıklık, dehşet
 etiket: edebiyat uyarlaması, gerçek olay, savaş, çocuk gözünden
 kaynak: Ales Adamoviç'in "Hatın" romanı ve yakılan köylerden kurtulanların tanıklıklarını derleyen ortak kitabı
-soru: Korkunç olanı gören bir çocuk, çocuk kalabilir mi?
 ozet: Nazi işgalindeki Belarus'ta Florya adlı bir çocuk gömülü bir tüfek bulur ve partizanlara katılır. Savaşı bir macera gibi hayal eder. Film onun yanından ayrılmaz ve gördüklerini seyirciye de gösterir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Come_and_See ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-come-and-see-1985 ; Come and See: Orphans of the Storm, Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/7003-come-and-see-orphans-of-the-storm ; Jeremy Carr, Film International | https://filmint.nu/elem-klimovs-come-and-see-criterion-collection-jeremy-carr/ ; Klimov's Come & See as a Work of Cinematic Response, Laura Brubaker | https://www.bu.edu/writingprogram/journal/past-issues/issue-3/brubaker ; Wikipedia, Klimov | https://en.wikipedia.org/wiki/Elem_Klimov
 

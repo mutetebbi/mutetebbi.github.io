@@ -4,9 +4,7 @@ ad: Yeraltı
 tema: tarih, yalan, savaş, dostluk, yitik ülke
 etiket: tiyatro uyarlaması, savaş, komedi
 kaynak: Dušan Kovačević'in bir oyunu
-replik:  | Bir zamanlar bir ülke vardı. | Ivan
-neden: Yitirilen bir ülke ancak masal diliyle anılabilir. "Bir zamanlar" sözü, geri dönülemeyeceğini de söyler.
-soru: Bize anlatılan savaşın gerçekten sürüp sürmediğini nasıl biliriz?
+replik: [sr] Bila jednom jedna zemlja. | Bir zamanlar bir ülke vardı. | Ivan
 ozet: İşgal altındaki Belgrad'da Marko, kardeşi Ivan'ı ve başkalarını bir mahzene saklar. Savaş biter, ama Marko aşağıdakilere bunu söylemez. Film, Yugoslavya'nın elli yılını bu yalanın içinden anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Underground_(1995_film) ; Gregory J. Smalley, 366 Weird Movies | https://366weirdmovies.com/341-underground-1995/ ; Sean Homer, Jump Cut | https://www.ejumpcut.org/archive/jc51.2009/Kusterica/index.html ; Sean Homer, Jump Cut, 2. sayfa | https://www.ejumpcut.org/archive/jc51.2009/Kusterica/2.html ; Variety | https://www.variety.com/review/VE1117904121 ; Wikipedia, Kusturica | https://en.wikipedia.org/wiki/Emir_Kusturica ; Metro Times | https://www.metrotimes.com/arts/balkan-visionary-2256329/ ; Encyclopædia Universalis | https://www.universalis.fr/encyclopedie/emir-kusturica/ ; HKIFF Cine Fan | https://cinefan.hkiff.org.hk/en/programme/emir-kusturica-the-magical-surrealist
 

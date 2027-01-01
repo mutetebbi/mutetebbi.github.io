@@ -1,5 +1,5 @@
 {
-"dosya": "a70f5c6bb06790b11211361f9d167db47be7f1203832de237fb22e7e913e8b35",
+"dosya": "3bcf211277464633fea011a10355029944e2e47d23694effc493c3b75249303f",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -13,213 +13,205 @@
 },
 "3": {
 "tur": "olgu",
-"kaynak": "https://filmsite.org/rebec.html",
-"kanit": "Ses rüyada Manderley'e gittiğini, oraya bir daha dönülemeyeceğini söylüyor"
-},
-"4": {
-"tur": "yorum"
-},
-"5": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Adı hiç verilmeyen kadın Maxim'le evleniyor; Filmsite onun Manderley'deki yaşamını anlatıyor"
 },
-"6": {
+"4": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec2.html",
 "kanit": "R harfli eşyalar evin içinde, Danvers hizmetlileri Rebecca'nın düzenine göre yönetiyor"
 },
-"7": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec2.html",
 "kanit": "Yeni eş önceki Bayan de Winter gibi giyinip davranmaya çalışıyor"
 },
-"8": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "1899'da Leytonstone'da (bugün Londra) Katolik bir ailede doğmuş; Cizvit okulu St Ignatius'ta korku duygusunu geliştirdiğini söylemiş"
 },
-"9": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "Ara yazı tasarımcısı olarak başlamış, Potsdam'da Murnau'yu izlemiş, dışavurumculuktan etkilenmiş; görsel anlatıma 'saf sinema' demiş; ilk Amerikan filmi Rebecca, 1940"
 },
-"10": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "Suçluluk, röntgencilik, çiftler, anneyle sorunlu ilişkiler, suçlanan masum kahraman; polis ve politikacı gibi otorite figürlerine güvensizlik"
 },
-"11": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "İzleyiciyi röntgenci konumuna koyduğu, çekici kötülerle özdeşleşmeye zorladığı yazıyor"
 },
-"12": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2005/great-directors/hitchcock/",
 "kanit": "Hitchcock'un öznel bakışa sistemli ağırlığı Rebecca ile başlıyor, filmin çoğu tek kişinin gözünden; Hitchcock'un ilk Amerikan projesi (https://en.wikipedia.org/wiki/Rebecca_(1940_film))"
 },
-"13": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/rebec.html",
 "kanit": "Adsız kadın kahramanın anlatıcı sesi bu cümleyle başlıyor; Ses rüyada Manderley'e gittiğini, oraya bir daha dönülemeyeceğini söylüyor; Kamera demir kapıdan geçiyor, otların bürüdüğü yoldan yanmış kalıntıya varıyor"
 },
-"14": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/rebec.html",
 "kanit": "Rebecca ekranda hiç görünmüyor; R harfli havlu, mendil ve kâğıtlar; Vikipedi odasının el sürülmemiş tutulduğunu yazıyor (https://www.filmsite.org/rebec2.html)"
 },
-"15": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca",
 "kanit": "Kadın büyük salonlarda ve dev meşe kapılar önünde küçük kalıyor, Danvers birden ve sessizce beliriyor"
 },
-"16": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Ya de Winter'ın cezalandırılması ya da ölümün kaza olması istenmiş, ikincisi seçilmiş; Film Maxim'i aklıyor, yalnızca kaza sonucu ölümü örtmüş oluyor; Rebecca'nın sertçe cezasını bulduğu yazıyor (https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca)"
 },
-"17": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Adı hiç söylenmeyen kadın diye anılıyor; Kendini beğenmiş, yaşlı Bayan Van Hopper'ın ücretli yol arkadaşı; Adı hiç verilmeyen kadın Maxim'le evleniyor; Filmsite onun Manderley'deki yaşamını anlatıyor"
 },
-"18": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/rebec.html",
 "kanit": "Maxim teklifi görünmeden, banyodan yapıyor ve little fool diyor; Kahvaltıda ona uslu bir çocuk gibi sesleniyor (https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca)"
 },
-"19": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/rebec.html",
 "kanit": "Evlenince kocasının adını alıyor"
 },
-"20": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Kadının adı verilmiyor; Rebecca'nın baş harfi eşyalarda (Filmsite 2. bölüm); R harfli havlu, mendil ve kâğıtlar; Vikipedi odasının el sürülmemiş tutulduğunu yazıyor (https://www.filmsite.org/rebec2.html)"
 },
-"21": {
+"19": {
 "tur": "yorum"
 },
-"22": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca",
 "kanit": "Manderley geleneğin içinde donmuş bir yer; sessizce beliren hizmetlilerin yakınlığı olanaksız kıldığı yazıyor"
 },
-"23": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec2.html",
 "kanit": "Yeni eş kendi evinde yabancı gibi, Danvers'a boyun eğiyor; Danvers evin kâhyası; Filmsite onu Rebecca'nın anısına bağlı anlatıyor (https://en.wikipedia.org/wiki/Rebecca_(1940_film))"
 },
-"24": {
+"22": {
 "tur": "yorum"
 },
-"25": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Danvers bir atanın portresindeki elbisenin kopyasını öneriyor; Rebecca son balosunda aynısını giymiş, Maxim dehşete düşüyor"
 },
-"26": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Genç kadın elbiseyi yaptırıp giyiyor; Rebecca son balosunda aynısını giymiş, Maxim dehşete düşüyor"
 },
-"27": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Oda el sürülmeden tutuluyor; Danvers'ın Rebecca'ya duyduğu ima edilen aşk ve sansür kurumunun buna itirazı anlatılıyor; Danvers odayı açıp Rebecca'nın giysilerini gösteriyor; Vikipedi odanın el sürülmeden tutulduğunu yazıyor (https://www.filmsite.org/rebec3.html)"
 },
-"28": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec3.html",
 "kanit": "Yerini asla alamayacağını söylüyor, atlaması için kışkırtıyor; Vikipedi de pencereyi yazıyor"
 },
-"29": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Evliliğin gösteriş olduğunu anlatıyor; Rebecca ekranda hiç görünmüyor (https://filmsite.org/rebec.html)"
 },
-"30": {
+"28": {
 "tur": "yorum"
 },
-"31": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Kriz ikinci eşi saf hallerinden sıyırıyor; Maxim sevdiği genç ve kaybolmuş bakışın bir daha gelmeyeceğini, birkaç saatte büyüdüğünü söylüyor (https://www.filmsite.org/rebec4.html); Maxim'in sırrını öğreniyor, uydurulacak açıklamaya yardım ediyor (https://www.filmsite.org/rebec4.html)"
 },
-"32": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec4.html",
 "kanit": "Danvers evi ateşe veriyor, Rebecca'nın odasında ölüyor; Yeni eş, Danvers'ın onları burada mutlu görmektense Manderley'i yok etmeyi yeğlediğini aktarıyor"
 },
-"33": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Yerine yastıktaki yanan baş harfli gecelik kılıfı konmuş; R işlemeli kılıf yanıyor; film rüya anlatısıyla açılıyor (Filmsite 1. bölüm) (https://www.filmsite.org/rebec4.html)"
 },
-"34": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/rebec4.html",
 "kanit": "R işlemeli kılıf yanıyor; film rüya anlatısıyla açılıyor (Filmsite 1. bölüm); Ses rüyada Manderley'e gittiğini, oraya bir daha dönülemeyeceğini söylüyor (https://filmsite.org/rebec.html)"
 },
-"35": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Hitchcock'un ilk Amerikan projesi, 1940 tarihli film"
 },
-"36": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Oyuncu listesi: Fontaine ikinci Bayan de Winter, Olivier Maxim, Anderson Bayan Danvers, Sanders Jack Favell, Bates Bayan Van Hopper"
 },
-"37": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Barnes siyah beyaz görüntü yönetimi Oscar'ını almış"
 },
-"38": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Müzik Franz Waxman'ın"
 },
-"39": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://filmsite.org/rebec.html",
 "kanit": "İlk eş Rebecca ekranda görünmüyor"
 },
-"40": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Roman 1938 tarihli"
 },
-"41": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Selznick filmin yapımcısı"
+},
+"40": {
+"tur": "yorum"
+},
+"41": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/rebec3.html",
+"kanit": "Oda, balo elbisesi, pencere; açılış 1. bölümde, yangın 4. bölümde"
 },
 "42": {
 "tur": "yorum"
 },
 "43": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/rebec3.html",
-"kanit": "Oda, balo elbisesi, pencere; açılış 1. bölümde, yangın 4. bölümde"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Kadının adı verilmiyor; Rebecca'nın baş harfi eşyalarda (Filmsite 2. bölüm)"
 },
-"46": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Danvers evi ateşe veriyor, Rebecca'nın yatak odasında ölüyor"
 },
-"47": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
 "kanit": "Hitchcock'un en iyi film ödülünü alan tek filmi"

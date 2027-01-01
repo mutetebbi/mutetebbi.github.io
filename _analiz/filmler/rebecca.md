@@ -5,8 +5,6 @@ tema: geçmişin gölgesi, kimlik, sınıf, takıntı, suçluluk
 etiket: edebiyat uyarlaması, siyah beyaz
 kaynak: Daphne du Maurier'nin aynı adlı romanı
 replik: Last night I dreamt I went to Manderley again. | Dün gece rüyamda yine Manderley'e gittim. | İkinci Bayan de Winter
-neden: Film, geri dönülemeyen bir eve rüyada dönülerek açılır. Geçmişin insanı bırakmadığını daha ilk cümlede söyler.
-soru: Birinin yerini almaya çalışırken kendimizden ne kaybederiz?
 ozet: Adını öğrenmediğimiz genç bir kadın, dul Maxim de Winter'la evlenip Manderley malikânesine gelir. Evde ilk eş Rebecca'nın izleri her yerdedir, kâhya Bayan Danvers da bu izleri korur. Yeni eş, hiç görmediği bir kadınla yarışmak zorunda kalır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rebecca_(1940_film) ; Filmsite, 1. bölüm | https://filmsite.org/rebec.html ; Filmsite, 2. bölüm | https://www.filmsite.org/rebec2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/rebec3.html ; Filmsite, 4. bölüm | https://www.filmsite.org/rebec4.html ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; BFI, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/love-death-hitchcock-du-maurier-rebecca
 

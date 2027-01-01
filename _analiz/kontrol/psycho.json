@@ -1,5 +1,5 @@
 {
-"dosya": "d0163d78131dcb1348ac243376e0398aedfa747cbc2cb6035d351e7f24e441fd",
+"dosya": "bd6a4539f95b636edce24771cdff886355e19497afd2ec726a6f4bf3bfb9fb11",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -13,211 +13,201 @@
 },
 "3": {
 "tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Psycho_(1960_film)",
-"kanit": "Norman annesinin deli olmadığını, arada bir biraz delirdiğini söyledikten hemen sonra bu sözü ediyor"
-},
-"4": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Psycho_(1960_film)",
-"kanit": "Marion evet diyor, bazen bir kezin yettiğini söylüyor"
-},
-"5": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Sam'in borçları evliliği geciktiriyor, Marion işvereninden 40 bin dolar alıyor"
 },
-"6": {
+"4": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Marion Norman'ın bulunduğu motelde kalıyor; Ebert de moteli Norman'ın yeri olarak anlatıyor"
 },
-"7": {
+"5": {
 "tur": "yorum"
 },
-"8": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "1899'da Leytonstone'da (bugün Londra) Katolik bir ailede doğmuş; Cizvit okulu St Ignatius'ta korku duygusunu geliştirdiğini söylemiş"
 },
-"9": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "Ara yazı tasarımcısı olarak başlamış, Potsdam'da Murnau'yu izlemiş, dışavurumculuktan etkilenmiş; görsel anlatıma 'saf sinema' demiş; ilk Amerikan filmi Rebecca, 1940"
 },
-"10": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "Suçluluk, röntgencilik, çiftler, anneyle sorunlu ilişkiler, suçlanan masum kahraman; polis ve politikacı gibi otorite figürlerine güvensizlik"
 },
-"11": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
 "kanit": "İzleyiciyi röntgenci konumuna koyduğu, çekici kötülerle özdeşleşmeye zorladığı yazıyor"
 },
-"12": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Hitchcock'un kahramanları sinsice değiştirdiği, yeni kahramanın Norman olduğu yazıyor; Arabanın batmasını Norman kadar istediğimiz yazıyor"
 },
-"13": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Uzun bölümlerde diyalog olmadığı yazıyor"
 },
-"14": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Müzikte yalnızca yaylılar kullanılmış; Bıçağın ete değmediği ve yara görünmediği yazıyor (https://www.rogerebert.com/reviews/great-movie-psycho-1960); Yara gösterilmiyor, Herrmann'ın yaylı akorları korkunç seslerin yerini alıyor (https://www.rogerebert.com/reviews/great-movie-psycho-1960)"
 },
-"15": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Marion duşta öldürülüyor; Hitchcock'un kahramanları sinsice değiştirdiği, yeni kahramanın Norman olduğu yazıyor (https://www.rogerebert.com/reviews/great-movie-psycho-1960)"
 },
-"16": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Aynaların birkaç anda Marion'u yansıttığı yazıyor"
 },
-"17": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/",
 "kanit": "Hitchcock Marion'u sıradan bir orta sınıf kadını diye tanımlamış; Sam'in borçları evliliği geciktiriyor, Marion işvereninden 40 bin dolar alıyor (https://en.wikipedia.org/wiki/Psycho_(1960_film))"
 },
-"18": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/",
 "kanit": "Petrol milyoneri Cassidy kızına düğünü için ev alıyor, Marion'un çaldığı 40 bin dolar bu para"
 },
-"19": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/",
 "kanit": "Ölümden sonra kamera gazetenin içinde duran, artık işe yaramaz paraya dönüyor"
 },
-"20": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Yolda polis sorguluyor, araba satıcısında aynı polis yolun karşısından onu izliyor; Ebert filmin polis korkumuza ve suç işleme korkumuza dokunduğunu yazıyor"
 },
-"21": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Norman ortalığı titizlikle siliyor, arabayı bataklığa itiyor; Araba batarken duraksıyor, sonra kayboluyor; Arabanın batmasını Norman kadar istediğimiz yazıyor"
+},
+"20": {
+"tur": "yorum"
+},
+"21": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+"kanit": "Norman'ın duvardaki delikten Marion'u gözetlediği yazıyor; Truffaut'nun açılış sahnesinin sonraki röntgenciliği vurguladığı görüşü aktarılıyor (https://www.rogerebert.com/reviews/great-movie-psycho-1960)"
 },
 "22": {
 "tur": "yorum"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
-"kanit": "Norman'ın duvardaki delikten Marion'u gözetlediği yazıyor; Truffaut'nun açılış sahnesinin sonraki röntgenciliği vurguladığı görüşü aktarılıyor (https://www.rogerebert.com/reviews/great-movie-psycho-1960)"
-},
-"24": {
-"tur": "yorum"
-},
-"25": {
-"tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Kan ve su giderden dönerek akıyor, kamera Marion'un kıpırdamayan gözüne geçiyor"
 },
-"26": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Konuşmanın Marion'u kendi yaptıkları üzerine düşünmeye ittiği yazıyor; Sabah Phoenix'e dönüp parayı geri vermeye karar veriyor; tuzağa bilerek girme sözü Wikiquote'ta Marion'un (https://en.wikipedia.org/wiki/Psycho_(1960_film)); Duştaki ölüm ile günah çıkarma arasında bağ kuruluyor, suçluluğunu yıkadığı yazıyor (https://www.sensesofcinema.com/2016/feature-articles/hitchcocks-psycho-part-one/)"
 },
-"27": {
+"25": {
 "tur": "yorum"
 },
-"28": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
 "kanit": "Doldurulmuş kuşlar konuşmanın geçtiği salonda üstlerine inecek gibi duruyor; Lila mahzende mumyalanmış anneyi buluyor (https://en.wikipedia.org/wiki/Psycho_(1960_film))"
 },
-"29": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikiquote.org/wiki/Psycho_(1960_film)",
 "kanit": "Norman herkesin kendi tuzağında olduğunu, kendisinin tuzağında doğduğunu söylüyor"
 },
-"30": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/psyc4.html",
 "kanit": "Annesini on yıl önce öldürdüğü, onun gibi giyinip onun sesiyle konuştuğu yazıyor; Psikiyatr anne katlinin oğul için dayanılmaz olduğunu, bu yüzden suçu zihninden sildiğini ve yaşamının yarısını anneye verdiğini söylüyor (https://en.wikiquote.org/wiki/Psycho_(1960_film))"
 },
-"31": {
+"29": {
 "tur": "yorum"
 },
-"32": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Lila mahzende mumyalanmış anneyi buluyor"
 },
-"33": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Psikiyatr Norman'ın artık olmadığını, annenin yönetimi aldığını söylüyor"
 },
-"34": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/psyc4.html",
 "kanit": "Polis Norman'a battaniye getiriyor, annenin sesi duyuluyor; Ses, insanların onun bir sineğe bile zarar vermeyeceğini söyleyeceklerini belirtiyor (https://en.wikiquote.org/wiki/Psycho_(1960_film))"
 },
-"35": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Anne kişiliği yönetimi alıyor, araba bataklıktan çekiliyor"
 },
-"36": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Hitchcock'un 1960 tarihli filmi, kendi şirketi Shamley Productions ile finanse etmiş"
 },
-"37": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Oyuncu listesindeki eşleşmeler: Perkins, Leigh, Miles, Gavin, Balsam"
 },
-"38": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Görüntü yönetmeni John L. Russell, film siyah beyaz"
 },
-"39": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Herrmann, yalnızca yaylılar"
 },
-"40": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Jenerik tasarımı Saul Bass'ın"
 },
-"41": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Roman 1959 tarihli, Ed Gein'den gevşek esinlenme"
+},
+"40": {
+"tur": "yorum"
+},
+"41": {
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
+"kanit": "Kuşlar, duş, duraksayan araba ve battaniyeli son Ebert'te; mahzen Vikipedi'de"
 },
 "42": {
 "tur": "yorum"
 },
 "43": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-psycho-1960",
-"kanit": "Kuşlar, duş, duraksayan araba ve battaniyeli son Ebert'te; mahzen Vikipedi'de"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
 "kaynak": "https://en.wikiquote.org/wiki/Psycho_(1960_film)",
 "kanit": "Norman tuzağında doğduğunu söylüyor, Marion tuzağa bilerek girildiğini"
 },
-"46": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Anne kişiliği yönetimi alıyor, araba bataklıktan çekiliyor"
 },
-"47": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
 "kanit": "Dört Oscar adaylığı, slasher türünün en erken örneklerinden sayıldığı yazıyor"

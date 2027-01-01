@@ -1,213 +1,200 @@
 {
-"dosya": "178a9afe58ebdd7785c1688f2a02253ac7486f172bb9bcaf349a0f01dc2144d2",
+"dosya": "e698294dc72a4019ed8fd02a2cf60a4a624e6d2f38775007d38acad4810c435a",
 "cumleler": {
 "1": {
 "tur": "olgu",
-"kaynak": "https://them0vieblog.com/2011/12/01/non-review-review-three-colours-red/",
-"kanit": "Emekli yargıcın sözü: neyin doğru olduğuna karar vermeyi alçakgönüllülük eksikliği sayar"
+"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
+"kanit": "Cenevre Üniversitesi öğrencisi ve model Valentine, Rita'ya çarpar"
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/?p=47756",
-"kanit": "Yargıç bir ömür hüküm verdikten sonra mesafeli bir gözlemci olmak ister"
+"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
+"kanit": "Sahibi emekli yargıç Joseph Kern komşularını dinler"
 },
 "3": {
 "tur": "yorum"
 },
 "4": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
-"kanit": "Cenevre Üniversitesi öğrencisi ve model Valentine, Rita'ya çarpar"
-},
-"5": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
-"kanit": "Sahibi emekli yargıç Joseph Kern komşularını dinler"
-},
-"6": {
-"tur": "yorum"
-},
-"7": {
-"tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "1941 Varşova doğumlu; okul bitirme işi bir belgesel; komünist dünyanın ülkeyi olduğu gibi değil olması gerektiği gibi anlattığını söyler"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Polis Railway Station'ın (1980) ham çekimlerine el koyar; işinin insanları ele verebileceği düşüncesi belgeseli bırakma kararını kesinleştirir"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "No End (1985) avukat Piesiewicz'le ilk ortak senaryo, ortaklık kariyerin sonuna dek sürer; Preisner No End'den başlayarak besteci"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Blind Chance'te rastlantı, filmlerde ahlaki ikilem; Véronique ve Kırmızı yabancıları rastlantıyla bağlar"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Kieślowski Kırmızı'nın son filmi olacağını açıklar; hüküm verme cümlesi yorumdur"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Kamera Manş'ın altındaki telefon telleri boyunca ilerler, öteki uçta meşgul sesi vardır"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Mavinin bilinçli yokluğu ve kırmızı nesneler"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Aynı yerler aynı kamera konumundan, izleyici tanısın diye çekilir"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Üçlemenin kardeşlik filmi; kardeşlik yorumu Criterion ile uyumlu"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Valentine köpeğin sahibini bulur, yargıç ilgilenmez, Valentine Rita'yı veterinere götürür"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/?p=47756",
 "kanit": "Romantik bir ilişki kurulmaz; yaşı ve cinsiyeti aşan ruh kardeşliği"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Yargıç iyiliğin öz saygıyı koruma kaygısından gelip gelmediğini sorar"
 },
-"19": {
+"16": {
 "tur": "yorum"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2003/great-directors/kieslowski/",
 "kanit": "Valentine ile yargıç kinizm ile idealizmi tartışır"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Joseph komşularının konuşmalarını dinler"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Komşunun gizli bir ilişkisi ve eşi vardır; Valentine kızının paralel telefondan dinlediğini görür ve Joseph'i ele vermeden ayrılır"
 },
-"23": {
+"20": {
 "tur": "yorum"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/?p=47756",
 "kanit": "Bir ömür hüküm vermiş yargıç gözlemci olmak ister; alçakgönüllülük sözü them0vieblog'da"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Valentine ona acıdığını söyler; o gece komşulara ve polise itiraf mektupları yazar; Valentine geri gelecek mi diye yaptığını söyler"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "İkisinin de hukuk kitabı düşüp açılır, Joseph'inki önemli bir yerden; ikisi de sevgilisini başka erkekle yakalar"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/?p=47756",
 "kanit": "Hukuk öğrencisi Valentine'in karşısında oturur ve Valentine onunla hiç tanışmamıştır"
 },
-"28": {
+"25": {
 "tur": "yorum"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Defileden sonra Valentine'e yitirdiği aşkı anlatır"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Feribot fırtınada batar; yedi kişi kurtulur: Valentine, Auguste, Julie ile Olivier, Karol ile Dominique, bir barmen"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Haberdeki donan kare sakız fotoğrafını yansıtır"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Joseph haberi görünce rahatlar"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Yönetmen Krzysztof Kieślowski, 1994"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Jacob Valentine, Trintignant Joseph Kern, Lorit Auguste, Feder Karin"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Sobociński; mavinin yokluğu, kırmızı nesneler"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Müzik Preisner, ana tema Bolero"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours_trilogy",
 "kanit": "Renkler Fransız bayrağından; Kırmızı kardeşliğe karşılık gelir"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Valentine Cenevre Üniversitesi öğrencisidir"
 },
-"39": {
+"36": {
 "tur": "yorum"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2064-red-a-fraternity-of-strangers",
 "kanit": "Telefon tellerinden açılış ve feribot haberi; defile Vikipedi'de"
 },
-"41": {
+"38": {
 "tur": "yorum"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Joseph yalnızca dinler, Valentine komşunun evine gider"
 },
-"43": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection",
 "kanit": "Şişe anı üç filmde de vardır, Beyaz'da yaşlı bir erkektir"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Feribot batar, üçlemenin kişileri kurtulanlar arasındadır"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Three_Colours:_Red",
 "kanit": "Son film; üç dalda Oscar adaylığı"
@@ -220,6 +207,7 @@
 "sınavda işe yarayacak yerden açılır -> önemli bir yerden açılır",
 "Auguste, Valentine'in olası geleceğidir -> karşısında oturur, Valentine onu tanımaz (kendi okumamda yalnız bu doğrulandı)",
 "Hat kurulmuştur -> Kablolar hazırdır",
-"aynı kıyıda -> aynı haberde"
+"aynı kıyıda -> aynı haberde",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

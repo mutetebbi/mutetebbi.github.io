@@ -1,193 +1,191 @@
 {
-"dosya": "2f41bb881b6953ac7b069e646a3337f38860ffa0557bc103aec8ff85136706aa",
+"dosya": "8367ed9ebdba84cd760429790b79543989f76d412483cefb85b67b598897405f",
 "cumleler": {
 "1": {
-"tur": "olgu",
-"kaynak": "https://reidsonfilm.substack.com/p/the-man-without-a-past",
-"kanit": "Elektrikçi: \"If you ever find me face down in the gutter, turn me around to my back.\""
-},
-"2": {
-"tur": "olgu",
-"kaynak": "https://reidsonfilm.substack.com/p/the-man-without-a-past",
-"kanit": "Elektriği bağlar, M ödeme önerince bu karşılığı verir"
-},
-"3": {
-"tur": "yorum"
-},
-"4": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Trenle Helsinki'ye gelir, parkta ağır biçimde dövülür, belleğini yitirir"
 },
-"5": {
+"2": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-man-without-a-past-2003",
 "kanit": "Adsız ve belleksizdir, yardım ve iş arar"
 },
-"6": {
+"3": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Limana yakın konteynerde yaşayan Nieminen ailesi onu bulur, Anttila ona konteyner kiralar"
 },
-"7": {
+"4": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/",
 "kanit": "4 Nisan 1957, Finlandiyalı; film okulu onu almaz, postacılık ve bulaşıkçılık yapar"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/",
 "kanit": "Yalnız, az konuşan işçi sınıfı kaybedenleri sevgi ve düzenli iş arar"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/",
 "kanit": "Oyuncular sözlerini düz bir tonla söyler, mizah kurudur"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/",
 "kanit": "Filmler ders vermez; memurlar ve patronlar alaya alınır, yoksullar birbirine cömerttir"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/",
 "kanit": "Eski arabalar, plaklar, Fin tangosu, rock; üçlemenin ikinci filmi olduğu Vikipedi'de"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-man-without-a-past-2003",
 "kanit": "Kamera yerine kurulup kişileri fazla hareket etmeden izler"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Büyük Bunalım dönemini andıran gecekondu görüntüsü modern ayrıntılarla karışır"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/the-man-without-a-past-2003",
 "kanit": "Kişiler sözlerini sonsuz gerçekler söylenir gibi söyler"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Müzik sözle anlatılamayanı dile getirir; tango ve rock and roll Vikipedi'de"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Hastanede öldüğü bildirilir, sargılı başla kalkar, burnunu düzeltip gider"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Kaurismäki: M, Fincede neden, ne zaman ve nerede sorularının ortak ilk harfidir; rolün M yazıldığı Vikipedi'de"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Heidegger: ölümü kabul etmek sahici kimliği ve toplumsal uyuma direnişi başlatabilir"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Adı ve sosyal güvenlik numarası olmadığı için iş kurumu reddeder"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Kaynak becerisi ortaya çıkar, banka hesabı olmadan ücret ödenemez"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Onu bulan aile limandaki terk edilmiş bir konteynerde yaşar"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Konteynerler küresel ticaretin parçasıdır, sakinleri bunlarda yaşar"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://reidsonfilm.substack.com/p/the-man-without-a-past",
 "kanit": "Elektrikçi para yerine aynı yardımı ister"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Mülkünden edilmiş müteahhit bankayı soyar, M'den ücret zarflarını götürmesini ister, sonra kendini öldürür"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Soyguncu eski çalışanlarına birikmiş ücretlerini ulaştırmak ister"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Zarflar, belleğini yitirmiş birine emanet edilen etik hatırlama olarak okunur"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Atılmış müzik kutusu Selamet Ordusu orkestrasını yeni türe kazandırır; rock and roll olduğu Vikipedi'de"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "M temizlik yapar, bahçe eker, müzik paylaşır; yalıtılmış kişiler canlı bir topluluk olur"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "M ile Irma birbirine âşık olur, M'nin belleği hiç geri gelmez"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://hcmc.uvic.ca/~scancan/smith_1_19.htm",
 "kanit": "Eski karısıyla geçimsizlik yaşadığını, kumar oynayıp plaklarını yitirdiğini öğrenir, anılar dönmez"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://reidsonfilm.substack.com/p/the-man-without-a-past",
 "kanit": "M eski kimliğini geride bırakmaktan mutludur"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Aynı serseriler limanda karşısına çıkar, evsizler ve liman işçileri onları kovalar"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Aki Kaurismäki, Finlandiya, 2002"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Oyuncu listesinde altı ad da bu rollerle yer alır"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://reidsonfilm.substack.com/p/the-man-without-a-past",
 "kanit": "Timo Salminen, durağan kompozisyonlar"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Fin tangosu, rock and roll, besteci Leevi Madetoja"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Drifting Clouds ile Lights in the Dusk arasındaki film"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Üçleme işsizlik ve evsizliği ele alır"
+},
+"36": {
+"tur": "yorum"
+},
+"37": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
+"kanit": "Hastane, konteyner, banka soygunu ve limandaki karşılaşma olay örgüsündedir"
+},
+"38": {
+"tur": "yorum"
 },
 "39": {
 "tur": "yorum"
@@ -195,25 +193,14 @@
 "40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
-"kanit": "Hastane, konteyner, banka soygunu ve limandaki karşılaşma olay örgüsündedir"
-},
-"41": {
-"tur": "yorum"
-},
-"42": {
-"tur": "yorum"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Helsinki'ye ve Irma'ya döner, birlikte yürürler"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Cannes Büyük Ödülü ve Outinen'e en iyi kadın oyuncu"
 },
-"45": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Man_Without_a_Past",
 "kanit": "Hannibal'ı Kaurismäki'nin köpeği Tähti oynar, Palm Dog alır"
@@ -223,6 +210,7 @@
 "Büyük Bunalım yıllarını hatırlatan eşyalar ile bugünün işsizliği yan yana durur. -> Büyük Bunalım yıllarını hatırlatan barakalar ile bugünün ayrıntıları yan yana durur. (kaynak eşya değil gecekondu görüntüsü der)",
 "Heidegger'in ölümle karşılaşınca kendi hayatını üstlenen insanı bu okumaya uyar. -> Heidegger'e göre ölümün farkına varmak, insanı başkalarının beklentisinden çıkarıp kendi hayatını üstlenmeye götürebilir. (anlamı bulanıktı, kaynağa göre açıldı)",
 "Suç işleyen adam borcuna herkesten sadıktır. -> Suç işleyen adam işçilerine olan borcunu unutmaz. ('herkesten' kesinliği kaynakta yok)",
-"Irma da onu geçmişiyle tanımaz. Kurumların istediği bilgi, sevmek için gerekmez. -> Irma onu geçmişini bilmeden sever. Kurumların istediği bilgi, sevmek için gerekmez. (anlatım)"
+"Irma da onu geçmişiyle tanımaz. Kurumların istediği bilgi, sevmek için gerekmez. -> Irma onu geçmişini bilmeden sever. Kurumların istediği bilgi, sevmek için gerekmez. (anlatım)",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

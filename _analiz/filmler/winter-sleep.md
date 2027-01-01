@@ -4,7 +4,6 @@ ad: Kış Uykusu
 tema: kibir, evlilik, sınıf, vicdan, taşra
 etiket: edebiyat uyarlaması
 kaynak: Anton Çehov'un "Karım" adlı uzun öyküsü ve Dostoyevski'nin Karamazov Kardeşler romanından bir yan hikâye
-soru: Kendimiz hakkında anlattığımız hikâyeye ne kadar inanıyoruz?
 ozet: Eski oyuncu Aydın, Kapadokya'da bir otel işletir ve yerel gazeteye yazılar yazar. Genç eşi Nihal ve boşanmış kız kardeşi Necla ile aynı çatı altında yaşar. Bir çocuğun Aydın'ın arabasına attığı taş, evin içinde ve dışında biriken öfkeyi görünür kılar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Winter_Sleep_(film) ; Money, Religion, and Symbolic Exchange in Winter Sleep, Lancaster Üniversitesi | https://eprints.lancs.ac.uk/id/eprint/86946/1/Winter_Sleep_the_author_accepted_manuscript_.pdf ; Zeynep Baki, "Kış Uykusu" Filminde Güç İstenci ve Yalnızlık | https://dergipark.org.tr/tr/download/article-file/1598754 ; Elif Gezgin ve Argun Abrek Canbolat, On Boredom in Winter Sleep | https://dergipark.org.tr/tr/download/article-file/772606 ; Sight and Sound, Nuri Bilge Ceylan söyleşisi | https://bfi.org.uk/sight-and-sound/interviews/nuri-bilge-ceylan-winter-sleep ; BFI, Nuri Bilge Ceylan | https://www.bfi.org.uk/features/where-begin-nuri-bilge-ceylan ; Wikipedia, Nuri Bilge Ceylan | https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan
 

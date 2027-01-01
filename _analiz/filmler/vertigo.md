@@ -5,8 +5,6 @@ tema: takıntı, kimlik, arzu, ölüm, yanılsama
 etiket: edebiyat uyarlaması
 kaynak: Pierre Boileau ve Thomas Narcejac'ın "D'entre les morts" adlı romanı
 replik: Only one is a wanderer. Two together are always going somewhere. | Tek kişi başıboş gezer. İki kişi hep bir yere gidiyordur. | Madeleine
-neden: Söz romantik görünür, ama Scottie'yi takıntısına biraz daha bağlar. İki kişinin birlikte gittiği yer bir uçurumdur.
-soru: Sevdiğimiz bir insan mıdır, ona yüklediğimiz görüntü mü?
 ozet: Yükseklik korkusu yüzünden polisliği bırakan Scottie, eski bir tanıdığının karısını izlemeyi kabul eder. Madeleine sanki geçmişten bir kadının etkisi altındadır. Scottie onu korumaya çalışırken kendi takıntısına kapılır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Vertigo_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-vertigo-1958 ; Filmsite, 2. bölüm | https://www.filmsite.org/vert2.html ; Filmsite, 1. bölüm | https://www.filmsite.org/vert.html ; UMBC, film özeti | https://userpages.umbc.edu/~landon/Film%20Summaries/Summary_Vertigo.htm ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock
 

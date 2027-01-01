@@ -5,8 +5,6 @@ tema: açgözlülük, yoksulluk, vicdan, delilik, güvensizlik, doğa
 etiket: edebiyat uyarlaması, siyah beyaz
 kaynak: B. Traven'in aynı adlı romanı
 replik: I know what gold does to men's souls. | Altının insan ruhuna ne yaptığını bilirim. | Howard
-neden: Howard bu sözü altın aramaya çıkmadan önce söyler. Dobbs dinler ama kendisinin farklı olduğuna inanır.
-soru: Altın insanı değiştirir mi, yoksa içinde olanı mı ortaya çıkarır?
 ozet: 1925'te Meksika'da beş parasız kalan iki Amerikalı, yaşlı bir altın arayıcısıyla dağa çıkar. Altını bulurlar, ama asıl sınav bundan sonra başlar. Biriken her gram, ortakları birbirinden biraz daha uzaklaştırır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Treasure_of_the_Sierra_Madre_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-treasure-of-the-sierra-madre-1948 ; Filmsite, 1. bölüm | https://www.filmsite.org/trea.html ; Filmsite, 3. bölüm | https://www.filmsite.org/trea3.html ; Wikipedia, Huston | https://en.wikipedia.org/wiki/John_Huston ; EBSCO, roman | https://ebsco.com/research-starters/literature-and-writing/treasure-sierra-madre-b-traven
 

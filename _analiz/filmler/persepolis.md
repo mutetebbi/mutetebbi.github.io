@@ -3,9 +3,6 @@ duzen: yeni
 tema: devrim, sürgün, kadınlık, kimlik, bellek
 etiket: çizgi roman uyarlaması, anı uyarlaması, siyah beyaz, çocuk gözünden
 kaynak: Marjane Satrapi'nin otobiyografik çizgi romanı Persepolis
-replik:  | Onurunu koru, kendine sadık kal. | Marjane'ın büyükannesi
-neden: Baskı da sürgün de Marjane'ı başka biri gibi görünmeye zorlar. Büyükannenin öğüdü, ona nereye giderse gitsin kaybetmemesi gerekeni söyler.
-soru: İki ülkede de yabancıysak, eve nasıl döneriz?
 ozet: Marjane, Paris'te bir havaalanında Tahran'daki çocukluğunu hatırlar. Devrim ve yasaklar onun büyümesinin içinden geçer, ailesi de onu Viyana'ya gönderir. Film, büyük tarihin tek bir hayatta nasıl iz bıraktığını anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Persepolis_(film) ; Joanna Di Mattia, SBS | https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political ; Roger Ebert | https://www.rogerebert.com/reviews/persepolis-2008 ; Wikipedia, Marjane Satrapi | https://en.wikipedia.org/wiki/Marjane_Satrapi
 

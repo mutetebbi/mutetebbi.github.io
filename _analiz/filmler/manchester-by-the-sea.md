@@ -4,8 +4,6 @@ ad: Yaşamın Kıyısında
 tema: yas, suçluluk, aile, sessizlik, bağışlanma
 etiket: özgün senaryo
 replik: I can't beat it. | Bunu yenemiyorum. | Lee Chandler
-neden: Lee, yas hikâyelerinden beklenen iyileşmeyi vaat etmez. Sınırını dürüstçe söylemesi, yeğenine gösterdiği sevginin bir parçasıdır.
-soru: Kendini bağışlayamayan bir insan yine de sevebilir mi?
 ozet: Lee Chandler, Boston yakınlarında bir bodrum katında yaşayan yalnız bir apartman görevlisidir. Kardeşi Joe ölünce onun yaşadığı kıyı kasabasına gider ve on altı yaşındaki yeğeni Patrick'in vasisi yapıldığını öğrenir. Ama bu kasabada kalmasını zorlaştıran bir geçmişi vardır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manchester_by_the_Sea_(film) ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/reviews/manchester-by-the-sea-2016 ; High on Films | https://www.highonfilms.com/manchester-by-the-sea-2016-ending-explained/ ; Film Comment, Kenneth Lonergan söyleşisi | https://www.filmcomment.com/interview-kenneth-lonergan-manchester-by-the-sea/ ; Wikipedia, Kenneth Lonergan | https://en.wikipedia.org/wiki/Kenneth_Lonergan
 

@@ -1,5 +1,5 @@
 {
-"dosya": "e4bafeadc7b75210b36de34c120656e3e20b9836cd3970b729c5a23af16085a7",
+"dosya": "aafac809c7556a58f94a0cb4ece7e34c58c1f62c281e7c087d90c18471cbb2e8",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -8,209 +8,198 @@
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
-"kanit": "Büyükannenin öğüdü bu anlamda geçer: onurunu koru, kendine sadık kal"
+"kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
+"kanit": "Orly Havalimanı'nda başlar, Tahran'daki çocukluk geriye dönüşle anlatılır"
 },
 "3": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
+"kanit": "Devrimden sonra örtü zorunluluğu gelir; ailesi onu Viyana'ya gönderir"
 },
 "4": {
 "tur": "yorum"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
-"kanit": "Orly Havalimanı'nda başlar, Tahran'daki çocukluk geriye dönüşle anlatılır"
-},
-"6": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
-"kanit": "Devrimden sonra örtü zorunluluğu gelir; ailesi onu Viyana'ya gönderir"
-},
-"7": {
-"tur": "yorum"
-},
-"8": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Marjane_Satrapi",
 "kanit": "1969 İran doğumlu, Tahran'da büyür, ailesi Şah'a karşı solcu; 14 yaşında Viyana, sonra Fransa; 3 Haziran 2026'da Paris'te ölür"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Marjane_Satrapi",
 "kanit": "Persepolis 2000-2003 arasında çizgi roman olarak çıkar, film 2007'dedir; kitap kendi çocukluğunu ve gençliğini anlatır"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Marjane_Satrapi",
 "kanit": "İran ile yurt dışı arasındaki fark, baskı, büyüme; kara komedi filmleri anılır"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Marjane_Satrapi",
 "kanit": "Persepolis (2007) ve Chicken with Plums (2011) Paronnaud ile birlikte yönetilir"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Marjane_Satrapi",
 "kanit": "2022'deki Mahsa Amini protestolarını destekler, ayaklanma üzerine bir çizgi derleme hazırlar"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Geleneksel canlandırma istenir; Satrapi canlı çekimin uzak, bize benzemeyen insanların hikâyesi olacağını söyler"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Bugün renkli, tarihsel anlatı siyah beyazdır"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Tarihsel bölümlerin bir kısmı gölge tiyatrosuna benzer"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Geçmişin üstüne kapanan perde, örtülü kızlarla dolu sınıfa erir"
 },
-"17": {
+"14": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Aile Şah'a karşı gösterilere katılır; Şah düşer, köktendinciler katı kurallar getirir. SBS: beklenen demokrasi gelmez"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Anoosh hapisten çıkar, yeniden tutuklanıp siyasi görüşleri yüzünden idam edilir"
 },
-"19": {
+"16": {
 "tur": "yorum"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Örtü zorunluluğu, makyaj ve el ele tutuşma yüzünden ceza, karaborsa müzik; savaşla özgürlükler daha da kısılır"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Sokaktaki erkekler kadınlara örtülerini düzeltmelerini bağırır, kadın bedeni her yerde denetlenir"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Batı kültürü yasaklanınca üniformasına el yapımı Punk is not ded ceketini ekler"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Viyana'da bir partide Fransız olduğu yalanını söyler"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Dönüşte kendini yersiz hisseder; fazla Batılı, fazla İranlı karşıtlığı yorumdur"
 },
-"25": {
+"22": {
 "tur": "yorum"
 },
-"26": {
+"23": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Büyükannesi onurunu korumasını ve kendine sadık kalmasını söyler"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Makyaj yüzünden tutuklanmamak için bir adamın uygunsuz söz söylediğini uydurur; büyükannesi dedesinin ve amcasının özgürlük için öldüğünü söyler"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Üniversitedeki toplantıda cinsiyetçi çifte ölçüye karşı çıkar"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
 "kanit": "Dönüşteki bunalımda Eye of the Tiger eşliğinde ağda ve aerobik; yazı bölümün mizahını belirtir"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Polis partiyi basar, erkekler damlardan kaçar, Nima düşüp ölür"
 },
-"31": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Annesi dönmesini yasaklar, büyükannesi gidişinden kısa süre sonra ölür"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Taksici nereden geldiğini sorar, İran der"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Film büyükannesiyle ilgili son anısını hatırlamasıyla biter"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "2007; yönetmenler Satrapi ve Paronnaud; ülkeler Fransa ve ABD"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Fransızca seslendirme kadrosu bu adları bu rollerle verir"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Geleneksel canlandırma, renkli bugün, siyah beyaz geçmiş"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Besteci Olivier Bernet"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Başlık tarihî Persepolis kentine gönderme yapar"
 },
-"39": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Satrapi'nin aynı adlı otobiyografik çizgi romanı"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Şah'ın düşüşü, yeni yöneticilerin örtü ve giyim kuralları"
+},
+"38": {
+"tur": "yorum"
+},
+"39": {
+"tur": "olgu",
+"kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
+"kanit": "Perdeden sınıfa geçiş, ceket ve Eye of the Tiger bu yazıda; damlardaki kaçış Vikipedi'de"
+},
+"40": {
+"tur": "yorum"
 },
 "41": {
 "tur": "yorum"
 },
 "42": {
 "tur": "olgu",
-"kaynak": "https://www.sbs.com.au/movies/article/2017/04/18/persepolis-depicts-world-which-personal-always-political",
-"kanit": "Perdeden sınıfa geçiş, ceket ve Eye of the Tiger bu yazıda; damlardaki kaçış Vikipedi'de"
-},
-"43": {
-"tur": "yorum"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Taksiciye İran der, büyükannesini hatırlar"
 },
-"46": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Persepolis_(film)",
 "kanit": "Cannes Jüri Ödülü Silent Light ile paylaşılır; César en iyi ilk film ve en iyi uyarlama"
@@ -222,6 +211,7 @@
 "Satrapi siyasi tavrını sinema dışında da açıkça söyler. 2022'de İran'daki \"Kadın, Yaşam, Özgürlük\" hareketini destekler. -> Satrapi siyasi tavrını sinema dışında da açıkça söylemiştir. 2022'de İran'daki \"Kadın, Yaşam, Özgürlük\" hareketini destekler. (zaman uyumu)",
 "Rejimin değişmesi tek geçişle anlatılır. -> Bir dönemin kapandığı tek geçişle anlatılır. (kaynak sahneyi savaş günlerine bağlıyor)",
 "Marjane yakalanmamak için bir adamı laf atmakla suçlar. -> Marjane makyajı yüzünden tutuklanmamak için bir adamı kendisine laf atmakla suçlar. (belirsizdi)",
-"Marjane Satrapi ve Vincent Paronnaud, Fransa, 2007 -> Marjane Satrapi ve Vincent Paronnaud, Fransa ve ABD ortak yapımı, 2007 (kaynakta iki ülke var)"
+"Marjane Satrapi ve Vincent Paronnaud, Fransa, 2007 -> Marjane Satrapi ve Vincent Paronnaud, Fransa ve ABD ortak yapımı, 2007 (kaynakta iki ülke var)",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

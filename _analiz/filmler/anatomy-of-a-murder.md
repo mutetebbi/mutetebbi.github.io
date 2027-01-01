@@ -4,9 +4,6 @@ ad: Bir Cinayetin Anatomisi
 tema: adalet, hukuk, belirsizlik, şiddet, gerçek
 etiket: edebiyat uyarlaması, gerçek olay, mahkeme filmi, siyah beyaz
 kaynak: Robert Traver (John D. Voelker) romanı
-replik: Until this trial's over, you're gonna be a meek little housewife with horn-rimmed spectacles. | Bu dava bitene kadar kemik çerçeveli gözlük takan, uysal bir ev kadını olacaksın. | Avukat Biegler, Laura'ya
-neden: Biegler jüriye olayı anlatmadan önce Laura'ya bir görünüş hazırlar. Film, davanın ne kadarının kanıt, ne kadarının sahne olduğunu bu sözle sordurur.
-soru: Adil bir karar, doğru bir karar demek midir?
 ozet: Teğmen Manion bir hancıyı öldürdüğünü kabul eder ve adamın, karısına tecavüz ettiğini söyler. Küçük kasabanın avukatı Paul Biegler onu savunmayı üstlenir. Duruşma ilerledikçe hukukun neyi kanıtlayabildiği, neyi yalnızca anlatabildiği birbirinden ayrılır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Anatomy_of_a_Murder ; Atomization of a Murder, Criterion | https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder ; Filmsite | https://filmsite.org/anatomyofamurder.html ; Senses of Cinema, Preminger | https://www.sensesofcinema.com/2002/great-directors/preminger/
 

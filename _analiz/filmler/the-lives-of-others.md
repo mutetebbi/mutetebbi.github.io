@@ -3,9 +3,6 @@ duzen: yeni
 ad: Başkalarının Hayatı
 tema: gözetim, vicdan, sanat, devlet, dönüşüm
 etiket: özgün senaryo, ilk film
-replik:  | Hayır, benim için. | Wiesler, kitapçıda
-neden: Satıcı kitap için armağan paketi isteyip istemediğini sorar. Kitap gerçekten Wiesler içindir, bu sade cevap onun kimsenin görmediği iyiliğini üstlenmesidir.
-soru: Başkasının hayatına tanık olmak bir insanı değiştirebilir mi?
 ozet: 1984'te Doğu Berlin'de Stasi yüzbaşısı Wiesler, oyun yazarı Georg Dreyman'ın evini dinlemekle görevlendirilir. Dreyman sevgilisi oyuncu Christa-Maria ile yaşar. Wiesler dinledikçe hem görevinden hem kendinden kuşku duymaya başlar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Lives_of_Others ; Brigitte Rossbacher, Colloquia Germanica | https://psi329.cankaya.edu.tr/uploads/files/Rossbacher%2C%20Memory%20and%20the%20Politics%20of%20Emotion%20in%20The%20Lives%20of%20Others%20%282011%29.pdf ; rogerebert.com | https://www.rogerebert.com/reviews/the-lives-of-others-2007 ; Wikipedia, Donnersmarck | https://en.wikipedia.org/wiki/Florian_Henckel_von_Donnersmarck ; Donnersmarck söyleşisi, 2007 | https://psi329.cankaya.edu.tr/uploads/files/Esther%2C%20Between%20Principle%20and%20Feeling--An%20Interview%20with%20Donnersmarck%20%282007%29.pdf ; Slant, Donnersmarck söyleşisi | https://www.slantmagazine.com/film/interview-director-florian-henckel-von-donnersmarck-on-never-look-away-and-the-power-of-art/
 

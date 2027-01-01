@@ -3,7 +3,6 @@ duzen: yeni
 ad: Bir Zamanlar Anadolu'da
 tema: taşra, gerçek, suçluluk, vicdan, ölüm
 etiket: özgün senaryo, gerçek olay
-soru: Gerçeği saklamak ne zaman iyilik, ne zaman suç ortaklığıdır?
 ozet: Bir komiser, bir savcı ve bir doktor, yanlarında zanlılarla gece boyunca bozkırda gömülü bir ceset arar. Zanlı yeri bir türlü bulamaz. Yol uzadıkça herkes kendi sakladığına yaklaşır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Anatolia ; PopMatters | https://www.popmatters.com/152845-once-upon-a-time-in-anatolia-tells-a-tale-of-pain-and-men-and-women-2495901483.html ; RogerEbert.com | https://www.rogerebert.com/reviews/once-upon-a-time-in-anatolia-2012 ; MUBI Notebook | https://mubi.com/notebook/posts/the-wages-of-truth-close-up-on-once-upon-a-time-in-anatolia ; Duru Çiğdem Şimşek, film incelemesi | https://avys.omu.edu.tr/storage/app/public/nekeskin/131577/KPY7-Bir%20zamanlar%20Anadoluda.pdf ; BFI, Nuri Bilge Ceylan | https://www.bfi.org.uk/features/where-begin-nuri-bilge-ceylan ; Wikipedia, Nuri Bilge Ceylan | https://en.wikipedia.org/wiki/Nuri_Bilge_Ceylan
 

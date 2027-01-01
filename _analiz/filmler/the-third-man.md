@@ -4,8 +4,6 @@ ad: Üçüncü Adam
 tema: savaş sonrası, ihanet, vicdan, yozlaşma, dostluk
 etiket: özgün senaryo, kara film, siyah beyaz
 replik: Would you really feel any pity if one of those dots stopped moving forever? | O noktalardan biri sonsuza dek dursa gerçekten acır mıydın? | Harry Lime
-neden: Harry insanları noktaya çevirince suçu da küçülür. Filmin ahlaki sorusu bu uzaklıkta sorulur.
-soru: Dostumuza mı borçluyuz, onun hiç tanımadığımız kurbanlarına mı?
 ozet: Ucuz kovboy romanları yazan Holly Martins, eski dostu Harry Lime'ın iş teklifiyle savaş sonrası Viyana'ya gelir. Harry'nin öldüğünü öğrenir ve anlatılanlardaki çelişkinin peşine düşer. Araştırdıkça dostunu ne kadar az tanıdığını görür.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Third_Man ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-third-man-1949 ; Filmsite, 1. bölüm | https://www.filmsite.org/thir.html ; Filmsite, 3. bölüm | https://www.filmsite.org/thir3.html ; Wikipedia, Reed | https://en.wikipedia.org/wiki/Carol_Reed ; Senses of Cinema, Reed | https://www.sensesofcinema.com/2003/great-directors/reed/
 

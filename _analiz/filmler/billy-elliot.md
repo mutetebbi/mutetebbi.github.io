@@ -3,8 +3,6 @@ duzen: yeni
 tema: sınıf, dans, baba, erkeklik, özgürlük
 etiket: özgün senaryo, ilk film, çocuk gözünden
 replik: Like electricity. | Elektrik gibi. | Billy, dans ederken ne hissettiği sorulunca
-neden: Billy cevap verirken zorlanır, sonra bu benzetmeyi bulur. Dansın onda kararla başlamadığını, bedeninden geçen bir akım olduğunu anlatır.
-soru: Bir çocuğun kendi yolunu bulması, geride kalanlardan ne ister?
 ozet: 1984'te İngiltere'nin kuzeydoğusunda madenciler grevdedir. On bir yaşındaki Billy boks dersine gönderilir, ama aynı salondaki bale dersine katılır. Film, bir çocuğun yeteneği ile ailesinin ve kasabasının ona biçtiği rol arasındaki gerilimi izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Billy_Elliot ; Roger Ebert | https://www.rogerebert.com/reviews/billy-elliot-2000 ; Stephen Daldry söyleşisi, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/interviews/it-was-dance-action-rather-than-aesthetics-stephen-daldry-billy-elliot ; David Buckingham | https://davidbuckingham.net/growing-up-modern/what-can-a-poor-boy-do/billy-elliot/ ; Wikipedia, Stephen Daldry | https://en.wikipedia.org/wiki/Stephen_Daldry
 

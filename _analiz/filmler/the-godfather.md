@@ -5,8 +5,6 @@ tema: aile, iktidar, miras, sadakat, yozlaşma
 etiket: edebiyat uyarlaması
 kaynak: Mario Puzo'nun aynı adlı romanı
 replik: That's my family, Kay. It's not me. | O benim ailem Kay, ben değilim. | Michael Corleone
-neden: Michael kendisi ile ailesi arasına bir çizgi çeker. Film bu çizginin ne kadar dayanacağını izler.
-soru: Aileyi korumak için yapılanlar aileyi yok ettiğinde ne kalır?
 ozet: Vito Corleone, kızının düğün günü karanlık çalışma odasında kendisinden yardım isteyenleri dinler. Oğlu Michael bu işlerin dışındadır ve öyle kalacağını düşünür. Babasına düzenlenen saldırı onu bir seçim yapmaya zorlar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Godfather ; Filmsite, 1. bölüm | https://www.filmsite.org/godf.html ; Wikiquote | https://en.wikiquote.org/wiki/The_Godfather ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-godfather-1972 ; Wikipedia, Coppola | https://en.wikipedia.org/wiki/Francis_Ford_Coppola ; Brian Dauth, Senses of Cinema | https://www.sensesofcinema.com/2006/great-directors/coppola/
 

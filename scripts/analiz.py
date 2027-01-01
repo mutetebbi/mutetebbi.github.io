@@ -16,8 +16,8 @@ from kontrol import onayli
 
 e = html.escape
 ESIK = 4.5
-ZORUNLU = ("film", "tema", "etiket", "soru", "ozet")
-ALANLAR = ZORUNLU + ("ad", "kaynak", "replik", "neden", "bitis", "hazirlik", "duzen", "kaynakca", "puan")
+ZORUNLU = ("film", "tema", "etiket", "ozet")
+ALANLAR = ZORUNLU + ("ad", "kaynak", "replik", "bitis", "hazirlik", "duzen", "kaynakca", "puan")
 BOLUMLER = ("Anlatım", "Film analizi", "Hatırla")
 
 
@@ -92,12 +92,14 @@ def oku(path, puan, bilgi, tema, etiket):
         err.append("temalardan en az biri temalar.json içindeki kelimelerden olmalı")
     if set(d["etiket"]) - set(etiket):
         err.append(f"listede olmayan etiket: {', '.join(set(d['etiket']) - set(etiket))}")
-    if bool(d.get("replik")) != bool(d.get("neden")):
-        err.append("replik ile neden birlikte yazılır ya da ikisi de boş kalır")
     if d.get("replik"):
         d["replik"] = [x.strip() for x in d["replik"].split("|")]
         if len(d["replik"]) != 3 or not d["replik"][2] or not (d["replik"][0] or d["replik"][1]):
             err.append("replik biçimi: özgün | çeviri | söyleyen")
+        elif not d["replik"][0] and "TR" not in bilgi.get(d["s"], {}).get("c", []):
+            err.append("repliğin özgün dildeki cümlesi yok")
+        elif d["replik"][0] and not d["replik"][1]:
+            err.append("repliğin Türkçesi yok")
         elif max(len(x.split()) for x in d["replik"][:2]) > 18:
             err.append("replik çok uzun, tek kısa cümle olmalı")
     out, liste = [], False
@@ -185,8 +187,10 @@ def main():
         if not d.get("replik"):
             return ""
         o, t, w = d["replik"]
-        return (f'<figure class="rq"><blockquote{" lang=en" if o and t else ""}>{e(o or t)}</blockquote>' + (f"<p>{e(t)}</p>" if o and t and o != t else "")
-                + f'<figcaption>{e(w)}</figcaption><p class="nb"><b>Neden bu replik?</b> {e(d["neden"])}</p></figure>')
+        m = re.match(r"\[([a-z]{2})\] (.+)", o)  # ozgun cumle Ingilizce degilse basinda dil kodu olur: [fr] Tu n'as rien vu
+        dil, o = m.groups() if m else ("en", o)
+        return (f'<figure class="rq"><blockquote>{e(t)}</blockquote><figcaption>' + (f'<i lang="{dil}">{e(o)}</i>' if o and o != t else "")
+                + f'<b>{e(w)}</b></figcaption></figure>')
 
     def yonetmen(s):
         who = set(bilgi[s]["d"][:2])
@@ -203,19 +207,18 @@ def main():
         return out + "</div>"
 
     def metin(s, d, end, src):
-        soru = f'<div class="sq"><h3>Filmin sorduğu</h3><p>{e(d["soru"])}</p></div>'
         alt = f'<p class="src">{src} <a href="{e(link[s])}">Letterboxd sayfası</a></p></div>'
         if d.get("duzen") != "yeni":
-            return replik(d) + f'<div class="ft">{d["govde"]}{soru}<h3>Özet</h3><p>{e(d["ozet"])}</p>{end}{alt}'
+            return replik(d) + f'<div class="ft">{d["govde"]}<h3>Özet</h3><p>{e(d["ozet"])}</p>{end}{alt}'
         sonra = ids[s] in sozluk.get('replik_uyaridan_sonra', [])  # sonu acik eden replik uyarinin altina iner
         # Hatirla: "anahtar: bilgi" maddeleri iki sutunlu karta donusur
         once, _, kart = d["govde"].partition("<h3>Hatırla</h3><ul>")
         govde = once + '<h3>Hatırla</h3><dl class="hatir">' + re.sub(r"<li>([^:<]+): (.*?)</li>", r"<div><dt>\1</dt><dd>\2</dd></div>", kart).replace("</ul>", "</dl>", 1)
-        # yeni duzen: once ozet ve soru, sonu acik eden bolumler uyaridan sonra
+        # yeni duzen: once ozet, sonu acik eden bolumler uyaridan sonra
         kay = [x.split(" | ") for x in d.get("kaynakca", "").split(" ; ") if x]
         kaynak = '<p class="src">Yararlanılan kaynaklar: ' + ", ".join(f'<a href="{e(u.strip())}">{e(t.strip())}</a>' for t, u in kay) + ".</p>" if kay else ""
         puan_ = f'<div class="np"><h3>Neden {puan[s][2]:g} yıldız?</h3><p>{e(d["puan"])}</p></div>'.replace("4.5", "4,5") if d.get("puan") else ""
-        return (f'<div class="ft gi"><p>{e(d["ozet"])}</p>{soru}</div>' + ("" if sonra else replik(d)) + puan_
+        return (f'<div class="ft gi"><p>{e(d["ozet"])}</p></div>' + ("" if sonra else replik(d)) + puan_
                 + f'<div class="ft uz"><p class="sp"><b>Buradan sonrası filmin sonunu açık eder.</b></p>' + (replik(d) if sonra else "") + f'{govde}{end}{kaynak}{alt}')
 
     def makale(i, s):

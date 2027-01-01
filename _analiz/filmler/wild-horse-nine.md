@@ -2,9 +2,6 @@ film: xG0M | Wild Horse Nine | 2026
 duzen: yeni
 tema: suçluluk, dostluk, ölümlülük, bellek, emperyalizm
 etiket: özgün senaryo, komedi
-replik: Guatemala: successful. Congo: successful. Bay of Pigs: less successful. | Guatemala: başarılı. Kongo: başarılı. Domuzlar Körfezi: daha az başarılı. | Chris
-neden: Chris ülkelerin kaderini bir iş listesi gibi sayar. Şaka güldürür, listenin arkasındaki insanlar akla gelince gülüş yarıda kalır.
-soru: Yaptığı kötülüğü geç fark eden biri, onun hesabını verebilir mi?
 ozet: Yıl 1973. CIA görevlileri Chris ile Lee, Şili'de darbe yaklaşırken Paskalya Adası'na tatile gider. Chris ölümcül hastadır ve anılarını kaydetmektedir. Patronları, bu anılarda neler olabileceğinden korkar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Horse_Nine ; Matt Zoller Seitz, RogerEbert.com | https://www.rogerebert.com/?p=275344 ; Jessica Kiang, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/wild-horse-nine-martin-mcdonagh-deploys-his-trademark-irreverence-funny-sad-1970s-spy-caper ; The Film Stage, Martin McDonagh söyleşisi | https://thefilmstage.com/martin-mcdonagh-and-steve-buscemi-on-wild-horse-nine-the-jfk-conspiracy-and-watching-history-repeat-itself/ ; Wikipedia, Martin McDonagh | https://en.wikipedia.org/wiki/Martin_McDonagh
 

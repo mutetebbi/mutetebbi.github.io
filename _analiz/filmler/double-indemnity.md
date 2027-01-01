@@ -5,8 +5,6 @@ tema: kara film, arzu, açgözlülük, suç ortaklığı, itiraf
 etiket: edebiyat uyarlaması, kara film, siyah beyaz
 kaynak: James M. Cain'in aynı adlı kısa romanı
 replik: I didn't get the money and I didn't get the woman. | Parayı da alamadım, kadını da. | Walter Neff
-neden: Neff hikâyenin sonunu en başta açıklar. Suçun iki gerekçesi de tek cümlede boşa çıkar.
-soru: İnsanı suça iten tutku mudur, yakalanmayacağına duyduğu güven mi?
 ozet: Yaralı bir sigortacı gece vakti bürosuna gelir ve ses kayıt cihazına bir cinayeti itiraf eder. Walter Neff, Phyllis Dietrichson ile kocasını öldürüp sigorta parasını almayı planlamıştır. Film kusursuz görünen bir planın, onu yapanları nasıl tükettiğini izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Double_Indemnity ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-double-indemnity-1944 ; Filmsite, 1. bölüm | https://www.filmsite.org/doub.html ; Filmsite, 2. bölüm | https://www.filmsite.org/doub2.html ; Filmsite, 4. bölüm | https://www.filmsite.org/doub4.html ; Senses of Cinema, Wilder | https://www.sensesofcinema.com/2002/great-directors/wilder/ ; Wikipedia, Wilder | https://en.wikipedia.org/wiki/Billy_Wilder ; World Socialist Web Site | https://www.wsws.org/en/articles/2015/07/28/doub-j28.pdf
 

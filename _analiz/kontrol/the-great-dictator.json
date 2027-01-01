@@ -1,5 +1,5 @@
 {
-"dosya": "4578d3a56715142db9321e760f4525a973adfe72d24a99cb72cd3bd6bac706bd",
+"dosya": "3fc6d56aff01c4d0ced828c82e21c2e583abf4c91561348feb4d428f01533cc7",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -7,215 +7,207 @@
 "kanit": "Konuşma metninde cümle aynen geçer"
 },
 "2": {
-"tur": "yorum"
-},
-"3": {
-"tur": "olgu",
-"kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
-"kanit": "Sonraki cümleler makineden çok insanlık, zekâdan çok iyilik ister"
-},
-"4": {
 "tur": "olgu",
 "kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
 "kanit": "Chaplin gettodaki berberi ve Tomainia diktatörü Hynkel'i oynar"
 },
-"5": {
+"3": {
 "tur": "olgu",
 "kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
 "kanit": "İki rol de Chaplin'indir"
 },
-"6": {
+"4": {
 "tur": "yorum"
 },
-"7": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "1889 doğumlu; çocukluğu Londra'da yoksullukla geçer, yedi yaşında Lambeth düşkünlerevine gönderilir; müzikhollerde turneye çıkar, sahne oyuncusu ve komedyen olur"
 },
-"8": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "Filmlerinin çoğunu yazar, yönetir, kurgular ve besteler; görsel olarak yalın bulunur, kamera oyuncuyu çekmek içindir, jestleri ayırt edici üslubudur"
 },
-"9": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "Şarlo kostümüyle Şubat 1914'te görünür; yoksuldur, kötü davranılır, iyi kalpli kalır, yetkililere karşı gelir; Chaplin onu onurlu bir adam diye tanımlar"
 },
-"10": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "Acıklı olanla kaba güldürüyü birleştirir; Chaplin alayı bir meydan okuma tavrı olarak açıklar"
 },
-"11": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "İlerleyen yıllarda filmlerine açık siyasi iletiler koyar; Büyük Diktatör ilk sesli filmidir ve Hitler ile Mussolini'yi alaya alır"
 },
-"12": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
 "kanit": "İki rol de Chaplin'indir"
 },
-"13": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Hynkel'in konuşması Almancaya benzeyen anlamsız sözlerdir"
 },
-"14": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Tıraş Brahms'ın 5 numaralı Macar Dansı, küre dansı Lohengrin prelüdü eşliğindedir"
 },
-"15": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Prelüd, Hannah berberin konuşmasını dinlerken geri gelir"
 },
-"16": {
+"14": {
 "tur": "yorum"
 },
-"17": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
 "kanit": "Dört gün arayla doğduklarını ve ikisinin de yoksulluktan dünya çapında üne çıktığını yazar"
 },
-"18": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Belleğini yitirmiş hâlde gettodaki berberliğe döner, baskıya direnmeye çalışır"
 },
+"17": {
+"tur": "yorum"
+},
+"18": {
+"tur": "yorum"
+},
 "19": {
-"tur": "yorum"
-},
-"20": {
-"tur": "yorum"
-},
-"21": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "Balon küreyle yapılan balede dünya onun oyuncağı olur"
 },
-"22": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "Yan yana berber koltuklarını sırayla ötekinden yükseğe pompalarlar"
 },
-"23": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Osterlich'i hangi ülkenin işgal edeceği tartışılır"
 },
-"24": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Borç arayışı gettodaki kısıtlamaları geçici olarak hafifletir, banker reddedince Hynkel harekât emreder"
 },
-"25": {
+"23": {
 "tur": "yorum"
 },
-"26": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Gettodaki bazı tabelalar Esperantodur, Hitler bu dili bir Yahudi komplosu diye kınar"
 },
-"27": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "Pudingde para bulan Hynkel'i öldürecektir, kimse istemez ve hile yapılır"
 },
-"28": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Hannah onları suikasttan vazgeçirir"
 },
-"29": {
+"27": {
 "tur": "yorum"
 },
-"30": {
+"28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "1964 özyaşam öyküsünde kampların dehşetini bilseydi filmi yapamayacağını yazar"
 },
-"31": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "Kendi sesiyle, doğrudan kameraya konuşur; askerlere çağrı konuşma metnindedir"
 },
-"32": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
 "kanit": "Konuşmayı kimi fazlalık sayar, kimi yüreklendirici bulur"
 },
-"33": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://www.charliechaplin.com/en/articles/29-The-Final-Speech-from-The-Great-Dictator-",
 "kanit": "Makineden çok insanlık, zekâdan çok iyilik gerektiğini söyler"
 },
-"34": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Hannah sesi radyodan duyar, yükselen güneşe döner"
 },
-"35": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://fr.wikipedia.org/wiki/Le_Dictateur",
 "kanit": "Chaplin'in 1940 tarihli Amerikan filmi"
 },
-"36": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://fr.wikipedia.org/wiki/Le_Dictateur",
 "kanit": "Beş oyuncu aynı rollerle sayılır"
 },
-"37": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://fr.wikipedia.org/wiki/Le_Dictateur",
 "kanit": "Struss ve Totheroh, siyah beyaz"
 },
-"38": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Chaplin ve Willson; Wagner ve Brahms parçaları"
 },
-"39": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Dört karakter aynı gerçek kişilerle eşleştirilir"
 },
-"40": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Tomainia, Bacteria ve Osterlich"
 },
-"41": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Çekim Eylül 1939'da, savaşın ilk günlerinde başlar"
 },
-"42": {
+"40": {
 "tur": "yorum"
 },
-"43": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "Küre balesi, koltuklar, pudingler ve konuşma anlatılır"
 },
-"44": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Hynkel'inki anlamsız sözler, berberinki özgürlük çağrısıdır"
 },
-"45": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "Berber Hynkel sanılarak konuşur, Hannah radyodan duyar"
 },
-"46": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/The_Great_Dictator",
 "kanit": "1964 özyaşam öyküsündeki söz aktarılır"
 },
-"47": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
 "kanit": "İlk konuşmalı film ve beş Oscar adaylığı"

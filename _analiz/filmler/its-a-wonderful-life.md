@@ -5,8 +5,6 @@ tema: fedakârlık, topluluk, umutsuzluk, aile, yaşamın değeri
 etiket: edebiyat uyarlaması, siyah beyaz
 kaynak: Philip Van Doren Stern'in "The Greatest Gift" adlı öyküsü
 replik: Each man's life touches so many other lives. | Her insanın hayatı başka pek çok hayata dokunur. | Melek Clarence
-neden: Clarence bu sözü George'a, kendisinin hiç doğmadığı kasabayı gösterirken söyler. Film bir hayatın değerini bu görünmez bağlarla ölçer.
-soru: Bir hayatın değerini gerçekleşmeyen hayalleri mi, dokunduğu insanlar mı belirler?
 ozet: George Bailey dünyayı gezmek ister, ama küçük kasabası Bedford Falls'tan bir türlü ayrılamaz. Bir Noel gecesi her şeyini yitirdiğine inanır ve hayatından vazgeçmeyi düşünür. Henüz kanatlarını kazanamamış bir melek, ona yardım etmekle görevlendirilir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life ; Filmsite, 1. bölüm | https://www.filmsite.org/itsa.html ; Filmsite, 2. bölüm | https://www.filmsite.org/itsa2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/itsa3.html ; Wikipedia, Capra | https://en.wikipedia.org/wiki/Frank_Capra ; Slant Magazine | https://www.slantmagazine.com/dvd/its-a-wonderful-life
 

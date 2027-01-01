@@ -4,9 +4,6 @@ ad: Kuşlar
 tema: doğa, korku, aile, belirsizlik, kıyamet
 etiket: edebiyat uyarlaması
 kaynak: Daphne du Maurier'nin aynı adlı öyküsü
-replik: I think you're the cause of all this. | Bence bütün bunların nedeni sensin. | Lokantadaki anne
-neden: Nedeni bulunamayan felaket bir suçlu ister. Kasabanın korkusu, dışarıdan gelen kadına yönelir.
-soru: Nedenini bilmediğimiz bir tehlike karşısında kimi suçlarız?
 ozet: Melanie Daniels, yeni tanıştığı avukat Mitch'in ardından küçük bir sahil kasabasına gider. Yanında, Mitch'in kız kardeşi için aldığı bir çift cennet papağanı vardır. Kısa süre sonra kasabanın kuşları insanlara saldırmaya başlar ve kimse nedenini bilemez.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Birds_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/bird.html ; Filmsite, 2. bölüm | https://www.filmsite.org/bird2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/bird3.html ; Filmsite, 4. bölüm | https://www.filmsite.org/bird4.html ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; The Quietus | https://thequietus.com/?p=32736
 

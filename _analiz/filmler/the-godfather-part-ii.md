@@ -5,8 +5,6 @@ tema: miras, iktidar, yalnızlık, göç, ihanet
 etiket: edebiyat uyarlaması
 kaynak: Mario Puzo'nun Baba romanı
 replik: I know it was you, Fredo. You broke my heart. | Sen olduğunu biliyorum Fredo. Kalbimi kırdın. | Michael Corleone
-neden: Michael'ın ağzından iş dilinin yerine kırgın bir kardeşin sözü çıkar. Film bu acının bağışlamaya mı, cezaya mı döneceğini sorar.
-soru: Kazanmak, yanında kimse kalmadığında ne işe yarar?
 ozet: Michael Corleone 1958'de Nevada'da ailenin işlerini yönetir, Küba'da bir ortaklığı değerlendirir ve yakınındaki bir hainin izini sürer. Film aynı anda geçmişe döner. Babası Vito'nun Sicilya'dan kaçan bir çocukken New York'ta güçlü bir adama dönüşmesini anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Godfather_Part_II ; Filmsite, Part II | https://www.filmsite.org/godf2.html ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-godfather-part-ii-1974 ; Wikipedia, Coppola | https://en.wikipedia.org/wiki/Francis_Ford_Coppola ; Brian Dauth, Senses of Cinema | https://www.sensesofcinema.com/2006/great-directors/coppola/
 

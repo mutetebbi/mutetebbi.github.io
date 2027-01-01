@@ -4,8 +4,6 @@ ad: Sunset Bulvarı
 tema: şöhret, yaşlanma, yanılsama, unutma, Hollywood
 etiket: özgün senaryo, kara film, siyah beyaz
 replik: I am big. It's the pictures that got small. | Ben büyüğüm. Küçülen filmler oldu. | Norma Desmond
-neden: Norma'nın cümlesi hem bir sanrı hem bir sitemdir. Onu büyüten sinema değişmiş, onu geride bırakmıştır.
-soru: Bir yanılsamayı yaşatmak merhamet midir, zulüm mü?
 ozet: Arabasına el konmak üzere olan senarist Joe Gillis, sessiz sinemanın unutulmuş yıldızı Norma Desmond'un köşküne sığınır. Norma'nın dönüş hayali için senaryo düzeltirken onun kurduğu dünyaya hapsolur. Film, Hollywood'un yarattığı insanları nasıl unuttuğunu Hollywood'un içinden anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sunset_Boulevard_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-sunset-boulevard-1950 ; Filmsite, 1. bölüm | https://www.filmsite.org/suns.html ; Filmsite, 2. bölüm | https://www.filmsite.org/suns2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/suns3.html ; Senses of Cinema, Wilder | https://www.sensesofcinema.com/2002/great-directors/wilder/ ; Wikipedia, Wilder | https://en.wikipedia.org/wiki/Billy_Wilder ; Bright Lights Film Journal | https://brightlightsfilm.com/owns-place-clashing-values-sunset-blvd/amp/
 

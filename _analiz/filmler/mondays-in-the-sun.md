@@ -3,9 +3,6 @@ duzen: yeni
 ad: Güneşli Pazartesiler
 tema: işsizlik, onur, dostluk, sınıf, dayanışma
 etiket: özgün senaryo
-replik:  | Çocuklarınızın işten çıkarılmasını imzaladınız. | Santa
-neden: Santa'ya göre imza yalnızca atanı bağlamaz. Kapanan tersane, henüz çalışmaya başlamamış kuşağın işini de alıp götürür.
-soru: İşini kaybeden insan, kim olduğunu da kaybeder mi?
 ozet: Galiçya'nın Vigo kentinde tersane kapanır, işçileri işsiz kalır. Eski iş arkadaşları günlerini Rico'nun barında geçirir. Film, işsizliğin insanın evine, dostluğuna ve kendine bakışına ne yaptığını izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Mondays_in_the_Sun ; Andrés García Álvarez, Hokkaido Üniversitesi | https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/58509/1/01_Alvarez.pdf ; Alba Ambròs ve Ramon Breu, film rehberi | https://www.girona.cat/shared/admin/docs/l/o/los_lunesal_sol.pdf ; Roger Ebert | https://www.rogerebert.com/reviews/mondays-in-the-sun-2003 ; Francisco Griñán Doblas, REJLSS | https://revistas.uma.es/index.php/REJLSS/article/download/14413/14787/63390 ; Wikipedia, León de Aranoa | https://en.wikipedia.org/wiki/Fernando_León_de_Aranoa
 

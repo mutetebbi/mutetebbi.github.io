@@ -3,9 +3,6 @@ duzen: yeni
 ad: Rastgele Balthazar
 tema: masumiyet, acı, günah, lütuf, zulüm
 etiket: özgün senaryo, siyah beyaz
-replik:  | O bir aziz. | Marie'nin annesi, Balthazar için
-neden: Yaslı kadın bunu, eşeği kaçakçılık için isteyen Gérard'a söyler. Aziz denen hayvan böylece başkasının suçunu taşır.
-soru: Konuşamayanın acısına tanık olmak bizi neyle yükümlü kılar?
 ozet: Balthazar adlı bir eşek, çocukların sevgisiyle başlayan hayatında elden ele geçer. Her sahibi ona başka türlü davranır. Film, onu seven Marie'nin büyümesini de bu hayatın yanında izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Au_Hasard_Balthazar ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-au-hasard-balthazar-1966 ; Criterion | https://www.criterion.com/current/posts/370-au-hasard-balthazar ; Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/bresson/
 

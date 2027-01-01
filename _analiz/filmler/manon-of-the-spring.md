@@ -4,7 +4,6 @@ ad: Manon'un İntikamı
 tema: intikam, kader, suçluluk, adalet, miras
 etiket: edebiyat uyarlaması
 kaynak: Marcel Pagnol'un iki ciltlik "L'Eau des collines" romanının ikinci cildi
-soru: Bilmeden yaptığımız kötülüğün yükü daha mı hafiftir?
 ozet: Jean de Florette'teki olayların üzerinden on yıl geçmiştir. Jean'ın kızı Manon, babasının eski çiftliğinin yakınında keçi güder ve köyün dışında yaşar. Bir gün, babasına yapılanı köyde pek çok kişinin bildiğini öğrenir.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Manon_des_Sources_(1986_film) ; Wikipédia (Fransızca) | https://fr.wikipedia.org/wiki/Manon_des_sources_(film,_1986) ; Wikipedia, Jean de Florette | https://en.wikipedia.org/wiki/Jean_de_Florette ; Jean de Florette and Manon of the Spring: Eternal Springs, Criterion | https://www.criterion.com/current/posts/8781-jean-de-florette-and-manon-of-the-spring-eternal-springs ; Wikipedia, Berri | https://en.wikipedia.org/wiki/Claude_Berri ; Christian Science Monitor | https://www.csmonitor.com/1987/0703/lberri.html ; First Things | https://firstthings.com/jean-de-florette/ ; Oedipus in Provence, Project MUSE | https://muse.jhu.edu/article/365925/summary
 

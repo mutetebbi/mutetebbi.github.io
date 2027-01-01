@@ -3,9 +3,6 @@ duzen: yeni
 ad: Cennetin Rengi
 tema: inanç, körlük, baba, sevgi, doğa
 etiket: özgün senaryo, çocuk gözünden
-replik:  | Tanrı görünmez. O her yerdedir. | Muhammed, öğretmeninin sözünü aktarırken
-neden: Görmeyen çocuk, herkes için görünmez olan bir şeyi arar. Bu sözle görmek, dokunmanın ve inanmanın başka bir adı olur.
-soru: Görmek için göz yeter mi?
 ozet: Görme engelli Muhammed, Tahran'daki özel okulundan yaz tatili için köyüne döner. Büyükannesi ve kız kardeşleri onu sevgiyle karşılar. Yeniden evlenmek isteyen babası ise oğlunu saklanması gereken bir yük gibi görür.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Color_of_Paradise ; Roger Ebert | https://www.rogerebert.com/reviews/the-color-of-paradise-2000 ; The Call of the Nightingale, Christianity Today | https://christianitytoday.com/?p=98635 ; Roger Ebert, Majid Majidi söyleşisi | https://www.rogerebert.com/interviews/iran-director-picks-people-over-politics ; Open, Majid Majidi söyleşisi | https://openthemagazine.com/cinema/i-prefer-telling-stories-of-common-people-says-majid-majidi ; Wikipedia, Majid Majidi | https://en.wikipedia.org/wiki/Majid_Majidi
 

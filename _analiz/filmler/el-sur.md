@@ -4,7 +4,6 @@ ad: Güney
 tema: baba, bellek, sır, büyüme, sessizlik
 etiket: edebiyat uyarlaması, çocuk gözünden
 kaynak: Adelaida García Morales'in aynı adlı kısa romanı
-soru: Anne babamızı, çözemediğimiz sırlarıyla sevebilir miyiz?
 ozet: İspanya'nın kuzeyinde büyüyen Estrella, babasını gizli güçleri olan biri gibi görür. Babanın geldiği güney ise onun için bir bilmecedir. Film, bir çocuğun hayran olduğu insanın sırrına yaklaştıkça nasıl büyüdüğünü anlatır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/El_Sur_(film) ; Mar Diestro-Dópido, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/my-father-hero-victor-erices-el-sur ; George Kouvaros, Movie | https://warwick.ac.uk/fac/arts/film/movie/contents/movie_issue9_elsur.pdf ; Adrian Martin | https://adrianmartinfilmcritic.com/reviews/s/sur.html ; Senses of Cinema | https://www.sensesofcinema.com/2003/great-directors/erice/ ; BFI | https://bfi.org.uk/features/where-begin-with-victor-erice
 

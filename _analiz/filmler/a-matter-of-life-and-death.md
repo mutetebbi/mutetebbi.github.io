@@ -3,8 +3,6 @@ duzen: yeni
 tema: aşk, ölüm, kader, savaş, hayal gücü
 etiket: özgün senaryo, savaş
 replik: One is starved for Technicolor up there. | İnsan yukarıda Technicolor'a hasret kalıyor. | 71 numaralı rehber
-neden: Öte dünyanın görevlisi, kendi düzeninin eksiğini tek cümleyle ele verir. Film de kusursuz ama renksiz bir düzenin karşısına dağınık ve renkli hayatı koyar.
-soru: Yasa mı daha güçlüdür, bir insanın sevgisi mi?
 ozet: Mayıs 1945'te İngiliz havacı Peter Carter, düşmekte olan uçağından paraşütsüz atlar ve ölmez. Öte dünyanın görevlisi onu almaya geldiğinde Peter âşık olmuştur ve ölüme itiraz eder. Film bu davayı gökte bir mahkemeye, yerde bir ameliyathaneye taşır.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Matter_of_Life_and_Death_(1946_film) ; Brian Eggert, Deep Focus Review | https://www.deepfocusreview.com/definitives/a-matter-of-life-and-death ; Senses of Cinema, Powell | https://www.sensesofcinema.com/2002/great-directors/powell/
 

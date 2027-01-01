@@ -5,8 +5,6 @@ tema: kibir, üstün insan, ahlak, sınıf, suç
 etiket: tiyatro uyarlaması, gerçek olay, tek mekân
 kaynak: Patrick Hamilton'ın aynı adlı oyunu
 replik: You've given my words a meaning that I never dreamed of! | Sözlerime hiç hayal etmediğim bir anlam yükledin! | Rupert Cadell
-neden: Rupert bu sözü eski öğrencisi Brandon'a söyler. Hem cinayeti reddeder hem de cinayette kendi sözlerinin payı olduğunu ele verir.
-soru: Bir fikri ortaya atan, o fikirle işlenen suçtan ne kadar sorumludur?
 ozet: Brandon ve Phillip, eski okul arkadaşları David'i öldürüp bedenini bir sandığa saklar. Sonra sandığın üstünde yemek sunar, David'in yakınlarını ve eski öğretmenleri Rupert'ı ağırlarlar. Film, bir düşüncenin suça nasıl dönüştüğünü tek bir evin içinde izler.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rope_(film) ; Chris Wisniewski, Reverse Shot | https://reverseshot.org/archive/entry/old/rope ; Wikiquote | https://en.wikiquote.org/wiki/Rope_(film) ; Filmsite | https://filmsite.org/rope.html ; Senses of Cinema, Hitchcock | https://www.sensesofcinema.com/2005/great-directors/hitchcock/ ; Wikipedia, Hitchcock | https://en.wikipedia.org/wiki/Alfred_Hitchcock ; Les Jones, Philosophy Now | https://philosophynow.org/issues/172/Rope
 

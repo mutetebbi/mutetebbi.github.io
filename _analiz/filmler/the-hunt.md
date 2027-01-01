@@ -3,7 +3,6 @@ duzen: yeni
 ad: Onur Savaşı
 tema: iftira, topluluk, güven, şiddet, dışlanma
 etiket: özgün senaryo
-soru: Bir topluluk yanıldığını kabul edebilir mi?
 ozet: Lucas küçük bir Danimarka köyünde, anaokulunda çalışır. Dostu Theo'nun kızı Klara'nın bir sözü üzerine çocuk istismarıyla suçlanır. Seyirci onun suçsuz olduğunu bilir, köy ise bilmek istemez.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Hunt_(2012_film) ; BFI, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/reviews/film-week-hunt ; Reverse Shot | https://reverseshot.org/reviews/entry/1154/hunt ; BFI, Vinterberg | https://www.bfi.org.uk/features/where-begin-with-thomas-vinterberg ; Danish Film Institute, Vinterberg söyleşisi | https://www.dfi.dk/en/english/sticking-reality ; Wikipedia, Vinterberg | https://en.wikipedia.org/wiki/Thomas_Vinterberg
 

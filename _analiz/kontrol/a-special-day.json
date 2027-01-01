@@ -1,210 +1,197 @@
 {
-"dosya": "ea2dc80fc29d76cd1b286f6abe0996547ec267761db7938f6f8c914432aec70b",
+"dosya": "da6010d1b93ac59eb705d2354cacd253ee24774c47070b8ea35c5bc3e497f84d",
 "cumleler": {
 "1": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
-"kanit": "Gabriele'nin sözü: 'I'm not a husband, a father, or a soldier'"
-},
-"2": {
-"tur": "olgu",
-"kaynak": "https://it.wikipedia.org/wiki/Una_giornata_particolare",
-"kanit": "Albümdeki söz erkeğin koca, baba ve asker olması gerektiğini söylüyor, Gabriele hiçbiri olmadığını belirtiyor"
-},
-"3": {
-"tur": "yorum"
-},
-"4": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2017/cteq/a-special-day/",
 "kanit": "Mayıs 1938, Hitler'in Roma ziyareti; bina neredeyse boş, herkes törende"
 },
-"5": {
+"2": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Antonietta ev işi için kalıyor, Gabriele eşcinsel olduğu için radyodan atılmış"
 },
-"6": {
+"3": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Radyodaki tören yayını sahnelerin sürekli karşı sesi; ikisi kuş sayesinde tanışıyor"
 },
-"7": {
+"4": {
 "tur": "olgu",
 "kaynak": "https://www.bfi.org.uk/sight-and-sound/news/ettore-scola-1931-2016",
 "kanit": "1931 doğumlu; ergenliğinin ortasında Marc'Aurelio dergisine katkıya başlar, 1950'lerde aranan senarist, ilk yönetmenliği 1964. AFP dergiye 16 yaşında girdiğini yazar"
 },
-"8": {
+"5": {
 "tur": "olgu",
 "kaynak": "https://sg.news.yahoo.com/ettore-scola-grand-master-italian-cinema-002856932.html",
 "kanit": "İtalyan usulü komedinin ustalarından sayılır, insanlarla tarihin ilişkisini hicveder; BFI hicvin toplum ve tarihe yöneldiğini yazar"
 },
-"9": {
+"6": {
 "tur": "olgu",
 "kaynak": "https://sg.news.yahoo.com/ettore-scola-grand-master-italian-cinema-002856932.html",
 "kanit": "Bireylerin tarihle ilişkisini işlediği; dostluğu, The Family'de burjuvaziyi, The Terrace'ta toplumsal hırsı ele aldığı yazar"
 },
-"10": {
+"7": {
 "tur": "olgu",
 "kaynak": "https://sg.news.yahoo.com/ettore-scola-grand-master-italian-cinema-002856932.html",
 "kanit": "Siyaseten açıkça solda ve Berlinguer'in komünist partisine yakın; Criterion filmin insan sıcaklığını insanlık dışı topluma panzehir saydığını ve dayanışmayla bittiğini yazar"
 },
-"11": {
+"8": {
 "tur": "olgu",
 "kaynak": "https://sg.news.yahoo.com/ettore-scola-grand-master-italian-cinema-002856932.html",
 "kanit": "Filmlerinin sık sık teraslarda ve balo salonlarında geçtiği, bunun kişilerine ve düşündüklerine olabildiğince yaklaşmasını sağladığını söylediği yazar; bu filmde komediden uzaklaşıp iki kişiye odaklandığı BFI'da"
 },
-"12": {
+"9": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Altı dakika kesintisiz arşiv görüntüsü, ardından avludan Antonietta'nın dairesine ağır bir yaklaşma; mutfak penceresi Vikipedi'de"
 },
-"13": {
+"10": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Renk çok azaltılmıştır, tek güçlü renk İtalyan bayrağı ile yanındaki dev kırmızı gamalı haçtır"
 },
-"14": {
+"11": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Sonuna kadar açık radyo törenin yayınıyla filmdeki her sahneye karşı ses oluşturur"
 },
-"15": {
+"12": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Loren silik bir ev kadını, Mastroianni beklenen Latin âşık yerine eşcinsel bir aydın"
 },
-"16": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Olay 6 Mayıs 1938'de geçer, film arşiv görüntülerinin ardından apartmana geçer; binanın boşaldığı Senses of Cinema'da"
 },
-"17": {
+"14": {
 "tur": "yorum"
 },
-"18": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2017/cteq/a-special-day/",
 "kanit": "Kocasının ona malı gibi davrandığı ve yedinci çocuğu istediği yazar; büyük ailelere para ödülü Criterion'da"
 },
-"19": {
+"16": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Emanuele ve altı çocuk törene gider, Antonietta ev işi için kalır; ikinci cümle yorum"
 },
-"20": {
+"17": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Mussolini için kesik defteri tutuyor, düğmelerden büyük bir portresini yapmış"
 },
-"21": {
+"18": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Antonietta sadakatsiz kocasının okumuş bir kadını yeğlediğini anlatıyor"
 },
-"22": {
+"19": {
 "tur": "olgu",
 "kaynak": "https://it.wikipedia.org/wiki/Una_giornata_particolare",
 "kanit": "Albümdeki söz erkeği koca, baba ve asker diye tanımlar; bekârlık vergisi ve işten atılma İngilizce Vikipedi'de, sürgün beklentisi Criterion'da"
 },
-"23": {
+"20": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Antonietta'nın gelişi Gabriele'nin intihar girişimini kesiyor"
 },
-"24": {
+"21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Kapıcı Pauletta Gabriele'nin faşizm karşıtı olduğunu söylüyor, Antonietta bunu aşağılık buluyor; onunla flört ediyor"
 },
-"25": {
+"22": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Radyodaki marşın doruğunda Gabriele gerçeği öfkeyle söylüyor; Antonietta'nın sadakatsiz kocasını anlatması Vikipedi'de"
 },
-"26": {
+"23": {
 "tur": "yorum"
 },
-"27": {
+"24": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Rumba adımları, oğlunun scooter'ıyla dairede dolaşma ve terasta şaka olarak çamaşırlara sarma anlatılıyor"
 },
-"28": {
+"25": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Sahne müziksiz, kamera Antonietta'nın yüzünden neredeyse ayrılmıyor; Gabriele'nin cinsel kimliğinin değişmediğini söylediği Senses of Cinema'da"
 },
-"29": {
+"26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Aile dönüyor; pencere kenarında Üç Silahşorlar'ı okuyor ve Gabriele'nin polislerle götürülüşünü izliyor"
 },
-"30": {
+"27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Kocası yedinci çocuğa Adolfo adını vermek istiyor, Antonietta ışığı söndürüp yatağa gidiyor; kişisel ve siyasal baskıyı ilk kez kavradığı Senses of Cinema'da"
 },
-"31": {
+"28": {
 "tur": "yorum"
 },
-"32": {
+"29": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Ettore Scola'nın 1977 Cannes'da gösterilen İtalyan filmi"
 },
-"33": {
+"30": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Oyuncu listesi: Loren Antonietta, Mastroianni Gabriele, Vernon Emanuele, Berd kapıcı Pauletta"
 },
-"34": {
+"31": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Pasqualino De Santis, rengi çok azaltılmış görüntü"
 },
-"35": {
+"32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Müzik Armando Trovajoli"
 },
-"36": {
+"33": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2017/cteq/a-special-day/",
 "kanit": "Mayıs 1938, Hitler'in Roma ziyareti"
 },
-"37": {
+"34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Bekârlık vergisi, büyük aile ikramiyesi ve eşcinsellerin Sardinya'ya götürülmesi anlatılıyor"
 },
-"38": {
+"35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Filogamo'nun öyküsü esin kaynağı"
 },
-"39": {
+"36": {
 "tur": "yorum"
 },
-"40": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/3745-a-special-day-small-victories",
 "kanit": "Kuş, rumba ve terastaki çamaşır şakası anlatılıyor; pencerede okuma Vikipedi'de"
 },
-"41": {
+"38": {
 "tur": "yorum"
 },
-"42": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://www.sensesofcinema.com/2017/cteq/a-special-day/",
 "kanit": "Herkes törende, bina neredeyse boş"
 },
-"43": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Gabriele götürülüyor, Antonietta ışığı söndürüp yatıyor"
 },
-"44": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/A_Special_Day",
 "kanit": "Altın Küre yabancı dilde en iyi film; Oscar'da yabancı film ve erkek oyuncu adaylığı"
@@ -216,6 +203,7 @@
 "Kapalı mekânları sever, bunun kişilerine ve düşündüklerine yaklaşmasını sağladığını söyler. -> Filmlerini sık sık teras ya da balo salonu gibi sınırlı mekânlarda kurar, bunun kişilerine ve düşündüklerine yaklaşmasını sağladığını söyler.",
 "Sevişmeleri müziksizdir ve kamera Antonietta'nın yüzünde kalır. -> Sevişmeleri müziksizdir ve kamera Antonietta'nın yüzünden neredeyse hiç ayrılmaz.",
 "Film meydana gitmez, törenin boşalttığı binada kalanlara bakar. -> Film açılıştaki arşiv görüntülerinden sonra meydana dönmez, törenin boşalttığı binada kalanlara bakar.",
-"İnsan sıcaklığını ve dayanışmayı, insanlık dışı -> Burada insan sıcaklığını ve dayanışmayı, insanlık dışı"
+"İnsan sıcaklığını ve dayanışmayı, insanlık dışı -> Burada insan sıcaklığını ve dayanışmayı, insanlık dışı",
+"Replik çıkarıldı (özgün cümlesi görülmedi ya da önemli bir söz değil)"
 ]
 }

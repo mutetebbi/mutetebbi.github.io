@@ -3,9 +3,6 @@ duzen: yeni
 ad: Manevi Değer
 tema: aile, baba, sanat, miras, onarım
 etiket: özgün senaryo
-replik:  | Çünkü sen vardın. | Agnes, kardeşi Nora'ya
-neden: Nora, aynı çocukluğun Agnes'i neden yaralamadığını sorar. Cevap, babanın bıraktığı boşluğu bir kardeşin doldurduğunu söyler.
-soru: Sanat, söylenemeyen bir özrün yerini tutabilir mi?
 ozet: Yönetmen Gustav Borg, eski eşinin ölümünden sonra Oslo'daki aile evine döner. Oyuncu kızı Nora'ya yeni filminin başrolünü önerir, Nora senaryoyu okumayı bile reddeder. Film, konuşamayan bir baba ile kızlarının ortak bir dil bulup bulamayacağını sorar.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Sentimental_Value ; Molly Haskell, Sight and Sound | https://www.bfi.org.uk/sight-and-sound/features/masterclass-emotion-molly-haskell-sentimental-value ; Karl Ove Knausgård, Criterion | https://www.criterion.com/current/posts/9170-sentimental-value-between-trauma-and-the-sublime ; Wikipedia, Trier | https://en.wikipedia.org/wiki/Joachim_Trier ; Euronews, Trier söyleşisi | https://www.euronews.com/culture/2025/12/26/hope-and-the-memory-of-a-house-joachim-trier-on-sentimental-value
 

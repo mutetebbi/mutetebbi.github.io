@@ -5,8 +5,6 @@ tema: iktidar, travma, çocukluk, bakış, kadınlık, kötülük
 etiket: edebiyat uyarlaması
 kaynak: Thomas Harris'in aynı adlı romanı
 replik: Have the lambs stopped screaming? | Kuzular çığlık atmayı kesti mi? | Hannibal Lecter
-neden: Lecter soruşturmayı bırakıp Clarice'in çocukluk yarasını sorar. Bir dava kapanabilir, bu soru kapanmaz.
-soru: Başkasını kurtarmak, kendi yaramızı iyileştirir mi?
 ozet: FBI öğrencisi Clarice Starling, bir seri katili bulmak için başka bir katilin, tutuklu psikiyatr Hannibal Lecter'ın yardımına başvurur. Lecter bildiklerini karşılıksız vermez. Clarice'ten en acı anılarını ister.
 kaynakca: Wikipedia | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film) ; Roger Ebert | https://www.rogerebert.com/reviews/great-movie-the-silence-of-the-lambs-1991 ; Wikiquote | https://en.wikiquote.org/wiki/The_Silence_of_the_Lambs_(film) ; Wikipedia, roman | https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(novel) ; Senses of Cinema, Jonathan Demme | https://www.sensesofcinema.com/2004/great-directors/demme/ ; Wikipedia, Jonathan Demme | https://en.wikipedia.org/wiki/Jonathan_Demme ; The Film Stage | https://thefilmstage.com/features/the-silence-of-the-lambs-and-the-intuitive-feminism-of-jonathan-demme/
 
