@@ -8,34 +8,48 @@ replik: The duality of man. The Jungian thing, sir. | İnsanın ikiliği efendim
 neden: Joker miğferindeki yazı ile yeleğindeki barış simgesini böyle açıklar. Film de öldürme isteği ile insan kalma isteğini aynı kişide arar.
 soru: Asker olmak için insandan ne çıkarılır?
 ozet: Bir grup genç, 1967'de deniz piyadesi olmak için Parris Island'a gelir. Eğitim çavuşu Hartman onları birer silaha çevirmeye çalışır. Film acemi Joker'in peşinden Vietnam'a gider ve bu eğitimin savaşta neye dönüştüğüne bakar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Full_Metal_Jacket ; Roger Ebert | https://www.rogerebert.com/reviews/full-metal-jacket-1987 ; Wikiquote | https://en.wikiquote.org/wiki/Full_Metal_Jacket
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Full_Metal_Jacket ; Roger Ebert | https://www.rogerebert.com/reviews/full-metal-jacket-1987 ; Wikiquote | https://en.wikiquote.org/wiki/Full_Metal_Jacket ; Wikipedia, Stanley Kubrick | https://en.wikipedia.org/wiki/Stanley_Kubrick ; Keith Uhlich, Senses of Cinema | https://www.sensesofcinema.com/2002/great-directors/kubrick/ ; Susan White, Arizona Quarterly | https://scrapsfromtheloft.com/?p=2540
 
-## Yönetmen ve bağlam
-> Stanley Kubrick, Michael Herr'e savaş karşıtı bir film yapmaktan çok savaşın neye benzediğini göstermek istediğini söyler. Senaryoyu Herr ve romanın yazarı Gustav Hasford ile birlikte yazar. Film açık bir hüküm vermez, bir insanın adım adım nasıl değiştirildiğini izletir.
-> Vietnam, İngiltere'de kurulur. Bir gaz fabrikası Hue'nun, bir kışla Parris Island'ın yerini tutar. Hartman'ı oynayan Lee Ermey önce teknik danışman olarak işe alınır, seçmelerde hakaretler doğaçlar. Kubrick, Hartman'ın sözlerinin yaklaşık yarısını onun yazdığını tahmin eder.
+## Yönetmen: Stanley Kubrick
+- 1928 doğumlu, Amerikalı. Look dergisinde fotoğrafçılıkla başlar, 1961'de İngiltere'ye yerleşir. Filmlerinin çoğu uyarlamadır.
+- Kurumlara kuşkuyla bakar. Ordu gibi düzenler insanı sayıya ya da araca indirger.
+- Savaşı birden çok filminde ele alır. İnsan doğasına iyimser bakmaz, duygusallıktan uzak durur.
+- Kareyi sıkı denetler: derinliğe uzanan düzenli görüntüler, kayan kamera, mesafeli bir bakış.
+- Anlamı açıkça söylemek yerine sezdirir. Full Metal Jacket'ta savaşı yargılamaktan çok, neye benzediğini göstermek ister.
 ## Anlatım
-> Film iki parçalıdır. Eğitim kampı kapalı, düzenli ve tek bir çatışmaya odaklıdır. Vietnam bölümü ise dağılır. Ebert bu ikinci yarıyı birbirine bağlanmayan sahneler dizisi olarak görür ve eleştirir. Aynı dağınıklık, kampta öğretilen düzenin savaşta işe yaramadığını da düşündürür.
-> Ebert, Kubrick'in alçalmış kaşların altından kameraya bakan yüzleri yine kullandığını yazar. Müzikte Abigail Mead takma adlı Vivian Kubrick'in elektronik sesleri ile dönemin sevilen şarkıları yan yanadır. Hafif şarkı ile yıkım aynı dünyaya aittir.
+- Film iki parçalıdır. Kamp kapalı ve düzenlidir, Vietnam dağınıktır. Kampta öğretilen düzen savaşın içinde çözülür.
+- Kubrick, başı eğik ve gözleri kameraya dikili yüz çekimini burada da kullanır. Akıldaki kopuş söz olmadan, yüzde görülür.
+- Dönemin popüler şarkıları ile soğuk elektronik sesler yan yanadır. Eğlence ve yıkım aynı kültürden çıkar.
+- Joker'in sesi olayları anlatır. Alaycı tavrı ona mesafe verir, ama onu olanların dışında tutmaz.
 ## Film analizi
-### Kampta insanın saçı da adı da alınır
-> Acemilerin saçı kazınmıştır, Hartman onlara yeni adlar takar. Joker de Pyle da bu adla tanınır. Hartman herkesin eşit derecede değersiz olduğunu söyler. Bu eşitlik kimseyi yükseltmez, herkesi aynı boşluğa indirir.
-> Silinen adların yerine tüfeğe ad verilir, her acemi silahına bir kız adı koyar. Acemiler tüfekleriyle yatağa girer ve onlara sevgi sözleri söyler. Yakınlık duygusu bir insandan alınıp bir silaha bağlanır.
-### Grup, zayıf olanı kendi eliyle cezalandırır
-> Hartman, Pyle'ın dolabında bir çörek bulur. Bundan sonra Pyle'ın her hatasında bütün takım cezalandırılır. Öfke Hartman'a yönelmez, en zayıf olana yönelir. Acemiler Pyle'a topluca saldırır.
-> Pyle'a yardım etmesi istenen Joker de istemeye istemeye katılır. Film onu dışarıda duran alaycı bir gözlemci olarak bırakmaz. Şiddet, iyi niyetli kişinin elinden de geçerek işler.
-### Pyle, eğitimi sonuna kadar öğrenir
-> Pyle keskin nişancı olur, tüfeğiyle konuşmaya başlar. Hartman bir konuşmasında Charles Whitman ile Lee Harvey Oswald'ı iyi nişancılar olarak anar. Bu eğitimde becerinin kime çevrildiği sorulmaz.
-> Joker onu tuvalette dolu tüfeğiyle bulur. Pyle silahına gerçek mermi doldurmuştur, tüfek andını okur. Hartman'ı, sonra kendini vurur. Sistem istediği silahı elde etmiştir, ama silahın içinde kırılmış bir insan vardır.
-### Savaş, haber diline çevrilir
-> Joker Vietnam'da ordu gazetesi Stars and Stripes için çalışır. Ebert basın odasındaki propaganda dersinde "Dr. Strangelove"ın havasını bulur. Kampta kişiyi değiştiren dil, burada savaşı değiştirir.
-> Bir televizyon ekibi askerlerin önünden geçer, her asker sırayla kısa bir espri yapar. Ebert bunu yapay bulur. Yapaylık sahnenin konusu olarak da okunabilir. Kamera karşısındaki askerler, kendilerinden beklenen askeri oynar.
-### Barış simgesi ile öldürme yazısı aynı bedendedir
-> Bir albay, Joker'e yeleğindeki barış simgesini sorar. Miğferinde ise "Born to Kill" yazar. Joker bunu insanın ikiliğiyle açıklar. Cevap zekicedir, ama onu seçim yapmaktan kurtaran bir cevaptır. Bu seçim daha sonra önüne gelir.
-### Keskin nişancı, düşmanın yüzünü değiştirir
-> Hue'da görünmeyen bir nişancı, takımdan Eightball'u ve Doc Jay'i öldürür. Cowboy da aynı nişancının kurşunuyla ölür. Joker nişancıyla yüz yüze geldiğinde silahı tutukluk yapar. Nişancı genç bir kızdır, Rafter Man onu ağır yaralar.
-> Yaralı kız öldürülmeyi ister. Animal Mother, bunu ancak Joker'in yapması koşuluyla kabul eder. Joker ateş eder. Merhamet ile öldürme tek harekette birleşir ve miğferle simge arasındaki mesafe kapanır. Film hangisinin kazandığını söylemez.
-### Zafer, bir çocuk şarkısıyla yürür
-> Askerler gece Mickey Mouse marşını söyleyerek ilerler. Joker berbat bir dünyada olduğunu, ama yaşadığını ve korkmadığını söyler. Korkunun bitmesi bir kazanç gibi duyulur. Çocukların şarkısı, büyümeden sertleştirilmiş insanların ağzında kalır.
+### Kimliğin silinmesi
+- Ordu, askeri yapmadan önce kişiyi bozar. Saçlar kazınır, adların yerini lakaplar alır.
+- Hartman herkesin eşit derecede değersiz olduğunu söyler. Bu eşitlik hak vermez, herkesi değiştirilebilir bir parça yapar.
+- Filmin adı bir mermi türünden gelir. Acemi de bir kalıba dökülür ve dışı sertleştirilir.
+### Silah ve arzu
+- Acemiler tüfeklerine kadın adı verir, onlarla yatar, onlara sevgi sözleri söyler. Yakınlık isteği insandan alınıp silaha bağlanır.
+- Kampta kadınsı ya da çocukça sayılan her şey aşağılanır. Erkeklik, bunları dışarı atarak kurulur.
+- Vietnam'da kadınlarla ilişkileri bir fiyat pazarlığına iner. Ötekini mal olarak görmek, onu öldürmeyi de kolaylaştırabilir.
+### Grubun şiddeti
+- Pyle'ın hatalarının cezasını bütün takım çeker. Öfke cezayı verene gitmez, en zayıf olana döner.
+- Acemiler onu gece topluca döver. Ona yardım eden Joker önce çekinir, sonra o da vurur. İyi niyet, grubun baskısına dayanamaz.
+- Pyle iyi bir nişancı olur, sonra Hartman'ı ve kendini vurur. Eğitim başarısız olmamıştır. Ürettiği silah, onu yapana çevrilir.
+### Savaşın dili
+- Hartman, nişancılığa örnek olarak Charles Whitman ile Lee Harvey Oswald'ı anar. Öldürme becerisi övülürken kimin öldürüldüğü önemsizleşir.
+- Joker ordu gazetesinde çalışır. Kampta insanı değiştiren dil, burada gerçeği değiştirir.
+- Televizyon ekibi geçerken askerler sırayla espri yapar. Kameranın önünde herkes asker rolü oynar.
+### İnsanın ikiliği
+- Joker'in miğferinde "Born to Kill", yeleğinde barış simgesi vardır. Bunu Jung'a gönderme yaparak insanın ikiliğiyle açıklar.
+- Film öldürme isteğini düşmana yüklemez, onu barış simgesi taşıyan Joker'de arar. Kötülük insanın dışında bir yerde durmaz.
+- Simgeler alaycı bir oyun gibi başlar. Joker yaralı birine ateş edip etmeyeceğine karar verirken bir ahlak sorusuna dönüşür.
+### Nişancı kız
+- Takımı tek tek vuran görünmez düşman genç bir kız çıkar. Kampta aşağılanan kadınlık, elinde tüfekle geri dönmüş gibidir.
+- Yaralı kız öldürülmeyi ister, Joker ateş eder. Bu, merhamet olarak da infaz olarak da okunabilir.
+- Miğferdeki yazı ile barış simgesi aynı harekette birleşir. Film hangisinin kazandığını söylemez.
+### Son sahneler
+- Askerler gece Mickey Mouse marşını söyleyerek yürür. Çocukluktan kalan şarkı, öldürmeyi öğrenmiş gençlerin ağzındadır.
+- Yüzler seçilmez, yalnızca karaltılar görünür. Kampta başlayan silinme tamamlanmıştır.
+- Joker yaşadığına sevinir ve artık korkmadığını söyler. Film bunu kurtuluş gibi sunmaz. Korkuyla birlikte insanın bir parçası da gitmiş olabilir.
 ## Hatırla
 - Yönetmen: Stanley Kubrick, ABD, 1987
 - Oyuncular: Matthew Modine (Joker), R. Lee Ermey (Hartman), Vincent D'Onofrio (Pyle), Arliss Howard (Cowboy), Adam Baldwin (Animal Mother), Kevyn Major Howard (Rafter Man)

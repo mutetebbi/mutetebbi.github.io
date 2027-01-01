@@ -7,33 +7,48 @@ replik: I don't think any word can explain a man's life. | Bir insanın hayatın
 neden: Film bir sözcüğün peşinde başlar ve bu arayışın sınırını gazetecinin ağzından kabul eder.
 soru: Bir insanı, ondan geriye kalanlara bakarak tanıyabilir miyiz?
 ozet: Basın patronu Charles Foster Kane, dev malikânesinde tek bir sözcük söyleyerek ölür: "Rosebud". Bir gazeteci bu sözcüğün anlamını bulmak için onu tanıyanların kapısını çalar. Her biri başka bir Kane anlatır.
-kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-citizen-kane-1941 ; Wikiquote | https://en.wikiquote.org/wiki/Citizen_Kane ; Wikipedia | https://en.wikipedia.org/wiki/Citizen_Kane
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-citizen-kane-1941 ; Wikiquote | https://en.wikiquote.org/wiki/Citizen_Kane ; Wikipedia | https://en.wikipedia.org/wiki/Citizen_Kane ; William Johnson, Film Quarterly | https://scrapsfromtheloft.com/movies/orson-welles-of-time-and-loss/ ; Wikipedia, Orson Welles | https://en.wikipedia.org/wiki/Orson_Welles ; Jaime N. Christley, Senses of Cinema | https://www.sensesofcinema.com/2003/great-directors/welles/
 
-## Yönetmen ve bağlam
-> Orson Welles'in ilk uzun filmidir. RKO ile yaptığı sözleşme ona son kurgu hakkını ve geniş bir sanatsal özgürlük verir. Welles filmi yönetir, başrolü oynar ve senaryoyu Herman J. Mankiewicz ile paylaşır. Senaryoda kimin payının ne olduğu uzun süre tartışılır.
-> Kane'in başlıca esin kaynağı basın patronu William Randolph Hearst'tür. Hearst kendi gazetelerinde filmin adının anılmasını yasaklar. RKO'ya filmi yok etmesi için para da önerilir, stüdyo yine de filmi göstereceğini açıklar. Basının gücünü anlatan film, o güçle kendisi de karşılaşır.
+## Yönetmen: Orson Welles
+- 1915 doğumlu, Amerikalı. Tiyatrodan ve radyodan gelir. "Dünyalar Savaşı" yayını ona Hollywood'un kapısını açar.
+- Filmlerinin ana konusu masumiyetin yitirilmesidir. Bazen bir insan, bazen bütün bir çağ masumiyetini yitirir.
+- Güçlü adamlara döner. Onları kahraman ya da canavar yapmaz, izleyicinin yakınlığı sahneden sahneye yer değiştirir.
+- Gösterişli bir sineması vardır: büyük mekânlar, derin odak, sıra dışı açılar. Bu gösterinin altında zaman ve kayıp duygusu yatar.
+- Birçok filmi stüdyolarca kısaltılır ya da yeniden kurgulanır, bazıları yarım kalır. İlk filmi Yurttaş Kane'de ise son kurgu hakkı ondadır.
 ## Anlatım
-> Gregg Toland'ın derin odağı önü de arkayı da net tutar. Seyirci nereye bakacağını kişilerin yerinden ve hareketinden anlar. Alçak açılar tavanları gösterir, bu tavanlar kumaştan yapılmıştır.
-> Welles radyodan gelen ses tekniklerini kullanır, konuşmalar üst üste biner. Kurgu da zamanı sıkıştırır. Kane'in ilk evliliğinin on altı yılı, giderek soğuyan kahvaltılarla yaklaşık iki dakikada geçer. Bir ayrılık açıklanmaz, izlenir.
+- Film ölümle başlar, haber filmi ve tanıkların anılarıyla geriye döner. Anılar yer yer örtüşür, ama tek bir Kane ortaya çıkmaz.
+- Derin odak önü de arkayı da net tutar. İzleyici bir kararı ve o karardan etkilenen kişiyi aynı karede görür.
+- Alçak açılar Kane'i büyütür, tavanları da gösterir. Dev gibi görünen adam aynı anda kapatılmış görünür.
+- İlk evliliğin on altı yılı, giderek soğuyan kahvaltılarla iki dakikada geçer. Uzaklaşma açıklanmaz, görülür.
 ## Film analizi
-### Bilgi, insanı tanıtmaya yetmez
-> Kane ölür, bir haber filmi onun ölümünü ve dev malikânesi Xanadu'yu anlatır. Çok şey söylenmiştir, ama ortada bir insan yoktur. Yapımcı bu yüzden Thompson'ı "Rosebud"un peşine yollar.
-> Thompson'ın yüzü hiç gösterilmez. O, seyircinin yerine soru soran bir gölgedir. Banker Thatcher'ın kayıtları, Bernstein, Leland, Susan ve uşak Raymond ona ayrı parçalar verir. Parçalar çoğaldıkça bütün uzaklaşır.
-### Karda oynayan çocuk pazarlığı duymaz
-> Çocuk arka planda karda oynar, büyükler onun geleceğine karar verir. Annesi oğlunu sert babasından korumak ister ve zenginlikle birlikte onu banker Thatcher'a bırakır. Charles gideceğini öğrenince Thatcher'a kızağıyla vurur.
-> Anne sevgisi ile terk edilme aynı kararda buluşur. Kane'in serveti böyle başlar. İlk büyük kazancı, ilk büyük kaybıdır.
-### Halkın sesi, Kane'in sesine döner
-> Kane yirmi beş yaşında servetine kavuşur ve bir gazetenin başına geçer. Onu Thatcher'ın çıkarlarına saldırmak için kullanır. Çocukken kızakla vuran el, şimdi manşetle vurur.
-> Kane, İspanyol-Amerikan Savaşı döneminde kamuoyunu yönlendirir. Sonra valiliğe mücadeleci bir liberal olarak aday olur. Halkı savunduğunu söyler, ama halkın ne düşüneceğine kendisi karar vermek ister. Medya burada gerçeği aktaran bir araç olmaktan çıkar, bir irade gösterisine dönüşür.
-### Alkış ısmarlanamaz
-> Kane ikinci karısı Susan'ı operaya zorlar ve onun için bir opera binası yaptırır. İlk gecede kamera sahneden yukarı tırmanır, bir sahne işçisi burnunu tutar. Salon sustuğunda Kane tek başına alkışlar.
-> Leland kötü bir eleştiri yazmaya başlar. Kane yazıyı olumsuz hâliyle kendisi bitirip yayımlar, eski dostunu da kovar. Dürüst olduğunu kanıtlamak ister gibidir, ama dostunu yitirir. Leland onun hayattan tek istediğinin sevgi olduğunu söyler. Kane bunu isterken bile emir verir.
-### Eşya çoğalır, insan azalır
-> Xanadu'da Susan ile Kane'in ilişkisi giderek acılaşır. Kane ne yaptıysa onu sevdiği için yaptığını söyler, Susan buna inanmaz. Sonunda Kane "Bunu bana yapamazsın" deyince Susan onun yine kendini düşündüğünü görür ve gider.
-> Kane onun odasını parçalar, eline kar küresi geçince durur ve "Rosebud" der. Başka bir görüntüde karşılıklı aynalar onu çoğaltır. Yanında kimse kalmamıştır, yalnızca kendisi vardır.
-### Cevap ateşe atılır
-> Thompson, Rosebud'ın yapbozun eksik bir parçası olduğunu söyleyip gider. Sonra eski bir kızak fırına atılır. Rosebud, bu kızağın adıdır. Sırrı yalnızca seyirci öğrenir.
-> Ebert'e göre kızak, Rosebud'ın ne olduğunu açıklar, ne anlama geldiğini açıklamaz. Yine de bu sözcükte çocukluğun güvenini, umudunu ve masumiyetini bulur. Nesne bulunmuştur, insan yine uzaktadır. Bir insanın içine girilemez, ancak kapısına kadar gelinebilir.
+### Bir insanı bilmek
+- Kane'i herkes tanır, kimse bütünüyle bilmez. Film, yeterince bilgi toplarsak bir insanı çözebileceğimiz inancını sınar.
+- Haber filmi olayları sıralar, insanı gösteremez. Tanıkların her biri de kendi Kane'ini anlatır.
+- Gazeteci Thompson'ın yüzü hiç gösterilmez. O, izleyicinin yerine soru soran kişidir.
+### Elinden alınan çocukluk
+- Annesi, hoyrat babasından korumak için oğlunu servetle birlikte bir bankere bırakır. Sevgi ile terk ediliş aynı kararda birleşir.
+- Büyükler pazarlık ederken çocuk arkada karda oynar. Kendi hayatı hakkındaki karardan haberi yoktur.
+- Kane'in serveti bir kayıpla başlar. Sonraki hayatı, bu kaybı satın alarak kapatma çabası olarak okunabilir.
+### Basın ve iktidar
+- Kane gazetesiyle bankerin çıkarlarına saldırır. Halkı savunur, ama halkın ne düşüneceğine de kendisi karar vermek ister.
+- İspanyol-Amerikan Savaşı'nda kamuoyunu yönlendirir. Gerçeği aktarması gereken gazete, gerçeği kurmaya başlar.
+- Haber filminde Hitler'in yanında görünür ve savaş çıkmayacağını söyler. Film, Amerika'nın savaşa girip girmemeyi tartıştığı bir dönemde bu güveni sorgular.
+### Başarının bedeli
+- Servet, ün ve saray, Amerikan başarı hikâyesinin parçalarıdır. Film aynı parçalarla bir başarısızlığı anlatır.
+- Kane valiliğe adayken Susan ile ilişkisi basına açıklanır ve siyasi hayatı biter. Manşetle yükselen adamı yine manşet düşürür.
+- Kane'in arkasında basın patronu Hearst vardır. Hearst, gazetelerinde filmden söz edilmesini yasaklar. Filmin anlattığı güç, filme karşı da kullanılır.
+### Sevgiyi ısmarlamak
+- Kane sevilmek ister, ama sevgiyi emirle ve parayla elde edebileceğini sanır.
+- Susan'ı operaya zorlar, ona bir opera binası yaptırır. Salon susunca tek başına alkışlar. Beğeni satın alınamaz.
+- Dostu Leland'ın olumsuz yazısını kendi eliyle tamamlayıp yayımlar, sonra onu kovar. Dürüstlüğünü kanıtlarken dostluğu yitirir.
+### Xanadu
+- Saray, Kane'in iç dünyasının büyütülmüş hâlidir. Yankılanan salonlar doldukça konuşacak insan azalır.
+- Susan giderken Kane, "Bunu bana yapamazsın" der. Ayrılık anında bile yalnızca kendini düşünür.
+- Karşılıklı aynalarda görüntüsü çoğalır. Birçok Kane vardır, yanında kimse yoktur.
+### Son sahneler
+- Rosebud, çocukluğundaki kızağın adıdır. Kızak fırında yanar, sırrı yalnızca izleyici öğrenir.
+- Kızak, yitirilen masumiyetin ve güvenin simgesidir. Kar küresi de öyledir: Kar görünür, ama camın içindedir.
+- Yine de sır çözülünce Kane çözülmez. Bir insandan eşya, haber ve anı kalır, bunların toplamı o insanı vermez.
 ## Hatırla
 - Yönetmen: Orson Welles, ABD, 1941
 - Oyuncular: Orson Welles (Kane), Joseph Cotten (Leland), Dorothy Comingore (Susan), Everett Sloane (Bernstein), Agnes Moorehead (Mary Kane), William Alland (Thompson)

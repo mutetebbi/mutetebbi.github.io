@@ -1,10 +1,10 @@
 {
-"dosya": "4d7342428d50549ed1c60afb9a6006c616d20495bdabc764597e8eabe75800b6",
+"dosya": "99dea291aa688eacc1eac3d181f345c607df0c77ba7d4670ce01ff65eb99fd2b",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Şarlo'nun son ara yazısı kelimesi kelimesine bu, kızın çabalamanın yararını sorması üzerine söylüyor"
+"kanit": "Şarlo'nun son ara yazısı aynen budur"
 },
 "2": {
 "tur": "yorum"
@@ -12,357 +12,224 @@
 "3": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Son sözü birlikte idare edecekleri; bir çözümden söz etmiyor"
+"kanit": "Birlikte idare edeceklerini söyler, çözümden söz etmez"
 },
 "4": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Buhran koşullarından esinlenen filmde bant işçisi sinir krizi geçirip hastaneye götürülüyor"
+"kanit": "Bant işçisi sinir krizi geçirip hastaneye götürülür, film Buhran koşullarından esinlenir"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Yetim kız ekmek çaldıktan sonra polisten kaçarken Şarlo'yla karşılaşıyor"
+"kanit": "Kız ekmek çaldıktan sonra kaçarken Şarlo'yla karşılaşır"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Kulübe, mağaza, fabrika ve kafe boyunca iş ve barınak arıyorlar"
+"kanit": "Kulübe, mağaza, fabrika ve kafe boyunca iş ve barınak ararlar"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Chaplin yazan, yöneten, müziği yapan ve Tramp rolünü oynayan kişi"
+"kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+"kanit": "1889 doğumlu; çocukluğu Londra'da yoksullukla geçer, yedi yaşında Lambeth düşkünlerevine gönderilir; müzikhollerde turneye çıkar, sahne oyuncusu ve komedyen olur"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "1934'te ilk sesli filmi olarak hazırlanıyor, diyaloglu senaryo yazılıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+"kanit": "Filmlerinin çoğunu yazar, yönetir, kurgular ve besteler; görsel olarak yalın bulunur, kamera oyuncuyu çekmek içindir, jestleri ayırt edici üslubudur"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Ses denemeleri bırakılıp sessiz biçime dönülüyor"
+"kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+"kanit": "Şarlo kostümüyle Şubat 1914'te görünür; yoksuldur, kötü davranılır, iyi kalpli kalır, yetkililere karşı gelir; Chaplin onu onurlu bir adam diye tanımlar"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Karakter konuşursa evrensel çekiciliğini yitireceğine inanıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+"kanit": "Acıklı olanla kaba güldürüyü birleştirir; Chaplin alayı bir meydan okuma tavrı olarak açıklar"
 },
 "11": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Avrupa turunda gördüğü Buhran koşullarından etkileniyor"
+"kanit": "Chaplin'in Şarlo olarak son oyunudur, karakter sanayi dünyasında tutunmaya çalışır; siyasi iletiler Chaplin'in Vikipedi sayfasındadır"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Gandhi'yle modern teknoloji üzerine konuşması esin kaynakları arasında anlatılıyor"
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Patron ekrandan emir verir, satıcının sesi plaktan gelir; filmin sessiz biçimde çekildiği Vikipedi'dedir"
 },
 "13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Yalnızca kâr gözeten makineleşmenin insanları işsiz bıraktığını kabul ediyor"
+"kanit": "Chaplin'in sesinin duyulduğu ilk filmdir, uydurma sözlü bir şarkı söyler"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Çoğu saniyede 18 kare çekilip 24 kareyle gösterilir, güldürü daha telaşlı görünür"
 },
 "15": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Eşzamanlı ses efektleri ve az konuşmayla sessiz biçimde çekilmiş"
+"kanit": "Fabrika, hapishane, mağaza ve kafe bölümleri art arda gelir"
 },
 "16": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Patron ekrandan emir veriyor, yemek makinesini plaktaki satıcı sesi tanıtıyor"
+"kanit": "Jenerikte altıya yaklaşan bir saat vardır"
 },
 "17": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Chaplin'in sesinin duyulduğu ilk film, uydurma sözlü şarkıda"
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "İtişen koyunlar metrodan çıkan işçilere bağlanır"
 },
 "18": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Somun sıkar, krize girince her şeyi sıkmaya kalkar"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Çoğu saniyede 18 kare çekilmiş, 24 kareyle gösteriliyor"
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Makine onu yutar"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Bu hızda hareketler daha telaşlı görünüyor"
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Yemek makinesi denenir, patron pratik bulmadığı için geri çevirir"
 },
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Chaplin yalnızca kârı gözeten makineleşmenin insanları işsiz bıraktığını kabul eder, teknolojiye karşıtlığı ise anlamaz"
 },
 "22": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Jenerikte altıya yaklaşan bir saat kadranı var"
+"kanit": "Gizlice sigara içerken tuvaletteki ekrandan patron onu azarlar ve işe dönmesini söyler"
 },
 "23": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Ağılda itişen koyunlar metrodan çıkan işçilere geçişle bağlanıyor"
+"tur": "yorum"
 },
 "24": {
-"tur": "yorum"
-},
-"25": {
-"tur": "yorum"
-},
-"26": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Bant üzerinde somun sıkıyor"
+"kanit": "Kamyondan düşen bayrağı alınca gösterinin lideri sanılıp tutuklanır"
+},
+"25": {
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode2.html",
+"kanit": "Af çıkınca biraz daha kalıp kalamayacağını sorar"
+},
+"26": {
+"tur": "yorum"
 },
 "27": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Bölümün hızı artırılıyor; tuvaletteki ekrandan patron işe dönmesini söylüyor"
+"kaynak": "https://www.filmsite.org/mode2.html",
+"kanit": "Kız ekmek alır; soyguncular hırsız değil aç olduklarını söyler, Big Bill eski iş arkadaşıdır"
 },
 "28": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Billows yemek yedirme makinesi deneniyor, kısa devre yapıp çıldırıyor"
+"tur": "yorum"
 },
 "29": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Patronun gerekçesi makinenin pratik olmaması"
+"kaynak": "https://www.filmsite.org/mode2.html",
+"kanit": "Kaldırımda ev hayali kurarlar, portakal koparılır, inek kapıda süt verir"
 },
 "30": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Makine onu yutuyor, bant geri çevrilince çıkıyor"
+"kaynak": "https://www.filmsite.org/mode2.html",
+"kanit": "Gözü bağlı, korkuluksuz balkonun kenarında paten kayar"
 },
 "31": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Anahtarlarla her şeyi sıkıp çılgın bir bale yapıyor, sinir krizi teşhisiyle götürülüyor"
+"kaynak": "https://www.filmsite.org/mode2.html",
+"kanit": "Kiriş başına düşer, masa çöker, yine de cennet der"
 },
 "32": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode3.html",
+"kanit": "Kafede kız dans eder, Şarlo işe alınır, görevliler kızı almaya gelir"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Chester Conklin'in oynadığı makinist makineye sıkışıyor; Vikipedi Şarlo'nun yeniden açılan fabrikada makinist yardımcısı olduğunu, Conklin'in makinisti oynadığını yazıyor"
+"kaynak": "https://www.filmsite.org/mode3.html",
+"kanit": "Kız denemenin yararını sorar, Şarlo gülümsemesini ister"
 },
 "34": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Sıkışan adamın ağzına huni yardımıyla kahve döküyor"
+"kaynak": "https://www.filmsite.org/mode3.html",
+"kanit": "Öteki filmlerdeki veda yürüyüşleri genellikle yalnızdır, burada kol kola yürürler"
 },
 "35": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Charlie Chaplin'in 1936 tarihli Amerikan filmi"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Kamyondan düşen kırmızı bayrağı alınca komünist gösterinin lideri sanılıp tutuklanıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Beş oyuncu aynı rollerle sayılır"
 },
 "37": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Tuzluktaki kokaini bilmeden alıyor, firarı bozuyor, özel hücre veriliyor"
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Ira H. Morgan ve Roland Totheroh"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Af çıkınca biraz daha kalıp kalamayacağını soruyor"
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Aşk temasına sonradan söz yazılır, Smile olur"
 },
 "39": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Film Büyük Buhran yıllarında geçer"
 },
 "40": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+"kanit": "Avrupa turu ve Gandhi ile teknoloji konuşması"
 },
 "41": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Ekrandaki patron ve plaktaki satıcı; Şarlo'nun sesinin şarkıda duyulduğu Vikipedi'dedir"
 },
 "42": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Babası sokaktaki kargaşada öldürülüyor, kız fırın arabasından ekmek alıyor"
+"tur": "yorum"
 },
 "43": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Hırsızlığı kendisinin yaptığını söylüyor, bir tanık yalanlıyor"
+"kaynak": "https://www.filmsite.org/mode.html",
+"kanit": "Koyunlar, makinenin yuttuğu işçi ve yemek makinesi; paten ile şarkı sonraki bölümlerdedir"
 },
 "44": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Soyguncular hırsız olmadıklarını, aç olduklarını söylüyor"
+"tur": "yorum"
 },
 "45": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Big Bill çelik fabrikasından iş arkadaşını tanıyor"
+"kanit": "Kaldırımdaki hayal ile kirişi düşen kulübe"
 },
 "46": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/mode3.html",
+"kanit": "Şafakta kol kola yola çıkarlar"
 },
 "47": {
-"tur": "yorum"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Bir yerleşim bölgesinde kaldırım kenarında oturup ev hayali kuruyorlar"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Hayalde portakal koparıyor, kapıya çağrılan inekten taze süt geliyor"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Kapıyı kapatınca kiriş başına düşüyor, dayandığı masa çöküyor"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Şarlo burası için \"It's Paradise\" diyor"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Mağazanın bekçisi olduğu gece kızı içeri alıyor"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Kız beyaz kürk giyiyor, Şarlo gözü bağlı paten yapıyor"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Korkuluğu olmayan balkon kenarına gittikçe yaklaşıyor"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Kız kafede dans ediyor, Şarlo'ya iş bulduğunu söylüyor"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Sözlerin yazılı olduğu kolluklar fırlayınca anlamsız sözler uyduruyor"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Kafe sahibi sürekli iş veriyor"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Görevliler kızı almaya geliyor, ikisi kaçıyor"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Şafakta yol kenarında kız denemenin ne yararı olduğunu soruyor; Vikipedi umutsuzluğa kapıldığını yazıyor"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Gülümsemeyi gösteriyor, dudak okuma notu \"Smile! C'mon!\" dediğini belirtiyor"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Yazı öteki filmlerdeki veda yürüyüşlerinin genellikle yalnız olduğunu söylüyor"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Kol kola gün doğumuna yürüyorlar"
-},
-"65": {
-"tur": "yorum"
-},
-"66": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Charlie Chaplin'in yönettiği 1936 tarihli Amerikan filmi"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Oyuncu listesi beş oyuncuyu bu rollerle veriyor: Conklin makinist, Garcia şirket başkanı, Bergman kafe sahibi"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Görüntü yönetmenleri Ira H. Morgan ve Roland Totheroh"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Aşk temasına sonradan söz yazılıyor ve \"Smile\" oluyor"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Film 1930'ların Büyük Buhran yıllarında geçiyor"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Avrupa turu ve Gandhi'yle teknoloji konuşması"
-},
-"72": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Ekrandaki patron ve plaktaki satıcı burada; Şarlo'nun sesinin şarkıda duyulduğu Vikipedi'de"
-},
-"73": {
-"tur": "yorum"
-},
-"74": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode.html",
-"kanit": "Koyunlar, makinenin yuttuğu işçi ve yemek makinesi burada; paten ile şarkı 2. ve 3. bölümde"
-},
-"75": {
-"tur": "yorum"
-},
-"76": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode2.html",
-"kanit": "Kaldırımda kurulan hayal ile kirişi düşen, masası çöken kulübe"
-},
-"77": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/mode3.html",
-"kanit": "Şafakta kol kola yola çıkıyorlar"
-},
-"78": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
-"kanit": "Little Tramp olarak son rolü; film Nazi Almanyası'nda yasaklanıyor"
+"kanit": "Şarlo olarak son rolüdür, film Nazi Almanyası'nda yasaklanır"
 }
 },
 "degisen": [
-"İşini yitirir -> hastaneye düşer (kaynaktaki sıra sinir krizi ve hastane)",
-"Sonraki fabrikada makinist dişlilere sıkışır, Şarlo huniyle besler -> Yeniden açılan fabrikada makinist makineye sıkışır, huniyle kahve içirir (görev iki kaynakta makinist, huni yalnızca kahve için)",
-"Kirişler ve masalar devrilir -> bir kiriş başına düşer, yaslandığı masa çöker",
-"Sözleri yazdığı kolluklar -> sözleri taşıyan kolluklar (Fransızca Vikipedi'ye göre sözleri kız yazıyor)",
-"Şafakta kız ağlar -> umudunu yitirir (ağlama doğrulanamadı)",
-"Devrilen kulübe -> dökülen kulübe",
-"Kaynakçaya Fransızca Vikipedi eklendi"
+"Oyunculuğu müzikhollerde öğrenir. -> Müzikhollerde ve tiyatroda sahneye çıkarak yetişir. (kaynak ikisini birlikte verir)",
+"1889'da Londra'da doğar. Yoksul büyür, yedi -> 1889 doğumlu. Londra'da yoksul büyür, yedi (doğum yerinin resmî kaydı yok)",
+"Filmlerini kendisi yazar, yönetir ve kurgular, müziklerini de besteler. -> Filmlerinin çoğunu kendisi yazar, yönetir ve kurgular, müziklerini de besteler. (kaynak 'çoğu' der)",
+"Siyaset giderek filmlerinin merkezine gelir. -> Kariyerinin ilerleyen yıllarında filmleri açık siyasi iletiler taşır. (kaynağın söylediği kadarı)",
+"Güldüren telaş, bandın dayattığı hızın kendisidir. -> Güldüren telaş, bandın dayattığı hızı andırır. (yorum kesin söylenmişti)"
 ]
 }

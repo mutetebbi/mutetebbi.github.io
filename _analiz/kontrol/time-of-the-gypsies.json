@@ -1,20 +1,20 @@
 {
-"dosya": "0b52e8d674585a3cd9a04a8450ebe023f1ce315ccc1a1ea5d85a158379422029",
+"dosya": "1315fcfc12e70f0aef5e0b89d3c78bb6af442afaf46adeac0f9bb6f303946961",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Büyükannenin Romanca sözü ve İngilizcesi: kan sırdır, kan güçtür"
+"kanit": "Büyükannenin Romanca sözü: kan sırdır, kan güçtür"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Söz kanı sır ve güç olarak adlandırıyor"
+"kanit": "Söz kanı, yani aile bağını sır ve güç olarak adlandırır"
 },
 "3": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Oğlunun Perhan'ın güçlerini aldığına işaret ediliyor; büyükannenin de iyileştirme gücü var"
+"kanit": "Oğlunun Perhan'ın güçlerini aldığı yazar; büyükanne de iyileştirir"
 },
 "4": {
 "tur": "olgu",
@@ -24,115 +24,123 @@
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Danira'nın bacağı için yola çıkılıyor, Perhan Milano'da Ahmed'in işine giriyor"
+"kanit": "Danira'nın bacağı için yola çıkılır, Perhan Milano'da Ahmed'in işine girer"
 },
 "6": {
 "tur": "yorum"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Senaryo Kusturica ve Gordan Mihić"
+"kaynak": "https://en.wikipedia.org/wiki/Emir_Kusturica",
+"kanit": "24 Kasım 1954 Saraybosna; 1978'de Prag'daki FAMU'dan mezun; en az 2000'e kadar kendini öncelikle Yugoslav olarak tanımlar. Filmlerinin Yugoslavya'nın tarihini ve insanlarını yaşattığı HKIFF sayfasında"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Kusturica çocuk kaçırma haberinden yola çıkmış"
+"kaynak": "https://www.metrotimes.com/arts/balkan-visionary-2256329/",
+"kanit": "Toplu şölenler, havada süzülen gelinler, sürekli müzik ve şarkı yinelenen öğelerdir; düğünler ve hayvanlar HKIFF sayfasında"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Reuters Aralık 1985'te çocukları Amerikalılara ve İtalyanlara satan çetenin yakalandığını duyurmuş"
+"kaynak": "https://www.metrotimes.com/arts/balkan-visionary-2256329/",
+"kanit": "Yugoslav tarihinin felaketini gülünç bir dille anlatır; gülme dogmatizm ve bağnazlıkla alay eder, film bir direnme eylemi sayılır"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Kusturica'nın haberi öğrenip filme temel aldığı anlatılıyor; senaryo ortaklığı Vikipedi'de"
+"kaynak": "https://cinefan.hkiff.org.hk/en/programme/emir-kusturica-the-magical-surrealist",
+"kanit": "Filmlerinde sık sık toplumun kenarındaki kişiler vardır; yakınların ihanetinin toplumları parçalayabildiği Metro Times'ta Babam İş Gezisinde üzerinden anlatılır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Yalnız gerçekçi bir film istemediği ve biçimi değiştirmek gerektiği sözü aktarılıyor"
+"kaynak": "https://www.metrotimes.com/arts/balkan-visionary-2256329/",
+"kanit": "Büyüme hikâyesi: Perhan kayıp, sömürü ve ihanetle karşılaşır"
 },
 "12": {
 "tur": "olgu",
 "kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Hancock büyülü öğeleri oldukça gereksiz buluyor"
+"kanit": "Film neredeyse tümüyle Romanca, oyuncular neredeyse tümüyle Roman"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Roman tarihi hakkında bilgilendirme fırsatının kullanılmadığını, suça yönelmenin açıklanmadığını yazıyor"
+"kaynak": "https://www.rogerebert.com/reviews/time-of-the-gypsies-1990",
+"kanit": "Nesneleri uzaktan oynatma ve havada süzülen insanlar"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Reuters Aralık 1985'te çocukları çalıp satan çetenin yakalandığını duyurur; Kusturica yalnız gerçekçi film istemez, biçimi değiştirmek gerektiğini söyler"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Film neredeyse tümüyle Romanca, oyuncular neredeyse tümüyle Roman"
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Müzik Goran Bregović; etkisine dair cümleler yorumdur"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/time-of-the-gypsies-1990",
-"kanit": "Perhan'ın nesneleri uzaktan oynattığı, insanların havada süzüldüğü yazıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Dom za vešanje, asılmak için ev"
 },
 "17": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/time-of-the-gypsies-1990",
-"kanit": "Şölen, kavga, düğün ve cenazelerde büyü ile aldatma arasına çizgi çekilmediğini yazıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Kumarda kaybeder, evi ip ve kamyonla kaldırır, yağmur ailenin üstüne yağar"
 },
 "18": {
 "tur": "yorum"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/time-of-the-gypsies-1990",
-"kanit": "Zenginliğin ilk izleyişte izi kaybettirebileceğini yazıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Anne evliliği reddeder; nedenler arasında Perhan'ın işi ve birikimi olmaması vardır"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/time-of-the-gypsies-1990",
-"kanit": "Hikâyeyi yüzeyinden daha az özgün buluyor, Dickens ve Victoria melodramıyla anıyor"
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Ahmed çocukları İtalyanlara satarak, dilendirerek ve hırsızlık yaptırarak zenginleşir"
 },
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Khatidža Roberto'yu iyileştirir, karşılığında Danira'nın bacağının tedavisini ister"
 },
 "22": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Danira ameliyat edilmez, dilenmeye zorlanır; söz verilen ev yapılmaz"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Kâğıt oyununda giysilerini kaybediyor"
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Ahmed aslen o köydendir; ikinci cümle yorumdur"
 },
 "24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Khatidža'yı para saklamakla suçluyor, evi ip ve kamyonla kaldırıyor"
+"kanit": "Dövülür, çalmaya başlar, Ahmed onu başa geçirir"
 },
 "25": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Yağmur Perhan, Khatidža ve Danira'nın üstüne yağarken ev asılı kalıyor"
+"kanit": "Çocuğun kendisinden olduğunu reddeder; bebeğin satılması koşuluyla evlenirler"
 },
 "26": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Khatidža iyileştiriyor, Perhan'ın telekinezi gücü var"
+"kanit": "Azra doğumda, gelinliğiyle havada asılıyken ölür"
 },
 "27": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Danira'nın bacağı hiç ameliyat edilmez; yorum"
 },
 "28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Anne evliliği reddediyor, Perhan'ın işi ve birikimi yok"
+"kanit": "Çatalla Ahmed'i öldürür, Ahmed'in yeni karısı da onu öldürür"
 },
 "29": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Perhan Sloven bir askerin evlilik dışı oğlu"
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Roman tarihi ve suça yönelme nedenleri açıklanmaz; gizemin gerçeğin yerine geçtiği eleştirilir"
 },
 "30": {
 "tur": "yorum"
@@ -140,51 +148,55 @@
 "31": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Ahmed'in oğlu Roberto'yu iyileştirip Danira'nın bacağının tedavisini istiyor"
+"kanit": "Küçük Perhan babasının gözlerindeki altınları alıp yağmurda kaçar"
 },
 "32": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Tedavi Ljubljana'daki hastanede olacak, Ahmed Perhan'ı Milano'ya ikna ediyor"
+"tur": "yorum"
 },
 "33": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Merdžan peşinden gider, sonra vazgeçip kiliseye koşar; kalan iki cümle yorumdur"
 },
 "34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Danira dilenmeye zorlanıyor"
+"kanit": "Yönetmen Kusturica, 1988, Yugoslavya"
 },
 "35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Ahmed'in söz verdiği evin yapılmadığı yazıyor"
+"kanit": "Dujmović, Todorović, Adžović, Trpkova, Hasimović, Sali rolleriyle listede"
 },
 "36": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Senaryo Kusturica ve Gordan Mihić"
 },
 "37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Dövülüyor ve çamurda sürükleniyor"
+"kanit": "Görüntü yönetmeni Vilko Filač"
 },
 "38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Hırsızlığa başlıyor, Sadam'ın ihanetinden sonra Ahmed onu başa geçiriyor"
+"kanit": "Müzik Goran Bregović"
 },
 "39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Azra hamile, bebek tartışma konusu oluyor"
+"kanit": "Özgün ad Dom za vešanje, asılmak için ev"
 },
 "40": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Bebeğin kendisinden olduğuna inanmıyor, satılması koşuluyla evleniyorlar"
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Çetenin yakalanması Aralık 1985'te haber olur"
 },
 "41": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
+"kanit": "Film neredeyse tümüyle Romanca"
 },
 "42": {
 "tur": "yorum"
@@ -192,153 +204,27 @@
 "43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Düğün gecesi çocuğun ikisinin olduğunu söylüyor"
+"kanit": "Kaldırılan ev, gelinlikle havada kalan Azra, çatalla öldürme"
 },
 "44": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Doğumun ardından gelinliğiyle havada asılıyken ölüyor; Hancock da doğumda öldüğünü yazıyor"
+"tur": "yorum"
 },
 "45": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
+"kanit": "Ahmed ve Perhan ölür, küçük Perhan altınları alır"
 },
 "46": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Dört yıl sonra Roma'da oğlunu buluyor ve kabul ediyor"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Akordeon alacağına söz verip Ahmed'in düğününe gidiyor"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Telekineziyle yönettiği çatalla Ahmed'i öldürüyor"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Ahmed'in yeni karısı Perhan'ı öldürüyor"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Azra gelinliğiyle ölüyor, Ahmed kendi düğününde öldürülüyor"
-},
-"51": {
-"tur": "yorum"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Akordeon sözünden sonra düğünde öldürülüyor"
-},
-"53": {
-"tur": "yorum"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Gözlerinin üstünde altın paralar var; Hancock da yazıyor"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Küçük Perhan paraları alıp yağmurda kaçıyor"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Peşinden gidiyor, durup yakındaki kiliseye koşuyor"
-},
-"57": {
-"tur": "yorum"
-},
-"58": {
-"tur": "yorum"
-},
-"59": {
-"tur": "yorum"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Yönetmen Kusturica, 1988, Yugoslavya'nın Oscar adayı"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Altı oyuncu ve rol eşleşmesi listede aynı"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Kusturica ve Mihić"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Künyede görüntü yönetmeni Vilko Filač"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Goran Bregović; The Arts Desk de anıyor"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Özgün ad Dom za vešanje, sözcük anlamı asılmak için ev"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Çetenin yakalanması Aralık 1985'te haber olmuş"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://www.oocities.org/~patrin/timeofthegypsies.htm",
-"kanit": "Film neredeyse tümüyle Romanca"
-},
-"68": {
-"tur": "yorum"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Kaldırılan ev, gelinlikle havada kalan Azra ve çatalla öldürme anlatılıyor"
-},
-"70": {
-"tur": "yorum"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Ahmed ve Perhan ölüyor, küçük Perhan altınları alıyor"
-},
-"72": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Time_of_the_Gypsies",
-"kanit": "Kusturica Cannes'da en iyi yönetmen ödülünü almış; Ebert de yazıyor"
+"kaynak": "https://en.wikipedia.org/wiki/Emir_Kusturica",
+"kanit": "Cannes'da en iyi yönetmen ödülü"
 }
 },
 "degisen": [
-"soru: Yoks -> replik:  | Kan sırdır, kan güçtür. | Khatidža\nneden: Büyükannenin sözü kan bağını hem giz hem güç sayar. Filmin sonunda Perhan'ın adını taşıyan oğlu da onun yarım kalan hayatını devralır.\nsoru: Yoks (kaynağa göre)",
-"https://www.rogerebert.com/reviews/time-of-the-gypsies-1990 -> https://www.rogerebert.com/reviews/time-of-the-gypsies-1990 ; The Arts Desk | https://theartsdesk.com/node/70022/view (kaynağa göre)",
-"ise büyü numaralarını gereksiz bulur. Ona göre film, Romanların kölelik geçmişini ve bu insanları suça iten nedenleri açıklamaz. -> ise büyülü öğeleri gereksiz bulur. Ona göre film, izleyiciye Roman tarihini tanıtma fırsatını kullanmaz ve Ahmed ile Perhan'ı suça iten nedenleri açıklamaz. (kaynağa göre)",
-"### Gelin daha başta yalnız kalır\n> Film, gelinliğiyle ortada kalmış öfkeli bir kadınla açılır. Kocası sarhoş olup bir el arabasında sızmıştır. Sahne gülünçtür, ama bir uyarı da taşır. Bu filmde düğün mutluluğa açılmaz. Azra gelinliğiyle ölecek, Ahmed'in düğünü de kanla bitecektir. -> (çıkarıldı) (kaynağa göre)",
-"Bir askerin evlilik dışı oğlu -> Sloven bir askerin evlilik dışı oğlu (kaynağa göre)",
-"Perhan kardeşine Ljubljana'ya kadar eşlik eder, ama Ahmed onu Milano'ya gelmeye ikna eder. -> Danira'nın Ljubljana'da bir hastaneye yatması gerekir, ama Ahmed Perhan'ı Milano'ya gelmeye ikna eder. (kaynağa göre)",
-"Danira ameliyat edilmez, Ahmed için dilendirilir. Yapılacağı söylenen ev de yapılmaz. -> Danira, Ahmed'in düzeninde dilenmeye zorlanır. Perhan'a yapılacağı söylenen ev de yapılmaz. (kaynağa göre)",
-"Perhan Milano'da dövülür ve çamurda sürüklenir. -> Perhan dövülür ve çamurda sürüklenir. (kaynağa göre)",
-"Eve döndüğünde Azra hamiledir. Perhan önce çocuğun kendisinden olduğunu kabul etmez ve bebeğin satılması koşuluyla evlenir. -> Azra hamiledir. Perhan çocuğun kendisinden olduğuna inanmaz ve bebeğin satılması koşuluyla evlenir. (kaynağa göre)",
-"Gelinliğiyle havaya yükselir ve doğum yaparken ölür. -> Doğumda, gelinliğiyle havada asılıyken ölür. (kaynağa göre)",
-"Perhan'ı başkalarından ayıran güç artık -> Bu filmde düğün mutluluğa açılmaz: Azra gelinliğiyle ölmüştür, Ahmed'in düğünü de kanla biter. Perhan'ı başkalarından ayıran güç artık (kaynağa göre)",
-"1989 Cannes Film Festivali'nde -> Cannes Film Festivali'nde (kaynağa göre)",
-"Filmin sonunda Perhan'ın adını taşıyan oğlu da onun yarım kalan hayatını devralır. -> Filmde aile, yoksulluğu da olağanüstü güçleri de kuşaktan kuşağa taşır. (kaynağa göre)",
-"içinde Khatidža'yı para -> içinde büyükanne Khatidža'yı para (kaynağa göre)",
-"bir hastaneye yatması gerekir -> bir hastanede tedavi görmesi gerekir (kaynağa göre)"
+"Merdžan kiliseye koşar ama cevap gelmez -> kiliseye yönelir (cevap gelmediği kaynakta yok)",
+"Ahmed topluluğa dışarıdan gelen bir düşman sayılmaz -> aslında aynı köydendir (Patrin)",
+"Bu güç ancak intikamda işe yarar -> sonunda intikam için kullanılır",
+"artık var olmayan bir ülkenin içinden konuşur -> bu ülkenin tarihini ve insanlarını anlatır",
+"küçük ihanet bütün topluma yayılır -> yakınların ihaneti bir toplumu da parçalayabilir"
 ]
 }

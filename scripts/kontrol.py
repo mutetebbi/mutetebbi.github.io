@@ -1,6 +1,7 @@
 """Film analizlerinin yayin oncesi kontrolu. Onaysiz ya da onaydan sonra degismis analiz siteye alinmaz.
 
   python3 scripts/kontrol.py liste DOSYA.md            metni numarali cumlelere ayirir
+  python3 scripts/kontrol.py bicim DOSYA.md            duzen kurallarina bakar
   python3 scripts/kontrol.py onay  DOSYA.md RAPOR.json raporu denetler, gecerse onayi yazar
 
 Rapor: {"cumleler": {"1": {"tur": "olgu", "kaynak": "https://...", "kanit": "kaynakta ne yaziyor"},
@@ -55,6 +56,38 @@ def onayli(path):
         return False
 
 
+def bicim(path):
+    """Duzen kurallari: madde madde yazim, kisa basliklar, metinde elestirmen adi yok."""
+    head, _, body = open(path, encoding="utf-8").read().strip().partition("\n\n")
+    metin, _, hatir = body.partition("## Hatırla")
+    err = []
+    if "## Yönetmen: " not in metin:
+        err.append("ilk bölüm '## Yönetmen: Adı Soyadı' olmalı")
+    if re.search(r"^> ", metin.split("## Film analizi")[0] + re.split(r"^## (?!Film analizi|Yönetmen|Anlatım)", metin, flags=re.M)[0], re.M):
+        err.append("paragraf yerine madde kullanılmalı")
+    n = len(re.sub(r"^(#+|-|>) ", "", metin, flags=re.M).split())
+    if n > 580 or n < 330:
+        err.append(f"Hatırla'dan önceki metin {n} kelime, 380-560 olmalı")
+    alt = re.findall(r"^### (.+)$", metin, re.M)
+    if not 4 <= len(alt) <= 8:
+        err.append(f"{len(alt)} alt başlık var, 5-7 olmalı")
+    err += [f"başlık uzun: {x}" for x in alt if len(x.split()) > 6]
+    kaynak = re.search(r"^kaynakca: (.*)$", head, re.M)
+    kunye = "\n".join(re.findall(r"^- (?:Yönetmen|Oyuncular|Görüntü|Müzik|Senaryo|Kaynak eser|Çıkış noktası|Kurgu): .*$", hatir, re.M))
+    adlar = {"Ebert", "Filmsite", "PopMatters", "MUBI", "Criterion"}
+    for x in kaynak[1].split(" ; ") if kaynak else []:
+        ad = x.split("|")[0].split(",")[0].split()
+        if 2 <= len(ad) <= 4 and all(w[0].isupper() for w in ad):
+            adlar.add(ad[-1])
+    yazi = body + "\n" + "\n".join(re.findall(r"^(?:ozet|neden|soru): .*$", head, re.M))
+    for ad in sorted(adlar):
+        if re.search(rf"(?<!\w){re.escape(ad)}(?!\w)", yazi) and ad not in kunye and ad not in head.split("\n")[0]:
+            err.append(f"metinde eleştirmen ya da yayın adı var: {ad}")
+    if re.search(r"\b[Ee]leştirmen(?:e|in|ler|lere|lerin)?\b(?! olarak)", yazi):
+        err.append("metinde 'eleştirmen' göndermesi var")
+    return err
+
+
 def denetle(path, rapor):
     err, satir = [], cumleler(path)
     notlar = "\nhazirlik:" in open(path, encoding="utf-8").read()
@@ -82,12 +115,15 @@ def denetle(path, rapor):
 
 
 def main():
-    if len(sys.argv) < 3 or sys.argv[1] not in ("liste", "onay"):
+    if len(sys.argv) < 3 or sys.argv[1] not in ("liste", "bicim", "onay"):
         sys.exit(__doc__)
     path = os.path.abspath(sys.argv[2])
     if sys.argv[1] == "liste":
         for i, x in enumerate(cumleler(path), 1):
             print(f"{i}. {x}")
+        return
+    if sys.argv[1] == "bicim":
+        print("\n".join(bicim(path)) or "biçim tamam")
         return
     with open(sys.argv[3], encoding="utf-8") as f:
         rapor = json.load(f)
@@ -95,7 +131,7 @@ def main():
     import analiz
     puan, bilgi, _, _ = analiz.veri()
     sozluk = analiz.load("_analiz/temalar.json", {})
-    err = analiz.oku(path, puan, bilgi, sozluk["temalar"], sozluk["etiketler"])[1] + denetle(path, rapor)
+    err = analiz.oku(path, puan, bilgi, sozluk["temalar"], sozluk["etiketler"])[1] + bicim(path) + denetle(path, rapor)
     if err:
         sys.exit("ONAYLANMADI\n" + "\n".join(err))
     hedef = onay_yolu(path)

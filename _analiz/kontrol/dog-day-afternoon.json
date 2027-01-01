@@ -1,15 +1,15 @@
 {
-"dosya": "75bc99e61f5fbc81eb8cf520a883f7cbd7c44214767a0bb61fb55020e8e511a9",
+"dosya": "23e75602371e845f3583b3cd17ddbaae1d6bfdd3b99db963ba5fc1a4a723dd6f",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Life, The Boys in the Bank, Kluge ve Moore, 22 Eylül 1972; filmin çalışma adı da bu"
+"kanit": "Kluge ve Moore'un Life dergisindeki The Boys in the Bank yazısı"
 },
 "2": {
 "tur": "olgu",
 "kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sonny üzerine gelen polislere art arda Attica diye bağırır"
+"kanit": "Sonny polislere art arda Attica diye bağırır"
 },
 "3": {
 "tur": "olgu",
@@ -17,350 +17,238 @@
 "kanit": "Haykırış Attica hapishane isyanına gönderme yapar"
 },
 "4": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Attica haykırışı kalabalıktan alkış alır"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "22 Ağustos'ta Brooklyn'de geçen banka soygunu, Sonny ve Sal; ad sıcak bir güne gönderme"
+"kanit": "22 Ağustos'ta Brooklyn'de banka soygunu, Sonny ve Sal"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Plan bozulunca çalışanlar rehin alınır, bina polisle çevrilir"
+"kanit": "Plan bozulur, çalışanlar rehin alınır, bina polisle çevrilir"
 },
 "7": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Suçlular medyaya malzeme olunca ünlüye dönüşür; Sonny bankanın önünde yıldız gibi"
+"kanit": "Medyanın ilgisiyle suçlu ünlüye dönüşür, Sonny yıldız gibi karşılanır"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "1972'deki gerçek banka soygunu"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "1924 doğumlu Amerikalı yönetmen; anne babası Yidiş tiyatrosundan, beş yaşında sahneye çıkar, 1950'de televizyon yönetmenliğine başlar, ilk filmi 1957'dedir"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Wojtowicz ve Naturile, 22 Ağustos 1972, Brooklyn, Chase Manhattan şubesi"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Değişmeyen konuları adaletin kırılganlığı, polis ve yozlaşmasıdır; hukuk ve adaletin yerine gelip gelmediği sorulur"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Rehine durumu on dört saatten fazla sürer"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Kahramanları bir gruba ya da kuruma başkaldıran, yalnız ve sıradan anti-kahramanlardır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Life 22 Eylül 1972; Pierson hikâyeyi Wojtowicz'in çevresinde kurar"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Filmin izleyiciyi vicdanının bir yönünü sınamaya zorladığını söyler"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Lumet sıcak ve sıkıcı bir gün duygusunu iletmek ister"
+"kaynak": "https://www.deepfocusreview.com/definitives/dog-day-afternoon",
+"kanit": "Lumet'in, tuhaf sayılanların sandığımız kadar tuhaf olmadığı sözünü aktarır; prova, tekrar ve göze batmayan kamera Lumet'in Vikipedi sayfasındadır"
 },
 "13": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "1972'deki gerçek soyguna dayanır; uzun merceklerle uzaktan çekilir, haber filmi görünümü istenir"
 },
 "14": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Yorumcular filmi Vietnam Savaşı ve Watergate sonrasına bağlar"
+"kaynak": "https://www.deepfocusreview.com/definitives/dog-day-afternoon",
+"kanit": "Lumet film müziği istemez; Amoreena açılış görüntülerinde çalar, kaynağının kaçış arabası olduğu sonra gösterilir"
 },
 "15": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Lumet belli sınırlar içinde doğaçlamaya izin verir"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Lumet film müziği kullanmamayı seçer"
+"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
+"kanit": "Sonny açıklanmaz ya da çözümlenmez, yalnızca sunulur"
 },
 "17": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Müzik eklerse olayın gerçekten yaşandığına inandıramayacağını düşünür"
+"kanit": "Kasada 1.100 dolar kalmıştır, Stevie cesaretini yitirip kaçar, duman dışarıda kuşku uyandırır"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Amoreena kaçış arabasının radyosunda duyulur"
+"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
+"kanit": "Sendikasız iş bulmanın zorluğunu ve veznedar maaşının düşüklüğünü anlatır"
 },
 "19": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Lumet uzaktan çekmek için uzun mercekler kullanır, haber filmi görünümü ister"
+"kanit": "Sonny pazarlık eder, Sal gerekirse öldürmeye hazır olduğunu söyler"
 },
 "20": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Lumet belli sınırlar içinde doğaçlamaya izin verir"
+"kaynak": "https://www.deepfocusreview.com/definitives/dog-day-afternoon",
+"kanit": "Attica 1971'deki kanlı hapishane olayıdır, söz dışarıdaki kalabalığa seslenir; Vikipedi alkış aldığını yazar"
 },
 "21": {
 "tur": "yorum"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Sonny açıklanmaz ya da çözümlenmez, yalnızca sunulur"
+"kaynak": "https://www.deepfocusreview.com/definitives/dog-day-afternoon",
+"kanit": "Gerçek Wojtowicz'i Vietnam gazisi diye tanıtır; Vikipedi yorumcuların filmi Vietnam ve Watergate sonrasına bağladığını yazar"
 },
 "23": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
+"kanit": "Pizzacı yıldız olduğunu bağırır, rehineler televizyonda olduklarını bilip saçlarını tarar"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Stevie cesaretini yitirip kaçar"
+"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
+"kanit": "Sonny sunucunun haftalığını sorar, öldüklerini söyler, yayının kesildiği bildirilir"
 },
 "25": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Günlük para alımından sonra gelirler, geriye 1.100 dolar kalmıştır"
+"tur": "yorum"
 },
 "26": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Seyahat çeklerinin kaydını çöp kutusunda yakar, duman dışarıda kuşku uyandırır, bina polisle çevrilir"
+"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
+"kanit": "Biseksüel olduğu duyulunca kalabalık karşı döner, sonra eşcinsel hakları savunucuları gelir"
 },
 "27": {
 "tur": "yorum"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Plan bozulunca paniğe kapılan soyguncular çalışanları rehin alır"
+"kaynak": "https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/",
+"kanit": "Sal televizyonda iki eşcinselden söz edildiğini duyar, Sheldon'dan bunun doğru olmadığını bildirmesini ister; Wikiquote'ta da bunu söylemeyi kesmelerini ister"
 },
 "29": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Astımlı güvenlik görevlisini iyi niyet göstergesi olarak bırakır"
+"kaynak": "https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/",
+"kanit": "Moretti durum karşısında güçsüzdür, polisler emrini dinlemez; Sheldon soğuk ve hesaplıdır, Sal'e yalan söyler"
 },
 "30": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sal gerekirse öldürmeye hazır olduğunu söyler"
+"kaynak": "https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/",
+"kanit": "Siyah görevli Howard üniformasına rağmen arabaya savrulup kelepçelenir, yazı bunu ırka dayalı önyargı diye niteler"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/",
+"kanit": "Rehineler soyguncularla yiyecek paylaşır ve onlara güvenmeye başlar"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Moretti Sonny'yi dışarıda pazarlık etmeye ikna eder"
+"kaynak": "https://www.deepfocusreview.com/definitives/dog-day-afternoon",
+"kanit": "Sonny soygunla Leon'un cinsiyet geçiş ameliyatını karşılamayı umar"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Üzerine gelen polislere Attica diye bağırır, ardından Attica'yı hatırlayın der; isyan Fransızca Vikipedi'de açıklanır"
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Leon ile telefonda konuşur, Leon kaçışa katılma önerisini geri çevirir"
 },
 "34": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Attica haykırışı alkış ve tezahürat alır"
+"kanit": "Vasiyetini yazdırır, hayat sigortası Angie ve Leon'a kalır"
 },
 "35": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
+"kanit": "Sal'e nereye gitmek istediği sorulur, Wyoming der"
 },
 "36": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Bankanın önünde hayranlarına çalan bir rock yıldızına benzetilir"
+"kaynak": "https://vaguevisages.com/2019/11/12/dog-day-afternoon-movie-essay-1975-film/",
+"kanit": "Sal vurulur, Sonny'nin susturulduğu yazılır; tutuklanması Vikipedi'dedir"
 },
 "37": {
 "tur": "yorum"
 },
 "38": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Sidney Lumet'in 1975 tarihli Amerikan filmi"
 },
 "39": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Pizza getiren kameralara el sallar ve yıldız olduğunu bağırır"
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Altı oyuncu aynı rollerle sayılır"
 },
 "40": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Televizyonda olduklarını bilen rehineler saçlarını tarar"
-},
-"41": {
-"tur": "yorum"
-},
-"42": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sunucu neden çalmak zorunda olduğunu, iş bulup bulamayacağını sorar"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sendikasız iş bulmak zordur, veznedar haftada yaklaşık 115 dolarla başlar; sunucunun haftalığını sorar"
-},
-"44": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "İçeridekilerin ölmekte olduğunu söyler, sunucu yayının kesildiğini bildirir"
-},
-"45": {
-"tur": "yorum"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://fr.wikipedia.org/wiki/Un_apr%C3%A8s-midi_de_chien",
-"kanit": "Sonny parayı Leon'un cinsiyet geçiş ameliyatı için ister; Ebert de paranın sevgilisinin ameliyatı için olduğunu yazar"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/dog-day-afternoon-1975",
-"kanit": "Biseksüel olduğu duyulunca kalabalık ona karşı döner, sonra eşcinsel hakları savunucuları gelip destekler"
-},
-"48": {
-"tur": "yorum"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Leon intihar girişiminden sonra Bellevue'de yatar; Pacino ile Sarandon'ın telefon konuşması"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Telefon konuşması doğaçlamadır"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Leon Sonny'nin kaçışa katılma önerisini geri çevirir"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sonny polise Leon'un işin içinde olmadığını söyler"
-},
-"53": {
-"tur": "yorum"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Annesi dışarıda onunla konuşur, teslim olmaya ikna edemez"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Vasiyetini bir rehineye yazdırır, hayat sigortası Angie ve Leon'a"
-},
-"56": {
-"tur": "yorum"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sonny Sal'e nereye gitmek istediğini sorar"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikiquote.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sal Wyoming der, Sonny oranın ülke olmadığını söyler"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Cazale Wyoming cevabını doğaçlar"
-},
-"60": {
-"tur": "yorum"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Murphy gizli tabancayla Sal'i başından vurur"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sonny hemen tutuklanır, rehineler serbest kalır"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Sonny yirmi yıl ceza alır, Leon New York'ta kadın olarak yaşar"
-},
-"64": {
-"tur": "yorum"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Yönetmen Sidney Lumet, 1975 yapımı Amerikan filmi"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Oyuncu listesinde altı ad ve rolleri aynen yer alır"
-},
-"67": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
 "kanit": "Senaryo Frank Pierson"
 },
-"68": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Kemper görüntü yönetmeni; uzun mercekler ve haber filmi görünümü"
+"kanit": "Kemper görüntü yönetmeni, uzun mercekler, haber filmi görünümü"
 },
-"69": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Kurgu Dede Allen, bu işle BAFTA alır"
+"kanit": "Kurgu Dede Allen"
 },
-"70": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Film müziği yok, araba radyosunda Amoreena"
+"kanit": "Film müziği yoktur, kaçış arabasının radyosunda Amoreena duyulur"
 },
-"71": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Lumet'nin sözüyle sıcak ve sıkıcı bir gün"
+"kanit": "Lumet sıcak ve sıkıcı bir gün duygusunu iletmek ister"
 },
-"72": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "22 Ağustos 1972 Brooklyn soygunu ve rehine durumu"
+"kanit": "22 Ağustos 1972 Brooklyn soygunu ve rehine krizi"
 },
-"73": {
+"46": {
 "tur": "olgu",
-"kaynak": "https://fr.wikipedia.org/wiki/Un_apr%C3%A8s-midi_de_chien",
-"kanit": "Attica isyanı; Vietnam ve Watergate bağı İngilizce Vikipedi'de"
+"kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+"kanit": "Vietnam ve Watergate sonrası; Attica isyanı Fransızca Vikipedi'de açıklanır"
 },
-"74": {
+"47": {
 "tur": "yorum"
 },
-"75": {
+"48": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Attica, telefon, vasiyet ve Wyoming sahneleri sayfada anlatılır"
+"kanit": "Attica, telefon, vasiyet ve Wyoming sahneleri anlatılır"
 },
-"76": {
+"49": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
 "kanit": "Sal vurulur, Sonny tutuklanır"
 },
-"77": {
+"50": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
-"kanit": "Kazandığı Oscar: En İyi Özgün Senaryo, Frank Pierson"
+"kanit": "Özgün senaryo Oscar'ını kazanır"
 }
 },
 "degisen": [
-"etiket \"tek mekân\" silindi (film sokakta ve havaalanında da geçer)",
-"Replik söyleyeni \"Sonny, kalabalığa\" -> \"Sonny\" (Wikiquote: polislere bağırır)",
-"Eleştirmenler -> Yorumcular",
-"\"Yalnızca\" radyoda Amoreena -> yalnızca sözü çıktı (tek şarkı olduğu kaynakta yok)",
-"Uzun mercek kararı Kemper -> Lumet (kaynak)",
-"Duman polisi getirir -> duman kuşku uyandırır, banka polisle çevrilir",
-"Sendika kartı -> sendikasız iş bulmanın zorluğu",
-"Söyleyince yayın kesilir -> sonra yayın kesilir (neden belirtilmiyor)",
-"FBI Leon'u konuşturur -> Leon telefonda konuşur (kimin bağladığı doğrulanamadı)",
-"\"Sonra\" vasiyet -> sıra bildiren söz çıktı"
+"Yönetmenliği canlı televizyon yayınlarında öğrenir. -> Sinemadan önce televizyonda yönetmenlik yapar. (canlı yayında 'öğrendiği' kaynakta yok)",
+"Kahramanları çoğu zaman bir gruba ya da kuruma tek başına karşı çıkan, kusurlu insanlardır. -> Kahramanları çoğu zaman bir gruba ya da kuruma başkaldıran, yalnız ve sıradan insanlardır. (kaynak 'kusurlu' demez, yalnız ve sıradan der)",
+"Özgün müzik yoktur. Tek bir şarkı, kaçış arabasının radyosundan duyulur. -> Özgün müzik yoktur. Açılıştaki şarkının kaçış arabasının radyosundan geldiği anlaşılır. (tek şarkı olduğu hiçbir kaynakta yok)",
+"Sokak bu yüzden soyguncunun yanında durur. Sonny'nin gerçek karşılığı da bir Vietnam gazisidir. -> Sokağın soyguncuya verdiği destek bu güvensizliği yansıtır. Sonny'nin gerçek hayattaki karşılığı ise bir Vietnam gazisidir. (neden-sonuç yumuşadı; gazilik bilgisi açıkça gerçek kişiye bağlandı)",
+"Sonny sunucuya kendisinin ne kazandığını ve içeride ölmekte olan insanları hatırlatır. Yayın kesilir. -> Sonny sunucuya ne kazandığını sorar, içeridekilerin ölmekte olduğunu söyler. Ardından yayın kesilir. (bulanık ifade, kaynakta soru)",
+"Haberde eşcinsel diye anılan Sal bunun düzeltilmesini ister. -> Televizyon soyguncuları iki eşcinsel diye tanıtınca Sal bunun düzeltilmesini ister. (haber ikisinden birlikte söz eder)",
+"Gün boyu herkesin dinlediği adam susar. -> Gün boyu sesini duyuran adam susturulmuştur. (kaynak 'susturulur' der, sonda kısa bir söz söyler)"
 ]
 }

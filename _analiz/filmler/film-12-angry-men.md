@@ -8,33 +8,44 @@ replik: I don't really know what the truth is. | Gerçeğin ne olduğunu aslınd
 neden: Film kesinliği değil, şüpheyi savunur. 8 numara gerçeği bildiğini hiç ileri sürmez, yalnızca bilmeden ölüm kararı vermeye karşı çıkar.
 soru: Emin olduğumuz şeylerin ne kadarı bilgi, ne kadarı alışkanlıktır?
 ozet: Yılın en sıcak gününde on iki jüri üyesi, babasını öldürmekle suçlanan bir gencin kaderini belirlemek için bir odaya kapanır. On biri karardan emindir, biri konuşmak ister. Film bu küçük itirazdan bir adalet tartışması çıkarır.
-kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957 ; Filmsite, 1. bölüm | https://www.filmsite.org/twelve.html ; Filmsite, 4. bölüm | https://www.filmsite.org/twelve4.html ; Wikipedia | https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957 ; Filmsite, 1. bölüm | https://www.filmsite.org/twelve.html ; Filmsite, 4. bölüm | https://www.filmsite.org/twelve4.html ; Wikipedia | https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film) ; Wikipedia, Sidney Lumet | https://en.wikipedia.org/wiki/Sidney_Lumet
 
-## Yönetmen ve bağlam
-> Hikâye gerçek bir deneyimden doğar. Reginald Rose 1954'te New York'ta bir adam öldürme davasında jüri üyeliği yapar, ardından bu oyunu yazar. Oyun aynı yıl televizyonda canlı yayımlanır. Sinemaya uyarlanırken yapımcılığı Rose ile Henry Fonda birlikte üstlenir.
-> Yönetmen Sidney Lumet de televizyondan gelir ve bu onun ilk sinema filmidir. Oyuncularla iki hafta prova yapar, çekimi de kısa sürede bitirir. Film Amerika'da gişede beklenen ilgiyi görmez, seyircisini sonradan televizyonda bulur.
+## Yönetmen: Sidney Lumet
+- 1924 doğumlu, Amerikalı. Yidiş tiyatrosundan gelen bir ailede büyür, çocukken sahneye çıkar. Sinemadan önce televizyonda yönetmenlik yapar.
+- Adaletin ne kadar kolay bozulduğunu anlatır. Mahkeme, polis ve devlet insanı korumak için vardır, ama onu ezebilir de.
+- Kahramanları çoğu zaman bir gruba ya da kuruma başkaldıran, yalnız ve sıradan insanlardır.
+- İyi bir filmin izleyiciyi kendi vicdanını sorgulamaya zorlamasını ister.
+- Uzun prova yapar, az tekrarla çeker, kamerayı öne çıkarmaz. İlk filmi olan 12 Kızgın Adam, bütün sinemasının temel sorusunu kurar: Tek bir kişi haksız bir kararı durdurabilir mi?
 ## Anlatım
-> Filmin neredeyse tamamı tek bir odada geçer. Lumet bu darlığı mercekle büyütür. İlk bölümde kamera göz hizasının üstündedir, ortada göz hizasına, sonda onun altına iner. Mercekler de giderek uzar. Tavan görünmeye başlar, duvarlar yaklaşıyor gibi olur.
-> Işık da değişir. Film parlak gün ışığıyla başlar, ışık üç ayrı düzenden geçer, son sahnede basamaklar yağmurdan ıslaktır. Tartışma başlarken duvardaki vantilatör çalışmaz. Seyirci tartışmayı izlerken odanın havasını da solur. Son planda Lumet geniş açıya geçer ve bunu seyirci sonunda nefes alsın diye yaptığını söyler.
+- Filmin neredeyse tamamı tek odada geçer. Kamera önce yukarıdan bakar, sonra göz hizasına, sonunda onun altına iner. Oda daralıyor gibi olur.
+- Mercekler uzadıkça duvarlar yaklaşır. Tartışmanın baskısı böylece mekânda duyulur.
+- Gün çok sıcaktır, odaya girildiğinde vantilatör çalışmaz. Bedenin rahatsızlığı, bir an önce karar verip gitme isteğini besler.
+- Jüri üyeleri numaralarıyla anılır. Onları adlarından çok düşünme biçimleriyle tanırız.
 ## Film analizi
-### Karar, konuşmadan önce verilmiştir
-> Yargıç, suçlu kararının idam anlamına geldiğini hatırlatır. Roger Ebert onun sesindeki bıkkınlığa dikkat çeker: Sonucu baştan biliyor gibidir. Odadaki ilk oylama da böyle geçer. On bir kişi suçlu der, 3 numara için dava zaten apaçıktır.
-> 8 numara sanığın suçsuz olduğunu bildiğini ileri sürmez, yalnızca konuşmak ister. Filmin ilk düşüncesi buradadır. Bir insanın hayatı söz konusuysa, emin olmak yetmez. Neden emin olduğunu da anlatabilmek gerekir.
-### Kanıt, bir insanın sözüdür
-> Yaşlı komşu, gencin tehdidini ve düşen bedenin sesini duyduğunu söylemiştir. 8 numara, o sırada geçen trenin böyle bir sözü bastıracağını anlatır. Sonra yaşlı adamın ayağını sürüyen yürüyüşünü odada taklit eder ve onun kapıya söylediği sürede varamayacağını gösterir.
-> Kesin sanılan bilgi böylece bir insanın gözüne, kulağına ve bacağına bağlanır. Şüphe için tanığın yalan söylemesi gerekmez. Yanılmış olabilmesi yeter.
-### Yoksul mahalle de bilgi verir
-> Sustalının nasıl kullanıldığını 5 numara bilir, çünkü o da yoksul ve şiddetli bir mahallede büyümüştür. Bıçağın aşağıdan yukarıya vurulduğunu anlatır. Yaranın yönü bu bilgiye uymaz.
-> Sanığa karşı kullanılan geçmiş, bu kez onu anlamanın yolu olur. Film, sınıf önyargısının yalnızca kırıcı olmadığını gösterir. Önyargı, gerçeğe giden bilgiyi de susturur.
-### Doğru oy da yanlış nedenle verilebilir
-> 7 numaranın aklı beyzbol maçındadır. Konuşmaktan bıktığını söyler ve oyunu suçsuza çevirir. Göçmen saatçi 11 numara, kendi tarafına bir oy kazandırdığı hâlde bunu yeterli bulmaz ve ona doğru bildiğini yapacak cesareti olup olmadığını sorar.
-> Film için oyların sayısı yetmez. Umursamadan verilen bir beraat, umursamadan verilen bir idam kadar boştur.
-### Nefret dinleyicisini yitirir
-> 10 numara yoksul mahallelerde yaşayanlara karşı uzun bir öfke konuşmasına başlar. Jüri üyeleri birer birer kalkıp ona sırtını döner. Onu susturan 4 numara, o sırada hâlâ suçlu oyundadır. Demek ki film insanları verdikleri oya göre ayırmaz, nasıl düşündüklerine bakar.
-> 4 numarayı ise kendi mantığı değiştirir. 9 numara, kadın tanığın burnundaki gözlük izlerini hatırlar. 4 numara da kimsenin yatakta gözlük takmadığını kabul eder. Dürüst akıl, yanıldığını görünce geri adım atabilir.
-### Yırtılan fotoğraf
-> Geriye 3 numara kalır. Oğluyla çekilmiş fotoğrafını parçalar, sonra ağlayarak suçsuz der. Cezalandırmak istediği genç ile kırgın olduğu oğlu birbirine karışmıştır. Kesinliğinin altında bir babanın acısı vardır.
-> 8 numara ona ceketini giydirir. Dışarıda 9 numara adını sorar, "Davis" ile "McCardle" birbirinin adını ancak o zaman öğrenir. Gencin gerçekten suçsuz olup olmadığını film söylemez. Odadan geriye kesin bir gerçek kalmaz, dürüstçe taşınmış bir şüphe kalır.
+### Makul şüphe
+- Film gencin suçsuz olduğunu kanıtlamaz, suçlu olduğundan emin olanları sorgular. Makul şüphe, bir insanı ölüme göndermeden önce aşılması gereken sınırdır.
+- Yargıç, suçlu kararının idam anlamına geldiğini bıkkın bir sesle söyler. İlk oylamada on bir kişi suçlu der. Çoğunluk kararını konuşmadan vermiştir.
+- 8 numara gerçeği bildiğini ileri sürmez. Yalnızca bir hayat üzerine konuşulmasını ister.
+### Tanığın gözü ve kulağı
+- Kesin sayılan kanıt, bir insanın gördüğüne ve duyduğuna dayanır. Tanık yalan söylemeden de yanılabilir.
+- Yaşlı komşu tehdidi duyduğunu söyler, oysa 8 numaraya göre geçen trenin gürültüsü sesleri bastırır. Ayağını sürüyen bir adam kapıya söylediği sürede varamaz.
+- Kadın tanığın burnundaki gözlük izi, yatağından gördüklerini tartışmalı kılar. Küçük bir ayrıntı, büyük bir kesinliği bozar.
+### Önyargı ve sınıf
+- Sanık yoksul bir mahalleden gelir. Bazıları için bu, kanıtların yerini tutar.
+- 5 numara da böyle bir mahallede büyümüştür ve sustalının nasıl kullanıldığını bilir. Küçümsenen geçmiş, gerçeğe götüren bilgiyi verir.
+- 10 numara nefretle konuşurken ötekiler tek tek sırtını döner. Onu susturan 4 numara hâlâ suçlu oyundadır. Film insanları verdikleri oya göre ayırmaz.
+### Küçük bir demokrasi
+- Oda küçük bir toplumdur. Birbirini tanımayan insanlar, kimsenin tek başına taşıyamayacağı bir karara birlikte varmak zorundadır.
+- Çoğunluk olmak haklı olmaya yetmez. Film, karşı çıkan tek sesin dinlenmesini adaletin koşulu sayar.
+- 7 numara maça yetişmek için oyunu değiştirir. Göçmen saatçi 11 numara, sonuç kendi lehine olduğu hâlde ona karşı çıkar. Umursamadan verilen beraat da adalete yakışmaz.
+### Baba ve oğul
+- Genç, babasını öldürmekle suçlanır. 3 numara ise kendi oğluna kırgın bir babadır. Sanıkta oğlunu görür.
+- Kesinliğinin altında mantıktan çok acı vardır. Kişisel öfke, kendini adalet duygusu sanabilir.
+- Herkes o odaya kendi geçmişiyle girer. Dürüst yargı, bu geçmişi fark etmekle başlar.
+### Son sahneler
+- 3 numara oğluyla çekilmiş fotoğrafı yırtar, ağlar ve suçsuz der. 8 numara ona ceketini giydirir. Karşısındakini yenmiş gibi davranmaz.
+- Dışarıda iki jüri üyesi birbirinin adını öğrenir. Karar bitince numaralar yeniden insan olur.
+- Gencin suçsuz olup olmadığını film söylemez. Jüri yanılmış da olabilir. Adalet gerçeği her zaman bulamaz, ama bilmediğini kabul ederek bir hayatı koruyabilir.
 ## Hatırla
 - Yönetmen: Sidney Lumet, ABD, 1957
 - Oyuncular: Henry Fonda (8 numara), Lee J. Cobb (3 numara), E. G. Marshall (4 numara), Joseph Sweeney (9 numara), Ed Begley (10 numara)

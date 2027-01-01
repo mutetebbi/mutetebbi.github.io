@@ -6,7 +6,7 @@ Her film `_analiz/filmler/<kısa-ad>.md` dosyasıdır. `python3 scripts/analiz.p
 
 ## Dosya biçimi
 
-Örnek: `_analiz/filmler/the-seventh-seal.md`. Üstte alanlar, bir boş satır, sonra bölümler.
+Örnekler: `_analiz/filmler/cache.md` (site sahibinin kendi analizi, ölçü budur) ve `_analiz/filmler/el-sur.md`. Üstte alanlar, bir boş satır, sonra bölümler.
 
 ```
 film: anahtar | Filmin adı | yıl
@@ -21,20 +21,25 @@ soru: filmin izleyiciye sorduğu tek soru
 ozet: 2-3 cümlelik giriş. Filmin sonunu ve sürprizlerini açık etmez
 kaynakca: Kaynağın adı | https://adres ; Kaynağın adı | https://adres
 
-## Yönetmen ve bağlam
-> 2-3 paragraf
+## Yönetmen: Adı Soyadı
+- 4-5 madde
 ## Anlatım
-> 2 paragraf: görüntü, kurgu, ses, oyunculuk
+- 3-5 madde
 ## Film analizi
-### 4-6 alt başlık
-> her birinde 1-3 paragraf
+### 5-7 alt başlık
+- her birinde 2-4 madde
 ## Hatırla
 - Anahtar: kısa bilgi
 ```
 
-- Paragraflar `> ` ile başlar ve tek satırdır. Gövde 400-650 kelimedir. Kaynağı az filmde daha kısa olabilir.
-- Alt başlık bir düşünce söyler: "Satranç bir mühlettir" gibi. "Okul", "Final" gibi tek kelimelik etiket olmaz.
-- Paragraf bir sahneden yola çıkar, anlamını söyler ve filmin sorusuna bağlar. Paragraflar birbirini izleyen tek bir düşünce kurar.
+Hatırla'dan önceki metin 380-560 kelimedir. Her şey maddedir, paragraf yazılmaz. Bir madde 1-3 kısa cümledir.
+
+- **Yönetmen** bölümü yönetmenin sinemasını anlatır: kimdir, dünyaya nasıl bakar, hangi konulara döner, izleyiciden ne bekler, filmlerinde ne tekrar eder. Yapım hikâyesi buraya girmez. Yapımla ilgili bir bilgi filmi anlamaya yarıyorsa Anlatım'da tek maddeyle verilir. Aynı yönetmenin filmlerinde bu bölüm aynı temel bilgiyi verir, son maddesi bu filme bağlanabilir.
+- **Anlatım** filmin dilini anlatır: görüntü, kurgu, ses, müzik, oyunculuk, anlatının kuruluşu. Her madde bunun ne işe yaradığını da söyler.
+- **Film analizi** kavramdan başlar, sahne kanıt olarak gelir. Alt başlık kısa bir kavramdır (en çok 5 kelime): "Bakmak ve görmek", "Öteki", "Bölünmüş aile, bölünmüş ülke". Olay özeti yazılmaz. İlk madde düşünceyi söyler, sonrakiler sahneyle gösterir ya da genişletir.
+- Film birden çok okumaya açıksa okumalar yan yana verilir. Simgenin ne anlama geldiği açıkça söylenir.
+- Film kişiden topluma, tarihe ya da düşünceye açılıyorsa bu bağ kurulur: tarihsel olay, toplumsal düzen, felsefi ya da dinsel arka plan.
+- Son alt başlık son sahneleri okur ve filmin düşüncesini söyleyerek biter.
 
 ## Hatırla kartı
 

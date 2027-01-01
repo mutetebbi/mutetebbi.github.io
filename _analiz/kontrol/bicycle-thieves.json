@@ -1,10 +1,10 @@
 {
-"dosya": "541f20b4ca108573fe71302142f50cb18ca525948812a894acd5a9db64f9db37",
+"dosya": "061fb8d3ce12bd5db34fd942991ec1b5c25417abcef01d463a04c00b98bc8e2e",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bartolini'nin 1946 romanından yalnızca ad ve az sayıda olay kullanılır; İtalyanca Vikipedi romandan bir şey kalmadığını yazar"
+"kanit": "Bartolini'nin 1946 romanından yalnızca ad ve az sayıda olay kullanılır"
 },
 "2": {
 "tur": "olgu",
@@ -14,7 +14,7 @@
 "3": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Ricci hemen ardından boş verip pizza isteyip istemediğini sorar"
+"kanit": "Hemen ardından boş verip pizza isteyip istemediğini sorar"
 },
 "4": {
 "tur": "yorum"
@@ -22,362 +22,219 @@
 "5": {
 "tur": "olgu",
 "kaynak": "https://it.wikipedia.org/wiki/Ladri_di_biciclette",
-"kanit": "Antonio afişçilik işine girer, bisiklet Monte di Pietà'dadır, Maria çarşafları rehin bırakıp onu kurtarır"
+"kanit": "Antonio afişçilik işine girer, Maria çarşafları rehin bırakıp bisikleti kurtarır"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://it.wikipedia.org/wiki/Ladri_di_biciclette",
-"kanit": "Belediye afişçisi olarak ilk gününde bisikleti çalınır"
+"kanit": "İlk iş gününde bisikleti çalınır"
 },
 "7": {
 "tur": "yorum"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "De Sica'nın arkasında büyük bir stüdyo yoktur"
+"kaynak": "https://en.wikipedia.org/wiki/Vittorio_De_Sica",
+"kanit": "1901 doğumlu; 1917'den sinemada, 1920'lerin başından tiyatroda oyuncu; ilk yönetmenliği 1940"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Film yalnızca gerçek mekânlarda çekilir"
+"kaynak": "https://en.wikipedia.org/wiki/Vittorio_De_Sica",
+"kanit": "Yeni gerçekçiliğin önde gelen kişisi; Zavattini Sciuscià ve Bisiklet Hırsızları'nın ortak yazarı"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Zavattini İtalyan Komünist Partisi üyesidir; İtalyanca Vikipedi onu öykü ve uyarlamanın, De Sica'yı senaryonun ortak yazarı sayar"
+"kaynak": "https://www.sensesofcinema.com/?p=6872",
+"kanit": "Görünmeyenlere bakar: ayakkabı boyacısı çocuklar, afişçi; sarsılmaz şefkati anılır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bartolini'nin kahramanı orta sınıftan bir aydındır"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Masumiyeti çevresindeki yetişkin otoritesini sorgulayan çocuklar kullanılır"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Filmin kahramanı iş bulup bisikletini kurtaran yoksul bir babadır, romandaki aydın değildir"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Duygu etkisi için yakın plan ve montajdan kaçınır; izleyici cümlesi yorumdur"
 },
 "13": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bartolini, kahramanı orta sınıftan bir aydın olduğu için uyarlamayı eleştirir"
+"kanit": "Film yalnızca gerçek mekânlarda çekilir; Antonio'nun çoğunlukla ilgisizlikle karşılaştığı Criterion'da"
 },
 "14": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Maggiorani fabrika işçisidir, profesyonel oyuncu değildir"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Film İtalya'da düşmanca karşılanır"
+"kaynak": "https://asharperfocus.com/bicycle.html",
+"kanit": "Hırsızlık bölümü altı kamerayla çekilir"
 },
 "16": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Başka ülkelerdeki eleştiriler olumludur; İtalyanca Vikipedi Paris'teki coşkuyu anlatır"
+"kaynak": "https://asharperfocus.com/bicycle.html",
+"kanit": "Antonio sendikada, pazarda, kilisede, mahallede kalabalıkların karşısında kaybeder"
 },
 "17": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Maggiorani fabrika işçisidir"
+"kaynak": "https://asharperfocus.com/bicycle.html",
+"kanit": "İş merkezinde iş arayan bir erkek kalabalığı vardır; Antonio'nun işi bisiklet ister"
 },
 "18": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "De Sica, Staiola'yı babasının çiçek satmasına yardım ederken fark eder"
+"tur": "yorum"
 },
 "19": {
 "tur": "olgu",
 "kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Antonio'nun hırsızlığından hemen önce gösterişli arabalar Bruno'yu neredeyse ezer"
+"kanit": "Marka Fides, Latincede inanç ya da güven"
 },
 "20": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
+"kanit": "Çarşaflar başkalarının çarşaflarının durduğu raflara kaldırılır; çeyiz çarşafı Vikipedi'de"
 },
 "21": {
 "tur": "yorum"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "De Sica hırsızlığı altı kamerayla çeker"
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Düşman komşular toplanır, kalabalık Antonio'yu suçlar"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Holland, Antonio'nun bölüm bölüm sayıca az kaldığını ve kalabalıklarla karşılaştığını yazar"
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Polis kaydeder ama yapabileceği az şey olduğunu söyler; kilisedekilerin bireye yardım etmediği Holland'da"
 },
 "24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Maria çeyiz çarşaflarını yataktan söker"
+"kanit": "Arkadaşları Piazza Vittorio'da aramaya yardım eder; sonra falcıya gidilir"
 },
 "25": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Çarşaflar rehin bırakılır, bisiklet geri alınır"
+"kaynak": "https://asharperfocus.com/bicycle.html",
+"kanit": "Asıl hırsızlık sınıf farkıdır; Antonio'yu toplum ve kalabalıklar yener"
 },
 "26": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Bir görevli çarşafları merdivenle başkalarının çarşaflarının durduğu raflara çıkarır"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Bisiklet, Antonio Rita Hayworth afişi asarken çalınır"
 },
 "27": {
 "tur": "yorum"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Marka Fides, Latincede inanç ya da güven demektir"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Antonio Bruno'ya iyi bir yemek ısmarlar, Bruno yan masadaki burjuva çocukla bakışır"
 },
 "29": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
+"kanit": "Ricci böyle yemek için gereken aylık parayı hesaplar"
 },
 "30": {
 "tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Antonio Rita Hayworth'un Gilda afişini asar; ilk iş günü bilgisi İtalyanca Vikipedi'dedir"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Antonio önden gider, Bruno arkasında iki kez düşer; ikinci izleyişte Bruno'nun babasını kolladığı görülür"
 },
 "31": {
-"tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Bisiklet o afişi asarken çalınır"
+"tur": "yorum"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Hayworth afişi Hollywood ile yeni gerçekçi gündelik hayat arasında ironik bir karşıtlık kurar"
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Başında kimse olmayan bisikleti alır, yakalanır; İtalyanca adda ladri çoğuldur"
 },
 "33": {
 "tur": "yorum"
 },
 "34": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Sahibi ağlayan Bruno'yu görür ve bırakılmasını söyler"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Polis şikâyeti kaydeder ama yapabileceği az şey olduğunu söyler"
+"kaynak": "https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real",
+"kanit": "Sonda sönen sınıf dayanışmasının yerini oğulun dayanışması alır; el tutma Vikipedi'de, kalabalık Holland'da"
 },
 "36": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bir yoldaşı çöpçü arkadaşlarını toplar, Piazza Vittorio'da bulunan kadronun seri numarası uymaz"
+"kanit": "Yönetmen De Sica, 1948, İtalya"
 },
 "37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Yaşlı adamı yoksullar için ayin yapılan kiliseye izlerler, adam kaçar"
+"kanit": "Maggiorani, Staiola, Carell (Maria), Antonucci (hırsız)"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Holland, kilisedekilerin kalabalığa yardım edip bireye etmediğini yazar"
+"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+"kanit": "Senaryo birden çok yazarın; Zavattini ve De Sica aralarında"
 },
 "39": {
-"tur": "yorum"
-},
-"40": {
-"tur": "yorum"
-},
-"41": {
-"tur": "yorum"
-},
-"42": {
-"tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Antonio falcının evindeki sıranın önüne geçer; Vikipedi de bu ziyareti anlatır"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Maria daha önce Ricci'ye iş çıkacağını söyleyen bilge kadını ziyaret eder"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Lokantada Bruno'nun biraz şarap içmesine izin verilir"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Bruno makarna yiyen aileye bakar; Holland süslü tatlısıyla Bruno'ya bakan zengin çocuğu anlatır"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Ricci böyle yemek için ayda en az bir milyon liret gerektiğini söyler"
-},
-"48": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Ebert zenginliğin bir tabak spagetti alabilmek olarak gösterildiğini yazar"
-},
-"49": {
-"tur": "yorum"
-},
-"50": {
-"tur": "yorum"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Antonio hırsızı yakalar"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Düşman komşular toplanır, genç rahatsızlanır, kalabalık Antonio'yu suçlar"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Polis hırsızın evini arar, sonuç çıkmaz"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Antonio'nun tanığı yoktur; İtalyanca Vikipedi mahallelinin hırsızı savunduğunu yazar"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Polis kanıt olmadığı ve tek tanık Ricci olduğu için bir şey yapamaz"
-},
-"56": {
-"tur": "yorum"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Stadın dışında yüzlerce bisiklet vardır"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bruno'ya tramvayla yakındaki durağa gidip beklemesini söyler, başında kimse olmayan bisikleti alır"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Antonio bisikletten çekilip indirilir, sahibi çevredekilerden bırakılmasını ister"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Bruno tramvayı kaçırır ve babasının bisikletten çekildiğini görür"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "İtalyanca adda hem ladri hem biciclette çoğuldur"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Sahibi ağlayan Bruno'yu görür, bırakılmasını söyler"
-},
-"63": {
-"tur": "yorum"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Antonio gözyaşını tutmaya çalışır, Bruno elini tutar"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Baba oğul yeniden kalabalığa karışır"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Son plan Chaplin'in birçok filmine saygı olarak anılır"
-},
-"67": {
-"tur": "yorum"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Yönetmen De Sica, 1948 İtalyan filmi"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Maggiorani, Staiola, Carell (Maria), Antonucci (hırsız)"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Senaryo birden çok yazarındır; Zavattini ve De Sica aralarındadır"
-},
-"71": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
 "kanit": "Görüntü Carlo Montuori, yalnızca gerçek mekân"
 },
-"72": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
 "kanit": "Müzik Alessandro Cicognini"
 },
-"73": {
+"41": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-bicycle-thief--bicycle-thieves-1949",
-"kanit": "Ebert filmi yeni gerçekçilik bağlamında ele alır"
+"kaynak": "https://en.wikipedia.org/wiki/Vittorio_De_Sica",
+"kanit": "De Sica yeni gerçekçi hareketin önde gelen kişisidir, film bu hareketin en bilinenlerindendir"
 },
-"74": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
 "kanit": "Bartolini'nin 1946 romanı"
 },
-"75": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "İki sözcük de çoğuldur"
+"kanit": "Özgün adda iki sözcük de çoğuldur"
 },
-"76": {
-"tur": "olgu",
-"kaynak": "https://it.wikipedia.org/wiki/Ladri_di_biciclette",
-"kanit": "Film 1948'de Roma'nın gerçek mahallelerinde çekilir, işe yeni giren bir babayı anlatır"
-},
-"77": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Çarşafların rehini, Hayworth afişi, zengin çocuklu yemek ve stat önü anlatılır"
+"kanit": "Kalabalık iş merkezinde iş arar; yer ve yıl (Roma, 1948) İtalyanca Vikipedi'de"
 },
-"78": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://asharperfocus.com/bicycle.html",
-"kanit": "Fides markası inanç ve güven anlamındadır"
+"kanit": "Çarşaf rehini, Hayworth afişi, zengin çocuklu yemek, stat önü"
 },
-"79": {
+"46": {
+"tur": "olgu",
+"kaynak": "https://asharperfocus.com/bicycle.html",
+"kanit": "Fides inanç ve güven anlamındadır"
+},
+"47": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Antonio çalar, yakalanır, sahibi bıraktırır, Bruno elini tutar"
+"kanit": "Çalar, yakalanır, sahibi bıraktırır, Bruno elini tutar"
 },
-"80": {
+"48": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
-"kanit": "Onursal Akademi Ödülü ve 1952 Sight & Sound anketinde birincilik"
+"kaynak": "https://en.wikipedia.org/wiki/Vittorio_De_Sica",
+"kanit": "Onursal Oscar; 1952 Sight & Sound anketinde birinci"
 }
 },
 "degisen": [
-"romanı (1946), filme yalnızca adı ve birkaç olayı geçer -> romanı (1946), çok serbest bir uyarlama",
-"işsiz bir baba, bisiklet şartı olan bir iş bulur. Bisiklet daha -> işsiz bir baba afiş asma işi bulur ve bisikletini rehinden kurtarır. Bisiklet daha",
-"Vittorio De Sica bu film için büyük bir stüdyo bulamaz, parayı arkadaşlarından toplar. Stüdyo dekoru kurmaz, filmi -> Vittorio De Sica bu filmi büyük bir stüdyonun desteği olmadan yapar. Stüdyo dekoru kurmaz, filmi",
-"Hikâyeyi, komünist parti üyesi olan yazar Cesare Zavattini ile geliştirir. -> Senaryoda, komünist parti üyesi olan yazar Cesare Zavattini ile çalışır.",
-"Yazar filmi sertçe eleştirir, ama -> Yazar bu yüzden filmi eleştirir, ama",
-"Film İtalya'da önce düşmanca karşılanır, çünkü ülkeyi kötü gösterdiği düşünülür. -> Film İtalya'da düşmanca karşılanır.",
-"Staiola karşıdan karşıya geçerken iki kez araba altında kalma tehlikesi atlatır ve yönetmen bu anları filmde bırakır. -> Antonio'nun hırsızlığından hemen önce gösterişli arabalar az kalsın Bruno'yu ezer.",
-"Norman Holland filmin bir kalabalıklar filmi olduğunu söyler: Antonio her yerde çok sayıda insanın karşısında tek başınadır. -> Norman Holland, Antonio'nun sahneden sahneye hep kalabalıkların karşısında kaldığını söyler.",
-"Antonio Bruno'yu tramvay durağına yollar ve -> Antonio Bruno'yu tramvayla yakındaki bir durağa yollar ve",
-"babasının kovalandığını görür. -> babasının bisikletten çekilip alındığını görür.",
-"De Sica bu planı çok sevdiği Chaplin'e bir selam olarak kurar. -> Bu son plan Chaplin filmlerine bir selamdır.",
-"https://en.wikipedia.org/wiki/Bicycle_Thieves -> https://en.wikipedia.org/wiki/Bicycle_Thieves ; Wikipedia (İtalyanca) | https://it.wikipedia.org/wiki/Ladri_di_biciclette"
+"Savaş sonrası İtalya'da işsizlik yaygındır -> iş dağıtılan yerde erkek kalabalığı bekler (kaynakta görülen sahne)",
+"Hırsızın mahallesi de yoksuldur -> mahalleli hırsızı korur ve Antonio'yu suçlar (yoksulluk doğrulanmadı)",
+"polis arayacak gücü olmadığını belli eder -> yapabileceği pek bir şey olmadığını söyler",
+"varlıklı çocuk tepeden bakar -> bakışırlar (iki kaynak farklı anlatıyor)",
+"oğlunu unutur, Bruno gözünü ayırmaz -> geride bırakır, Bruno göz kulak olur",
+"Adaletsizlik herkesin kendi işine bakmasından doğar -> sınıf farkı ve kalabalıkların ilgisizliği",
+"iş arayan afişçi -> yoksul afişçi"
 ]
 }

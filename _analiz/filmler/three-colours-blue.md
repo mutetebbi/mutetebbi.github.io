@@ -7,32 +7,46 @@ replik:  | Ne eşya istiyorum ne anı, ne dost ne de aşk. Bunların hepsi tuzak
 neden: Julie bağları birer tuzak sayar ve özgürlüğü onlardan kaçmakta arar. Film bu düşünceyi sınar ve kaçtığı bağların ona geri geldiğini gösterir.
 soru: Hiçbir bağı kalmayan insan özgür müdür?
 ozet: Julie bir trafik kazasında eşini ve kızını yitirir. Geçmişini geride bırakıp Paris'te kimsenin tanımadığı biri olarak yaşamaya karar verir. Film, acıdan kurtulmak için her şeyden vazgeçmenin özgürlük sayılıp sayılmayacağını sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Blue ; Blue: Bare Necessities, Criterion | https://www.criterion.com/current/posts/2066-blue-bare-necessities ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Blue ; Blue: Bare Necessities, Criterion | https://www.criterion.com/current/posts/2066-blue-bare-necessities ; Roger Ebert | https://www.rogerebert.com/?p=47756 ; Three Colors Trilogy, PopMatters | https://www.popmatters.com/three-colors-krzysztof-kieslowsk-connection ; Senses of Cinema, Kieślowski | https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 
-## Yönetmen ve bağlam
-> Mavi, Kieślowski'nin Üç Renk üçlemesinin ilk filmidir ve özgürlüğe karşılık gelir. Konusu toplumsal ya da siyasi özgürlükten çok duygusal özgürlüktür. Soru böylece meydanlardan bir kadının evine taşınır.
-> Senaryoyu avukat Krzysztof Piesiewicz'le birlikte yazar. Roger Ebert üçlemenin bu halkasına "karşı trajedi" der. Felaket hikâyenin sonunda durmaz, başındadır. Filmi ilgilendiren, felaketten sonra yaşamaya nasıl devam edildiğidir.
+## Yönetmen: Krzysztof Kieślowski
+- 1941 doğumlu, Polonyalı. Sinemaya belgeselle başlar. Parti'nin anlattığı ülkenin yerine yaşanan ülkeyi göstermek ister.
+- Polis bir belgeselinin ham çekimlerine el koyunca kameranın insanları ele verebileceğini görür ve belgeseli bırakır.
+- 1980'lerin ortasından başlayarak senaryolarını avukat Krzysztof Piesiewicz'le yazar. Besteci Zbigniew Preisner'le de sık çalışır.
+- Rastlantı, seçim ve ahlaki ikilem üzerine düşünür. Birbirinden habersiz insanların arasında görünmeyen bağlar arar.
+- İzleyiciye hazır bir hüküm vermez, bazı filmlerinin sonunu açık bırakır. Mavi'de de Julie'nin özgür olup olmadığına izleyici karar verir.
 ## Anlatım
-> Sławomir Idziak'ın görüntülediği filmde birçok sahne mavi süzgeçle ya da mavi ışıkla çekilir. Müzik Julie'yi yakaladığında onu da mavi bir ışık kaplar. Mavi, yas ile hatırlamanın ortak rengi olur ve söze dökülmeyeni görünür kılar.
-> Bazı sahnelerde görüntü kararır, sonra geri gelir. Kieślowski bunu zamanın Julie için hem geçmesi hem durmasıyla açıklar. Juliette Binoche da az şey gösteren bir oyunculuk seçer. Julie'nin duygusunu yüzünden çok ışıktan ve müzikten öğreniriz.
+- Birçok sahne mavi süzgeçle ya da mavi ışıkla çekilir. Mavi, yas ile hatırlamanın ortak rengidir ve söze dökülmeyeni görünür kılar.
+- Bazı sahnelerde görüntü kararır, sonra geri gelir. Zaman geçer, ama Julie için aynı yerde durmaktadır.
+- Müzik bir film kişisi gibi davranır. Julie'yi beklemediği anda yakalar ve mavi ışığa boğar.
+- Juliette Binoche az şey gösteren bir oyunculuk seçer. Julie'nin içini yüzünden çok renkten ve sesten öğreniriz.
 ## Film analizi
-### Özgürlük önce yok etmekle başlar
-> Julie hastanede haplarla ölmek ister ama onları yutamaz. Ölemeyince eski hayatını ortadan kaldırmaya girişir. Evi boşaltıp satışa çıkarır, eşi Patrice'in yarım kalan bestesini yok eder, kimseye haber vermeden Paris'te bir daireye taşınır.
-> Hesabı açıktır: Kimseyi sevmeyen kimseyi yitirmez. Ebert onun önünde iki yol görür. Hayata yeniden başlayabilir ya da hiç başlamayabilir. Julie ikincisini özgürlük sanır.
-### Mavi boncuklar bir kapıyı açık bırakır
-> Eski evinden yanına yalnızca mavi boncuklu, askılı bir süs alır. Belki de kızınındır. Her şeyden vazgeçmiş birinin sakladığı bu tek nesne, planının kusurudur. İnsan geçmişini atarken bile ondan bir parça seçer.
-### Müzik izin istemez
-> Yok ettiği beste, parçalar halinde geri gelir. Julie yüzme havuzunda bu sesi bastırmaya çalışır, ama suyun altında nefesini tutması bile yetmez. Bellek onun kararına uymaz.
-> Annesi ise belleğini yitirmiştir ve kızını tanımaz. Julie'nin özlediği boşluk, annesinin yüzünde karşısına çıkar. Hatırlamayan biri acı çekmeyebilir, ama yanındakini de tanıyamaz. Film, unutmanın bedelini bu iki kadını yan yana getirerek gösterir.
-### Başkaları kapıyı çalar
-> Julie evinde yavrulu bir fare bulur. Onlardan kurtulmak için komşusunun kedisini ödünç alır. Kedinin ardından evi Lucille temizler. Lucille bir kulüpte striptiz yapar. Babasının kulübe gelmesiyle sarsılınca o da Julie'yi çağırır.
-> Kazayı gören Antoine da kaza yerinde bulduğu haç kolyeyi getirir. Julie kolyeyi ona bırakır. Hiçbirini aramamıştır, ama her karşılaşma ondan küçük bir cevap ister. Bağlar, kararla kurulmadıkları için kararla da kesilemez.
-### Boşalttığı evi bir başkasına verir
-> Julie televizyonda eşinin başka bir kadınla fotoğrafını görür. Sandrine'i bulur ve onun Patrice'in çocuğunu taşıdığını öğrenir. Yas tuttuğu hayatın bilmediği bir yarısı vardır.
-> Henüz satılmamış evi Sandrine'e bırakır ve çocuğun Patrice'in çocuğu olarak tanınmasını sağlar. Filmin başında bu evi kurtulmak için boşaltmıştı. Şimdi aynı ev, doğacak bir çocuğun geleceği olur. Vermek, burada yok etmenin karşıtıdır.
-### Son notada yalnız kalınmaz
-> Julie, Patrice'in çalışma arkadaşı Olivier'yle besteyi tamamlar. Olivier, Julie'nin emeği belirtilmeden onu kendi adıyla sunmak istemez. Criterion'daki deneme, müziğin asıl bestecisinin başından beri Julie olabileceğini de sorar. Susturmaya çalıştığı ses, belki kendi sesidir.
-> Finalde koro, Pavlus'un Korintlilere mektubundan sevgi üzerine sözleri Yunanca söyler. Kamera Antoine'a, Lucille'e, Julie'nin annesine uğrar. Julie ağlar, sonra dudaklarının ucu hafifçe kalkar. Binoche bu gülümsemeyi yönetmenden gizlice eklediğini anlatır. Julie acıdan kurtulmuş sayılmaz, ama artık ondan kaçmaz. Film özgürlüğü bağların yokluğunda aramayı bırakır.
+### İki tür özgürlük
+- Mavi, üçlemenin özgürlük filmidir. Siyasi haklardan çok duygusal özgürlükle ilgilenir.
+- Özgürlük bir şeyden kurtulmak da olabilir, kendini bir şeye verebilmek de. Julie başlangıçta yalnızca birincisini düşünür.
+- Evi boşaltır, eşinin yarım kalan bestesini yok eder, kimseye haber vermeden Paris'e taşınır. Kimseyi sevmeyen kimseyi yitirmez diye hesap yapar.
+### Felaketten sonra
+- Trajedide felaket genellikle sonda gelir. Burada başta gelir ve film geriye kalan hayatın nasıl yaşanacağını sorar.
+- Julie hastanede haplarla ölmek ister, ama onları yutamaz. Ölememek, yaşamayı seçmek anlamına gelmez.
+- Eski evinden yalnızca mavi boncuklu bir süs alır. Belki de kızınındır. Her şeyi atan insanın sakladığı bu tek eşya, geçmişten tam olarak çıkamadığını gösterir.
+### Belleğin inadı
+- Bellek iradeyi dinlemez. Yok edilen beste geri gelir, Julie havuzda suyun altına girdiğinde bile susmaz.
+- Annesi belleğini yitirmiştir ve kızını tanımaz. Julie'nin özlediği boşluk karşısında oturmaktadır: Bellek silinince sevgi de silinir.
+### Başkalarının çağrısı
+- Kazayı gören Antoine bir haç kolye getirir, Lucille babasıyla karşılaşıp sarsılınca onu yanına çağırır. Julie yalnız kalmak ister, ama başkaları ondan bir karşılık bekler.
+- Evinde yavrulu bir fare bulur ve kurtulmak için komşusunun kedisini ödünç alır. Bu yuva ona yitirdiği anneliği hatırlatır.
+- İnsan bağlarını her zaman kendisi seçmez. Bu yüzden onlardan tek başına verdiği bir kararla da çıkamaz.
+### Vermek
+- Julie, eşinin sevgilisi Sandrine'in hamile olduğunu öğrenir. Yas tuttuğu hayatı bile eksik tanımıştır.
+- Evi Sandrine'e bırakır. Başta kurtulmak için boşalttığı ev, şimdi doğacak bir çocuğun yuvası olur. Özgürlüğün ikinci anlamı bu davranışta belirir.
+### Bir kadın ve bir kıta
+- Beste, Soğuk Savaş'ın ardından Avrupa'nın birliğini kutlamak için yazılmıştır. Kıta birleşmeyi kutlarken Julie herkesten kopar.
+- Film iki hikâyeye aynı soruyu sorar: Yaralı parçalar yeniden bir araya gelebilir mi?
+- Olivier, Julie'nin emeği belirtilmeden besteyi kendi adıyla sunmak istemez. Müziğin asıl bestecisi baştan beri Julie olabilir. O zaman susturmaya çalıştığı ses kendi sesidir.
+### Son sahneler
+- Koro, Pavlus'un Korintlilere mektubundan sevgi üzerine sözler söyler. Avrupa için yazılan beste, birliği sevgiye dayandırır.
+- Görüntüler Antoine'a, Lucille'e ve Julie'nin annesine uğrar. Julie'nin uzak durmaya çalıştığı hayat aynı müziğin içinde bir araya gelir.
+- Julie ağlar, sonra hafifçe gülümser. Acı bitmemiştir, ama artık ondan kaçmaz. Film, sevgiden vazgeçerek kazanılan özgürlüğün yalnızca boşluk olduğunu düşündürür.
 ## Hatırla
 - Yönetmen: Krzysztof Kieślowski, Polonya, 1993
 - Oyuncular: Juliette Binoche (Julie), Benoît Régent (Olivier), Charlotte Véry (Lucille), Florence Pernel (Sandrine), Emmanuelle Riva (Julie'nin annesi)
@@ -44,6 +58,6 @@ kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Three_Colours:_Blue ; Blue: 
 - Unutulmaz sahneler: Havuzda müzikten kaçış, fareler ve kedi, korolu final
 - Simgeler: Mavi boncuklar = saklanan geçmiş, beste = susmayan bellek
 - Karşıtlık: Anne hatırlayamaz, Julie unutamaz
-- Üçleme bağı: Julie mahkemede Beyaz'ın çiftini görür
+- Üçleme bağı: Julie, Beyaz'ın çiftinin boşanma duruşmasına girer
 - Son: Beste tamamlanır, Julie ağlar ve hafifçe gülümser
 - Yeri: Venedik'te Altın Aslan, Binoche'a en iyi kadın oyuncu ödülü

@@ -7,33 +7,42 @@ replik:  | Her iktidar Tanrı'dandır. | Piskopos, belediye başkanına
 neden: Söz, zorbalığa kutsallık verir. Başkan bundan sonra yapacağı kötülük için izin almış gibi davranır.
 soru: Eyüp sabrının karşılığını alır, Kolya'nınkini kim verecek?
 ozet: Kolya, Rusya'nın kuzey kıyısında karısı Lilya ve oğlu Romka ile yaşar. Belediye başkanı evinin bulunduğu araziyi elinden almak ister. Moskova'dan gelen Dima mahkemede onun hakkını savunur, ama karşılarında tek bir adamdan büyük bir güç vardır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Leviathan_(2014_film) ; Julia Vassilieva, Senses of Cinema | https://www.sensesofcinema.com/2017/soviet-cinema/2014-leviathan-andrey-zvyagintsev/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Leviathan_(2014_film) ; Julia Vassilieva, Senses of Cinema | https://www.sensesofcinema.com/2017/soviet-cinema/2014-leviathan-andrey-zvyagintsev/ ; Cambridge University Press, Leviathan makalesi | https://www.cambridge.org/core/product/A095AE0897DEB1F8B43BBC7262F6D6F1/core-reader ; Denys Kondyuk, Religions | https://www.mdpi.com/2077-1444/7/7/82 ; Tony Wood, New Left Review | https://newleftreview.org/issues/ii100/articles/tony-wood-dark-mirrors ; Deep Focus Review, Andrey Zvyagintsev | https://deepfocusreview.com/?p=17820 ; Meduza, Andrey Zvyagintsev | https://meduza.io/en/feature/2026/11/03/the-new-yorker-profiles-andrey-zvyagintsev-the-exiled-russian-director-of-the-cannes-grand-prix-winning-film-minotaur
 
-## Yönetmen ve bağlam
-> Andrey Zvyagintsev filmin ilk fikrini ABD'de yaşanmış bir olaydan alır. Marvin Heemeyer 2004'te özel olarak değiştirdiği bir buldozerle yıkıma girişmiştir. Zvyagintsev ile Oleg Negin hikâyeyi Rusya'ya taşır, Eyüp kıssasıyla ve Kleist'ın "Michael Kohlhaas" adlı anlatısıyla birleştirir. Julia Vassilieva'ya göre yönetmen Kleist'ın trajik sonunu daha ürkütücü bir sonla değiştirir. Burada başkaldıran da yakınları da ezilir.
-> Bütçenin yüzde 35'i Kültür Bakanlığı'ndan gelir. Kültür bakanı Medinski filmi sevmediğini söyler ve içinde olumlu bir kişi bulamaz. Çekimlerin yapıldığı bölgenin metropoliti ise filmi dürüst bulur.
+## Yönetmen: Andrey Zvyagintsev
+- 1964'te Novosibirsk'te doğar. Oyunculuk okur, yönetmenliği reklam ve televizyon işlerinde öğrenir.
+- Ana konuları aile ve inançtır. Ailedeki kopuştan yola çıkıp insanların birbirine ve topluma karşı sorumluluğunu sorar.
+- İlk iki filmi zamanı belirsiz birer kıssa gibidir. Sonra doğrudan bugünün Rusyası'na döner, devlet ve toplum eleştirisi sertleşir.
+- Uzun, durağan ve özenle kurulmuş planlar kullanır. Görüntü yönetmeni Mihail Kriçman'la çektiği doğa, insanı küçük gösterir.
+- Soruları açıkta bırakır, cevabı izleyiciden bekler. Devleti ilk kez bu filmde açıkça eleştirir.
 ## Anlatım
-> Mihail Kriçman'ın görüntülerinde Barents Denizi kıyısı, kayalar ve bir balina iskeleti yer alır. Vassilieva bu manzarada büyük bir ölçek ve çok eski bir zaman görür. İnsanların kavgası onun önünde küçülür, ama acısı küçülmez.
-> Philip Glass'ın "Akhnaten" operasından bir bölüm de duyulur. Film bazı önemli anları dolaylı anlatır. Piknikteki kavga bir çocuğun haberinden ve silah seslerinden öğrenilir, Lilya'nın ölümü hiç açıklanmaz. Seyirci de Kolya gibi gerçeğin eksik bir parçasıyla kalır.
+- Barents Denizi, kayalar ve dalgalar insanları küçültür. Çok eski bir doğanın önünde iktidar da geçici görünür, ama verdiği acı gerçektir.
+- Bazı önemli olaylar gösterilmez. Lilya'nın canına mı kıydığı, öldürüldüğü mü belli olmaz. İzleyici de Kolya gibi gerçeğe ulaşamaz.
+- Son vaazın metni, yönetmenin söylediğine göre gerçek bir din adamının konuşmasından aynen alınmıştır. Film, iktidarın dilini abartmadan kullanır.
+- Hikâyenin çıkış noktası ABD'deki Marvin Heemeyer olayıdır. Senaryo Eyüp kıssasından ve Kleist'ın "Michael Kohlhaas"ından da serbestçe yararlanır. Yerel bir arazi davası böylece eski bir adalet sorusuna dönüşür.
 ## Film analizi
-### Dava başlamadan bitmiştir
-> Mahkeme arazi için belediyeyi haklı bulur. Kolya'ya önerilen para 649 bin rubledir. Polise bağırınca kendisi tutuklanır, Dima'nın başkana karşı şikâyetini ise hiçbir görevli kabul etmez.
-> Her kapı bir ötekine açılır ve hepsi aynı yere çıkar. Hukuk burada adaletin yolu olmaktan çıkar, gücün kullandığı dile dönüşür.
-### Gerçek, ancak korku kadar iş görür
-> Dima, başkanı elindeki suçlayıcı bilgilerle sıkıştırır. Başkan Kolya'yı bırakmayı ve 3,5 milyon ruble ödemeyi kabul eder. Kısa bir süre bilgi, makamdan güçlü görünür.
-> Sonra adamları Dima'yı döver, başkan onu öldürecekmiş gibi yapar ve Moskova'ya dönmesini söyler. Gerçek değişmemiştir. Yalnızca korkan taraf değişmiştir.
-### Kutsal söz, izin belgesi olur
-> Bu dönüşten önce başkan bir piskoposa gider. Piskopos ona iktidarın Tanrı'dan geldiğini söyler, yakınmayı bırakıp güçle davranmasını öğütler. Başkan oradan cesaret alıp çıkar.
-> Devlet güç kullanır, kilise o güce anlam verir. Zorbalık böylece kendini görev sanır.
-### Lilya iki kayıp arasında kalır
-> Lilya ile Dima arasındaki ilişki ortaya çıkar, piknikten ikisi de yüzleri morarmış döner. Dima trenle uzaklaşır, Lilya ise eve döner. Romka onun gitmesi için bağırır. Lilya işe gitmek yerine tek başına denize gider ve kaybolur.
-> Büyük çatışma ev üzerinedir, oysa evin içi de çökmektedir. Lilya'nın ne istediği ise belirsiz kalır. Film onun sessizliğini açıklamaz ve bu eksiği seyirciye bırakır.
-### Canavarın yalnızca kemikleri görünür
-> Romka babasıyla Lilya'yı birlikte görünce kıyıya kaçar ve balina iskeletinin yanında ağlar. Başlık kutsal metindeki deniz canavarını ve Hobbes'un devlet üzerine kitabını hatırlatır.
-> Kıyıdaki dev ölüdür. Çocuğun hayatını yutan güç ise yaşar ve bir gövdesi yoktur. Mahkemede, makamda ve kürsüde dağılmış hâldedir.
-### Eyüp'ün ödülü Kolya'ya gelmez
-> Kolya Peder Vasili'ye Tanrı'nın bunu neden yaptığını sorar. Rahip Eyüp'ün kaderini kabul edince ödüllendirildiğini anlatır. Kolya'yı bekleyen ise cinayet suçlaması ve on beş yıl hapistir. Romka eski aile dostlarının yanına verilir, ev yıkılır.
-> Vassilieva'ya göre filmde yinelenen "Tanrı'ya inanıyor musun?" sorusu cevapsız kalır. Sonunda piskopos, Kolya'nın eski arazisinde yükselen kilisede güce ve kurnazlığa değil, İsa'ya güvenmeyi öğütler. Başkan da dinleyenler arasındadır. Doğru sözler, onları çiğneyenlerin huzurunda ve elde ettikleri toprağın üstünde söylenir.
+### Toplum sözleşmesi
+- Başlık, Hobbes'un 1651 tarihli kitabını da hatırlatır. Hobbes'a göre insanlar kargaşadan korunmak için gücü bir egemene bırakır.
+- Film bu düşüncenin karanlık yanını gösterir: Koruması gereken güç saldırırsa insan kime sığınır? Kolya'nın evini elinden alan, devletin kendisidir.
+### Hukukun dili
+- Mahkeme belediyeyi haklı bulur, polis Kolya'yı tutuklar, kimse Dima'nın şikâyetini almaz. Kurumlar işler, ama birbirini korumak için.
+- Dima, başkanı hakkında bildikleriyle sıkıştırır. Başkan kısa süre geri adım atar, sonra onu dövdürür ve sahte bir infazla korkutur. Haklı olmak, güç karşısında yetmez.
+### İktidar ve kilise
+- Piskopos başkana her iktidarın Tanrı'dan geldiğini söyler ve sorununu güçle çözmesini öğütler. Başkan, yapacağı kötülük için vicdanını rahatlatmış olur.
+- Piskoposun odasındaki İsa büstü, kilise ileri gelenlerini Putin'le gösteren bir fotoğrafa bakar. Film inananları hedef almaz. Eleştirisi, kutsal olanı iktidarın hizmetine veren üst kademeyedir.
+### Eyüp'ün sorusu
+- Kolya her şeyini kaybederken "Neden, Tanrım?" diye sorar. Peder Vasili ona, kaderini kabul edip ödüllendirilen Eyüp'ü anlatır.
+- Kutsal kitapta acının sonunda bir karşılık vardır, Kolya'nın payına yalnızca acı düşer. "Tanrı'ya inanıyor musun?" sorusu filmde birkaç kez sorulur ve cevapsız kalır.
+### Evin içi
+- Kötülük yalnızca dışarıdan gelmez. Lilya'nın Dima'yla ilişkisi, Romka'nın ona öfkesi ve Kolya'nın çaresizliği evi içeriden de çökertir.
+- Lilya'nın ne istediğini kimse anlamaz. Herkes evi kurtarmaya çalışırken, evdeki en yalnız insan gözden kaçar.
+### Ölü ve yaşayan canavar
+- Leviathan, Eyüp kitabındaki deniz canavarıdır. Romka, babası ile Lilya'yı birlikte görünce kıyıdaki balina iskeletinin yanında ağlar.
+- Kıyıdaki canavar çoktan ölmüştür. Yaşayan canavar ise mahkemeye, belediyeye ve kürsüye dağılmış iktidardır.
+### Son sahneler
+- Kolya, Lilya'yı öldürmekten suçlu bulunup on beş yıl alır ve evi yıkılır. Kohlhaas'ın hikâyesinde kahraman ölse de hukuk yerini bulur, burada bulmaz.
+- Evin yerinde yeni bir kilise yükselir. Piskopos içeride Tanrı'nın güçte olmadığını, hakikatte olduğunu söyler. Dinleyenler arasında başkan da vardır.
+- Film, doğru sözlerin de bir suçu örtebileceğini gösterir. Yıkılan ev, hesabı sorulmayan her iktidarın sıradan insana ödettiği bedeldir.
 ## Hatırla
 - Yönetmen: Andrey Zvyagintsev, Rusya, 2014
 - Oyuncular: Aleksey Serebryakov (Kolya), Elena Lyadova (Lilya), Vladimir Vdoviçenkov (Dima), Roman Madyanov (başkan Vadim), Sergey Pohodayev (Romka), Valeri Grişko (piskopos)

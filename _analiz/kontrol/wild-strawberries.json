@@ -1,5 +1,5 @@
 {
-"dosya": "4fc7c0fd87b63e3f66b542c4636ff45507fc46017e4ec19eb2919d8c03bcf50d",
+"dosya": "36ab994eb67f2aaba8012cf6ac308bd9109044de83c08bcf15f7765786d66180",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -31,21 +31,23 @@
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "1957 baharının sonunda, iki ay kaldığı Karolinska Hastanesi'nde yazmıştır"
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-the-seventh-seal-1957",
+"kanit": "Bergman'ın 1918'de Uppsala'da doğduğu ve Lutherci bir papazın oğlu olduğu yazar; Vakıf sayfası (node/69) kapsamlı tiyatro çalışmasını, Senses of Cinema 1963'te Kraliyet Dram Tiyatrosu yöneticiliğini verir"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Üçüncü evliliği sarsılmaktadır, anne ve babasıyla ilişkisi en kötü dönemindedir"
+"kaynak": "https://www.criterion.com/current/posts/3116-the-persistence-of-persona",
+"kanit": "Yazı Elisabet'in suskunluğunu Tanrı'nın Sessizliği temasına ve onu tamamlayan iletişim gereksinimine bağlar; Vakıf sayfası yinelenen Tanrı kuşkularını ve sessizlik üçlemesini, Ebert filmlerinde Tanrı'nın yokluğu sorusunun yinelendiğini yazar"
 },
 "9": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.sensesofcinema.com/2002/great-directors/bergman/",
+"kanit": "Filmleri anlatılırken evlilik, aile, aşağılanma, sanatçı, bellek ve ölüm konuları geçer; evlilik ve sanatçının rolü Vakıf sayfasında da yinelenen tema"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Bergman kendini babasının yerine koymaya çalıştığını yazar"
+"kaynak": "https://ingmarbergman.se/en/node/69",
+"kanit": "Yakın planın ödünsüz kullanımı ve tekrar tekrar çalıştığı oyuncular anılır; Senses of Cinema ısrarlı yüz yakın planını yapıtının anahtarı sayar"
 },
 "11": {
 "tur": "olgu",
@@ -54,306 +56,173 @@
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Isak ile Bergman'ın baş harfleri aynıdır"
-},
-"13": {
-"tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "I ve B harflerini buz ve kale sözcükleriyle açıklar, Borg İsveççede kaledir"
-},
-"14": {
-"tur": "yorum"
-},
-"15": {
-"tur": "olgu",
 "kaynak": "https://vaguevisages.com/2018/01/04/retreat-self-introspection-egoism-ingmar-bergmans-wild-strawberries/",
 "kanit": "Düşünce, rüya ve anılar bugünün gerçekliğinin içinden geçer, geçmiş ile bugün iç içedir"
 },
-"16": {
-"tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Fischer sert görüntüler istediklerini ve gri tonların yumuşaklığını silmeyi amaçladıklarını anlatır"
-},
-"17": {
+"13": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "İlk hayalde güneş ışığı vardır, sonraki rüyada gökyüzü karanlıktır"
+"kanit": "İlk hayalde güneş ışığı vardır, sonraki rüyada gökyüzü karanlıktır; gri tonların yumuşaklığını silme amacını Fischer Vakıf sayfasında anlatır"
+},
+"14": {
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Thulin'in çoğu kez sessizce dinlediği tepki planlarına dikkat çekilir"
+},
+"15": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
+"kanit": "Senaryoyu hastanede yazar, anne ve babasıyla ilişkisi en kötü dönemindedir, yıl 1957; 1918 doğumlu olduğu için 38 yaşındadır"
+},
+"16": {
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Tabut kırılan arabadan düşüp açılır, içindeki Borg'un kendi görüntüsüdür ve onu içeri çekmek ister; akrepsiz saat Vakıf sayfasında"
+},
+"17": {
+"tur": "yorum"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Profesör Isak Borg rolünde Victor Sjöström"
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Tıptaki ömür boyu çalışması için onurlandırılır; ikinci cümle yorum"
 },
 "19": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Thulin'in güzelliğinin çoğu kez sessizce dinlediği tepki planlarında olduğunu yazar"
+"kaynak": "https://www.ingmarbergman.se/en/node/2408",
+"kanit": "Isak ilişkilerin çoğunlukla başkalarını konuşup yargılamaktan oluştuğunu söyler; Marianne ona bencil der, bunun yaşlı adam maskesinin arkasında olduğunu söyler"
 },
 "20": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.ingmarbergman.se/en/node/2408",
+"kanit": "Bergman adı buz ve kale sözcükleriyle açıklar, Borg İsveççede kaledir"
 },
 "21": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Sara yaban çileği toplar, Sigfrid ona kur yapar; Vikipedi Sara'nın Isak'ın kardeşiyle evlendiğini yazar. Simge okuması yorum"
 },
 "22": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "İlk kâbusta akrebi ve yelkovanı olmayan bir saat vardır"
+"kanit": "Bir rüya sahnesinde Sara ayna tutar"
 },
 "23": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Tabut kırılan arabadan düşüp açılır; Bergman Vakfı sayfası atlı cenaze arabasını anar"
+"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
+"kanit": "Tahtadaki yabancı harfleri okuyamaz; yazı, doktorun ilk görevinin bağışlanma dilemek olduğunu söyler"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Tabuttaki Borg'un kendi görüntüsüdür ve kolunu uzatıp onu içeri çekmek ister"
+"kaynak": "https://www.ingmarbergman.se/en/node/2408",
+"kanit": "Rüya sahnesinde karısının sadakatsizliğine tanık olur; son cümle yorum"
 },
 "25": {
 "tur": "yorum"
 },
 "26": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Doksan altı yaşındaki anneyle görüşme soğuktur; Evald'a geçen soğukluk okuması filmin aile çizgisinin yorumu"
 },
 "27": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.ingmarbergman.se/en/node/2408",
+"kanit": "Evald istenmeyen bir çocuk olduğunu söyler; yaşamayı saçma bulduğu sözü Criterion'da, çocuk istemediği Vikipedi'de"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Isak ilişkilerin çoğunlukla başkalarını konuşup yargılamaktan oluştuğunu söyler"
+"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
+"kanit": "Marianne hamiledir; ikinci cümle yorum"
 },
 "29": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "İki genç erkek teoloji üzerine kavga eder; Isak hakemlik etmez, Wallin'in şiirini okur, ötekiler dizeleri sürdürür"
 },
 "30": {
 "tur": "yorum"
 },
 "31": {
 "tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Marianne ona iflah olmaz bir bencil der, bunun yaşlı adam maskesinin arkasında olduğunu söyler"
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Otostopçular gece serenat yapar, Agda ile barışır, Marianne ile Evald da barışır; törenin boş ritüel olduğu Vikipedi'de"
 },
 "32": {
 "tur": "olgu",
-"kaynak": "https://vaguevisages.com/2018/01/04/retreat-self-introspection-egoism-ingmar-bergmans-wild-strawberries/",
-"kanit": "Filmin kendine acıyan ve kendini haklı çıkaran içe bakışın zararı üzerine olduğunu yazar"
+"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
+"kanit": "Son rüyada anne ve babasını suyun ötesinde görür, dönüp el sallarlar"
 },
 "33": {
 "tur": "yorum"
 },
 "34": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
+"kanit": "Bergman senaryoyu 1957 baharında yazar, film 1957 tarihli İsveç yapımıdır, 1958 Berlin'de ödül alır"
 },
 "35": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Hayallerinde gençlik aşkı Sara ile çilek topladığı günleri hatırlar"
-},
-"36": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Güneşli bir yerde Sara yaban çileği toplar, Sigfrid ona kur yapar; Vikipedi Sigfrid Borg'u ve Isak'ın kardeşini anar"
-},
-"37": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Sara, Isak'ın kardeşiyle evlenmiştir"
-},
-"38": {
-"tur": "yorum"
-},
-"39": {
-"tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Bir rüya sahnesinde Sara ayna tutar"
-},
-"40": {
-"tur": "yorum"
-},
-"41": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Marianne arabayı durdurup kavga eden Alman çiftini indirir; Vikipedi adlarını Sten ve Berit Alman olarak verir"
-},
-"42": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Sten Alman rüyada sınav görevlisi olur"
-},
-"43": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Tahtadaki yabancı harfleri okuması istenir, okuyamaz"
-},
-"44": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Yazıyı Sten Alman okur: doktorun ilk görevi bağışlanma dilemektir"
-},
-"45": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Sınav, suçluluktan suçlu olduğu hükmüyle biter"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Rüya sahnesinde karısının sadakatsizliğine tanık olur; Vague Visages bu kişinin Karin olduğunu yazar"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Tıptaki ömür boyu çalışması için onurlandırılır; Karin'in onu aldatıp küçük düşürdüğü de yazıyor"
-},
-"48": {
-"tur": "yorum"
-},
-"49": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "On kardeşten yalnızca Isak hayattadır"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Doksan altı yaşındaki anneyle görüşme soğuktur ve bu soğukluk özellikle Marianne'e yönelir"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Marianne hamiledir, Evald çocuğu doğurmasını istemez"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Yağmurda, arabada bu düşüncesini söyler"
-},
-"53": {
-"tur": "olgu",
-"kaynak": "https://www.ingmarbergman.se/en/node/2408",
-"kanit": "Evald istenmeyen bir çocuk olduğunu söyler"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Yazının başındaki Bergman alıntısında istenmeyen çocuk olduğundan emin olduğunu söyler"
-},
-"55": {
-"tur": "yorum"
-},
-"56": {
-"tur": "yorum"
-},
-"57": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "İki genç erkek teoloji üzerine kavga eder"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Isak hakemlik etmez, Wallin'in şiirini okur, ötekiler dizeleri sürdürür"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Törenin boş bir ritüel olduğu yazıyor"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Otostopçular gece ona serenat yapar"
-},
-"61": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Fru Agda ile barışır, Marianne ile Evald da barışır; Bergman Vakfı kırk yıllık hizmeti aktarır"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
-"kanit": "Anne ve babasını suyun ötesinde balık tutarken görür, dönüp el sallarlar"
-},
-"63": {
-"tur": "yorum"
-},
-"64": {
-"tur": "yorum"
-},
-"65": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
-"kanit": "Bergman senaryoyu 1957 baharında Stockholm'de yazar, film Stockholm'den Lund'a yolculuğu anlatır ve 1958 Berlin'de ödül alır"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
 "kanit": "Oyuncu listesinde altı oyuncu bu rollerle yer alır"
 },
-"67": {
+"36": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2408",
 "kanit": "Fischer sert görüntüyü ve gri yumuşaklığın silinmesini anlatır, film siyah beyazdır"
 },
-"68": {
+"37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
 "kanit": "Besteci Erik Nordgren"
 },
-"69": {
+"38": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
 "kanit": "Senaryo hastanede yazılır, anne ve babasıyla ilişkisi kötü dönemindedir"
 },
-"70": {
+"39": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2408",
 "kanit": "Baş harfler, buz ve kale açıklaması Bergman'ın kendi sözüdür"
 },
-"71": {
+"40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
 "kanit": "Stockholm'den Lund'a, Doctor Jubilaris töreni için yolculuk"
 },
-"72": {
+"41": {
 "tur": "yorum"
 },
-"73": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://www.ingmarbergman.se/en/node/2408",
 "kanit": "Akrepsiz saat, ayna ve sınav anlatılır; tabut ve çilek sahnesi Criterion yazısındadır"
 },
-"74": {
+"43": {
 "tur": "yorum"
 },
-"75": {
+"44": {
 "tur": "yorum"
 },
-"76": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek",
 "kanit": "Son rüyada anne ve babası el sallar; Vague Visages iç huzurdan söz eder"
 },
-"77": {
+"46": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Wild_Strawberries_(film)",
 "kanit": "1958 Berlin'de en iyi film dalında Altın Ayı"
 }
 },
 "degisen": [
-"Alman çifti, Alman -> Sten ve Berit Alman (Alman soyadıdır, metin onları Alman uyruklu sandırıyordu)",
-"Isak Marianne'e rüyalarında ölü olduğunu söylediğini anlatır -> çıkarıldı (kaynakta bulunamadı)",
-"Bergman annesiyle kavgalarını anlamak için -> kendini babasının yerine koymayı dener (neden doğrulanamadı)",
-"Üçüncü evliliği bitmektedir -> sarsılmaktadır",
-"Yaşlı ve sevimli adam maskesi -> yaşlı adam maskesi",
-"Pountain sorumluluktan kaçış okur -> kendini haklı çıkaran içe bakışın zararını yazar",
-"Yüksek karşıtlıklı -> gri yumuşaklığın silinmesi (Fischer'in sözü)",
-"Bilime tutkuyla bağlı -> tıbba verdiği ömür için onurlandırılan",
-"Cenaze arabası takılır -> kırılır; Yolculuktan önce -> ilk kâbus; aile yazlığı, yaşlı yüz, yemekte ayrıntıları çıkarıldı",
-"Marianne'in çocuğu istemesi -> doğacak çocuk (istediği açıkça yazmıyor)",
-"Silinen yalnızlık repliği arandı, bulunamadı; mevcut replik doğrulandı"
+"Tanrı'nın suskunluğu, filmlerinde insanların birbirine susmasıyla iç içedir. -> Filmlerinde Tanrı'nın suskunluğu ile insanların birbirine ulaşamaması yan yana durur.",
+"ölüm en çok döndüğü konulardır. -> ölüm sık döndüğü konulardır.",
+"yakın plan sinemasının temel aracıdır. -> yakın plan sinemasının temel araçlarındandır.",
+"arabadan düşen tabuttan Isak'ın kendisi çıkar. -> arabadan düşen tabutun içinde Isak'ın kendisi yatar.",
+"Marianne çoğu sahnede sessizce dinler -> Marianne birçok sahnede sessizce dinler",
+"iki genç, Tanrı üzerine kavga eder. -> iki genç, inanç üzerine kavga eder.",
+"Son hayalinde annesi -> Son rüyasında annesi"
 ]
 }

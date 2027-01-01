@@ -7,32 +7,43 @@ replik:  | Ben ne kocayım, ne baba, ne de asker. | Gabriele
 neden: Gabriele, rejimin bir erkekte görmek istediği üç rolü sıralar ve hiçbirine uymadığını söyler. Film, bu rollerin dışında kalan insana ne yapıldığını anlatır.
 soru: Bir rejim, insanın evine ve bedenine kadar nasıl girer?
 ozet: Mayıs 1938'de Hitler Roma'yı ziyaret eder ve bir apartmanın sakinleri törene gider. Geride ev işleriyle kalan Antonietta ve işinden atılmış radyo spikeri Gabriele vardır. İki yabancı, radyodan taşan coşkunun ortasında birbirini tanır.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Special_Day ; A Special Day: Small Victories, Criterion | https://www.criterion.com/current/posts/3745-a-special-day-small-victories ; Gwendolyn Audrey Foster, Senses of Cinema | https://www.sensesofcinema.com/2017/cteq/a-special-day/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Special_Day ; A Special Day: Small Victories, Criterion | https://www.criterion.com/current/posts/3745-a-special-day-small-victories ; Gwendolyn Audrey Foster, Senses of Cinema | https://www.sensesofcinema.com/2017/cteq/a-special-day/ ; BFI, Ettore Scola | https://www.bfi.org.uk/sight-and-sound/news/ettore-scola-1931-2016 ; Wikipedia, Ettore Scola | https://en.wikipedia.org/wiki/Ettore_Scola ; AFP, Ettore Scola | https://sg.news.yahoo.com/ettore-scola-grand-master-italian-cinema-002856932.html
 
-## Yönetmen ve bağlam
-> Ettore Scola senaryoyu Ruggero Maccari ve Maurizio Costanzo ile yazar. Maccari, eşcinsellerin tutuklanıp Sardinya'ya gönderildiği bir olayı öğrenmiştir. Bir başka esin kaynağı radyo spikeri Nunzio Filogamo'dur. Filogamo, eşcinsel olmadığını bildiren bir belge taşımak zorunda kalmıştır.
-> Film tarihe, ona katlananların yanından bakar. Sophia Loren silik bir ev kadını, "Latin âşık" diye bilinen Marcello Mastroianni eşcinsel bir adam olur. İki yıldız kendi imgesinin dışına çıkar.
+## Yönetmen: Ettore Scola
+- 1931 doğumlu, İtalyan. Daha on beş on altı yaşındayken bir mizah dergisinde çalışmaya başlar, yönetmenlikten önce yıllarca senaryo yazar.
+- İtalyan usulü komedinin ustalarındandır. Mizahı, toplumu ve tarihi eleştirmek için kullanır.
+- Tarihin sıradan insanların hayatında bıraktığı ize bakar. Arkadaşlık, aile ve toplumsal hırs üzerinden İtalya'yı anlatır.
+- Siyasette soldadır, İtalyan Komünist Partisi'ne yakındır. Burada insan sıcaklığını ve dayanışmayı, insanlık dışı bir düzenin karşısına koyar.
+- Filmlerini sık sık teras ya da balo salonu gibi sınırlı mekânlarda kurar, bunun kişilerine ve düşündüklerine yaklaşmasını sağladığını söyler. Bu filmde komediden uzaklaşır ve bir apartmana kapanır.
 ## Anlatım
-> Film yaklaşık altı dakikalık siyah beyaz arşiv görüntüsüyle başlar. Bunlar Hitler'in İtalya gezisini anlatan bir propaganda filminden alınmıştır. Ardından kamera avludan tek ve yavaş bir hareketle Antonietta'nın dairesine yaklaşır. Meydandan mutfağa bu hareketle geçeriz.
-> Pasqualino De Santis'in görüntüsünde renkler iyice soluktur. Radyo ise gün boyu töreni yayınlar ve sahnelerin altında durmadan çalar. Göz iki insanı izlerken kulak rejimi duyar. Kapıyı kapatmak sesi kesmeye yetmez.
+- Film, Hitler'in İtalya gezisini gösteren yaklaşık altı dakikalık propaganda görüntüsüyle başlar. Sonra kamera avluyu ağır ağır geçip bir mutfağa yaklaşır. Resmî tarihten görünmeyen hayata geçilir.
+- Renkler iyice soluktur. Canlı duran tek şey, İtalyan bayrağı ile yanındaki kırmızı gamalı haçtır.
+- Radyodaki tören yayını neredeyse her sahnede duyulur. Rejimin sesi kapalı kapılardan da geçer.
+- Sophia Loren silik bir ev kadınını, "Latin âşık" diye tanınan Marcello Mastroianni eşcinsel bir adamı oynar. Yıldızların alışılmış imgesi, filmin eleştirdiği kadınlık ve erkeklik kalıplarıyla birlikte bozulur.
 ## Film analizi
-### Boş bina, düzenin dışında kalanları gösterir
-> Antonietta'nın kocası Emanuele altı çocuğuyla törene gider. Antonietta'yı evde tutan yasak değil, bitmeyen iştir. Binada ondan başka kapıcı kadın ve komşu Gabriele kalır. Kalabalık çekilince, kalabalığın görmediği insanlar görünür olur.
-> Antonietta'nın kuşu mutfaktan kaçar ve Gabriele'nin penceresinin önüne uçar. Kapı çalındığında Gabriele kendini öldürmek üzeredir. Kuşu yemle yakalamaya yardım eder. Büyük olaylar sürerken bir ölümün önüne küçük bir aksilik geçer.
-### Hayranlık da ev işi gibi örülür
-> Antonietta Mussolini'ye hayrandır. Gazete kesiklerinden bir albüm yapmış, düğmelerden onun portresini hazırlamıştır. Emeğini, kendisini eve kapatan düzenin süsüne vermiştir.
-> Antonietta'nın anlattığına göre kocası kibirlidir, onu aldatır, okumuş bir kadını yeğler. İstediği yedinci çocuk da büyük ailelere verilen para ödülünü getirecektir. Rejim anneliği över, anneyi ise tek başına bırakır. Antonietta'nın yoksunluğu ile hayranlığı aynı evde büyür.
-### Rejimin sözlüğünde Gabriele'ye yer yoktur
-> Gabriele devlet radyosundan atılmıştır ve sürgün edilmeyi bekler. Bekârlara konan vergiyi de öder. Kendisini anlatırken ne koca, ne baba, ne asker olduğunu söyler. Cümle bir eksiklik listesi gibidir, ama eksik olan o değildir. Bir insanı yalnızca bu üç sözcükle tanıyan düzendir.
-> Yine de oyunu elden bırakmaz. Antonietta'yla rumba yapar, oğlunun scooter'ıyla evin içinde hız yapar. Terasta onu şaka olsun diye çamaşırlara sarar. Oyun, ikisine de günün geri kalanında bulamadıkları hafifliği verir.
-### Zafer marşı çalarken gerçek söylenir
-> Kapıcı kadın, Antonietta'yı uyarır: Gabriele faşizme karşıdır. Antonietta bunu aşağılık bulur. Yine de Gabriele'ye ilgi duyar, onun eşcinsel olduğunu ise bilmez. Radyoda zafer marşı yükselirken Gabriele gerçeği öfkeyle söyler.
-> Marş herkesi tek ses olmaya çağırır, Gabriele'nin sesi bunu bozar. Mikrofonu elinden alınan spiker, ilk kez kendi adına konuşur. Antonietta da kocasının sadakatsizliğini anlatır. İki itiraf yan yana gelince, ikisini de ezen şeyin aynı olduğu anlaşılır.
-### Yakınlık kimseyi değiştirmez, bakışı değiştirir
-> Sevişirler. Sahnede müzik yoktur, kamera neredeyse yalnızca Antonietta'nın yüzünde kalır. Gabriele bunun kendisini değiştirmediğini söyler. Gwendolyn Audrey Foster bu yakınlığı ortak insanlığın umutsuz bir jesti olarak görür. Film onu bir iyileşme masalına çevirmez, iki insanın birbirini kısa süre için görmesiyle yetinir.
-### Akşam olur, bir kitap açık kalır
-> Aile döner. Oğlu törenin gazete kesiklerini albüm için hatırlattığında, Antonietta'nın yüzünde hafif bir ilgisizlik görülür. Pencerenin yanında Gabriele'nin verdiği Üç Silahşorlar'ı okur. Oradan Gabriele'nin polislerle götürülüşünü görür.
-> Sonra ışığı söndürür ve kocasının beklediği yatağa gider. Kocası istediği yedinci çocuğa Adolfo adını vermek ister. Düzen yerindedir, hiçbir kapı açılmamıştır. Ama Mussolini için albüm yapan kadın, o akşam başka bir kitabın başındadır. Film direnişi bu kadar küçük bir yerde bulur.
+### Büyük gün, küçük hayatlar
+- 6 Mayıs 1938, rejim için tarihî bir gündür. Film açılıştaki arşiv görüntülerinden sonra meydana dönmez, törenin boşalttığı binada kalanlara bakar.
+- Kalabalığın içinde kimse fark edilmez. Bina boşalınca Antonietta ile Gabriele birbirini görür. Başlık, törenden çok bu karşılaşmayı anlatır.
+### Evdeki faşizm
+- Faşizm yalnızca meydanda yaşanmaz. Kocası Emanuele, Antonietta'ya malı gibi davranır ve para ödülü için yedinci çocuğu ister.
+- Annelik övülür, anne ise altı çocuğun işiyle tek başına bırakılır. Ailedeki itaat, devletin istediği itaatin küçük bir örneğidir.
+### Ezenine hayran olmak
+- Antonietta gazete kesiklerinden bir Mussolini albümü, düğmelerden onun portresini yapmıştır. Kendisini eve kapatan düzeni kendi emeğiyle süsler.
+- Kocasının okumuş bir kadını yeğlediğini anlatırken eksikliğini duyar. Hayranlığı, değersiz bırakılmış bir insanın büyük bir şeye ait olma isteğidir.
+### Makbul erkek
+- Rejime göre erkek koca, baba ve asker olmalıdır. Gabriele hiçbiri olmadığını söyler. Bekârlık vergisi öder, eşcinsel olduğu için radyodaki işinden atılmıştır ve sürgünü bekler.
+- Sesiyle yaşayan bir spikerin susturulması, rejimin kimin konuşacağına da karar verdiğini gösterir. Kapı çaldığında Gabriele canına kıymak üzeredir.
+### Önyargının çözülmesi
+- Kapıcı kadın, Gabriele'nin faşizme karşı olduğunu söyleyince Antonietta bunu aşağılık bulur. Ondan hoşlanır, ama onu rejimin sözleriyle yargılar.
+- Radyoda zafer marşı yükselirken Gabriele gerçeği haykırır. Antonietta da ona mutsuz evliliğini anlatır.
+- Bir kadın ile eşcinsel bir adam, aynı erkeklik düzeninin dışladığı iki insan olduklarını anlar. Dayanışma, birbirini dinlemekle başlar.
+### Yakınlık
+- Rumba, scooter ve terastaki çamaşır şakası, disiplinli bir günün içinde özgür anlardır.
+- Sevişmeleri müziksizdir ve kamera Antonietta'nın yüzünden neredeyse hiç ayrılmaz. Gabriele bunun kendisini değiştirmediğini söyler. Film bunu bir "iyileşme" gibi göstermez, iki yalnız insanın birbirine tutunması olarak görür.
+### Son sahneler
+- Aile döner. Antonietta pencerenin yanında Gabriele'nin verdiği Üç Silahşorlar'ı okur ve onun polislerce götürülüşünü görür.
+- Kocası yedinci çocuğa Adolfo adını vermek ister. Antonietta ışığı söndürüp yatağa gider. Düzen değişmemiştir, ama o artık neyin içinde yaşadığını bilir.
+- Film, büyük tarihin sakladığı iki hayatı görünür kılar. Direniş bazen bir kitabı açmak ve düşman diye gösterilen insanı tanımakla başlar.
 ## Hatırla
 - Yönetmen: Ettore Scola, İtalya, 1977
 - Oyuncular: Sophia Loren (Antonietta), Marcello Mastroianni (Gabriele), John Vernon (Emanuele), Françoise Berd (kapıcı Pauletta)

@@ -9,7 +9,7 @@ Kontrolü, metni yazmamış ayrı bir ajan yapar. Görevi metni savunmak değil,
 3. Her cümle için karar ver:
    - **olgu**: kişi, tarih, eser, ödül, yapım bilgisi, olay, sahne, diyalog, renk, kamera, müzik, eleştirmenin görüşü. Kaynakta açıkça yazmalı. `kaynak` (adres) ve `kanit` (kaynakta ne yazdığı, kendi sözünle) yazılır.
    - **yorum**: anlam, değerlendirme, soru. Kaynak istemez ama bir olgu içeriyorsa olgudur. Kaynaklarla çelişen yorum da hatadır.
-4. Kaynakta yanlış çıkan cümleyi kaynağa göre düzelt. Kaynakta bulunamayan olguyu çıkar ya da kaynağın söylediği kadarına indir. "Muhtemelen doğru" yeterli değildir. Paragrafın akışını koru, yeni olgu ekleme.
+4. Kaynakta yanlış çıkan cümleyi kaynağa göre düzelt. Kaynakta bulunamayan olguyu çıkar ya da kaynağın söylediği kadarına indir. "Muhtemelen doğru" yeterli değildir. Maddenin akışını koru, yeni olgu ekleme.
 5. Özellikle bak: kim kime ne yaptı, sahnelerin sırası, karakter ve oyuncu eşleşmesi, tarih ve ödüller, uyarlamanın kaynağı, siyah beyaz ya da renkli olması, repliğin sözcükleri ve söyleyeni, özetin sonu açık edip etmediği, Türkçe yazım.
    Metinde eleştirmen, araştırmacı ya da yayın adı kalmışsa çıkar, yorumun kendisini koru.
 6. Metin değiştiyse listeyi yeniden al, sonra raporu yaz ve onayla:

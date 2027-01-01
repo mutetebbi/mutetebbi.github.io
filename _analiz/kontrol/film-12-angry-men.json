@@ -1,10 +1,10 @@
 {
-"dosya": "480a895ccfb10c864234365a3c0de02fcff2869af3f944ca4e91fee5b2795e24",
+"dosya": "405377ed6464afb6f1ec02e2daa378d2eab0bea702297b3dea3c037f8f703f22",
 "cumleler": {
 "1": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Rose'un televizyon oyunu Studio One'da 20 Eylül 1954'te canlı yayımlanır, film ondan uyarlanır"
+"kanit": "Rose'un televizyon oyunu 20 Eylül 1954'te yayımlanır, film ondan uyarlanır"
 },
 "2": {
 "tur": "olgu",
@@ -17,124 +17,124 @@
 "4": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "8 numara gerçeği kimsenin bilemeyeceğini, suçlu birini bırakıyor olabileceklerini söyler"
+"kanit": "8 numara gerçeği kimsenin bilemeyebileceğini söyler"
 },
 "5": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Yılın en sıcak günü, New York'ta küçük bir jüri odası; Vikipedi sanığın babasını öldürmekle suçlandığını yazar"
+"kanit": "Yılın en sıcak günü, küçük bir jüri odası; sanık babasını öldürmekle suçlanır (Vikipedi)"
 },
 "6": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "İlk oylama 11'e 1; 8 numara karardan önce konuşulmasını ister"
+"kanit": "İlk oylama 11'e 1, 8 numara konuşulmasını ister"
 },
 "7": {
 "tur": "yorum"
 },
 "8": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Rose'un kendi jüri üyeliği deneyimi oyunun çıkış noktasıdır"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "1924 doğumlu Amerikalı yönetmen; anne babası Yidiş tiyatrosundan, beş yaşında sahneye çıkar, 1950'de televizyon yönetmenliğine başlar, ilk filmi 1957'dedir"
 },
 "9": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "1954 başında New York Court of General Sessions'ta bir manslaughter davasında jüri üyesi olur"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Değişmeyen konuları adaletin kırılganlığı, polis ve yozlaşmasıdır; hukuk ve adaletin yerine gelip gelmediği sorulur"
 },
 "10": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "CBS Westinghouse Studio One, canlı yayın, 20 Eylül 1954"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Kahramanları bir gruba ya da kuruma başkaldıran, yalnız ve sıradan anti-kahramanlardır"
 },
 "11": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Yapımcılar Fonda ve Rose"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "Filmin izleyiciyi vicdanının bir yönünü sınamaya zorladığını söyler"
 },
 "12": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Danger ve You Are There gibi TV dizilerinden sonra ilk uzun metraj yönetmenliği"
+"kaynak": "https://en.wikipedia.org/wiki/Sidney_Lumet",
+"kanit": "En az iki hafta prova yapar, bir iki tekrarla çeker, kamera göze batmaz; 12 Kızgın Adam ilk filmidir"
 },
 "13": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Fonda iki haftalık provadan söz eder, çekim 21 gün; Filmsite 19 gün der, bu yüzden sayı yazılmadı"
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
+"kanit": "Kısa giriş ve son dışında jüri odasında geçer; kamera üstten göz hizasına, sonra altına iner"
 },
 "14": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "ABD gişesinde hayal kırıklığı, seyircisini ilk televizyon gösteriminden sonra bulur"
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
+"kanit": "Giderek daha uzun odaklı merceklere geçilir, arka plan yaklaşır gibi olur"
 },
 "15": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Kısa bir giriş ve daha kısa bir son dışında film jüri odasında geçer"
+"kaynak": "https://www.filmsite.org/twelve.html",
+"kanit": "Jüri odası ilk görünürken duvardaki vantilatörün çalışmadığı belirtilir; en sıcak gün bilgisi Ebert'tedir"
 },
 "16": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "Jüri üyeleri numaralarıyla sayılır, sonda ikisi adlarını söyler"
 },
 "17": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "İlk üçte bir göz hizasının üstünden, ikinci üçte bir göz hizasından, son üçte bir altından çekilir"
+"kanit": "Film suçlu mu suçsuz mu olduğunu söylemez, makul şüpheyi sorar"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Lumet giderek daha uzun odaklı merceklere geçer"
+"kaynak": "https://www.filmsite.org/twelve.html",
+"kanit": "Yargıç ölüm cezasının zorunlu olduğunu söyler; Ebert neredeyse sıkılmış tonunu ve 11'e 1 oyu aktarır"
 },
 "19": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Arka planlar yaklaşıyor gibi görünür, alçak açıda tavan görünmeye başlar"
+"kanit": "Beş dakikada karar verilemeyeceğini, yanılıyor olabileceklerini söyler"
 },
 "20": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Film boyunca üç ayrı ışık düzeni kullanılır"
+"tur": "yorum"
 },
 "21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Üç ışık düzeni parlak gün ışığıyla başlar; Filmsite son sahnede yağmurla ıslanmış basamakları anlatır"
+"kanit": "Komşu tehdidi duyduğunu söylemiştir; 8 numara trenin sesi bastıracağını savunur, kapıya zamanında varamayacağı gösterilir"
 },
 "22": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve.html",
-"kanit": "Jüri odası görünürken duvardaki vantilatörün çalışmadığı belirtilir"
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "9 numara tanığın burnundaki gözlük izini hatırlar, kimsenin yatakta gözlük takmadığı kabul edilir"
 },
 "23": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "10 numara yoksul mahalle kökenliler hakkında önyargılı bir konuşma yapar"
 },
 "24": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Son plan için geniş açı mercek kullanır, amacı sonunda nefes aldırmaktır"
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "5 numara yoksul bir mahallede büyümüştür, sustalının kullanımını bilir"
 },
 "25": {
 "tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve.html",
-"kanit": "Yargıç bu davada ölüm cezasının zorunlu olduğunu söyler"
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "4 numara ona susmasını söyler ve o sırada suçlu oyundadır; Ebert ötekilerin sırayla sırtını döndüğünü yazar"
 },
 "26": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Yargıcın talimatı baştan savma, neredeyse sıkılmıştır; tonu sonucun belli olduğunu düşündürür"
+"tur": "yorum"
 },
 "27": {
 "tur": "yorum"
 },
 "28": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Oylama 11'e 1 başlar; 3 numara davanın apaçık olduğunu söyler"
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "7 numara bıktığını söyleyip suçsuza döner, 11 numara buna karşı çıkar; maç ve saatçi bilgisi Vikipedi'dedir"
 },
 "29": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Fonda'nın karakteri beş dakikada karar verilemeyeceğini, yanılıyor olabileceklerini söyler; Filmsite 4 gerçeği bilmediğini aktarır"
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "3 numara nankör çocuklardan yakınarak oğluyla fotoğrafını yırtar; sanıkla bağ yorumdur"
 },
 "30": {
 "tur": "yorum"
@@ -143,219 +143,94 @@
 "tur": "yorum"
 },
 "32": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "Fotoğrafı yırtar, ağlayarak suçsuz der, 8 numara ceketini giydirir"
 },
 "33": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Alt kattaki komşu tehdidi ve yere düşen bedeni duyduğunu söylemiştir"
+"kaynak": "https://www.filmsite.org/twelve4.html",
+"kanit": "8 ve 9 numara birbirine adını söyler; Vikipedi bunun adliye çıkışında olduğunu yazar"
 },
 "34": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "8 numara geçen trenin duyulan sözleri bastıracağını savunur"
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
+"kanit": "Film sanığın suçlu olup olmadığını belirtmez"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Fonda yaşlı adamın sürüyen adımını taklit ederek kapıya zamanında varıp varamayacağını sınar; Vikipedi varamayacağının görüldüğünü yazar"
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "Sidney Lumet'in 1957 tarihli Amerikan filmi"
 },
 "36": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "Beş oyuncu aynı numaralarla sayılır"
 },
 "37": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
+"kanit": "Boris Kaufman, alçalan kamera, uzayan mercek"
 },
 "38": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+"kanit": "Müzik Kenyon Hopkins"
 },
 "39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "5 numara şiddetli bir yoksul mahallede büyümüştür, sustalıyı tanır"
+"kanit": "Rose'un 1954 tarihli televizyon oyunu"
 },
 "40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "5 numara sustalının yukarı doğru saplamak için yapıldığını belirtir"
-},
-"41": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Deneyimli ve daha kısa birinin aşağı yönlü yara açması akla yatkın bulunmaz"
-},
-"42": {
-"tur": "yorum"
-},
-"43": {
-"tur": "yorum"
-},
-"44": {
-"tur": "yorum"
-},
-"45": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "7 numara kaçıracağı Yankees maçını düşünür"
-},
-"46": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "7 numara konuşmaktan bıktığını söyleyip suçsuza döner"
-},
-"47": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "11 numara 7'ye doğru bildiğini yapacak cesareti olup olmadığını sorar; sonraki oylamada yalnızca 3, 4 ve 10 suçlu der; Vikipedi 11'in Avrupa doğumlu saatçi olduğunu yazar"
-},
-"48": {
-"tur": "yorum"
-},
-"49": {
-"tur": "yorum"
-},
-"50": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "10 numara yoksul mahalle kökenliler hakkında önyargılı bir konuşma yapar"
-},
-"51": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Jüri üyeleri birbiri ardına kalkar, uzaklaşır ve sırtını döner"
-},
-"52": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "4 numara ona oturmasını ve ağzını açmamasını söyler; son oylamada 3, 4 ve 10 suçlu oyundadır"
-},
-"53": {
-"tur": "yorum"
-},
-"54": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "4 numara gözlük sonucuna kendi akıl yürütmesiyle varır"
-},
-"55": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "9 numara 4'ün burnundaki izleri görüp kadın tanıkta da aynı izler olduğunu hatırlar"
-},
-"56": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "4 numara kimsenin yatakta gözlük takmadığının mantıklı olduğunu söyler"
-},
-"57": {
-"tur": "yorum"
-},
-"58": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "3 numara dönünce jüri oybirliğine ulaşır"
-},
-"59": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "Oğluyla fotoğrafını yırtar, hıçkırarak suçsuz der"
-},
-"60": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "Fotoğrafı yırtarken nankör çocuklardan yakınır"
-},
-"61": {
-"tur": "yorum"
-},
-"62": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "8 numara ceketi dolaptan alıp 3 numaranın giymesine yardım eder"
-},
-"63": {
-"tur": "olgu",
-"kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "9 numara adını sorar, 8 Davis der, 9 kendini McCardle diye tanıtır; Vikipedi bunun adliye çıkışında olduğunu yazar"
-},
-"64": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Film sanığın suçlu mu suçsuz mu olduğunu hiç belirtmez"
-},
-"65": {
-"tur": "yorum"
-},
-"66": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Yönetmen Sidney Lumet, 1957 Amerikan filmi"
-},
-"67": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Oyuncu tablosu: 3 Cobb, 4 Marshall, 8 Fonda, 9 Sweeney, 10 Begley"
-},
-"68": {
-"tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Görüntü yönetmeni Boris Kaufman, alçalan kamera ve uzayan mercek; Filmsite siyah beyaz olduğunu yazar"
-},
-"69": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Besteci Kenyon Hopkins"
-},
-"70": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Rose'un 1954 tarihli televizyon oyunu"
-},
-"71": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
 "kanit": "Rose'un 1954'teki jüri üyeliği"
 },
-"72": {
+"41": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
 "kanit": "Küçük bir New York jüri odası, yılın en sıcak günü"
 },
-"73": {
+"42": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Film jürinin makul şüphe duyup duymadığıyla ilgilidir, 10 numaranın ırkçı konuşması da anlatılır"
+"kanit": "Film makul şüpheyi sorar, 10 numaranın ırkçı konuşması anlatılır"
 },
-"74": {
+"43": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Sustalı, tren gürültüsü, komşunun kapıya varamaması ve burundaki gözlük izleri tartışılır"
+"kanit": "Sustalı, tren, komşunun yürüyüşü ve gözlük izi tartışılır"
 },
-"75": {
+"44": {
 "tur": "olgu",
 "kaynak": "https://www.filmsite.org/twelve4.html",
-"kanit": "Sırtını dönenler, yırtılan fotoğraf ve ceket sahneleri anlatılır"
+"kanit": "Sırtını dönenler, yırtılan fotoğraf ve ceket anlatılır"
 },
-"76": {
+"45": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
 "kanit": "3 numara davayı apaçık görür, 8 numara yanılma olasılığını sorar"
 },
-"77": {
+"46": {
 "tur": "olgu",
 "kaynak": "https://www.rogerebert.com/reviews/great-movie-12-angry-men-1957",
-"kanit": "Suçlu olup olmadığı söylenmez; Vikipedi kararın oybirliğiyle beraat olduğunu yazar"
+"kanit": "Suçlu olup olmadığı söylenmez; karar oybirliğiyle beraattir (Vikipedi)"
 },
-"78": {
+"47": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
-"kanit": "Lumet'in ilk uzun filmi, Berlin'de 2 Temmuz 1957'de Altın Ayı"
+"kanit": "Lumet'in ilk uzun filmi, Berlin'de Altın Ayı"
 }
 },
 "degisen": [
-"Oyuncularla yaklaşık iki hafta prova yapar, çekimi yaklaşık 21 günde bitirir. -> Oyuncularla iki hafta prova yapar, çekimi de kısa sürede bitirir.",
-"Işık da aynı yolu izler. Parlak öğleden sonra yerini sıcağa ve kasvete, sonra fırtınaya bırakır. -> Işık da değişir. Film parlak gün ışığıyla başlar, ışık üç ayrı düzenden geçer, son sahnede basamaklar yağmurdan ıslaktır.",
-"8 numara sanığın suçsuz olduğunu söylemez, yalnızca konuşmak ister. -> 8 numara sanığın suçsuz olduğunu bildiğini ileri sürmez, yalnızca konuşmak ister.",
-"kazandırdığı hâlde buna öfkelenir ve ona -> kazandırdığı hâlde bunu yeterli bulmaz ve ona"
+"Yönetmenliği canlı televizyon yayınlarında öğrenir. -> Sinemadan önce televizyonda yönetmenlik yapar. (canlı yayında 'öğrendiği' kaynakta yok)",
+"Kahramanları çoğu zaman bir gruba ya da kuruma tek başına karşı çıkan, kusurlu insanlardır. -> Kahramanları çoğu zaman bir gruba ya da kuruma başkaldıran, yalnız ve sıradan insanlardır. (kaynak 'kusurlu' demez, yalnız ve sıradan der)",
+"Sıcak bir gündür, vantilatör çalışmaz. -> Gün çok sıcaktır, odaya girildiğinde vantilatör çalışmaz. (kaynak yalnızca ilk görünüşü anlatır)",
+"Birini adıyla tanımayız, nasıl düşündüğüyle tanırız. -> Onları adlarından çok düşünme biçimleriyle tanırız. (anlatım; sonda iki ad öğrenilir)",
+"Yargıç idamın zorunlu olduğunu bıkkın bir sesle söyler. İlk oylamada on bir kişi suçlu der. Karar, konuşulmadan verilmiştir. -> Yargıç, suçlu kararının idam anlamına geldiğini bıkkın bir sesle söyler. İlk oylamada on bir kişi suçlu der. Çoğunluk kararını konuşmadan vermiştir. (idam suçlu kararına bağlıdır, oybirliği henüz yoktur)",
+"oysa o sırada geçen tren sesi bastıracaktır. -> oysa 8 numaraya göre geçen trenin gürültüsü sesleri bastırır. (bu, 8 numaranın savıdır)",
+"yataktan gördüğünü tartışmalı kılar -> yatağından gördüklerini tartışmalı kılar (anlatım)",
+"Sanığa bakarken oğlunu görür. -> Sanıkta oğlunu görür. (sanık jüri odasında değildir)"
 ]
 }

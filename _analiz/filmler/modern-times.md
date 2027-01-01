@@ -7,33 +7,46 @@ replik: Buck up - never say die. We'll get along! | Neşelen, asla pes etme. Biz
 neden: Düzen ikisine de yer vermemiştir. Şarlo bir çözüm bulduğunu söylemez, yalnızca yola birlikte devam edeceklerini söyler.
 soru: İnsanı kendi hızına uyduran bir düzende insan kalmak mümkün mü?
 ozet: Büyük Buhran yıllarında bir fabrika işçisi, üretim bandının hızına dayanamaz ve hastaneye düşer. Ekmek çaldığı için kaçan yetim bir kızla karşılaşır. İkisi, kendilerine yer açmayan bir şehirde iş ve yuva arar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Modern_Times_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/mode.html ; Filmsite, 2. bölüm | https://www.filmsite.org/mode2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/mode3.html ; Vikipedi (Fransızca) | https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film)
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Modern_Times_(film) ; Filmsite, 1. bölüm | https://www.filmsite.org/mode.html ; Filmsite, 2. bölüm | https://www.filmsite.org/mode2.html ; Filmsite, 3. bölüm | https://www.filmsite.org/mode3.html ; Vikipedi (Fransızca) | https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film) ; Wikipedia, Charlie Chaplin | https://en.wikipedia.org/wiki/Charlie_Chaplin
 
-## Yönetmen ve bağlam
-> Charlie Chaplin filmi yazar, yönetir, başrolünü oynar ve müziğini besteler. Önce sesli bir film tasarlar, diyaloglu bir senaryo da hazırlar. Sonra vazgeçer. Konuşan bir Şarlo'nun herkese seslenme gücünü yitireceğini düşünür.
-> Filmin arkasında Büyük Buhran ve Chaplin'in Avrupa yolculuğu vardır. Gandhi'yle yaptığı bir konuşma da ona esin verir. Konu, yalnızca kâr düşünülerek kullanılan makinelerdir. Film bu düşünceyi bir işçinin bedeninde sınar.
+## Yönetmen: Charlie Chaplin
+- 1889 doğumlu. Londra'da yoksul büyür, yedi yaşında düşkünlerevine gönderilir. Müzikhollerde ve tiyatroda sahneye çıkarak yetişir.
+- Filmlerinin çoğunu kendisi yazar, yönetir ve kurgular, müziklerini de besteler. Sade çeker, anlamı kameradan çok beden taşır.
+- 1914'te yarattığı Şarlo yoksuldur, horlanır, otoriteye kafa tutar. Yine de iyiliğini ve onurunu korur.
+- Güldürüyle acıyı aynı sahnede buluşturur. Gülmek, çaresizliğe meydan okumanın bir yoludur.
+- Kariyerinin ilerleyen yıllarında filmleri açık siyasi iletiler taşır. Modern Zamanlar, Şarlo'nun göründüğü son filmdir ve onu sanayi düzeninin tam ortasına koyar.
 ## Anlatım
-> Film sesli sinema çağında çekilir ama neredeyse sessizdir. Patronun emri ekrandan, satıcının tanıtımı plaktan duyulur. Şarlo'nun sesi ise ilk kez bir şarkıda çıkar. Konuşma gücü önce makinelere verilmiştir.
-> Çekimlerin çoğu saniyede 18 kareyle yapılır, gösterim 24 kareyle olur. Hareketler böylece hızlanır. Şarlo'nun telaşı güldürür, ama bu telaş bandın dayattığı hızın da ta kendisidir.
+- Film sesli sinema çağında neredeyse sessizdir. Patron ekrandan, satıcı plaktan konuşur. İnsan sesi önce makineden çıkar.
+- Şarlo'nun sesi ilk kez uydurma sözlü bir şarkıda duyulur. Sözler anlamsızdır, beden her şeyi anlatır.
+- Çekimlerin çoğu olduğundan hızlı gösterilir. Güldüren telaş, bandın dayattığı hızı andırır.
+- Hikâye fabrika, hapishane, mağaza ve kafe bölümlerinden kurulur. İş değişir, düzen değişmez.
 ## Film analizi
-### Sürü fabrikaya girer
-> Film bir saatle başlar. Ağıldaki koyunların görüntüsü, metrodan çıkan işçilere karışır. Kimse konuşmadan benzetme kurulmuştur. İnsanlar kendi adımlarıyla yürür, ama yönü ve saati başkası belirler.
-### Makine molayı da ister
-> Şarlo bantta somun sıkar. Bant hızlanır, patron tuvalette sigara içen Şarlo'yu ekrandan azarlar. Ardından bir yemek yedirme makinesi denenir ve bozulur. Patron onu insafsız bulduğu için geri çevirmez, kullanışlı olmadığını söyler.
-> Şarlo sonunda dişlilerin arasına çekilir. Sinirleri bozulur, anahtarlarla dans eder gibi dolaşır ve hastaneye götürülür. Düzenin gözünde bozulan, bir parçadır.
-> Yeniden açılan fabrikada bu kez yanında çalıştığı makinist makineye sıkışır. Şarlo ona huniyle kahve içirir. Aynı iş bir makinenin elinde eziyettir, bir insanın elinde beceriksiz bir yardıma dönüşür.
-### Hapishane sokaktan rahattır
-> Hastaneden çıkan Şarlo yerden bir bayrak alır ve komünist bir gösterinin lideri sanılıp tutuklanır. İçeride bilmeden kokain alır, bir firarı önler, özel bir hücreyle ödüllendirilir. Serbest kalacağını öğrenince biraz daha kalmak ister.
-> Şaka acı bir hesaba dayanır. Dışarıda iş yoktur, içeride yatak ve yemek vardır. Karnı doymayan biri için özgürlük tek başına yetmez.
-### Aç olana hırsız denir
-> Babası bir kargaşada öldürülen kız ekmek çalar. Şarlo suçu üstlenmeye çalışır. Daha sonra mağazada karşılaştığı soyguncular da hırsız olmadıklarını, aç olduklarını söyler. Aralarında fabrikadan eski bir iş arkadaşı vardır.
-> Film bu insanları yargılamaz, suçun kaynağını gösterir. Yasa çalınan ekmeği görür, onu çaldıran açlığı görmez.
-### Yuva önce hayal edilir
-> İkisi bir kaldırım kenarında evlerini düşler. Portakal ağaçtan koparılır, çağrılan inek süt verir. Sonra buldukları gerçek kulübede Şarlo'nun başına bir kiriş düşer, yaslandığı masa çöker. O yine de buraya cennet der.
-> Mağazada ise bolluğun içinde bir gece geçirirler. Kız kürke sarınır, Şarlo gözleri bağlı paten kayar. Yanındaki korkuluksuz boşluğu görmez. Bu rahatlık ödünçtür ve kenarı uçurumdur.
-### Yol bu kez iki kişiliktir
-> Kız kafede dans eder, Şarlo'ya da iş bulur. Şarlo, şarkının sözlerini taşıyan kolluklarını kaybedince uydurma bir dille şarkı söyler. Kafe sahibi ona sürekli iş önerir. Filmin sessizliği burada hak kazanır, çünkü anlamı sözcükler değil, beden taşır.
-> Tam o sırada görevliler kız için gelir ve ikisi kaçar. Şafakta kız umudunu yitirir, çabalamanın ne işe yaradığını sorar. Şarlo ona gülümsemesini söyler. Filmsite, Şarlo'nun alışılmış vedalarında yalnız olduğunu hatırlatır. Burada kol kola yürürler. Hiçbir sorun çözülmemiştir, ama yük artık paylaşılmıştır.
+### Sürü ve saat
+- Film bir saatle açılır. Modern düzende zaman insana ait olmaktan çıkar, işin ölçüsü olur.
+- İtişen koyunlar, metrodan çıkan işçilere bağlanır. Birbirine benzeyen kalabalık, yönünü kendisi seçmez.
+### İnsan ve makine
+- Bantta işçinin bütün varlığı tek bir harekete iner: somun sıkmak. Sinirleri bozulunca gördüğü her şeyi sıkmaya kalkar. İş, bedenini ele geçirmiştir.
+- Şarlo dişlilerin arasına çekilir. Görüntü, insanın makineyi kullanmadığını, makinenin bir parçası olduğunu söyler.
+- Yemek yedirme makinesi molayı da üretime katmak ister. Patron onu acımasız bulduğu için geri çevirmez, kullanışsız olduğu için istemez.
+- Film makineye bütünüyle karşı değildir. Yalnızca kâr için kullanılan ve insanı işsiz bırakan makineyi eleştirir.
+### Gözetim
+- Patron, tuvalette sigara içen Şarlo'yu ekrandan azarlar. Dinlenmek için bile görünmeyen bir yer kalmamıştır.
+- Gözetim yalnızca düzeni korumaz, işçiye zamanının kendisine ait olmadığını öğretir.
+### Özgürlük ve hapishane
+- Şarlo yerden bir bayrak alınca gösterinin lideri sanılır. Kriz yıllarında yoksulun eline aldığı her şey suç kanıtına dönüşebilir.
+- Serbest kalacağını öğrenince hapishanede biraz daha kalmak ister. Dışarıda açlık ve işsizlik vardır.
+- Film özgürlüğü ekonomik güvenceden ayırmaz. Karnı aç olanın özgürlüğü eksiktir.
+### Açlık ve suç
+- Kız ekmek çalar, mağazadaki soyguncular hırsız değil aç olduklarını söyler. İçlerinden biri Şarlo'nun eski iş arkadaşıdır.
+- Yasa çalınan ekmeği görür, onu çaldıran yoksulluğu görmez. Film suçu kişinin ahlakından önce toplumsal düzende arar.
+### Yuva hayali
+- İkisi kaldırımda bir ev düşler. Portakal daldan koparılır, inek kapıya gelip süt verir. Hayalde emek ve yoksunluk yoktur.
+- Mağazada bir gece bolluk içinde yaşarlar. Şarlo gözleri bağlı paten kayarken yanındaki boşluğu görmez. Ödünç alınan rahatlık uçurumun kenarındadır.
+- Gerçek kulübe dökülür, yine de orası için cennet der. Yuvayı eşyadan çok birlikte yaşamak kurar.
+### Son sahneler
+- Kafede ikisi de iş bulur, ama görevliler kızı almaya gelir. Düzen tam yer açmışken onları yeniden yola iter.
+- Kız çabalamanın ne işe yaradığını sorar, Şarlo ona gülümsemesini söyler. Bu, haksızlığa razı olmak ya da ona yenilmemek olarak okunabilir.
+- Şarlo başka filmlerinde çoğunlukla yola yalnız çıkar. Burada kol kola yürürler. Sorunlar çözülmemiştir, ama film insan kalmanın yolunu dayanışmada bulur.
 ## Hatırla
 - Yönetmen: Charlie Chaplin, ABD, 1936
 - Oyuncular: Charlie Chaplin (Şarlo), Paulette Goddard (yetim kız), Chester Conklin (makinist), Al Ernest Garcia (patron), Henry Bergman (kafe sahibi)

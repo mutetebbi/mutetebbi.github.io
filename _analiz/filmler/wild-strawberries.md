@@ -7,33 +7,45 @@ replik:  | Bu dünyada yaşamak saçma, ona yeni zavallılar katmak daha da saç
 neden: Sözü Isak'ın oğlu söyler. Babanın soğukluğu, oğlunda hayata karşı bir düşünceye dönüşmüştür.
 soru: Hayatın sonunda dönüp bakınca kendimizi bağışlayabilir miyiz?
 ozet: Yaşlı profesör Isak Borg, onur doktorası almak için Stockholm'den Lund'a arabayla gider. Yanında onu pek sevmeyen gelini Marianne vardır. Yol boyunca rüyalar, anılar ve karşılaştığı insanlar ona nasıl bir hayat yaşadığını sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Strawberries_(film) ; Ingmar Bergman Vakfı | https://www.ingmarbergman.se/en/node/2408 ; Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek ; David Pountain, Vague Visages | https://vaguevisages.com/2018/01/04/retreat-self-introspection-egoism-ingmar-bergmans-wild-strawberries/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Wild_Strawberries_(film) ; Ingmar Bergman Vakfı | https://www.ingmarbergman.se/en/node/2408 ; Mark Le Fanu, Criterion | https://www.criterion.com/current/posts/2795-wild-strawberries-where-is-the-friend-i-seek ; David Pountain, Vague Visages | https://vaguevisages.com/2018/01/04/retreat-self-introspection-egoism-ingmar-bergmans-wild-strawberries/ ; Senses of Cinema, Ingmar Bergman | https://www.sensesofcinema.com/2002/great-directors/bergman/ ; Ingmar Bergman Vakfı, yönetmenliği | https://ingmarbergman.se/en/node/69
 
-## Yönetmen ve bağlam
-> Ingmar Bergman senaryoyu 1957 baharında, yaklaşık iki ay yattığı hastanede yazar. O dönemde anne ve babasıyla ilişkisi kötüdür, üçüncü evliliği de sarsılmaktadır. Yaşlı bir adamın hesaplaşması, yönetmenin kendi bunalımından çıkar.
-> Bergman kendini babasının yerine koymayı dener. Sonunda Isak Borg'un dışarıdan babasına benzediğini, ama aslında kendisi olduğunu söyler. Adın baş harfleri de Bergman'ınkilerdir. Borg "kale" demektir, Bergman adda "buz"u da duyar.
+## Yönetmen: Ingmar Bergman
+- 1918 doğumlu, İsveçli, Lutherci bir papazın oğlu. Sinemanın yanında uzun yıllar tiyatroda da çalışır.
+- Tanrı'dan kuşku duyan ama onu aramayı bırakamayan insanlar anlatır. Filmlerinde Tanrı'nın suskunluğu ile insanların birbirine ulaşamaması yan yana durur.
+- Evlilik, aile, aşağılanma, sanatçının rolü, bellek ve ölüm sık döndüğü konulardır.
+- Yüze çok yaklaşır, yakın plan sinemasının temel araçlarındandır. Aynı oyuncularla yeniden çalıştığı için yüzler filmden filme tanıdık gelir.
+- Filmlerine kendi hayatını katar. Isak Borg'un dışarıdan babasına benzediğini, ama aslında kendisi olduğunu söyler.
 ## Anlatım
-> Araba ilerler, film geçmişe gider. Rüya, anı ve yolculuk arasında duvar yoktur, anılar bugünün içine karışır. Görüntü yönetmeni Gunnar Fischer sert görüntüler istediklerini, gri tonların yumuşaklığını yok etmeye çalıştıklarını anlatır. Güneşli bir anının ardından gelen rüyada gökyüzü kararır.
-> Isak'ı Victor Sjöström oynar. Mark Le Fanu, Ingrid Thulin'in dinleyen yüzüne de dikkat çeker. Marianne susarken de sahnenin içindedir. Film büyük itiraflar kadar bu bakışlarla da ilerler.
+- Araba ileri giderken Isak'ın zihni geriye gider. Rüya, anı ve yolculuk iç içe geçer, geçmiş bugünün bir parçası olarak yaşanır.
+- Işık duyguya göre değişir. Çilek anısı güneşlidir, ardından gelen rüyada gökyüzü kararır. Görüntüde gri tonların yumuşaklığı azaltılmıştır.
+- Marianne birçok sahnede sessizce dinler ve kamera onun yüzüne döner. Isak'ın kendisi hakkında söyledikleri bu bakışla sınanır.
+- Bergman senaryoyu hastanede, anne ve babasıyla ilişkisinin en kötü döneminde yazar. Yaşlı adamın hesaplaşması, henüz kırkına gelmemiş yönetmenin de hesaplaşmasıdır.
 ## Film analizi
-### Ölüm, insanın kendi yüzüyle gelir
-> Isak'ın ilk kâbusunda saatin akrebi ve yelkovanı yoktur. Atlı bir cenaze arabası kırılır, tabut düşüp açılır. İçindeki ölü Isak'ın kendisidir ve onu içeri çekmeye çalışır.
-> Isak ölümden korktuğunu sanabilir. Oysa rüya daha kötüsünü gösterir: Ölü, henüz yaşayan adamın benzeridir. Yolculuk boyunca film bu benzerliğin nedenini arar.
-### Kibarlık da bir duvardır
-> Isak'a göre insanlarla ilişki, çoğunlukla başkalarını konuşmak ve yargılamaktır. Bu, yalnızlığına bulduğu saygın bir açıklamadır. Marianne o açıklamayı bozar. Ona bencil olduğunu, bunu yaşlı adam maskesiyle örttüğünü söyler.
-> David Pountain, filmin kendine acıyan ve kendini haklı çıkaran bir içe bakışın zararını anlattığını yazar. Kendini düşünmek, incittiklerini düşünmek demek değildir. Yolculuğun işi, Isak'ı kendi hikâyesinden dışarı çıkarmaktır.
-### Güneşli anı bir kaybı saklar
-> Isak bir hayalinde gençlik aşkı Sara'yı görür. Güneşli bir gündür, Sara yaban çileği toplar, Isak'ın kardeşi Sigfrid ona kur yapar. Sara sonunda Isak'la değil, onun kardeşiyle evlenir.
-> Isak'ın en güzel anısının içinde kaybı da vardır. Bir rüyada Sara ona ayna tutar. Çilek toplanan yer güzelliğini korur, ama artık bir sığınak olamaz.
-### Sınavda bilgi işe yaramaz
-> Yolda arabaya aldıkları Sten ve Berit Alman kavga edip durur, Marianne sonunda onları indirir. Rüyada Sten Alman bu kez sınav görevlisidir. Isak tahtadaki harfleri okuyamaz. Yazıyı Sten okur: Hekimin ilk görevi bağışlanma dilemektir. Isak sınavdan suçlu olarak çıkar.
-> Rüyada karısı Karin'in onu aldattığını da görür. Tıbba verdiği ömür için onurlandırılan adam, en yakınındaki acıya seyirci kalmıştır. Onur doktorasına giderken aldığı bu not, diplomadan ağırdır.
-### Soğukluk miras kalır
-> Isak on kardeşten sağ kalan tek kişidir. Doksan altı yaşındaki annesini ziyaret eder, annenin soğukluğu en çok Marianne'e yönelir. Marianne hamiledir, kocası Evald ise çocuk istemez.
-> Evald, yağmur altında arabada, dünyaya yeni zavallılar getirmeyi saçma bulduğunu söyler. Kendisini de istenmeyen bir çocuk olarak anlatır. Bergman da kendini böyle hissettiğini yazar. Doğacak çocuk bu yüzden iki kişinin meselesini aşar. Üç kuşaktır süren soğukluğun devam edip etmeyeceğini sorar.
-### Bağışlama uzaktan el sallar
-> İki genç otostopçu inanç üzerine tartışır. Isak taraf tutmaz, bir şiir okur, ötekiler de dizelere katılır. Lund'daki tören boş bir ritüele dönüşür. Gece gençler ona bir serenat söyler, sıcaklık törenden çok bu şarkıdadır.
-> Isak kırk yıllık yardımcısı Agda'yla barışır, Marianne ile Evald da yakınlaşır. Son rüyada annesi ve babası suyun karşı kıyısında balık tutar ve ona el sallar. Geçmiş değişmez, yalnızca Isak'ın ona bakışı yumuşar. Film bağışlamayı bu küçük mesafede bulur.
+### Yaşarken ölmek
+- İlk kâbusta saatin akrebi ve yelkovanı yoktur, arabadan düşen tabutun içinde Isak'ın kendisi yatar. Ölü adam, yaşayanı içeri çekmeye çalışır.
+- Rüya yaklaşan ölümden fazlasını söyler. Isak duygularını kapatarak hayattayken ölmüş gibidir.
+### Saygınlık ve soğukluk
+- Isak tıptaki çalışması için onurlandırılacaktır. Film bu başarının yanına, en yakınlarının ondan uzak duruşunu koyar.
+- Isak'a göre insan ilişkileri çoğunlukla başkalarını konuşup yargılamaktır. Yalnızlığını böyle açıklar. Marianne ise onun bencil olduğunu ve bunu yaşlı adam maskesiyle örttüğünü söyler.
+- Borg, İsveççede kale demektir. Kendini korumak için kurduğu duvar, onu sevgiden de ayırmıştır.
+### Yitirilen gençlik
+- Yaban çilekleri gençliği ve kaçırılan mutluluğu simgeler. Isak, gençlik aşkı Sara'yı çilek toplarken görür, ama Sara onun kardeşi Sigfrid'le evlenmiştir.
+- Başka bir rüyada Sara ona ayna tutar. Geçmiş özlenen bir yer olmaktan çıkar, Isak'ı kendi yüzüne bakmaya zorlar.
+### Vicdan mahkemesi
+- Rüyadaki sınavda Isak tahtadaki yazıyı okuyamaz. Yazan şudur: Hekimin ilk görevi bağışlanma dilemektir.
+- Bilgi, suçluluk karşısında işe yaramaz. Isak karısının kendisini aldattığı anı da yeniden görür. Asıl suçu, yanındakilerin acısına kayıtsız kalmaktır.
+- Modern insanın bir çelişkisi de buradadır: Bedeni iyileştirmeyi öğrenen hekim, yakınlarını yaraladığını görememiştir.
+### Miras kalan soğukluk
+- Sevgisizlik üç kuşaktan geçer. Doksan altı yaşındaki anne soğuktur, Isak bu soğukluğu oğlu Evald'a taşır.
+- Evald bu dünyada yaşamayı saçma bulur ve çocuk istemez. Felsefi görünen karamsarlığının altında, kendisinin de istenmemiş bir çocuk olması yatar.
+- Marianne hamiledir. Doğacak çocuk, ailenin bu mirası sürdürüp sürdürmeyeceği sorusunu getirir.
+### İnanç ve akıl
+- Arabaya aldıkları iki genç, inanç üzerine kavga eder. Isak taraf tutmaz, bir şiir okur ve ötekiler dizeleri sürdürür.
+- Film tartışmayı bir sonuca bağlamaz. İnsanları yakınlaştıran, haklı çıkmak yerine aynı şiire katılmalarıdır.
+### Son sahneler
+- Lund'daki tören boş bir ritüele benzer. Isak'ı asıl ısıtan, gençlerin gece ona söylediği şarkıdır. Yardımcısı Agda'yla barışır, Marianne ile Evald da yakınlaşır.
+- Son rüyasında annesi ve babası suyun karşısından ona el sallar. Geçmiş değişmez, ama Isak ona artık öfkesiz bakar.
+- Film değişmek için geç kalınmadığını söyler. Kendini bağışlamanın yolu, önce başkalarına verdiği acıyı görmekten geçer.
 ## Hatırla
 - Yönetmen: Ingmar Bergman, İsveç, 1957
 - Oyuncular: Victor Sjöström (Isak), Bibi Andersson (Sara), Ingrid Thulin (Marianne), Gunnar Björnstrand (Evald), Naima Wifstrand (Isak'ın annesi), Max von Sydow (Åkerman)

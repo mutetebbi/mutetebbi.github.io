@@ -6,31 +6,44 @@ etiket: televizyon uyarlaması
 kaynak: Kieślowski'nin Dekalog dizisinin altıncı bölümü
 soru: Birini uzaktan görmek ile gerçekten görmek arasındaki fark nedir?
 ozet: Genç bir postane memuru, karşı binada yaşayan Magda'yı teleskopla izler. Bir gün bunu ona kendisi söyler. Film, bakmanın hangi noktada sevmeye, hangi noktada incitmeye dönüştüğünü sorar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Short_Film_About_Love ; Eric Hynes, Reverse Shot | https://reverseshot.org/symposiums/entry/914/a_short_film_about_love ; Carlota Larrea, Senses of Cinema | https://www.sensesofcinema.com/2013/cteq/the-decalogue-6/
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/A_Short_Film_About_Love ; Eric Hynes, Reverse Shot | https://reverseshot.org/symposiums/entry/914/a_short_film_about_love ; Carlota Larrea, Senses of Cinema | https://www.sensesofcinema.com/2013/cteq/the-decalogue-6/ ; Senses of Cinema, Kieślowski | https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 
-## Yönetmen ve bağlam
-> Kieślowski bu filmi, Dekalog dizisinin altıncı bölümünü genişleterek kurar. Senaryoyu Krzysztof Piesiewicz'le birlikte yazar. Carlota Larrea'ya göre emirler iki yazar için yalnızca bir çıkış noktasıdır, zinayı yasaklayan altıncı emirle bağ da gevşektir. Film bir günahı tartmaz, sevginin hangi biçimlere girebildiğine bakar.
-> Dizideki bölüm soğuk biter: Tomek işine döner ve Magda'ya onu artık izlemediğini söyler. Magda'yı oynayan Grażyna Szapołowska masal gibi bir son ister, Kieślowski de sinema filmini başka türlü bitirir. İki son arasındaki fark küçük görünür, ama filmin aşk hakkında ne düşündüğünü belirler.
+## Yönetmen: Krzysztof Kieślowski
+- 1941 doğumlu, Polonyalı. Sinemaya belgeselle başlar. Parti'nin anlattığı ülkenin yerine yaşanan ülkeyi göstermek ister.
+- Polis bir belgeselinin ham çekimlerine el koyunca kameranın insanları ele verebileceğini görür ve belgeseli bırakır.
+- 1980'lerin ortasından başlayarak senaryolarını avukat Krzysztof Piesiewicz'le yazar. Besteci Zbigniew Preisner'le de sık çalışır.
+- Rastlantı, seçim ve ahlaki ikilem üzerine düşünür. Birbirinden habersiz insanların arasında görünmeyen bağlar arar.
+- İzleyiciye hazır bir hüküm vermez. Bu filmde de zinayı yasaklayan emri bir yasa gibi uygulamaz, ondan sevgi üzerine bir soru çıkarır.
 ## Anlatım
-> Larrea, dizi bölümünü incelerken gri sitenin içine dağılan kırmızılara dikkat çeker: teleskobun örtüsü, Magda'nın yatağı ve telefonu, Tomek'in kanı. Renk, iki yalnız odayı birbirine bağlayan bir ip gibidir. Teleskop ile telefon da aynı işi yapar. İkisi de insanları yaklaştırır ve aradaki mesafeyi büyütür.
-> Larrea'nın belirttiği gibi, Zbigniew Preisner'in müziği dizide iki yalın ezgiye dayanır. Biri Tomek'in, öteki Magda'nındır ve sonunda birleşirler. Müzik, kişilerin kuramadığı yakınlığı onların yerine kurar.
+- Film önce Tomek'in bakışını izler, ortasında roller değişir ve bakan kişi Magda olur. Bakan değişince aynı pencere başka bir anlam kazanır.
+- Teleskobun örtüsü, Magda'nın yatağı ve telefonu kırmızıdır. Gri sitenin içindeki bu renk, iki yalnız odayı birbirine bağlar.
+- Müzikte iki yalın ezgi vardır. Biri Tomek'e, öteki Magda'ya aittir. Sonunda birleşirler ve kişilerin kuramadığı yakınlığı kurarlar.
+- Dekalog'daki bölüm Tomek'in artık izlemediğini söylemesiyle biter. Sinema filmi başka bir sonla, sevgiye bir ihtimal bırakır.
 ## Film analizi
-### Uzaktan bakmak yakınlık sanılır
-> Tomek yetimhanede büyümüş, on dokuz yaşında bir gençtir. Magda'yı bir yıldır izler. Ona sahte havale kâğıtları gönderir, sesini duymak için telefon eder, kapısına yaklaşabilmek için süt dağıtır. Yalnızlığını, karşı pencerede yaşanan bir hayatla doldurur.
-> Film bu bakışı masum göstermez. Tomek, Magda'ya eski bir sevgilisinden gelen mektupları da çalmıştır. Onu sevdiğini düşünürken hayatından parçalar eksiltir. Üstelik bu ilişkiden Magda'nın haberi bile yoktur.
-### Dökülen süt bakışı değiştirir
-> Bir gece Magda eve gelir, sütü döker ve ağlar. Tomek, birlikte yaşadığı kadına insanların neden ağladığını sorar. Arzuyla bakan genç burada bir acıyla karşılaşır. Bu soru, izlemekten anlamaya geçişin başlangıcıdır.
-> Eric Hynes denemesini bu görüntü üzerine kurar: sırtı bize dönük bir kadın, bir masa, üstünde dökülmüş süt. Görüntü filmde bir kez daha, bambaşka bir gözle gelecektir.
-### İtiraf gücü el değiştirir
-> Postanede Magda haksız yere suçlanınca Tomek yaptığını açıklar. Artık saklanan bir göz olmaktan çıkar, incitilebilecek biri olur. Magda da bakışı ona karşı kullanır. Sevgilisiyle birlikteliğini Tomek görsün diye sahneler, sonra adama izlendiklerini söyler. Adam aşağı iner ve Tomek'e yumruk atar.
-### Magda kendi hayal kırıklığını öğretir
-> Tomek onu sevdiğini ve karşılığında bir şey istemediğini söyler. Magda için bu cümlenin karşılığı yoktur. Kafede ona aşkın bulunmadığını, yalnızca cinselliğin olduğunu anlatır. Evinde gencin ellerini kendi bacaklarına götürür. Tomek boşalır ve utanç içinde kaçar.
-> Larrea dizideki bu yakınlaşmayı bir aşağılama olarak okur. Magda haklı çıkmış gibidir: Sevgi dediği şey bir bedenin tepkisine inmiştir. Ama ardından pencereye bir kâğıt tutar, özür diler ve Tomek'i geri çağırır. İnkâr ettiği şeyin incinebildiğini belki ilk kez burada görür.
-### Arayan artık Magda'dır
-> Tomek bileklerini keser ve hastaneye kaldırılır. Magda ondan bir haber beklemeye başlar. Telefon çaldığında arayanı Tomek sanır, oysa hattı bozuk bir yabancıdır. Karşı pencereye bakan, bir sesten umut bekleyen şimdi odur. Yer değiştirmek ona Tomek'in yalnızlığını içeriden gösterir.
-### Teleskobun öteki ucunda şefkat vardır
-> Tomek dönünce Magda onu görmeye gelir. Evdeki kadın, sargılı bileğe dokunmasına izin vermez. Magda da teleskoba eğilip kendi penceresine bakar ve ağladığı geceyi yeniden görür. Görüntü bu kez yavaştır. Omzuna bir el konur: Hayalinde Tomek yanına gelmiştir.
-> Hynes'a göre Magda burada Tomek'in anlayışla dolu bakışını görür. Tomek ise uyumaktadır. Magda gülümser, çünkü en yalnız anında birinin ona acıyla baktığını anlamıştır. Film gözetlemeyi temize çıkarmaz. Yine de aşkın, bir an için kendine başkasının gözünden bakabilmek olduğunu düşündürür.
+### Bakmak ve sahip olmak
+- Gizlice bakan kişi güçlüdür, çünkü görülmez. Tomek, Magda'yı bir yıldır onun haberi olmadan izler.
+- Sahte havale kâğıtları yollar, sesini duymak için isimsiz telefonlar eder, mektuplarını çalar. Sevgi sandığı şey, başka birinin hayatına izinsiz girmektir.
+- Film bu davranışı masum göstermez. Ama arkasındaki yalnızlığı da saklamaz: Tomek yetimhanede büyümüştür, yakınlığı ancak uzaktan kurabilir.
+### Karşılıklı pencereler
+- Sitede insanlar birbirinin içini görecek kadar yakın, birbirini tanımayacak kadar uzaktır. Yalnızlık burada bir kişinin kusuru olmaktan çıkar, modern şehir hayatının biçimi olur.
+- Telefon, mektup, posta ve süt servisi insanları buluşturmak için vardır. Tomek bunların hepsini tanışmadan yaklaşmak için kullanır.
+### Görülen acı
+- Bir gece Magda sütü döker ve masada ağlar. Tomek, birlikte yaşadığı kadına insanların neden ağladığını sorar.
+- Bu soruyla bakış değişir. Arzulanan bir beden, acı çeken bir insan olur. Merhamet, filmde aşkın başladığı yerdir.
+### İzleyicinin payı
+- Biz de Magda'yı uzun süre Tomek'in gözünden görürüz. Film, izlemeyi seven izleyiciyi Tomek'in yanına oturtur.
+- Magda izlendiğini öğrenince yatağını Tomek'in göreceği biçimde yerleştirir ve sevgilisini eve alır. Gizli bakış bir gösteriye dönüşür ve güç el değiştirir.
+### Aşk ve inançsızlık
+- Tomek onu sevdiğini ve karşılığında bir şey istemediğini söyler. Magda'ya göre aşk yoktur, yalnızca cinsellik vardır.
+- Bunu kanıtlamak ister gibi evinde gencin ellerini kendi bedenine götürür ve onu utandırır. Kendi hayal kırıklığını başkasına ders diye verir.
+- İki uç da eksiktir. Tomek bedensiz bir aşkı, Magda aşksız bir bedeni bilir.
+### Yer değiştirme
+- Tomek bileklerini keser ve hastaneye kaldırılır. Magda pencereye bir özür kâğıdı tutar, telefon çalınca onu sanır. Artık bekleyen odur.
+- Vicdan azabı onu meraka, merak da özene götürür. Bir başkasını anlamanın yolu, onun baktığı yerden bakmaktır.
+### Son sahneler
+- Magda teleskoba eğilir ve ağladığı geceyi yeniden görür. Bu kez hayalinde Tomek yanına gelir ve elini omzuna koyar.
+- O gece yalnız olmadığını, acısının görüldüğünü anlar ve gülümser. Tomek ise o sırada uyumaktadır, kavuşma yalnızca Magda'nın zihnindedir.
+- Film, Tomek'in Magda'nın hayatına izinsiz girmesini aklamaz. Aşkı, insanın kendine bir başkasının şefkatli gözüyle bakabildiği an olarak düşünür.
 ## Hatırla
 - Yönetmen: Krzysztof Kieślowski, Polonya, 1988
 - Oyuncular: Grażyna Szapołowska (Magda), Olaf Lubaszenko (Tomek), Stefania Iwińska (Tomek'in birlikte yaşadığı kadın)
