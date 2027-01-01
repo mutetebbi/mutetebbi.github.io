@@ -8,10 +8,10 @@ replik: One way to maintain discipline is to shoot a man now and then. | Disipli
 neden: İdam burada bir suçun karşılığı olmaktan çıkar, bir yönetim aracına dönüşür. Filmin karşı çıktığı mantık bu sakin cümlededir.
 soru: Emre uymak, insanı sorumluluktan kurtarır mı?
 ozet: 1916'da bir Fransız alayına, alınması neredeyse imkânsız bir tepeye saldırma emri verilir. Saldırı başarısız olunca generaller suçu askerlerde arar. Albay Dax, mahkemeye çıkarılan üç adamı savunmayı üstlenir.
-kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957 ; Wikipedia | https://en.wikipedia.org/wiki/Paths_of_Glory
+kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957 ; Wikipedia | https://en.wikipedia.org/wiki/Paths_of_Glory ; Deep Focus Review | https://www.deepfocusreview.com/definitives/paths-of-glory/
 
 ## Yönetmen ve bağlam
-> Film, Humphrey Cobb'un romanına dayanır. Romanın arkasında da gerçek bir olay vardır: 1915'te Souain'de dört Fransız askeri idam edilir, adları ancak 1934'te temize çıkar. Başlık Thomas Gray'in bir şiirinden gelir. Şiire göre zafer yolları yalnızca mezara çıkar.
+> Film, Humphrey Cobb'un romanına dayanır. Romanın arkasında da gerçek bir olay vardır: 1915'te Souain'de Fransız askerleri idam edilir, adları ancak 1934'te temize çıkar. Başlık Thomas Gray'in bir şiirinden gelir. Şiire göre zafer yolları yalnızca mezara çıkar.
 > Kirk Douglas'ın şirketi yapıma ortak olur. Kubrick ile senarist Jim Thompson bir ara mutlu bir son yazar, Douglas ilk senaryoya dönülmesini ister. Filmin sertliği biraz da bu kavgadan çıkar.
 > Fransız ordusunu gösterme biçimi yüzünden film Fransa'da çekilemez, çekim Bavyera'da yapılır. Film Fransa'da 1970'lere kadar gösterilmez. Hikâyenin yıllar sonra bile rahatsız etmesi, onun yalnızca eski bir savaşı anlatmadığını gösterir.
 ## Anlatım
@@ -45,7 +45,7 @@ kaynakca: Roger Ebert | https://www.rogerebert.com/reviews/great-movie-paths-of-
 - Müzik: Gerald Fried, askerî davullar
 - Kaynak eser: Humphrey Cobb'un romanı, 1935
 - Başlık: Thomas Gray'in şiirinden, zafer yolları mezara çıkar
-- Gerçek olay: Souain olayı, 1915, idam edilen dört askerin itibarı 1934'te geri verilir
+- Gerçek olay: Souain olayı, 1915, idam edilen askerlerin itibarı 1934'te geri verilir
 - Dönem: Birinci Dünya Savaşı, Fransa, 1916
 - Ana tema: Kendi askerini harcayan iktidar
 - Unutulmaz sahneler: Siperde yürüyen kamera, mahkeme, idam, Alman kızın şarkısı

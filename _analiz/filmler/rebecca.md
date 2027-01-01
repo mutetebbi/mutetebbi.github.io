@@ -37,7 +37,7 @@ kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Rebecca_(1940_film) ; Filmsi
 > Selznick dumanın gökte dev bir R çizmesini ister. Hitchcock bunun yerine yastığın üstünde yanan, baş harf işlemeli bir gecelik kılıfı gösterir. Harf yanar, ama film zaten bu eve rüyada dönen bir sesle açılmıştır. Geçmişin evi yıkılabilir, onu hatırlayanın içindeki ev ayakta kalır.
 ## Hatırla
 - Yönetmen: Alfred Hitchcock, ABD, 1940
-- Oyuncular: Joan Fontaine (ikinci Bayan de Winter), Laurence Olivier (Maxim de Winter)
+- Oyuncular: Joan Fontaine (ikinci Bayan de Winter), Laurence Olivier (Maxim de Winter), Judith Anderson (Bayan Danvers), George Sanders (Jack Favell), Florence Bates (Bayan Van Hopper)
 - Görüntü: George Barnes, siyah beyaz
 - Müzik: Franz Waxman
 - Başlık: Hiç görünmeyen ilk eşin adı

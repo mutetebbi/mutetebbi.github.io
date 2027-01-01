@@ -1,39 +1,41 @@
 {
-"dosya": "fb9fe62743d300f6912e199e5254d483cb5f49482b8a7edcda0ec8ef4914a842",
+"dosya": "aed6a0e43f710e89471f0201dafc38cac501acb0a4e7f3df6cadfe517ebbb463",
 "cumleler": {
 "1": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Beş taksi yolculuğu, beş şehir ve tek gece; şehirler Vikipedi'de sırayla veriliyor"
+"kaynak": "https://www.rogerebert.com/reviews/night-on-earth-1992",
+"kanit": "Görme engelli kadın şoföre onun yapabildiği her şeyi yapabileceğini söyler (I can do everything you can do)"
 },
 "2": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Her bölüm neredeyse bütünüyle bir taksinin içinde, sürücü ve yolcularla geçiyor"
+"kaynak": "https://www.rogerebert.com/reviews/night-on-earth-1992",
+"kanit": "Şoför renkler ve cinsellik üzerine sorar, kadın ters cevap verir ve onun yaptığı her şeyi yapabildiğini söyler"
 },
 "3": {
 "tur": "yorum"
 },
 "4": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Senaryo yaklaşık sekiz günde yazılmış"
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Beş taksi yolculuğu, beş şehir ve tek gece; şehirler Vikipedi'de sırayla veriliyor"
 },
 "5": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Şehirler büyük ölçüde çalışmak istediği oyunculara göre seçilmiş"
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Her bölüm neredeyse bütünüyle bir taksinin içinde, sürücü ve yolcularla geçiyor"
 },
 "6": {
 "tur": "yorum"
 },
 "7": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Yatırımı, geçmişi ve geleceği olmayan geçici ilişkinin tam konuşma özgürlüğü verdiğini söylüyor"
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Senaryo yaklaşık sekiz günde yazılmış"
 },
 "8": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Şehirler büyük ölçüde çalışmak istediği oyunculara göre seçilmiş"
 },
 "9": {
 "tur": "yorum"
@@ -41,282 +43,293 @@
 "10": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Bölümler neredeyse tümüyle taksi içinde"
+"kanit": "Yatırımı, geçmişi ve geleceği olmayan geçici ilişkinin tam konuşma özgürlüğü verdiğini söylüyor"
 },
 "11": {
+"tur": "yorum"
+},
+"12": {
+"tur": "yorum"
+},
+"13": {
+"tur": "olgu",
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Bölümler neredeyse tümüyle taksi içinde"
+},
+"14": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
 "kanit": "Elmes görüntü yönetmeni, her şehrin ayrı bir renk kodu var"
 },
-"12": {
+"15": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
 "kanit": "Arabalara takılan renkli jelatinli ışıklar yolcuları camlardan aydınlatıyor"
-},
-"13": {
-"tur": "yorum"
-},
-"14": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
-"kanit": "Yazı kişilerin birbirine değil sokağa ve dikiz aynasına baktığını söylüyor"
-},
-"15": {
-"tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
-"kanit": "Sürücü yolcularını yalnızca yansıma olarak görüyor, konuşma yüz yüze değil"
 },
 "16": {
 "tur": "yorum"
 },
 "17": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Müzik Tom Waits'in, film beş bölümden oluşuyor"
+"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
+"kanit": "Yazı kişilerin birbirine değil sokağa ve dikiz aynasına baktığını söylüyor"
 },
 "18": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Taksici Corky, oyuncu seçimi yapan Victoria Snelling'i havaalanından alıyor"
+"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
+"kanit": "Sürücü yolcularını yalnızca yansıma olarak görüyor, konuşma yüz yüze değil"
 },
 "19": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Victoria yolda telefonda iş konuşuyor"
+"tur": "yorum"
 },
 "20": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Malikâneye varınca bir film rolüne çok uygun olduğunu söylüyor"
+"kanit": "Müzik Tom Waits'in, film beş bölümden oluşuyor"
 },
 "21": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Corky tamirci olmakta kararlı ve teklifi reddediyor"
+"kanit": "Taksici Corky, oyuncu seçimi yapan Victoria Snelling'i havaalanından alıyor"
 },
 "22": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Victoria yolda telefonda iş konuşuyor"
 },
 "23": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Malikâneye varınca bir film rolüne çok uygun olduğunu söylüyor"
 },
 "24": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Yolculuk Victoria'nın Beverly Hills'teki malikânesinde bitiyor, Corky hedefini açıkça söylüyor"
+"kanit": "Corky tamirci olmakta kararlı ve teklifi reddediyor"
 },
 "25": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Dostça ayrılıyorlar"
+"tur": "yorum"
 },
 "26": {
-"tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Taksiler YoYo'nun önünden hızla geçiyor, sonunda biri duruyor"
+"tur": "yorum"
 },
 "27": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Doğu Almanya'dan gelen eski palyaço Helmut'un taksicilikte ilk günü"
+"kanit": "Yolculuk Victoria'nın Beverly Hills'teki malikânesinde bitiyor, Corky hedefini açıkça söylüyor"
 },
 "28": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Otomatik vitesle zorlanıyor, New York'u bilmiyor"
+"kanit": "Dostça ayrılıyorlar"
 },
 "29": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "YoYo direksiyona geçiyor"
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Taksiler YoYo'nun önünden hızla geçiyor, sonunda biri duruyor"
 },
 "30": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Taksi bulamayan YoYo ile beceriksiz acemi sürücü Helmut; Brooklyn Vikipedi'de"
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Doğu Almanya'dan gelen eski palyaço Helmut'un taksicilikte ilk günü"
 },
 "31": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Otomatik vitesle zorlanıyor, New York'u bilmiyor"
 },
 "32": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "YoYo ile Angela indikten sonra Helmut Manhattan'a dönmekte zorlanıyor"
+"kanit": "YoYo direksiyona geçiyor"
 },
 "33": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Taksi bulamayan YoYo ile beceriksiz acemi sürücü Helmut; Brooklyn Vikipedi'de"
 },
 "34": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "İki yolcu Fildişi Sahilli olduğu için sürücüyle alay ediyor"
+"tur": "yorum"
 },
 "35": {
 "tur": "olgu",
-"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
-"kanit": "\"Ivoirien\" sözcüğü \"il voit rien\" gibi duyuluyor, hiçbir şey göremiyor demek"
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "YoYo ile Angela indikten sonra Helmut Manhattan'a dönmekte zorlanıyor"
 },
 "36": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Sürücü onları taksiden atıyor"
+"tur": "yorum"
 },
 "37": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Sonra genç görme engelli kadını alıyor"
+"kanit": "İki yolcu Fildişi Sahilli olduğu için sürücüyle alay ediyor"
 },
 "38": {
 "tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Ona körlüğü hakkında sorular soruyor"
+"kaynak": "https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk",
+"kanit": "\"Ivoirien\" sözcüğü \"il voit rien\" gibi duyuluyor, hiçbir şey göremiyor demek"
 },
 "39": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Kadın sinirleniyor ve onun asla anlayamayacağı biçimde hissettiğini söylüyor"
+"kanit": "Sürücü onları taksiden atıyor"
 },
 "40": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Kadın kanal boyunca yürürken taksinin başka arabaya çarptığını duyuyor"
+"kanit": "Sonra genç görme engelli kadını alıyor"
 },
 "41": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Öteki sürücü öfkeyle kör mü olduğunu soruyor, kadın gülümsüyor"
+"kanit": "Ona körlüğü hakkında sorular soruyor"
 },
 "42": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Kadın sinirleniyor ve onun asla anlayamayacağı biçimde hissettiğini söylüyor"
 },
 "43": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Kadın kanal boyunca yürürken taksinin başka arabaya çarptığını duyuyor"
 },
 "44": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Papaz karşı çıksa da Gino günahlarını itiraf ediyor"
+"kanit": "Öteki sürücü öfkeyle kör mü olduğunu soruyor, kadın gülümsüyor"
 },
 "45": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Önce balkabağı, sonra koyun, ardından erkek kardeşinin karısı"
+"tur": "yorum"
 },
 "46": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Zaten hasta olan papaz kalp krizinden ölüyor"
+"tur": "yorum"
 },
 "47": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Gino cesedi bir banka bırakıp hızla uzaklaşıyor"
+"kanit": "Papaz karşı çıksa da Gino günahlarını itiraf ediyor"
 },
 "48": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Önce balkabağı, sonra koyun, ardından erkek kardeşinin karısı"
 },
 "49": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Zaten hasta olan papaz kalp krizinden ölüyor"
 },
 "50": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Gino cesedi bir banka bırakıp hızla uzaklaşıyor"
 },
 "51": {
 "tur": "yorum"
 },
 "52": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Üç sarhoş adamdan Aki kendinde değil"
+"tur": "yorum"
 },
 "53": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "İşini yitirmiş, yeni arabası parçalanmış, karısı boşanmayı planlıyor"
+"tur": "yorum"
 },
 "54": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Mika daha kötüsünün olabileceğini söylüyor"
+"tur": "yorum"
 },
 "55": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Bebek erken doğuyor, birkaç hafta yaşayıp ölüyor"
+"kanit": "Üç sarhoş adamdan Aki kendinde değil"
 },
 "56": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Hikâyeden etkilenen arkadaşlar Aki'ye anlayışsızlaşıp onu arka koltukta bırakıyor"
+"kanit": "İşini yitirmiş, yeni arabası parçalanmış, karısı boşanmayı planlıyor"
 },
 "57": {
-"tur": "yorum"
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Mika daha kötüsünün olabileceğini söylüyor"
 },
 "58": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Aki karla kaplı yere oturuyor, geçen komşular selam veriyor ve o da karşılık veriyor"
+"kanit": "Bebek erken doğuyor, birkaç hafta yaşayıp ölüyor"
 },
 "59": {
-"tur": "yorum"
-},
-"60": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Son bölüm olan Helsinki, Aki'nin komşularla selamlaşmasıyla kapanıyor"
+"kanit": "Hikâyeden etkilenen arkadaşlar Aki'ye anlayışsızlaşıp onu arka koltukta bırakıyor"
+},
+"60": {
+"tur": "yorum"
 },
 "61": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Jim Jarmusch'un 1991 tarihli filmi"
+"kanit": "Aki karla kaplı yere oturuyor, geçen komşular selam veriyor ve o da karşılık veriyor"
 },
 "62": {
-"tur": "olgu",
-"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Oyuncu listesi sekiz oyuncuyu bu rollerle veriyor"
+"tur": "yorum"
 },
 "63": {
 "tur": "olgu",
-"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
-"kanit": "Elmes görüntü yönetmeni, her şehrin renk kodu ayrı"
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Son bölüm olan Helsinki, Aki'nin komşularla selamlaşmasıyla kapanıyor"
 },
 "64": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
-"kanit": "Müzik Tom Waits"
+"kanit": "Jim Jarmusch'un 1991 tarihli filmi"
 },
 "65": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Oyuncu listesi sekiz oyuncuyu bu rollerle veriyor"
+},
+"66": {
+"tur": "olgu",
+"kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
+"kanit": "Elmes görüntü yönetmeni, her şehrin renk kodu ayrı"
+},
+"67": {
+"tur": "olgu",
+"kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
+"kanit": "Müzik Tom Waits"
+},
+"68": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
 "kanit": "Beş yolculuk, beş şehir, tek gece"
 },
-"66": {
+"69": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
 "kanit": "İngilizce, Almanca, Fransızca, İtalyanca, Fince"
 },
-"67": {
+"70": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
 "kanit": "Helmut bölümü, Jarmusch'un otomatik arabayı süremeyen bir taksiciden direksiyonu aldığı gerçek olaya dayanıyor"
 },
-"68": {
+"71": {
 "tur": "yorum"
 },
-"69": {
+"72": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
 "kanit": "Dört sahne de olay örgüsünde anlatılıyor"
 },
-"70": {
+"73": {
 "tur": "yorum"
 },
-"71": {
+"74": {
 "tur": "olgu",
 "kaynak": "https://www.popmatters.com/night-on-earth-jim-jarmusch",
 "kanit": "Roma geniş ve komik, Helsinki kasvetli ve hüzünlü diye anlatılıyor"
 },
-"72": {
+"75": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Night_on_Earth",
 "kanit": "Aki karda oturuyor ve komşularla selamlaşıyor"
@@ -329,6 +342,6 @@
 "Yine de sabah birinin selamıyla başlar -> film bir selamla biter (saat 05.07'de başlayan bölümde sabah belirtilmiyor)",
 "Beş geceyi bağlar -> beş hikâyeyi bağlar (film tek gecede geçiyor)",
 "Etiketten yol filmi çıkarıldı (kaynakta dayanağı görülmedi)",
-"Silinen replik doğrulanamadı, geri konmadı"
+"Silinen repliğin yalnızca ilk yarısı geri kondu: Senin yapabildiğin her şeyi yapabilirim. (Ebert aynı sözü kadından aktarıyor, ikinci yarı bulunamadı)"
 ]
 }

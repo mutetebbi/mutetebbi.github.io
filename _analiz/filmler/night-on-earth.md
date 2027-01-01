@@ -3,9 +3,11 @@ duzen: yeni
 ad: Dünyada Bir Gece
 tema: karşılaşma, yalnızlık, şehir, göçmenlik, öteki
 etiket: özgün senaryo, komedi
+replik:  | Senin yapabildiğin her şeyi yapabilirim. | Paris'teki görme engelli kadın
+neden: Kadın, körlüğü üzerine sorular soran şoförün karşısında kendini eksik saymaz. Film, insanın yanındakini ne kadar az tanıdığını bu cevapta duyurur.
 soru: Bir daha görmeyeceğimiz birine neden içimizi açarız?
 ozet: Aynı gece beş şehirde beş taksi yola çıkar: Los Angeles, New York, Paris, Roma ve Helsinki. Her birinde bir şoför ile yolcusu kısa bir süre aynı kapalı yeri paylaşır. Film, bu geçici yakınlığın insanlara ne söylettiğine bakar.
-kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Night_on_Earth ; Paris: Talk the Talk, Criterion | https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk ; PopMatters | https://www.popmatters.com/night-on-earth-jim-jarmusch
+kaynakca: Wikipedia | https://en.wikipedia.org/wiki/Night_on_Earth ; Paris: Talk the Talk, Criterion | https://www.criterion.com/current/posts/572-night-on-earth-paristalk-the-talk ; PopMatters | https://www.popmatters.com/night-on-earth-jim-jarmusch ; Roger Ebert | https://www.rogerebert.com/reviews/night-on-earth-1992
 
 ## Yönetmen ve bağlam
 > Jim Jarmusch senaryoyu yaklaşık sekiz günde yazar. Şehirleri çoğunlukla birlikte çalışmak istediği oyunculara göre seçer. Film bu yüzden bir dünya turundan çok, insan yüzlerinden kurulmuş bir haritaya benzer.

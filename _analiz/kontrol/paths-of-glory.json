@@ -1,5 +1,5 @@
 {
-"dosya": "bb0dc9ae44d265701d7304a574a0ec80ab3a862d206406d9870dee419236f59e",
+"dosya": "4c07a32105a44b9450d042d776568d18f92cab12efdfdfec70e14f31e761a1da",
 "cumleler": {
 "1": {
 "tur": "olgu",
@@ -40,7 +40,7 @@
 "9": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
-"kanit": "Souain olayında 1915'te dört asker idam edilir, 1934'te aklanırlar"
+"kanit": "Souain olayında 1915'te Fransız askerleri idam edilir, 1934'te aklanırlar. Sayı yazılmadı: Vikipedi dört, Deep Focus Review beş der"
 },
 "10": {
 "tur": "olgu",
@@ -223,8 +223,8 @@
 },
 "49": {
 "tur": "olgu",
-"kaynak": "https://www.rogerebert.com/reviews/great-movie-paths-of-glory-1957",
-"kanit": "Mahkûmlardan biri hamamböceğini gösterip yarın kendisinin ölü, onun canlı olacağını söyler"
+"kaynak": "https://www.deepfocusreview.com/definitives/paths-of-glory/",
+"kanit": "Hamamböceği sözünü mahkûmlardan Paris söyler; Ebert sözün içeriğini aktarır: yarın kendisi ölü, böcek canlı olacaktır"
 },
 "50": {
 "tur": "yorum"
@@ -325,7 +325,7 @@
 "72": {
 "tur": "olgu",
 "kaynak": "https://en.wikipedia.org/wiki/Paths_of_Glory",
-"kanit": "1915'te idam edilen dört asker 1934'te aklanır"
+"kanit": "1915'te idam edilen askerler 1934'te aklanır; Deep Focus Review aklanmanın yaklaşık yirmi yıl sonra geldiğini yazar"
 },
 "73": {
 "tur": "olgu",
@@ -374,6 +374,7 @@
 "idam, handaki şarkı -> idam, Alman kızın şarkısı",
 "Subayların lüksü, siperin darlığı -> Subayların malikânesi, siperin darlığı",
 "Saldırı ağır ateş altında durur. Mireau, askerleri ileri sürmek için kendi mevzilerine top ateşi emreder. -> İlk dalga boş arazide durur, arkadakiler reddeder. Mireau kendi askerlerinin üstüne top ateşi emreder.",
-"mahkûmların kurtulduğu mutlu bir son -> mutlu bir son"
+"mahkûmların kurtulduğu mutlu bir son -> mutlu bir son",
+"dört Fransız askeri / dört askerin -> Fransız askerleri / askerlerin (kaynaklar sayıda ayrılıyor: Vikipedi dört, Deep Focus Review beş)"
 ]
 }
